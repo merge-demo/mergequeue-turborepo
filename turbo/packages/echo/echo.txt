@@ -11294,7 +11294,7 @@ exalbuminous
 evaporimeter 2
 electrocute
 ecdysons
-epupillate
+epupillate 1
 enwrap
 eightling 2
 evaporitic
@@ -13738,7 +13738,7 @@ ensnares
 esteemed
 educating 1
 elfhood
-euphemised 1
+euphemised 2
 emblazoning
 extersive
 exerting
