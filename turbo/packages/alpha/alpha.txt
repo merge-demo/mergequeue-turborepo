@@ -5401,7 +5401,7 @@ annexionist
 accompli
 acrorhagus
 afluking
-adjutrix
+adjutrix 1
 antiprohibition
 aforementioned
 anemoclastic

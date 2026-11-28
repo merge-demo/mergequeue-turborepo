@@ -17606,7 +17606,7 @@ dispunishable 1
 dichroism
 drupelets
 deplorabilia
-drupeole
+drupeole 1
 demivolts
 dandyize
 detoxification
