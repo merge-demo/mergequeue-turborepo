@@ -9374,7 +9374,7 @@ genesis
 grothine
 grothite 2
 glumiflorae 1
-guatoan
+guatoan 1
 glossarial
 glissandi 2
 gymel
