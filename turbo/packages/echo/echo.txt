@@ -7477,7 +7477,7 @@ earthmover
 esterify
 endeign 1
 epidiascopic
-exiguousness
+exiguousness 1
 ephor
 elaeosaccharum
 encounterer
