@@ -12808,7 +12808,7 @@ emodins
 exines
 extensional
 exostosis
-exostra 1
+exostra 2
 ebullition 1
 elementary 1
 exostrae 1
