@@ -252,7 +252,7 @@ feoffeeship
 forebitten 1
 foetors 1
 faders
-firedamp
+firedamp 1
 fadge 1
 furfuramide
 furniment
