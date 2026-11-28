@@ -12921,7 +12921,7 @@ electroneutrality 1
 echea 1
 erythropenia
 engr
-eosaurus
+eosaurus 1
 erne 1
 expeditiousness 1
 ecchymose
