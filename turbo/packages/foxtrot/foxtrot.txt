@@ -6786,7 +6786,7 @@ fikery
 feuille 1
 florula
 fragmentizer 1
-fasces
+fasces 1
 forger
 fireproof
 foliaged
