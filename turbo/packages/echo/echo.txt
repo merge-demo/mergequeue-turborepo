@@ -9574,7 +9574,7 @@ edestan 1
 expressing
 epopt
 emigrated
-expediente
+expediente 1
 excurse
 equinia
 esculent
