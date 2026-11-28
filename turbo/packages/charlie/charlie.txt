@@ -15560,7 +15560,7 @@ clathrate
 choose 1
 clathrinidae
 clamant
-clathroid
+clathroid 1
 clathrose
 cranes
 camelkeeper
