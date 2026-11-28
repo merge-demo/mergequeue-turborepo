@@ -582,7 +582,7 @@ falloff
 flamier 1
 frequentative
 frappe 1
-funerate
+funerate 1
 fenugreek
 flagstaff
 frighteningly 1
