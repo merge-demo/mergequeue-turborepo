@@ -51,7 +51,7 @@ diseasefulness
 dunder
 dacryocystosyringotomy
 derham 1
-dacryolithiasis
+dacryolithiasis 1
 danielic 2
 dioptograph 1
 dichotomise
