@@ -11350,7 +11350,7 @@ blowproof
 blows
 bleachability 1
 barograms
-boneyard
+boneyard 1
 biologism
 bipunctate 2
 blowse 1
