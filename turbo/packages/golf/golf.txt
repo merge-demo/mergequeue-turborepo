@@ -2894,7 +2894,7 @@ gomlah
 globulite
 glazes 1
 grapy
-gaincope
+gaincope 1
 gomphoses
 gastrorrhagia 1
 gruesomeness
@@ -6467,7 +6467,7 @@ glaikitness
 gariba
 galvanocautery 1
 golly 1
-gleanings
+gleanings 1
 glucolipine
 gag
 gamete
