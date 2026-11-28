@@ -24876,7 +24876,7 @@ avower
 amphithect
 astronavigation
 ampyx
-autocoherer
+autocoherer 1
 acknown
 antinoness 1
 aponeurotome 1
