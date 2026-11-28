@@ -13916,7 +13916,7 @@ elations 1
 eledoisin
 ephymnium
 engineer 1
-etheria
+etheria 1
 esthesio
 extrameridional 1
 extramission 2
