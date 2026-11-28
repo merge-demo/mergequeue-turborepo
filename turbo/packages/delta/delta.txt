@@ -10790,7 +10790,7 @@ directionalize
 directionally 1
 deckles
 dhan
-demoralizingly
+demoralizingly 1
 directly
 deceptivity 1
 deviscerate
