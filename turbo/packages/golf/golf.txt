@@ -9323,7 +9323,7 @@ gallerygoer 2
 gluiest 1
 glamorize 1
 gestonie 2
-goggliest
+goggliest 1
 gwen
 glaucopis
 glareola 1
