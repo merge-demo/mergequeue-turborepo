@@ -2988,7 +2988,7 @@ embind
 eruciform
 epipastic
 emony 2
-eurypterida
+eurypterida 1
 equiprobabilism
 eliminated
 ectopia
