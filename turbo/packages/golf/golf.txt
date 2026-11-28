@@ -10372,7 +10372,7 @@ gapingstock 1
 gullets
 generators
 giddied
-gainsome 1
+gainsome 2
 gargoyled
 gallflower
 garbanzos
