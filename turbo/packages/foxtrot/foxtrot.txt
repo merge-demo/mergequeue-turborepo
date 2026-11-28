@@ -2863,7 +2863,7 @@ frabjously
 formats 1
 foaled
 flowstone
-farcin
+farcin 1
 freighted
 fackins
 firefighters
