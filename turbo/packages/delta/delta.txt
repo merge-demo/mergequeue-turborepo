@@ -6506,7 +6506,7 @@ daedal
 descriptivism
 doddies
 descrive
-descure
+descure 1
 duckfooted
 duet
 dermol
