@@ -9687,7 +9687,7 @@ enshielded 1
 espouser 1
 espouses
 espousing
-exdelicto
+exdelicto 1
 esprit
 enterorrhexis 1
 esq
