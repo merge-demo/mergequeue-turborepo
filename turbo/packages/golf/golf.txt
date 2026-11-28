@@ -4656,7 +4656,7 @@ giraffes
 generis
 gastraeas
 guzmania
-guanacos
+guanacos 1
 gallinula 1
 gynodioecism
 gentilities
