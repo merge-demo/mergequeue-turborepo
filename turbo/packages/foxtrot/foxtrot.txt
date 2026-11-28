@@ -6424,7 +6424,7 @@ forsteal 1
 fictor
 fruitages
 fissilingual
-flatboat 1
+flatboat 2
 fording
 fetishists
 frosted 1
