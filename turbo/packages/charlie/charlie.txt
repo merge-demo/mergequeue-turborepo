@@ -5688,7 +5688,7 @@ countersignal 1
 catawampous 1
 catawamptiously
 cenogenetically
-chromatophobia
+chromatophobia 1
 catberry
 catbirds
 copyist
