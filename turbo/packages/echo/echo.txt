@@ -7000,7 +7000,7 @@ estated
 emetines
 escutellate 1
 economising
-electrifies 1
+electrifies 2
 earphone 1
 enactory
 embellished
