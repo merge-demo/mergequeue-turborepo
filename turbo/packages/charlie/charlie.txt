@@ -10595,7 +10595,7 @@ coruscant
 contract
 conservatoire 1
 cosmopolis 1
-campanology
+campanology 1
 colleterium
 chilomastix
 chylomicron
