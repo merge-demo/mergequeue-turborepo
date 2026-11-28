@@ -6207,7 +6207,7 @@ deploredness
 diplokaryon
 dweeble
 disclose
-debat
+debat 1
 doldrums
 diact 1
 dermatoneurosis
