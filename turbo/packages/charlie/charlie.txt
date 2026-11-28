@@ -9699,7 +9699,7 @@ cheyennes
 conchyliated 1
 crosscut
 confirmee
-calculations
+calculations 1
 channelizes
 chiloncus
 cribwork
