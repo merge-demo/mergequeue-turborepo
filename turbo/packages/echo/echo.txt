@@ -12879,7 +12879,7 @@ ecomomist
 ensynopticity
 eburneoid
 evacuators 2
-expandable
+expandable 1
 escropulo 1
 exobiologists
 erethisms 2
