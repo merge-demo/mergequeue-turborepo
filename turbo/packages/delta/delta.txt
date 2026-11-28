@@ -1714,7 +1714,7 @@ decostate 2
 defensibility
 deaspiration
 dramatic
-degree
+degree 1
 dihely
 depersonalization
 daredevilry
