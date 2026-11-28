@@ -2670,7 +2670,7 @@ ferular 1
 foreimpression
 fireshaft 1
 faunistic
-feruled 1
+feruled 2
 floodboard
 fissipedate
 frogeater
@@ -6786,7 +6786,7 @@ fikery
 feuille 1
 florula
 fragmentizer 1
-fasces
+fasces 1
 forger
 fireproof
 foliaged
