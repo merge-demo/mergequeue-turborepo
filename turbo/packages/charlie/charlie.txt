@@ -16773,7 +16773,7 @@ clover
 cloverlay
 citizen
 clupeidae 1
-cloverleafs
+cloverleafs 1
 cloverleaves
 cloverley
 cycadophyte
