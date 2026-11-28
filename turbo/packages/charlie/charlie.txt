@@ -28927,7 +28927,7 @@ crybaby
 cooperant
 coarse
 centrolecithal
-conductility
+conductility 1
 crybabies 1
 celtium
 cacodaemon
