@@ -6353,7 +6353,7 @@ dewans
 doggones
 docquet
 druidic
-deewans
+deewans 1
 deportment
 disadvanced
 derride
