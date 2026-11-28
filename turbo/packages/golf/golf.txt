@@ -6467,7 +6467,7 @@ glaikitness
 gariba
 galvanocautery 1
 golly 1
-gleanings
+gleanings 1
 glucolipine
 gag
 gamete
