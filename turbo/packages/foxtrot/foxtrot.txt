@@ -10138,7 +10138,7 @@ fortuitus 1
 foreheaded
 fissiparously 3
 frittering
-fuchi
+fuchi 1
 freakier 1
 frivolities
 froughy
