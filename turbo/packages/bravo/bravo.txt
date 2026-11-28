@@ -10523,7 +10523,7 @@ bhutan
 bathmic
 blason 1
 blasphemed
-blasphemes
+blasphemes 1
 blasphemies
 bismarckian
 buttonhole
