@@ -2406,7 +2406,7 @@ decimolar
 drainpipe
 diplacusis
 deluminize
-dangling
+dangling 1
 diparentum
 danization
 denizenize
