@@ -5942,7 +5942,7 @@ gingelies
 giftedness 1
 guaba 1
 gamori
-gaur
+gaur 1
 glutose 1
 gainspeaking 1
 gluttonish 2
