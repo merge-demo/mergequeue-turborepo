@@ -4931,7 +4931,7 @@ gingelis 1
 germanization
 ganof
 gastrelcosis 1
-ginger
+ginger 1
 gregarian
 grisliest
 glamoured 1

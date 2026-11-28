@@ -3551,7 +3551,7 @@ ergastulum
 ecumenism
 emuscation
 estriols 2
-enfoeffment
+enfoeffment 1
 eiders
 exothermic
 exanthematous 1
