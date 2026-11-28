@@ -10139,7 +10139,7 @@ exacerbations
 exheredation 2
 emballonurid
 eupion 1
-exemplifier
+exemplifier 1
 endive
 earstone 2
 epithalami
