@@ -5124,7 +5124,7 @@ bejuco
 blazoning
 boatmaster
 befittingness
-behoof 1
+behoof 2
 boundedness 1
 beflag
 bamboo
