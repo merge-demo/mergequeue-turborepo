@@ -2670,7 +2670,7 @@ ferular 1
 foreimpression
 fireshaft 1
 faunistic
-feruled 1
+feruled 2
 floodboard
 fissipedate
 frogeater
