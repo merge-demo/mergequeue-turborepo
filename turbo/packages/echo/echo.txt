@@ -2988,7 +2988,7 @@ embind
 eruciform
 epipastic
 emony 2
-eurypterida
+eurypterida 1
 equiprobabilism
 eliminated
 ectopia
@@ -12125,7 +12125,7 @@ ennoblment
 erotizing 1
 excurrent
 edility
-eavesdrops
+eavesdrops 1
 excrementitiously
 enregister
 electrodynamic
