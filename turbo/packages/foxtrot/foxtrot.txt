@@ -8528,7 +8528,7 @@ frownful
 foraminule
 frogtongue
 futurities
-ferules
+ferules 1
 fabricable
 footrope
 favourless
