@@ -5122,7 +5122,7 @@ baselines
 bowellike 1
 bejuco
 blazoning
-boatmaster
+boatmaster 1
 befittingness
 behoof 2
 boundedness 1
