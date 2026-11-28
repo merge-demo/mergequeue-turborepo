@@ -4440,7 +4440,7 @@ adumbrative 1
 anthochlor
 anybodies
 aduncate
-amyraldist
+amyraldist 1
 anacard
 aerobus
 adure
