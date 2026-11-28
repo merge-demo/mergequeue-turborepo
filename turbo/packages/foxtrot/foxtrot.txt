@@ -8477,7 +8477,7 @@ flunkydom 1
 faunule
 fistiana
 flowages
-fetiparous
+fetiparous 1
 facsimiling
 fetlock
 formols
