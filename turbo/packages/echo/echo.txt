@@ -11294,7 +11294,7 @@ exalbuminous
 evaporimeter 2
 electrocute
 ecdysons
-epupillate
+epupillate 1
 enwrap
 eightling 2
 evaporitic
