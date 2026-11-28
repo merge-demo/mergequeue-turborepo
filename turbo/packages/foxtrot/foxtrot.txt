@@ -1278,7 +1278,7 @@ festers
 fibroblast 1
 formicide
 flabbergasts
-fibrillate
+fibrillate 1
 flouring
 fowled
 figurine 1
