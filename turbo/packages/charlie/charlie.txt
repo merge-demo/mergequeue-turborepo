@@ -16887,7 +16887,7 @@ clumber
 clump 1
 contemper
 caline 1
-cycadean
+cycadean 1
 cloistress
 conhydrine
 clumpiest
