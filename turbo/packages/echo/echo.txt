@@ -2693,7 +2693,7 @@ escrol 1
 evenfalls
 expectorating
 erosions 2
-excitors
+excitors 1
 enmesh
 enduros
 eucharist 1
