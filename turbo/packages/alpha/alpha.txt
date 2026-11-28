@@ -3553,7 +3553,7 @@ anarthric
 asperses
 ayelp 1
 alcoholic
-anesthyl 1
+anesthyl 2
 autodidacts
 aranea 1
 afaced
@@ -24876,7 +24876,7 @@ avower
 amphithect
 astronavigation
 ampyx
-autocoherer
+autocoherer 1
 acknown
 antinoness 1
 aponeurotome 1
