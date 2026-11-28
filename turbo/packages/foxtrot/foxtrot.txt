@@ -280,7 +280,7 @@ firbolg 1
 flagarie 1
 fideism
 fissle
-foxfire
+foxfire 1
 fledges
 fragmentisation
 fraenums
