@@ -14066,7 +14066,7 @@ attry 2
 antechinomys
 agitpropist
 altazimuth
-anchorate
+anchorate 1
 autocatalytic
 antechoirs
 axostyle
