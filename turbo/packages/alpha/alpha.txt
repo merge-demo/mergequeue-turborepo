@@ -5401,7 +5401,7 @@ annexionist
 accompli
 acrorhagus
 afluking
-adjutrix
+adjutrix 1
 antiprohibition
 aforementioned
 anemoclastic
@@ -5583,7 +5583,7 @@ afterstretch
 amphitriaene
 autosuggestive
 archdogmatist 1
-acetylaminobenzene
+acetylaminobenzene 1
 autotherapeutic
 androconium
 admiredly
