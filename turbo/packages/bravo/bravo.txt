@@ -14904,7 +14904,7 @@ buffetings
 bastard
 breakfronts 1
 breaking
-barkeep
+barkeep 1
 breakings
 brinishness
 bovicide
