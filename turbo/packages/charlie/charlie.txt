@@ -24447,7 +24447,7 @@ cooperies
 coopering
 checksummed
 caroli
-core
+core 1
 coopers
 coops
 caragana
