@@ -4988,7 +4988,7 @@ gerefa
 goosish
 gastrohypertonic 1
 grizzlers
-gisarmes
+gisarmes 1
 gassy 1
 glandulousness
 groused
