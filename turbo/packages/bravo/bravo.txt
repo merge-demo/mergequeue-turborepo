@@ -5162,7 +5162,7 @@ biotas
 batta
 befuddles
 bogbean
-beguile 1
+beguile 2
 bankers
 batoid
 bromhidrosis
@@ -15920,7 +15920,7 @@ bourignianist 1
 bromidically 1
 bibliographer
 baulea 1
-brominate
+brominate 1
 brocks
 bene
 barbarism
