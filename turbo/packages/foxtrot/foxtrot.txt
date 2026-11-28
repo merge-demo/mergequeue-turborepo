@@ -3396,7 +3396,7 @@ fierasferoid
 fodda
 fortressed
 farcie 1
-fanfaronading
+fanfaronading 1
 fungible 1
 floc
 flecker
