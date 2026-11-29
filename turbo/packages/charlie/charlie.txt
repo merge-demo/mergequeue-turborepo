@@ -11912,7 +11912,7 @@ choreographically 1
 cuds
 calculabilities
 covibrate
-crestfallenness 1
+crestfallenness 2
 cerites 1
 convulsionaries
 cohanim
@@ -28304,7 +28304,7 @@ cheepily
 craticular
 cratinean
 crating
-confederation
+confederation 1
 cratometry
 carobs
 cumberment

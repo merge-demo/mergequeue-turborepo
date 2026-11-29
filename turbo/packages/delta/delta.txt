@@ -17618,7 +17618,7 @@ dance
 diffinity 1
 dopants
 democratism
-diaphragms
+diaphragms 1
 destructibleness 1
 dichotomisation
 disgraced
