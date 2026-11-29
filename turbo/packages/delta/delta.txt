@@ -6991,7 +6991,7 @@ dorje
 degrees
 disjointed
 despumation
-dealing 2
+dealing 3
 desquamating 1
 desquamatory
 dispelled
