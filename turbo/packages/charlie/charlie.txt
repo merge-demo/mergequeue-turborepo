@@ -4537,7 +4537,7 @@ carnelian
 carneole 1
 coroner 1
 chartula
-coacervating
+coacervating 1
 citoler 1
 carnets
 carny

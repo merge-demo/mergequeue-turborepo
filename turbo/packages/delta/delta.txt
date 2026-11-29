@@ -1854,7 +1854,7 @@ deblateration
 deblock
 disedification
 dijudicate 1
-distensibilities 1
+distensibilities 2
 dispunge
 dissimulation
 desmectasia
