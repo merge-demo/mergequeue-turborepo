@@ -6825,7 +6825,7 @@ gaposises
 goniatitic 1
 gowd
 grainman 1
-granma
+granma 1
 goshen 1
 gynandroid 1
 gauziness
