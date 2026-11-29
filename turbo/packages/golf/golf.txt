@@ -2795,7 +2795,7 @@ gyges 1
 glovelike
 gathers
 gymnasiast 1
-gazettal
+gazettal 1
 grigris
 gormless 1
 glottalite 2
