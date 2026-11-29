@@ -4800,7 +4800,7 @@ fancifulness
 flinching
 faena
 fellowshipping 1
-findon
+findon 1
 falsen 1
 forties 1
 footbath
