@@ -5113,7 +5113,7 @@ admonisher
 accosting 1
 amenia
 aestivating
-aestive
+aestive 1
 ahchoo
 aestus
 alamos
