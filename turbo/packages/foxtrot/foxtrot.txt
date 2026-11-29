@@ -8831,7 +8831,7 @@ finesse
 franticness 1
 flowery
 fervorless
-foulder
+foulder 1
 fouled
 footwork
 fatiloquent
