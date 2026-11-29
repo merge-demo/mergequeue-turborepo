@@ -3662,7 +3662,7 @@ ghostier 1
 galah
 geodetically
 glumelike
-gothish
+gothish 1
 ghostish
 gypsyry
 gap 1
