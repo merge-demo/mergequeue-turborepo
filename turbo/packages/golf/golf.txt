@@ -6652,7 +6652,7 @@ guttler 1
 grint
 growable 1
 gromatic 3
-geochronometry
+geochronometry 1
 gibbergunyah 1
 gymnosperm
 grattage
