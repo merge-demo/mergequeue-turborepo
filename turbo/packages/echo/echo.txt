@@ -12007,7 +12007,7 @@ electrostrictive 2
 embolus
 equilibrize 1
 electioneerer
-enthusiasts
+enthusiasts 1
 ectromelian 1
 exclusive
 enaunter
