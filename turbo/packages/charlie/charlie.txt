@@ -370,7 +370,7 @@ cacoglossia
 comitragedy
 cloudlets
 cacographic
-chlorals
+chlorals 1
 cosseted
 cacomagician 1
 cacomelia
