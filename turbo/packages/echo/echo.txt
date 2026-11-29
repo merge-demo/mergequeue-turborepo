@@ -8302,7 +8302,7 @@ epigyny
 epistemic 1
 epitheliolytic
 estragole
-eskimoic
+eskimoic 1
 embroiler 1
 earthy 2
 evg
