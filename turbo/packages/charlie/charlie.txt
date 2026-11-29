@@ -9312,7 +9312,7 @@ chaunter
 capillaritis
 chaunts
 contrariness
-catamarans
+catamarans 1
 crossbarring
 chaus
 cabbalistical
@@ -9951,7 +9951,7 @@ cascado
 consumable
 chenopod
 colocasia
-catacombic
+catacombic 1
 criollo
 chiro
 chenopods
