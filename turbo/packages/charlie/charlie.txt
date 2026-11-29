@@ -30985,7 +30985,7 @@ cuvage
 collocal
 chromoplastid
 cumber
-consumptiveness
+consumptiveness 1
 congeries 1
 cumberer
 cumbering
