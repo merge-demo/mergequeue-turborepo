@@ -4216,7 +4216,7 @@ flab
 feistier
 felicide 2
 footsies
-fowls
+fowls 1
 footpaths 1
 farinosely
 formed 1
