@@ -3566,7 +3566,7 @@ doated
 degerminator
 domesticized
 distentions
-degerms
+degerms 1
 dinus
 douzeper
 disked 1
