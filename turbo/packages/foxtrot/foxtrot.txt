@@ -565,7 +565,7 @@ faculty 1
 federative 3
 fallectomy
 forebays
-fussbudgets 1
+fussbudgets 2
 feminie 1
 fallen
 ferny
@@ -5154,7 +5154,7 @@ foreseeingly
 formnail 1
 filtering
 frotteur
-frankfurter
+frankfurter 1
 flavanone
 fudge
 formicidae
