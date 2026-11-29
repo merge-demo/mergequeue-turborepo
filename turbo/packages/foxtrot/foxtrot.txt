@@ -8395,7 +8395,7 @@ freshman
 formalist 1
 fallibilist
 foreboded
-floweriness
+floweriness 1
 forpine
 freethink
 fictitiously
