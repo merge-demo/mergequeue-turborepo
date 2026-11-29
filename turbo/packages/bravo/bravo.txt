@@ -13903,7 +13903,7 @@ bowleggedness 2
 beedi
 bowles
 balwarra
-bowlful
+bowlful 1
 bergamasca 1
 bowlike
 bakatan 1
