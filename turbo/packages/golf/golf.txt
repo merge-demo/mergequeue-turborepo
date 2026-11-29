@@ -79,7 +79,7 @@ gandum
 gradationately 1
 galliums 2
 grayish
-geometdecrne
+geometdecrne 1
 giddap
 glowing 1
 graticule
