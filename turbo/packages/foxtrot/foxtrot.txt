@@ -7379,7 +7379,7 @@ floreate
 fasciculation 1
 fey
 faucets
-fasti 1
+fasti 2
 figgum
 fille
 fawnlike
