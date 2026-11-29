@@ -5689,7 +5689,7 @@ bocher 1
 busks
 benjoin
 bloodstones
-besped
+besped 1
 beldams
 bacchar 1
 bilify 1
