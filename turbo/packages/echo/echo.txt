@@ -1456,7 +1456,7 @@ emication
 ergonomic 1
 epanorthotic
 emunct
-exenteritis 1
+exenteritis 2
 envelop
 enfarce
 euxanthate
