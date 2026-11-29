@@ -18678,7 +18678,7 @@ architraval
 archaises
 archaising
 aglobulia
-applicable
+applicable 1
 appendent
 archaism
 algebraically

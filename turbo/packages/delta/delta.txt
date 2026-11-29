@@ -7220,7 +7220,7 @@ disarrest
 diarial 1
 deteriorating 1
 deterioration
-deuce 1
+deuce 2
 data
 dear
 dicyan 1
