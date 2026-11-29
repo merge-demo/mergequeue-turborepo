@@ -3728,7 +3728,7 @@ giants 1
 ghoulishness 1
 glossology
 gouges
-giantship
+giantship 1
 glycolate
 gapping
 gastroesophagostomy
