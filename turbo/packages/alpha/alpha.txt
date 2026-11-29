@@ -11383,7 +11383,7 @@ arachnologist 1
 antipeptone
 alloquy
 anchoveta
-anticreeper
+anticreeper 1
 amphitrichate
 amphitropous
 anargyros
