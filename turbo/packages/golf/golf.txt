@@ -822,7 +822,7 @@ gambe
 gourmanderie
 gambeered
 galline
-glauke
+glauke 1
 gauk
 grassing
 gonadotrophic
