@@ -12427,7 +12427,7 @@ epistyle
 erythrocytometry
 experient
 eyer 1
-elocutioner
+elocutioner 1
 ergometer
 effude 1
 epapillate
