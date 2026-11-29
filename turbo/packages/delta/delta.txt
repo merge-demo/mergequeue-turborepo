@@ -4199,7 +4199,7 @@ deltohedron
 drepanis
 dogvanes
 dialkylic
-delubra
+delubra 1
 deluce
 derivative
 delude 1
@@ -10901,7 +10901,7 @@ disabuse
 disbursement 1
 diapir 1
 disabuses
-dispondaic
+dispondaic 1
 dazzlement
 dannock
 disaccomodate

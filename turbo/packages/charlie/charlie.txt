@@ -19159,7 +19159,7 @@ collossians
 cymbaeform
 commodatary
 collothun
-collotype
+collotype 1
 cardiospasm 1
 cortinae
 corporally
@@ -26547,7 +26547,7 @@ cottonwoods
 cottrel
 cotunnite
 capeskin
-culicids
+culicids 1
 cymbaled
 chemosis
 clingers
