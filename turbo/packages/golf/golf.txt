@@ -5605,7 +5605,7 @@ gratefuller
 glasses 1
 glassrope
 gonophoric 1
-glorifications
+glorifications 1
 garefowls
 gentlefolks
 glaciaria
