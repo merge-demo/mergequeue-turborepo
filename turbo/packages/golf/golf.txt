@@ -2604,7 +2604,7 @@ greillade
 glaucine
 glamourization 1
 grisette 1
-gowf
+gowf 1
 gasometrical 1
 glossolabial
 geiger
