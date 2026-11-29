@@ -1086,7 +1086,7 @@ brachycephalization
 brasswork
 burghermaster
 bailiwicks
-bolete
+bolete 1
 babyhouse 1
 blousier
 buzzards
