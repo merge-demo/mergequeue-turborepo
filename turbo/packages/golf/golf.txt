@@ -8046,7 +8046,7 @@ granitiform
 geomancer
 gastrostomus 1
 geotonic
-gaslightness
+gaslightness 1
 geomagnetism
 ghain
 genealogic 1
