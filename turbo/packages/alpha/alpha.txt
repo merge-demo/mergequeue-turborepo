@@ -19925,7 +19925,7 @@ alastors 1
 adjuration
 armorials
 arkansawyer
-armorican
+armorican 1
 adenofibrosis
 anagnorisis 1
 apperceived
