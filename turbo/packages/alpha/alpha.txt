@@ -14927,7 +14927,7 @@ anticoagulant
 autocoprophagous 1
 anticoagulation
 anticoagulative
-acariasis 1
+acariasis 2
 aenach
 ampliate
 acosmistic

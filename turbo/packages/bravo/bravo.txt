@@ -6794,7 +6794,7 @@ buchnerite
 binturong 1
 brotherlike
 banshee
-bedscrew
+bedscrew 1
 boteler
 bumpier
 busulfan
