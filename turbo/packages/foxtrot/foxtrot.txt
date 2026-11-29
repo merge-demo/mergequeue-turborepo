@@ -5236,7 +5236,7 @@ fylker
 forecastingly 1
 farandole 1
 fidfad
-factum
+factum 1
 fortemente
 fratcher
 foremilks
