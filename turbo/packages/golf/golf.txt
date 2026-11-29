@@ -2927,7 +2927,7 @@ geocerite
 glove
 gubernation
 gallons 1
-gabardines 1
+gabardines 2
 gulley 1
 growlier
 glumpish 1
