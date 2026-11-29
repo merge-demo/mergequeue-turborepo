@@ -8095,7 +8095,7 @@ formulism 2
 fillister 1
 fathogram
 fumigator
-foretellers
+foretellers 1
 farmland 1
 foison
 fire
