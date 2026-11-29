@@ -12434,7 +12434,7 @@ epapillate
 elengely 1
 exigently 1
 elflocks
-exhilaratingly
+exhilaratingly 1
 extortions
 encasserole
 endite
