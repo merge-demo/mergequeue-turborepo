@@ -7061,7 +7061,7 @@ akehorne
 akela 1
 alkahestical
 acalephes
-adhibited
+adhibited 1
 asporogenous
 arthropathy
 ameiotic
