@@ -435,7 +435,7 @@ disposal
 dibs 1
 drenchers
 dimyaric 1
-diathermous
+diathermous 1
 dimercaprol
 daises
 defiance
