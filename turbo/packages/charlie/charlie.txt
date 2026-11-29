@@ -22097,7 +22097,7 @@ cedrium
 clochette
 conformator
 conformed 1
-conformer 1
+conformer 2
 coercibleness
 curvate
 crouke
