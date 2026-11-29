@@ -8292,7 +8292,7 @@ earthwards
 electropuncturation
 ekronite
 ecumenicality 1
-electrolyzability
+electrolyzability 1
 embryonated
 eluxate
 ependytes
