@@ -14523,7 +14523,7 @@ conchoidal
 cysticercerci 1
 cysticerci
 cladophyllum 1
-chondrule
+chondrule 1
 chackling
 cylindrite
 cysticercoidal
