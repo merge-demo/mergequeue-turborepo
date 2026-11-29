@@ -24471,7 +24471,7 @@ autotrophic
 antes
 advise
 autotropic
-asclepias
+asclepias 1
 ayless 1
 argalis
 araliad

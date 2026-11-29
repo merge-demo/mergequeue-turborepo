@@ -11547,7 +11547,7 @@ bethwack 2
 bombload
 blumes
 benighting 1
-blunderbuss
+blunderbuss 1
 blunderbusses
 boundure
 blastoma 1
