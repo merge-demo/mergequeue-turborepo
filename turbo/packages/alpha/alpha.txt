@@ -18939,7 +18939,7 @@ assemblies
 adroiter
 archines
 apio 1
-arteriostosis
+arteriostosis 1
 alsatian
 artilize
 anthropologist
