@@ -2221,7 +2221,7 @@ deradelphus
 dishelm
 dedan
 deceitfulness
-debase
+debase 1
 dinoflagellatae
 dungeonlike 1
 drummed
