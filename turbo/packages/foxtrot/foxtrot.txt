@@ -8233,7 +8233,7 @@ freud
 forgetfulness
 forgett 1
 faits 1
-feldspars
+feldspars 1
 fistulated
 fulltime
 feckly
