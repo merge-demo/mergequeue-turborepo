@@ -3518,7 +3518,7 @@ gymnorhina 1
 geomagnetist 2
 grugru 1
 grinded
-geo
+geo 1
 gloats
 gymkhana 1
 grudgery

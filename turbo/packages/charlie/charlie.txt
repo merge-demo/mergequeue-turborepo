@@ -21159,7 +21159,7 @@ concedes 1
 calchaquian
 colubriform
 crampfishes
-celsia
+celsia 1
 conceiting
 couches
 czardom
