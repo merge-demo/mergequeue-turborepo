@@ -13879,7 +13879,7 @@ eternalization
 euphenic
 excoriation
 emandibulate
-extraparental
+extraparental 1
 encyst 1
 endgame
 extraneity
