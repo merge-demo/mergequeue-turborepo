@@ -1447,7 +1447,7 @@ dictional
 disinfect
 durain
 dihydrosphingosine
-domical
+domical 1
 deltation 1
 dietotoxicity
 dawtit
