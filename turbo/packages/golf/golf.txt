@@ -4555,7 +4555,7 @@ gufought
 galbulae
 galipoipin
 gymnanthes
-gluttonism 1
+gluttonism 2
 grecianize 1
 giro
 glossae 1
