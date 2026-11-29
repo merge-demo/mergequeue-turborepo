@@ -3544,7 +3544,7 @@ bargemen 1
 bogging
 bitterhearted
 bateau
-bateleur 1
+bateleur 2
 barbered
 bowerwoman
 bovista
