@@ -24588,7 +24588,7 @@ contagiously
 circulariser
 copybooks
 cognomen
-chook
+chook 1
 copycat
 copycats 1
 citywide
