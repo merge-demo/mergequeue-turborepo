@@ -5907,7 +5907,7 @@ gutless
 grayness
 goss
 glumosity
-gondang 1
+gondang 2
 gonopodia
 gliridae
 governante
