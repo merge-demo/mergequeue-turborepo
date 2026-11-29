@@ -18269,7 +18269,7 @@ adherescent
 arbiters
 affidavit
 agoras
-antiegoistic
+antiegoistic 1
 alsoon
 arabians
 armor
