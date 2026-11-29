@@ -14618,7 +14618,7 @@ antiaditis
 antiadministration 1
 audiogram 2
 animalities
-appet
+appet 1
 androsphinges
 arrestment
 antiaggressionist 1
