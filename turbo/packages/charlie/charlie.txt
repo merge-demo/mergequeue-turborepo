@@ -18318,7 +18318,7 @@ chamber 1
 chasses
 clodpoll 1
 cogie
-cogitability
+cogitability 1
 cestraciontes 1
 culminant
 citoles
