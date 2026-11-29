@@ -7726,7 +7726,7 @@ flabelliform
 forsaker
 foremasts 1
 foremean
-fasciately
+fasciately 1
 fenouillette
 flavour 1
 fili
