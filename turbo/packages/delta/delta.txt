@@ -11100,7 +11100,7 @@ discographic 2
 disassent
 darin
 disassimilative
-disinherits
+disinherits 1
 derv
 disassociate
 disassociates
