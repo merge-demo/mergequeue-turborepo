@@ -5100,7 +5100,7 @@ eternals 1
 endocoelar 1
 emerse
 eupanorthidae
-ectozoan 1
+ectozoan 2
 epitomical
 emuls
 embracingness
@@ -11735,7 +11735,7 @@ epithelization
 edgerman 1
 ephraim 1
 ephydrid
-euplocomi
+euplocomi 1
 engoue 1
 erysipelous 1
 epanadiplosis 1
