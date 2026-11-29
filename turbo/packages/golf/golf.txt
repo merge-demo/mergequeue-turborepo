@@ -5448,7 +5448,7 @@ grubble
 gerridae
 goldish 1
 gloomingly
-garnishment
+garnishment 1
 gadaria 1
 gastroparietal
 glucosemia
