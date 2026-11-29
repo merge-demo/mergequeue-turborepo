@@ -809,7 +809,7 @@ flogging 1
 fatality 1
 froster 1
 forensicality
-flipe 1
+flipe 2
 floosy
 fustanelle
 familiarizes 1
@@ -7315,7 +7315,7 @@ flimsiest
 filles 1
 forbad 1
 faeces
-fat 2
+fat 3
 forbborne 1
 freshen
 feudalism
