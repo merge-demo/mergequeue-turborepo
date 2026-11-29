@@ -23270,7 +23270,7 @@ accordances 2
 archicerebra
 aurorium
 attributions
-attributively
+attributively 1
 ammonias
 attrite
 attrited
