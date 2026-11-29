@@ -1968,7 +1968,7 @@ grasser
 gulonic 1
 gaunch
 gangers
-gruelly
+gruelly 1
 gypsite
 genealogically
 greywacke
