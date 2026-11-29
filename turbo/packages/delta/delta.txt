@@ -16841,7 +16841,7 @@ deliquescent
 dissociable
 disring
 dendrodus
-deprecatingly
+deprecatingly 1
 drumbeat
 darbukka 1
 drawliest
