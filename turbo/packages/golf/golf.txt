@@ -5260,7 +5260,7 @@ gourds
 gigantize
 gallinaginous
 gonidia 1
-glomerulate
+glomerulate 1
 galactoma
 gabionade 1
 glassmen
