@@ -6407,7 +6407,7 @@ curvinervate
 cavayard
 cavalcaded
 cotylophorous
-cardinalist
+cardinalist 1
 curarizes 1
 cavalier
 choregic
