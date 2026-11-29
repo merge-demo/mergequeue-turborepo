@@ -2924,7 +2924,7 @@ elfwife
 examinationist
 enucleated
 elfwort 1
-erigenia
+erigenia 1
 elian
 enervated
 exacinate
@@ -5805,7 +5805,7 @@ enceintes
 euchre
 enterons 1
 encrinal
-episode 1
+episode 2
 ephoi
 effluvia 1
 environing
