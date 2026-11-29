@@ -11132,7 +11132,7 @@ entity
 eadi
 endeavored
 epexegetical
-evulse 1
+evulse 2
 entropionize
 entocarotid 1
 expatriation 1
