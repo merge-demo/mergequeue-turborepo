@@ -5580,7 +5580,7 @@ afterspring
 anatron
 anhele
 afterstretch
-amphitriaene
+amphitriaene 1
 autosuggestive
 archdogmatist 1
 acetylaminobenzene 1
