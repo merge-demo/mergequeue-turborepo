@@ -4053,7 +4053,7 @@ application
 analysed
 aveloz
 acetophenin
-acidogenic
+acidogenic 1
 admiring
 algebraization
 anality 1
@@ -7150,7 +7150,7 @@ akroter
 akroteria
 arithmetization
 aktistetae
-aku
+aku 1
 akule
 appalto
 assignation 1
