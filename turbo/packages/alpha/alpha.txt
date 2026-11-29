@@ -13560,7 +13560,7 @@ assonant
 anacardiaceae
 atwain
 allo
-announce 1
+announce 2
 anglicizes
 announced 1
 agronomial
