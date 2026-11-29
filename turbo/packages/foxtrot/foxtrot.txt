@@ -670,7 +670,7 @@ fichu
 finessing 1
 forerib
 frissons
-foreschooling
+foreschooling 1
 formism 2
 flan 1
 folklorish 1
