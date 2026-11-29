@@ -18577,7 +18577,7 @@ achaemenid 2
 aelodicon
 anthrone
 arales 1
-arbuscular
+arbuscular 1
 arbust
 arbusta 1
 arbutean
