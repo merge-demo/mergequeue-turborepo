@@ -5207,7 +5207,7 @@ grizzel
 gorgonising
 guitarfish 1
 gliadine 2
-galvanism 1
+galvanism 2
 geomedicine 1
 gymnogenous
 gurish
@@ -8791,7 +8791,7 @@ germain 1
 generalize
 griddler
 galleys
-gentianaceous
+gentianaceous 1
 gallus
 globate 2
 gourmandism
