@@ -7087,7 +7087,7 @@ feh
 frigid 1
 foundress
 feeder
-ferly 1
+ferly 2
 flanging
 footballs 2
 flinchers
@@ -9101,7 +9101,7 @@ fractionization
 forncast
 ferrimagnetic
 foolheaded
-fads
+fads 1
 filariasis
 fiaschi
 florification
