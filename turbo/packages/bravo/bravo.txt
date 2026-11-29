@@ -10963,7 +10963,7 @@ blooded
 blindfish 1
 blindfishes
 bluelegs
-blindfolded
+blindfolded 1
 bismuth
 bassus
 butterbush
