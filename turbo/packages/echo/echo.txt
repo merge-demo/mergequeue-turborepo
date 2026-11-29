@@ -9734,7 +9734,7 @@ extollers
 essency
 embastardize
 erythropoiesis
-extravertish
+extravertish 1
 esdragol
 epimorphic 1
 esselenian
