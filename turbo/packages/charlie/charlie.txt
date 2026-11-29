@@ -17052,7 +17052,7 @@ cormoid
 chorobates
 countertrench
 colpostat
-curstful
+curstful 1
 comptometer
 censorial
 coachsmith

@@ -16467,7 +16467,7 @@ damaskin
 dollhouse
 darken
 degradations
-detinuit
+detinuit 1
 doubtance
 dirhinous
 disjointness
