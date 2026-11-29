@@ -1460,7 +1460,7 @@ gaoler
 gowks
 gamma
 gerousia 1
-gove 1
+gove 2
 gynocardia
 gradualness 1
 gasboat
