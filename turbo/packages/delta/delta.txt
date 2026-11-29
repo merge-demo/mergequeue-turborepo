@@ -4199,7 +4199,7 @@ deltohedron
 drepanis
 dogvanes
 dialkylic
-delubra
+delubra 1
 deluce
 derivative
 delude 1
