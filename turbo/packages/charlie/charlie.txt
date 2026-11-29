@@ -12638,7 +12638,7 @@ chucker
 chieftainships
 chuckfarthing
 chuckhole
-canvassy
+canvassy 1
 chaule
 clergywomen
 convinces
