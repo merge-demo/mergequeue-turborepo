@@ -9403,7 +9403,7 @@ fireboats
 fraternally
 formic
 fraternised
-footstone
+footstone 1
 following 2
 fraternism 1
 fitfulness
