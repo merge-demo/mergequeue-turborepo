@@ -2727,7 +2727,7 @@ fesses 1
 flaunche
 facetiation 1
 friendlily
-festally
+festally 1
 festellae
 ficary
 faliscan
