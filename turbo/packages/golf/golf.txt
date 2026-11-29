@@ -79,7 +79,7 @@ gandum
 gradationately 1
 galliums 2
 grayish
-geometdecrne
+geometdecrne 1
 giddap
 glowing 1
 graticule
@@ -5754,7 +5754,7 @@ grieveship
 gast 1
 gloveless
 genal
-glorifiable
+glorifiable 1
 gym
 gadarene
 gloveman 1
