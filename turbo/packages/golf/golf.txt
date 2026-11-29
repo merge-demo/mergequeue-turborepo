@@ -2257,7 +2257,7 @@ gefulltefish
 galax 1
 gonidiogenous 2
 gehlenite
-goblet 1
+goblet 2
 gratuity 2
 geoplanidae 1
 glucokinase
