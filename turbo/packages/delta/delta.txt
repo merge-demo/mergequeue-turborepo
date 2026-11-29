@@ -3316,7 +3316,7 @@ defis
 deflagrable 1
 desophistication
 dialling
-decolor
+decolor 1
 disrestore 1
 dynagraph
 dithionate
