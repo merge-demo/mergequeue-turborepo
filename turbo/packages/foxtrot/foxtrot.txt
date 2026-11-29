@@ -3522,7 +3522,7 @@ fissipalmation
 feud
 fitchets
 floundering
-flicked
+flicked 1
 fyke
 fains
 fresison
@@ -11141,7 +11141,7 @@ fedellini 1
 fruitiness
 feverbush
 fetometry
-fishtail 1
+fishtail 2
 fosters 1
 footmarks
 furuncular 1
