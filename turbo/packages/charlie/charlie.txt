@@ -25015,7 +25015,7 @@ cheskeys
 cordycepin
 cleptomania
 cordiceps
-cordyceps 1
+cordyceps 2
 communicator
 cordicole
 cordillera
