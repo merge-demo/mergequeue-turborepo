@@ -12729,7 +12729,7 @@ boatkeeper 1
 billion
 bailsmen
 bookfold 1
-biometric
+biometric 1
 bookhood
 belugas
 belamcanda
