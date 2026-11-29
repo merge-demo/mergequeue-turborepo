@@ -31542,7 +31542,7 @@ cuproid
 censorable
 cursorily
 crystallizability
-cursoriness
+cursoriness 1
 cursorious
 coffeecake
 cursorius 1
