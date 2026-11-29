@@ -8392,7 +8392,7 @@ fozinesses 1
 furuncles
 fritting
 freshman
-formalist
+formalist 1
 fallibilist
 foreboded
 floweriness
