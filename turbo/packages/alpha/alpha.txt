@@ -649,7 +649,7 @@ aboma 1
 abomasum
 apadana
 abomasus 1
-alkylize
+alkylize 1
 abominably 1
 abominate
 avifaunal
