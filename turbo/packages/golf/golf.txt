@@ -195,7 +195,7 @@ goaled
 gelandejump
 gabarit 1
 gammacism
-gelled
+gelled 1
 garred
 going
 glaky
