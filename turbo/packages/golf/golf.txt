@@ -2056,7 +2056,7 @@ gazzetta
 gutterize
 gavels 2
 gavia
-gossamery
+gossamery 1
 gisants
 geminiform
 gederathite
