@@ -11907,7 +11907,7 @@ choreographer 1
 cypseloid
 choreographers
 choreographic
-chuzwi
+chuzwi 1
 choreographically 1
 cuds
 calculabilities
