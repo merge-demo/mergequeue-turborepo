@@ -10052,7 +10052,7 @@ expecting
 emergent
 encastered
 egrets
-ethambutol
+ethambutol 1
 eversible
 entamoebiasis
 epopoeist
