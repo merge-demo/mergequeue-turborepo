@@ -19165,7 +19165,7 @@ antiars
 arclike
 arcocentrum 1
 anthemene
-actualism
+actualism 1
 aspread 1
 agnostically
 arcograph

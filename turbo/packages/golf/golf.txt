@@ -3218,7 +3218,7 @@ girtonian
 ghosty
 gundelet
 gilgul 2
-goldenwing
+goldenwing 1
 galoot
 greatish
 getatability
