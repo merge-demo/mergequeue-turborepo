@@ -12431,7 +12431,7 @@ elocutioner
 ergometer
 effude 1
 epapillate
-elengely
+elengely 1
 exigently 1
 elflocks
 exhilaratingly
