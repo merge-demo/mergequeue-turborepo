@@ -4041,7 +4041,7 @@ delimes
 duskiness
 decreaseless
 delimitated
-delubrum
+delubrum 1
 disanswerable
 deuteromyosinose
 daalder
