@@ -20948,7 +20948,7 @@ chasubles
 compressively
 compressometer 1
 compressors
-comprest
+comprest 1
 collating
 chambering
 comprisal
