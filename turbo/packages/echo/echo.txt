@@ -8314,7 +8314,7 @@ enolized
 eriocaulaceae
 electrodeposit 2
 enciphers
-elev
+elev 1
 expressibly 1
 endured
 enchannel
