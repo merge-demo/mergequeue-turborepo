@@ -19159,7 +19159,7 @@ collossians
 cymbaeform
 commodatary
 collothun
-collotype
+collotype 1
 cardiospasm 1
 cortinae
 corporally

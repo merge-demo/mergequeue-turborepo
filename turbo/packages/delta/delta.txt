@@ -10901,7 +10901,7 @@ disabuse
 disbursement 1
 diapir 1
 disabuses
-dispondaic
+dispondaic 1
 dazzlement
 dannock
 disaccomodate
