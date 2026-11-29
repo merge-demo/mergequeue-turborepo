@@ -27552,7 +27552,7 @@ consumation
 clairce
 coupler
 coverslip
-covertly
+covertly 1
 cadency
 cupmaker
 coves
