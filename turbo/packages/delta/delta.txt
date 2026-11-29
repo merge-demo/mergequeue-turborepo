@@ -12341,7 +12341,7 @@ deepening
 decempartite
 didymiums
 decoagulation
-dishaunt 1
+dishaunt 2
 draughtmanship 1
 duddery
 deflationary
