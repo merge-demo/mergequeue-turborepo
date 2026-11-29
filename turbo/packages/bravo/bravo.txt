@@ -1911,7 +1911,7 @@ backy
 biostatics 1
 beshrew
 bretwaldadom
-balant
+balant 1
 brooded 1
 bandle 1
 blastoff
