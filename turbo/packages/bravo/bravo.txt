@@ -5075,7 +5075,7 @@ besnivel
 brawest
 brachiofaciolingual 1
 beltcourse 1
-bigotedly
+bigotedly 1
 befalling
 benzomorpholine
 befalls
