@@ -13202,7 +13202,7 @@ emphatically
 enjamb
 embale
 expires
-esteemable
+esteemable 1
 eastertide 1
 encephala 1
 echinite

@@ -7348,7 +7348,7 @@ cephalometric 1
 cephalonasal
 cephalopharyngeal
 cephalophyma
-cephalophine
+cephalophine 1
 cryostats
 cervisia
 consorted 1
