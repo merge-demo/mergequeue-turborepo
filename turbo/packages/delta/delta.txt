@@ -8793,7 +8793,7 @@ diazotized
 dartling
 devolatilising 1
 dysphotic
-dodecagonal
+dodecagonal 1
 divination
 dib
 decryptions
