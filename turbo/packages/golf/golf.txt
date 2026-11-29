@@ -9270,7 +9270,7 @@ glaringly
 grogshop
 gigmaness
 geosyncline 1
-gnathalgia
+gnathalgia 1
 gynecologic
 guignol 1
 glopnen 1
