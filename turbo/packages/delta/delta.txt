@@ -830,7 +830,7 @@ danian
 donnert
 daddy
 downpours
-danic
+danic 1
 downlooked
 dermatoplastic 1
 dingthrift
@@ -15323,7 +15323,7 @@ dismit
 demonolatry
 deafforestation
 dolphus
-dryfat
+dryfat 1
 displeasured
 doating 1
 domage 2
