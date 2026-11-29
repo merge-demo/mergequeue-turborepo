@@ -6389,7 +6389,7 @@ glossotherium
 gobiesocid 1
 gymnocladus
 geegaws
-gentlemanliness 1
+gentlemanliness 2
 gocart 2
 giddypate
 girnie 1
