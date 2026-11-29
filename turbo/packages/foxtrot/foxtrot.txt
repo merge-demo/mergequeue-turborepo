@@ -10677,7 +10677,7 @@ fibber 1
 fenestrate
 flocculency 1
 fruitester
-fargood
+fargood 1
 fivepence
 fitments
 forenamed
