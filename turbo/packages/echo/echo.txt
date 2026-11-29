@@ -10859,7 +10859,7 @@ euphemise
 escapee
 extrafocal
 elected
-euphemising
+euphemising 1
 enshroud
 euphemistically
 euphemize
