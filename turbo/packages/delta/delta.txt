@@ -10945,7 +10945,7 @@ dilutor 1
 disaffiliated
 duodrama
 disaffinity
-disaffirmance
+disaffirmance 1
 dheri
 dictyosiphon
 disaffirmation
