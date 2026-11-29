@@ -9394,7 +9394,7 @@ frary 1
 flouriness
 frolicly
 forecar 2
-forlore
+forlore 1
 fulsomeness 2
 fenman 2
 fausant
