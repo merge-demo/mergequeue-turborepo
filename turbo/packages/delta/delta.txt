@@ -14647,7 +14647,7 @@ depressing
 diallel
 decentre
 decameter 1
-draftees
+draftees 1
 dora
 disinvite 1
 deuteropathy
