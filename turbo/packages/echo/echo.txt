@@ -7052,7 +7052,7 @@ eggroll
 elevators 1
 euphone
 efficiency
-enlinked
+enlinked 1
 enshell
 entoiling
 enunciability 1
@@ -11735,7 +11735,7 @@ epithelization
 edgerman 1
 ephraim 1
 ephydrid
-euplocomi
+euplocomi 1
 engoue 1
 erysipelous 1
 epanadiplosis 1
