@@ -1962,7 +1962,7 @@ energism 2
 ecthlipses
 eighth
 expressively
-escheatable
+escheatable 1
 eppy 1
 eastland
 eventration
