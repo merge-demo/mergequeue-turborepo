@@ -4644,7 +4644,7 @@ epimerising
 eusuchian 1
 eddies
 excretionary
-enrapting
+enrapting 1
 eustachian
 eristalis 1
 enterobacterium
