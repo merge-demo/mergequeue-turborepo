@@ -4825,7 +4825,7 @@ gorgonizing
 gladiatrix 1
 goyim
 gladier
-guaranteeing
+guaranteeing 1
 glozes
 gyrotheca
 gimme 1
