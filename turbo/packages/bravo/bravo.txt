@@ -5879,7 +5879,7 @@ bromometry
 biltong
 belligerents
 buildress
-bitterbump
+bitterbump 1
 boxcar
 bullsnake
 berseem
