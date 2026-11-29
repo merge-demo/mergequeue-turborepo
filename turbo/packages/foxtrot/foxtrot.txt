@@ -526,7 +526,7 @@ forgivableness
 forepaled
 fetterless
 frontbencher
-fustigating
+fustigating 1
 falcon 1
 falconinae
 favoredness
