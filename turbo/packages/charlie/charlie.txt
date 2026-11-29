@@ -6631,7 +6631,7 @@ cedrin
 crenellation
 countervailed
 cedriret
-cetologies
+cetologies 1
 cedrol 1
 corticiform
 cedrus
