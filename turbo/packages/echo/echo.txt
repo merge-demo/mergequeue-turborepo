@@ -359,7 +359,7 @@ exploitive
 evangelization
 erethistic
 eeler
-enthroned
+enthroned 1
 equimolar
 eightvos
 ebcd
