@@ -3417,7 +3417,7 @@ geggery
 glamourize
 glyoxim
 greyware
-gesturist
+gesturist 1
 geothermic 1
 girdingly
 goaled
