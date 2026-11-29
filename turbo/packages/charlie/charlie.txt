@@ -11960,7 +11960,7 @@ colophonite
 chiefdom
 chorioidocyclitis
 coffeewood
-chorioidoiritis
+chorioidoiritis 1
 catcalling
 choriomata
 chorions
