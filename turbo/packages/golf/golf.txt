@@ -863,7 +863,7 @@ gamboling
 glareolidae
 geonim 1
 gwine 1
-geezers
+geezers 1
 gernitz
 gratulated
 glimpsed
