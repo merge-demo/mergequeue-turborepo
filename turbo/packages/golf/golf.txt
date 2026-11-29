@@ -5207,7 +5207,7 @@ grizzel
 gorgonising
 guitarfish 1
 gliadine 2
-galvanism 1
+galvanism 2
 geomedicine 1
 gymnogenous
 gurish
