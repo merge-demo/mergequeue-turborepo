@@ -2465,7 +2465,7 @@ bridebed 1
 bisexuality
 bogles
 bactericidal
-birchbark
+birchbark 1
 blencher
 bareheadedness
 bareknuckled
