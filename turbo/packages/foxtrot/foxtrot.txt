@@ -278,7 +278,7 @@ febrifacient 1
 footpounds 1
 firbolg 1
 flagarie 1
-fideism
+fideism 1
 fissle
 foxfire 1
 fledges
@@ -4656,7 +4656,7 @@ flaunched 1
 flections
 flexibilities 1
 fumariaceae 1
-flagelliform 2
+flagelliform 3
 fragrantly 2
 foreby
 fructescence 1
