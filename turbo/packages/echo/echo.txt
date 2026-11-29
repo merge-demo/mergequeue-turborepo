@@ -9852,7 +9852,7 @@ electromagnet
 esth
 estherian 1
 eyebolt
-ecbatic
+ecbatic 1
 esthesiogen
 estimatingly
 entophyte
