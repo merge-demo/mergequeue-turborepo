@@ -8252,7 +8252,7 @@ diagonal 1
 diagonalization
 diagnosing
 duel 1
-denude
+denude 1
 deducting
 diagonalwise 1
 denudate
