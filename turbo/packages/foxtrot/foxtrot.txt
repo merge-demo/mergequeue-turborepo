@@ -4893,7 +4893,7 @@ fulgural
 flourescent 1
 fino
 fourscore
-flakiest
+flakiest 1
 forged 1
 flambeau 1
 foamier 2
