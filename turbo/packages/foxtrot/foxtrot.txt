@@ -341,7 +341,7 @@ forkful 1
 fixers
 failingness
 facultative
-foresound
+foresound 1
 frogleg
 flacian
 formulariser
@@ -3522,7 +3522,7 @@ fissipalmation
 feud
 fitchets
 floundering
-flicked
+flicked 1
 fyke
 fains
 fresison
