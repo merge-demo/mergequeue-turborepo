@@ -7052,7 +7052,7 @@ eggroll
 elevators 1
 euphone
 efficiency
-enlinked
+enlinked 1
 enshell
 entoiling
 enunciability 1
