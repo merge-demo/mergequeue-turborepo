@@ -7840,7 +7840,7 @@ devouringly
 dignification 1
 divesting
 diprotodon
-divertise
+divertise 1
 donnered
 duomos
 dukery 1
