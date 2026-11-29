@@ -10989,7 +10989,7 @@ endomorph 1
 expostulatingly
 encreel 2
 exceptiveness
-enquire
+enquire 1
 eagers
 encyclopaedic
 eternalist
