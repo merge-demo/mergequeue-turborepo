@@ -12183,7 +12183,7 @@ epigraphs 1
 exec
 epiphonemas
 eudemonist
-exacervation 1
+exacervation 2
 excogitation
 enflame
 entrechats
