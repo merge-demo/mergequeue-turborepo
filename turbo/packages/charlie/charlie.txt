@@ -5265,7 +5265,7 @@ cichoraceous
 cassia
 cassicus
 cassidid
-catafalque
+catafalque 1
 cotsetla
 cassidulina
 chigetais
