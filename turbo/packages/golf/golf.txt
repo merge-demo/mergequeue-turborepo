@@ -9257,7 +9257,7 @@ galactophagous
 guidebook
 gelatiniser 1
 gi
-geodynamicist
+geodynamicist 1
 glandular 2
 grapeline
 girnel 2
