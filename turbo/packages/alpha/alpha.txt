@@ -2556,7 +2556,7 @@ assumingness 1
 acopyrine
 acopon
 atrabiliar
-acor
+acor 1
 angelophanic
 acorea
 atomistic
