@@ -2394,7 +2394,7 @@ eyeflap 1
 envassal
 edda
 excusively 1
-epipetalous
+epipetalous 1
 erythroid
 episcopalianize
 echinostoma
