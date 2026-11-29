@@ -6794,7 +6794,7 @@ buchnerite
 binturong 1
 brotherlike
 banshee
-bedscrew
+bedscrew 1
 boteler
 bumpier
 busulfan
@@ -7881,7 +7881,7 @@ botchka
 bearable
 bibelots
 biberon 1
-bibi
+bibi 1
 bibionid
 brackebuschite
 benni
@@ -10405,7 +10405,7 @@ blamers 1
 beode
 behaviorally
 bidarkee
-bebait 2
+bebait 3
 bummest
 breezes
 biocoenoses
