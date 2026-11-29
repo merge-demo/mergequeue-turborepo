@@ -5405,7 +5405,7 @@ adjutrix 1
 antiprohibition
 aforementioned
 anemoclastic
-allod
+allod 1
 attainers
 aculeus
 agenesic
