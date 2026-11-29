@@ -8791,7 +8791,7 @@ germain 1
 generalize
 griddler
 galleys
-gentianaceous
+gentianaceous 1
 gallus
 globate 2
 gourmandism
@@ -8892,7 +8892,7 @@ grenier
 generaliter
 gemming
 ghess
-groggy
+groggy 1
 granters
 grandparent
 galesaur
