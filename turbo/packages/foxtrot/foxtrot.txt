@@ -1633,7 +1633,7 @@ fawkener
 fraischeur
 funfair
 flutterable
-flightless
+flightless 1
 favoredly
 fawned 1
 fretize 1
