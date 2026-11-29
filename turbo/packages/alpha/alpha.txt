@@ -5580,7 +5580,7 @@ afterspring
 anatron
 anhele
 afterstretch
-amphitriaene
+amphitriaene 1
 autosuggestive
 archdogmatist 1
 acetylaminobenzene 1
@@ -23023,7 +23023,7 @@ att
 attacca
 adjuring
 amphibolite
-antiperistaltic
+antiperistaltic 1
 attempt 1
 antecell
 agonothete
