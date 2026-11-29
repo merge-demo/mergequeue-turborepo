@@ -6729,7 +6729,7 @@ detestably
 diathermic
 desilvers
 demultiplex
-daeva
+daeva 1
 dolichocephal
 drafts 1
 detachments
