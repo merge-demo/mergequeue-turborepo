@@ -15469,7 +15469,7 @@ antiministerially
 ajhar
 aiming 1
 anandria 1
-affluentness
+affluentness 1
 anywhere
 alaudidae
 antimission
