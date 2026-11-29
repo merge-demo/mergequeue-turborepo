@@ -2093,7 +2093,7 @@ glottology
 guilefully 1
 gorefish
 gawgaw
-graminological
+graminological 1
 gozzard 1
 gerberia
 greatening
