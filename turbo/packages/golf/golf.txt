@@ -10807,7 +10807,7 @@ goldtail
 glaring
 gingellies
 globulicide
-gargety
+gargety 1
 ghazis 1
 greenhide
 guttus 1
