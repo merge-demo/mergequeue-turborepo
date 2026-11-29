@@ -8040,7 +8040,7 @@ enteroscope
 enray 1
 ealdormen 1
 epiphanous 2
-expiator
+expiator 1
 epigrammatizer
 earnests
 epiphegus
