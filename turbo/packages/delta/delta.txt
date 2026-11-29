@@ -6405,7 +6405,7 @@ digitization
 dragomanic
 desalinated
 diaereses
-deafeningly
+deafeningly 1
 dodecanoic
 desalinator
 disclaimer
