@@ -31373,7 +31373,7 @@ chromocollotypy
 chaetopodous
 calcimine
 choanate
-criosphinges
+criosphinges 1
 curie
 curiet
 curietherapy
