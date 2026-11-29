@@ -4977,7 +4977,7 @@ denaturalized
 dandriff 1
 drovy
 demographers 1
-denaturants
+denaturants 1
 docilely 1
 dueller
 denaturing
