@@ -4747,7 +4747,7 @@ attemperation 1
 aequor
 altitudes
 aequorins
-aerate 1
+aerate 2
 ablactating
 aerating
 adroop 1
