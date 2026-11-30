@@ -5395,7 +5395,7 @@ broomshank
 birne
 begrett
 begrim 1
-blithesome 1
+blithesome 2
 bethumped
 begrimed
 bandusian
