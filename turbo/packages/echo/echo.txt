@@ -3371,7 +3371,7 @@ emballonuridae 1
 eulachons
 essentialities 1
 equus 1
-energeticalness
+energeticalness 1
 eternising
 esquirearchy 1
 enregistration
