@@ -15514,7 +15514,7 @@ abstracted
 angelot
 actualized 1
 antimonarchism
-arianism
+arianism 1
 aviating 1
 albin
 almondlike
