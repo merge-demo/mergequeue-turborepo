@@ -14131,7 +14131,7 @@ distritos
 debitor
 dolomization 1
 dystrophia 1
-dystrophic 1
+dystrophic 2
 dubbers 2
 disturb
 disturbance
