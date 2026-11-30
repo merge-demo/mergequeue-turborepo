@@ -5852,7 +5852,7 @@ deep
 dowy
 draggily
 disincrust 1
-depressomotor
+depressomotor 1
 dunniewassel
 densifier
 depressurize

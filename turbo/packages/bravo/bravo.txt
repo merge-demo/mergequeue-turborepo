@@ -12987,7 +12987,7 @@ banausic
 bipennated 2
 bombycillidae 1
 bandersnatch
-briseis
+briseis 1
 branchery
 biplicity
 backcountry
