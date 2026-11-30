@@ -6295,7 +6295,7 @@ biuret
 bairam 1
 bosporus
 blastogenesis
-bubas
+bubas 1
 blatantly
 brush
 braceleted
