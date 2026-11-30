@@ -1053,7 +1053,7 @@ gentles
 gastrectomy 1
 glochis
 gossamer
-garvock
+garvock 1
 gestapo 1
 gerardias
 gorgonin
