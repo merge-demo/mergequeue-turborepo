@@ -11386,7 +11386,7 @@ effendi
 evergreen 1
 exsputory
 evergreens
-extraorbitally
+extraorbitally 1
 everydayness
 everyhow
 evicted
