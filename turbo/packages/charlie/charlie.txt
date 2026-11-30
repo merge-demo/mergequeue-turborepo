@@ -20968,7 +20968,7 @@ corroboreed
 comprized
 cellulicidal 1
 cosin 1
-comprizes
+comprizes 1
 cultuses
 comprizing
 casshe
@@ -26321,7 +26321,7 @@ costotomy
 costotrachelian
 celebratedness
 cnidocil 1
-ceteosaur 1
+ceteosaur 2
 chalcomancy
 costovertebral
 costraight
