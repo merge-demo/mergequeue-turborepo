@@ -628,7 +628,7 @@ ecstatics 1
 excitancy
 etymonic
 ellipses
-earful
+earful 1
 excruciatingness
 empiricist
 empetrum
