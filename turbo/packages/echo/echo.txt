@@ -4914,7 +4914,7 @@ electroosmosis
 eudemons
 endamoebas 1
 endamoebidae
-equations
+equations 1
 entoils
 endangitis
 expertised 1
