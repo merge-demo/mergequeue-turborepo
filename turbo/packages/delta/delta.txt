@@ -4995,7 +4995,7 @@ daler
 dibbukim
 disilicide
 dendraxon 1
-decolorizer
+decolorizer 1
 delightsome
 dendriform
 dialer
