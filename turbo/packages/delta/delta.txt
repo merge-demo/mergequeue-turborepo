@@ -4077,7 +4077,7 @@ doggerelled
 delinter
 deliquiate 1
 deliquium
-demisolde
+demisolde 1
 despot 1
 demagnetised
 dianthuses
@@ -13238,7 +13238,7 @@ diapensiaceae
 dorsocephalad
 disconcertment
 dyspnoeal
-dropkicks
+dropkicks 1
 deserveless
 demothball
 dispoint
