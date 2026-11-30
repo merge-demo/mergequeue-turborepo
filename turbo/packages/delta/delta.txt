@@ -11946,7 +11946,7 @@ disloyalty
 deducer 1
 disembogued 1
 diarian
-deceases
+deceases 1
 deliciate
 dictionaries
 diducing
