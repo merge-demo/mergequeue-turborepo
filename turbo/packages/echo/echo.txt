@@ -10291,7 +10291,7 @@ extralite 1
 elevatedly 3
 elapses
 eemis 1
-epidemial
+epidemial 1
 expecters
 ethmopalatal
 ectases
