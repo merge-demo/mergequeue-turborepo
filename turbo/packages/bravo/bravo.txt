@@ -708,7 +708,7 @@ badaga
 biorgan
 babbitting
 buncombe
-bunted
+bunted 1
 bereshith 1
 barnstormed
 behav

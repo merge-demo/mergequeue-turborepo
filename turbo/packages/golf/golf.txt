@@ -2807,7 +2807,7 @@ gentlemanlikeness
 gossan
 gybing
 grenadines
-goosehouse 2
+goosehouse 3
 genuflection 1
 gallates
 galactophlysis 1
