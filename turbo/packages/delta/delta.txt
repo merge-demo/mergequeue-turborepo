@@ -10578,7 +10578,7 @@ diploidize
 diag 1
 doorman 1
 diploma 2
-decasyllabon
+decasyllabon 1
 dolorogenic
 domitable 1
 dolven
