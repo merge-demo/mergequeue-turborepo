@@ -7591,7 +7591,7 @@ chargers
 calathisci
 calcarated 1
 cerebrospinal
-ceresin
+ceresin 1
 chaetotaxy
 cevadilline
 cerebrospinant
