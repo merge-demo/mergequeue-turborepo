@@ -7165,7 +7165,7 @@ fibrocarcinoma
 frolicks 1
 frustrately
 flathe
-flaccid
+flaccid 1
 fiscalized
 forfeits 1
 frizzlers
