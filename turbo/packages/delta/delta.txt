@@ -2442,7 +2442,7 @@ decisional
 decisis
 declinature
 delays
-dixy
+dixy 1
 decisively 1
 darkened
 decitizenize
