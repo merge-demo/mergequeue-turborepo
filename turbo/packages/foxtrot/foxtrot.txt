@@ -6342,7 +6342,7 @@ floreal
 funiliform 2
 firing 1
 finick
-fetichic
+fetichic 1
 farinas 1
 frugivora
 ferinely 1
