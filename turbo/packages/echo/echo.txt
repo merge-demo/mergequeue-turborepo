@@ -4959,7 +4959,7 @@ enthronise 1
 exigenter
 entoplastron
 exsanguious
-endeavourer
+endeavourer 1
 edith
 encouragement 1
 endeavouring

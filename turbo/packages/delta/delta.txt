@@ -14369,7 +14369,7 @@ deanship
 desoxyribose
 decimestrial
 diuranate 1
-dreadingly
+dreadingly 1
 drawly
 diureide 1
 diureses
