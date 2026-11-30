@@ -637,7 +637,7 @@ galvanist 1
 gramineal 1
 geodetic
 genarchship 1
-gweducs
+gweducs 1
 grottowork
 gallomaniac
 gonapophysis 1
