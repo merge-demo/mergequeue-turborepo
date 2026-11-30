@@ -6132,7 +6132,7 @@ fungibles 1
 fragmentized
 flowerage
 foundationally
-fluxation
+fluxation 1
 forever
 flowerers
 fumiferana
