@@ -4013,7 +4013,7 @@ feute
 fallible
 feudatorial
 foredawn
-fissural
+fissural 1
 frettiest 3
 feudalise 1
 fingram
