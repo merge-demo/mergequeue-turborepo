@@ -6622,7 +6622,7 @@ aiguillette
 anthropoids
 aquiline
 antinuke 1
-agorae
+agorae 1
 aikane
 aldazin 1
 automatictacessing 1
