@@ -9211,7 +9211,7 @@ frug 2
 fertilities
 fraises
 fretwise
-fascinery
+fascinery 1
 frontispieced
 fraktur
 frizer 1
