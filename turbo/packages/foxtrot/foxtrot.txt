@@ -459,7 +459,7 @@ folkmoter 2
 favaginous
 foliosity 1
 facticity
-faithworthiness 1
+faithworthiness 2
 faitours
 fornicatress
 fomented
