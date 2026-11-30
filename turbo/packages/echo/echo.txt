@@ -652,7 +652,7 @@ establishmentism
 ennoble 1
 evilness 1
 exprobration
-extimulate
+extimulate 1
 enshrouding 1
 electrophysiology 1
 emaculate
