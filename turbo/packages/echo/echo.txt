@@ -11098,7 +11098,7 @@ euterpean
 enactments 2
 eutexia 1
 exquisitively
-enwreathing
+enwreathing 1
 eiderdown
 erotetic
 euthycomi 1
