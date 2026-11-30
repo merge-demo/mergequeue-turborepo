@@ -399,7 +399,7 @@ chondriome
 cystoureteritis
 coronels
 cacorhythmic
-coterminous
+coterminous 1
 clanged 1
 cacorrhinia
 coelevate
@@ -24274,7 +24274,7 @@ convulsion
 conjugates 1
 conjuncture
 const
-cerebritis
+cerebritis 1
 crescendi 1
 chirographer
 confessing
