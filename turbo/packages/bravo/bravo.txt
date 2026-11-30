@@ -7642,7 +7642,7 @@ bemadams 1
 boasting
 bollixes
 bribri
-brisbane
+brisbane 1
 bewilderment
 boughed
 bewitcher
