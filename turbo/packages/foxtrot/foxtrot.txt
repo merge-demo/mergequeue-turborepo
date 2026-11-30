@@ -536,7 +536,7 @@ factitial
 funambulant
 falcons
 falculate
-fawnery
+fawnery 1
 falcunculus
 foolocracy
 falderals 1
