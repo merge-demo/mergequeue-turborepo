@@ -6386,7 +6386,7 @@ garbing 2
 glossopteris 2
 glassman
 glossotherium
-gobiesocid 1
+gobiesocid 2
 gymnocladus
 geegaws
 gentlemanliness 2
