@@ -455,7 +455,7 @@ grimace 1
 garrote
 gallantness
 goldless 1
-galipoidine
+galipoidine 1
 galei
 gynecotelic
 glandlike
