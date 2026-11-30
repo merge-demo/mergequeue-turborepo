@@ -1975,7 +1975,7 @@ fouty
 fibratus
 functionalize
 frigiferous
-flchette
+flchette 1
 flannelette
 ferocactus 1
 fireball
