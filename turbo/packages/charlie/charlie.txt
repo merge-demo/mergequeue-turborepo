@@ -404,7 +404,7 @@ clanged 1
 cacorrhinia
 coelevate
 celiolymph
-circumvents
+circumvents 1
 crumbers
 curns
 cardiocentesis
