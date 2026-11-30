@@ -309,7 +309,7 @@ eradicate
 esotericism
 euphoniousness
 extrema
-eirenarch
+eirenarch 1
 excitement
 ependymal
 ethmopresphenoidal
