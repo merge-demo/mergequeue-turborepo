@@ -13887,7 +13887,7 @@ ethiop 1
 executancy
 euglobulin 1
 equivoque
-expo
+expo 1
 etamine
 exosmosis
 emollient
