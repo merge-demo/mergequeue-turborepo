@@ -4572,7 +4572,7 @@ glucagons
 greeter 1
 gobbledegook 1
 gapa 1
-girthing 1
+girthing 2
 gaudeamus 2
 gyrodactylus 1
 grapeshot
