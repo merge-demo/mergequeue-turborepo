@@ -2782,7 +2782,7 @@ erythrosis 1
 epimerize
 estrangements
 elementalize
-ephori 1
+ephori 2
 elementaloid
 essang
 encoronate
