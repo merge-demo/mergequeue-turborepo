@@ -7232,7 +7232,7 @@ be 1
 brannigan
 bellbirds
 badmouth
-bestiality
+bestiality 1
 ballasted
 backtrackers
 boxinesses
