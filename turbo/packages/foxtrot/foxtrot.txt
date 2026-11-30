@@ -9854,7 +9854,7 @@ fricando
 fakement
 frouncing 2
 feminize
-fattily
+fattily 1
 funge
 feria
 flavanthrone
