@@ -9743,7 +9743,7 @@ aduncated 1
 aquatints
 alveololabial 1
 achene
-amongst
+amongst 1
 ambries
 alveololingual
 aggregatae
