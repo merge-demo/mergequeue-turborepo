@@ -4314,7 +4314,7 @@ electrothermal
 embryocardia
 enacture
 eisell
-exfodiation
+exfodiation 1
 empowering
 extraterritoriality 3
 enterable 1
