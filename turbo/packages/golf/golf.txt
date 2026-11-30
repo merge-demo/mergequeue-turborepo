@@ -570,7 +570,7 @@ gorgerins
 gormandiser
 goys
 gagership 2
-goldflower 1
+goldflower 2
 galut
 geohydrologist
 geohydrology 1
@@ -6077,7 +6077,7 @@ gyroma 1
 greit
 greatly
 gnathostomous
-gustoes
+gustoes 1
 gypsoplast
 gnathostome
 gjetosts
