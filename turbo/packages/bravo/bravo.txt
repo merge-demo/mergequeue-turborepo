@@ -13739,7 +13739,7 @@ boustrophedon 1
 bloomer 1
 bircher
 banqueted
-barytocalcite
+barytocalcite 1
 braccio
 backus
 balneatory
