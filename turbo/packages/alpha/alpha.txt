@@ -5560,7 +5560,7 @@ absinthium
 acknew 1
 afterreckoning 1
 audiotypist
-auxofluor
+auxofluor 1
 andiroba
 absolute 1
 amphibrach
