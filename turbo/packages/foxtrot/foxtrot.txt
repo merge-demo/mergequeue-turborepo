@@ -42,7 +42,7 @@ fabricature
 figurette
 flatuosity 1
 fabroniaceae
-fruited
+fruited 1
 floorboard
 foolhardihood
 foreshowing
