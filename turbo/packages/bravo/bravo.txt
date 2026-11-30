@@ -10989,7 +10989,7 @@ blackamoor 1
 biloquist
 biclinia
 barth
-bestialized
+bestialized 1
 bourrees
 blinkard
 blesbuck 1
