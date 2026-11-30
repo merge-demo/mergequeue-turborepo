@@ -22219,7 +22219,7 @@ aglossa
 astigmometry
 algologist
 aegritude
-apprecate
+apprecate 1
 atrophied
 astigmoscope
 astylar 1
