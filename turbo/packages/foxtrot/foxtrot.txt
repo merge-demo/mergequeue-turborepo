@@ -10193,7 +10193,7 @@ fastings
 fleishig 1
 formalism 2
 flint 3
-farce
+farce 1
 foxchop
 fetologies 1
 finites
