@@ -1477,7 +1477,7 @@ calisthenics
 conatus
 calite
 columbaceous
-calyx
+calyx 1
 coecal
 continents
 calkers 1
