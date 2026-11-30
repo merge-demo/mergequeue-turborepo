@@ -7308,7 +7308,7 @@ broombush 1
 bedraggle 1
 biogeographic
 betacismus 1
-betag
+betag 1
 bubbliest
 boxwood
 betailor
