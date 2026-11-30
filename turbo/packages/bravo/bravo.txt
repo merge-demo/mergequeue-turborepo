@@ -4261,7 +4261,7 @@ blackwasher 1
 beaumont 1
 bromol
 blanketeer
-beaupere
+beaupere 1
 beausire 1
 batetela
 bilharziasis
