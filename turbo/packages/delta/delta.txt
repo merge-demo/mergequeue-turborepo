@@ -10658,7 +10658,7 @@ dirking 1
 downstreet
 dogman
 digoxin
-derationalize
+derationalize 1
 denunciating
 demorage 1
 disapprover
