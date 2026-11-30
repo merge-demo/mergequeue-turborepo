@@ -8775,7 +8775,7 @@ flexured
 friss
 forthcome 1
 feucht
-frigorimeter
+frigorimeter 1
 fluidible
 flighthead
 flushgate
