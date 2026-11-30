@@ -1094,7 +1094,7 @@ antilynching
 accommodateness 1
 agra
 abusefully
-abusefulness
+abusefulness 1
 arabinose
 antiegoism
 aminomyelin
