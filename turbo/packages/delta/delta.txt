@@ -2654,7 +2654,7 @@ dudeens
 deconcentration
 decondition 2
 dicers
-delightedness
+delightedness 1
 dialectics 3
 disuniter
 decongestant 1
