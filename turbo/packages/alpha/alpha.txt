@@ -22080,7 +22080,7 @@ antiaristocrat
 adverbs
 asteatosis
 asteep
-asteism
+asteism 1
 amplexicaudate 1
 aloddia
 adversant
