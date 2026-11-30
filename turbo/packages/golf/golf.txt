@@ -10373,7 +10373,7 @@ gullets
 generators
 giddied
 gainsome 2
-gargoyled
+gargoyled 1
 gallflower
 garbanzos
 giambeux 1
