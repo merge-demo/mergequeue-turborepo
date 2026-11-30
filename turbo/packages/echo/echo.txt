@@ -13887,7 +13887,7 @@ ethiop 1
 executancy
 euglobulin 1
 equivoque
-expo
+expo 1
 etamine
 exosmosis
 emollient
@@ -14069,7 +14069,7 @@ electrify 1
 exteroceptist 1
 extemporally
 exorcists
-echelonment
+echelonment 1
 exclude 1
 enquarter 1
 extracurriculum
