@@ -197,7 +197,7 @@ arctogaea
 aerologist
 anilins
 ajimez
-abler
+abler 1
 anabathmoi
 aeolotropism
 acknowledger 1
@@ -6075,7 +6075,7 @@ agitational
 aftosa
 allorrhyhmia
 actor
-anorchism
+anorchism 1
 anisochromatic 1
 anapaestic
 aviatrix 1
