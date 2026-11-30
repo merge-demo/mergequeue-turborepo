@@ -13149,7 +13149,7 @@ collectability
 cicisbeism
 cicisbeo
 cycl
-chromometer
+chromometer 1
 cyclades 3
 clavichordist
 cyclamen
