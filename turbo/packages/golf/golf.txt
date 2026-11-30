@@ -9485,7 +9485,7 @@ gaes 1
 gyving
 gyroscope
 groupwise
-garvey
+garvey 1
 glenn 1
 generalizer
 gloving
