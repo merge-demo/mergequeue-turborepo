@@ -6318,7 +6318,7 @@ emmenagogue
 elenchtic
 ensanguine
 eloquent
-enlargingly
+enlargingly 1
 emporium 1
 ergotin 1
 eschar
