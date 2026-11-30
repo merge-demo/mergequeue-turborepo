@@ -3566,7 +3566,7 @@ captures
 capturing 1
 curricular
 capuan
-capuched
+capuched 1
 chortler
 counterbase
 conacaste
