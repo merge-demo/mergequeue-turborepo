@@ -9697,7 +9697,7 @@ footmanry 1
 frontrunner 1
 flumerin 1
 faunch
-facework
+facework 1
 fluviograph
 flabs
 forestick
