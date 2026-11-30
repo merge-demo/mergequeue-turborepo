@@ -9726,7 +9726,7 @@ dilatometer
 dilatometrically
 dynamometers 2
 dcbname
-dilatoriness 1
+dilatoriness 2
 daypeep
 denaturiser
 decence 1
