@@ -6709,7 +6709,7 @@ desucration
 desilicify 2
 desilicified 1
 desiliconization 1
-discoactine
+discoactine 1
 dribbed
 doubly
 documentize
