@@ -10692,7 +10692,7 @@ fist
 footler
 famish
 frightable 1
-facultied 1
+facultied 2
 fibular
 facetted 2
 fainting
