@@ -4077,7 +4077,7 @@ doggerelled
 delinter
 deliquiate 1
 deliquium
-demisolde
+demisolde 1
 despot 1
 demagnetised
 dianthuses
