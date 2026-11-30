@@ -35,7 +35,7 @@ baccies
 blameableness
 baptises 1
 berreave
-beatificate
+beatificate 1
 berline
 barblet
 babbittry
