@@ -10981,7 +10981,7 @@ fisc 2
 freesias 1
 frigidaire
 furors
-forgettable
+forgettable 1
 fink
 fumaroidal
 forerunning 2
