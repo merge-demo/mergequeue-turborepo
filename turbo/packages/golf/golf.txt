@@ -8439,7 +8439,7 @@ grinnie
 galactonic
 gratulation
 globefish 1
-grappler
+grappler 1
 garoting
 grudgers
 geotaxis
