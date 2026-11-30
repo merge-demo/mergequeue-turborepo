@@ -10347,7 +10347,7 @@ gaums 1
 gulfweeds 1
 greenlandish
 gadgety
-gigabytes
+gigabytes 1
 geum
 goadlike 1
 gallivorous
