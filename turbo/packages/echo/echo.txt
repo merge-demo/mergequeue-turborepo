@@ -11481,7 +11481,7 @@ endocrinous 1
 exsecant
 eaux
 exoergic 2
-exaction
+exaction 1
 equipotent
 echinopanax
 exhibited
