@@ -25044,7 +25044,7 @@ courteously
 crosscourt
 costiferous
 caprin
-celotex
+celotex 1
 corduroying
 corduroys
 chiliadic
