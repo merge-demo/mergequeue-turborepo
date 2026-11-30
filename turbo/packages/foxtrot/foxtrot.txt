@@ -6289,7 +6289,7 @@ fixtureless
 fourb
 fasciculately
 fighting
-flunkyish
+flunkyish 1
 flunkyize 1
 forefingers
 ferments 1
@@ -8888,7 +8888,7 @@ faultfinder
 funambulist
 fuddling
 footsoreness
-fourre 1
+fourre 2
 friedelite
 fraternizing 1
 fourble

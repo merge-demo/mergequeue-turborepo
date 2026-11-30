@@ -2320,7 +2320,7 @@ emplacements 1
 ethnologically
 escoted
 epicenity 2
-epically
+epically 1
 effulge
 epistroma
 encloses
