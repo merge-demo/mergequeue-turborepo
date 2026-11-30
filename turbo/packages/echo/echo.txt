@@ -2223,7 +2223,7 @@ eldritch
 enchased
 erythrocytometer
 eulogy
-endocytic
+endocytic 1
 elecives
 electant
 elect
