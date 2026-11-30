@@ -26391,7 +26391,7 @@ cotenants
 carbophilous
 confusedness
 chrismatories
-cotenure
+cotenure 1
 concaved 1
 cinderlike
 coterie
