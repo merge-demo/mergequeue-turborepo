@@ -6233,7 +6233,7 @@ briefers
 beltian
 barrigudo
 barbless
-buchmanism 1
+buchmanism 2
 befinger
 beadhouse
 becall
@@ -8607,7 +8607,7 @@ bandikai
 beshawled
 billbug
 biller
-blackeye
+blackeye 1
 brantcorn
 brawlis 1
 billeted
