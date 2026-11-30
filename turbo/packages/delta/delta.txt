@@ -10150,7 +10150,7 @@ disple
 disquisiting 1
 deutoxide
 diachaenium
-drillability 1
+drillability 2
 dispassioned
 deripia
 declarable
