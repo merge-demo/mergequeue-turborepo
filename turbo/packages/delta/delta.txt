@@ -17809,7 +17809,7 @@ disculpation
 deltaite
 deputator
 dragging
-duckmeat
+duckmeat 1
 duckpin
 diabolarch
 dower

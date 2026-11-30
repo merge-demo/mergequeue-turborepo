@@ -11688,7 +11688,7 @@ anthropometrical 1
 anacrogynous
 accents 2
 anacrotic
-altricial
+altricial 1
 anacruses
 anaculture 1
 aortitis
