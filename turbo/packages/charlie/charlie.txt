@@ -19101,7 +19101,7 @@ cord
 crystallographer
 cauked 1
 cartomancy
-collocating
+collocating 1
 chkfile 1
 carambola
 calfskins 2
