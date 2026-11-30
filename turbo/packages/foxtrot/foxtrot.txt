@@ -6303,7 +6303,7 @@ fluoboride
 flaggiest
 fumerel 1
 foamflower 1
-fiking
+fiking 1
 fossiform 1
 flummoxes
 fubsier
