@@ -3477,7 +3477,7 @@ canceler
 culverkeys 1
 cheimaphobia
 crunt
-coulage
+coulage 1
 cabalistical
 capsizes
 clanger
@@ -15171,7 +15171,7 @@ confrontationism
 chondrophyte
 clairvoyances
 contraposaune
-clairvoyancy 1
+clairvoyancy 2
 clairvoyant
 ceratoduses
 chinaberry
