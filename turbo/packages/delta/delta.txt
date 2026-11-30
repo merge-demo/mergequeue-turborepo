@@ -12912,7 +12912,7 @@ deorientalize 1
 disobeying
 delineative
 desulphuration
-disoblige
+disoblige 1
 dognapping
 decolorising
 disobliges 1
