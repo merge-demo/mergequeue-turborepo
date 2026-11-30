@@ -1936,7 +1936,7 @@ galactosuria
 goalkeepers 1
 greaseless
 gushy
-graphorrhea
+graphorrhea 1
 greeve
 guttiness
 gigmanically
