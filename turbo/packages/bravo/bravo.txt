@@ -13146,7 +13146,7 @@ bornite
 baksheesh
 bestirs
 bornites 1
-bornitic 3
+bornitic 4
 berob
 borofluohydric
 boroglycerine
