@@ -6233,7 +6233,7 @@ briefers
 beltian
 barrigudo
 barbless
-buchmanism 1
+buchmanism 2
 befinger
 beadhouse
 becall
@@ -9717,7 +9717,7 @@ brandyman
 breadth
 basipterygium
 bisymmetrical
-borate
+borate 1
 bisync
 boolies
 bisischiatic
