@@ -4266,7 +4266,7 @@ duckhood
 dequeue
 dronel
 diversicolored 1
-daubster
+daubster 1
 diamondiferous
 diacritical
 dods
