@@ -3990,7 +3990,7 @@ duologue
 deliberateness
 dismalest 1
 deposited
-disvantage
+disvantage 1
 disposingly
 delicately
 dominants
