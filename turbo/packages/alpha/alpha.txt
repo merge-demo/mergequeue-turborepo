@@ -5996,7 +5996,7 @@ aggrievedly
 ampullula
 albicores 2
 acaridomatia
-amoles
+amoles 1
 adenectomy
 acapnial
 alimenation
