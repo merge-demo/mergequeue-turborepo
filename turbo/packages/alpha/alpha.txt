@@ -14868,7 +14868,7 @@ anticipates
 azoxy 1
 arpens 1
 anticipatingly
-andvari
+andvari 1
 abe
 attendancy
 austrian
