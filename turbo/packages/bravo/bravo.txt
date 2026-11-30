@@ -8420,7 +8420,7 @@ bribed 1
 bastant 1
 biddableness
 bitore
-baston
+baston 1
 besotted 1
 bigots
 bombyxes
@@ -17046,7 +17046,7 @@ bethinks
 bulimy
 bulimias 1
 bronchiostenosis
-broomtail
+broomtail 1
 bayman
 barbicels 1
 braces 1
