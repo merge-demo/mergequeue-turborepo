@@ -5263,7 +5263,7 @@ gonidia 1
 glomerulate 1
 galactoma
 gabionade 1
-glassmen
+glassmen 1
 galiongee
 glycollate 2
 glomerulose
@@ -10185,7 +10185,7 @@ goalies 1
 gladiolar 1
 guids
 guidwife 1
-groundly
+groundly 1
 geladas 1
 grimy
 gutti
