@@ -3501,7 +3501,7 @@ allegation 1
 addlehead
 addleheadedness
 addleness
-abscissa
+abscissa 1
 activists
 addlepate
 angiotome 1
