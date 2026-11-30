@@ -9738,7 +9738,7 @@ extravertish 1
 esdragol
 epimorphic 1
 esselenian
-emotionable
+emotionable 1
 eomecon
 eastlings
 entotrophi
