@@ -12717,7 +12717,7 @@ centilitre
 chuje
 ciceronically 1
 clockmaker
-cajava
+cajava 1
 chukchi
 chukka
 centerboards
