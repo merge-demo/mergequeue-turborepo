@@ -8686,7 +8686,7 @@ flabbella 1
 fortissimo
 forewish
 fabricatress
-fraenular
+fraenular 1
 fole 1
 forlie
 foredecks
@@ -11172,7 +11172,7 @@ forefather
 fiddly
 force 1
 frowy 1
-fungia
+fungia 1
 fades
 fungicide
 fremdness 3
