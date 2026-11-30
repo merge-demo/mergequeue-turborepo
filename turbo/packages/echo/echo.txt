@@ -14069,7 +14069,7 @@ electrify 1
 exteroceptist 1
 extemporally
 exorcists
-echelonment
+echelonment 1
 exclude 1
 enquarter 1
 extracurriculum
