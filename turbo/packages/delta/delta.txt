@@ -8040,7 +8040,7 @@ drapes
 dialleli
 derfness
 devilment
-daftardar
+daftardar 1
 dhyana
 dhobee 2
 dhoby
