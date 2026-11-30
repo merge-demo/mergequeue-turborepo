@@ -9369,7 +9369,7 @@ fidgeter 1
 forbye
 fibreglass
 fondu
-frenum
+frenum 1
 ficaria 1
 forequoted
 finickiness
