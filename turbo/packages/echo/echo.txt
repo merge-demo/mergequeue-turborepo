@@ -6564,7 +6564,7 @@ eelgrasses 1
 ergothioneine
 exodontia
 eruditional
-eroticist
+eroticist 1
 enbloc
 eurygnathous
 elocution
