@@ -4900,7 +4900,7 @@ evolves
 eyednesses
 errancy
 enterocoelic 1
-exsanguination 1
+exsanguination 2
 electrodialysis 1
 endable 1
 escaroles 2
