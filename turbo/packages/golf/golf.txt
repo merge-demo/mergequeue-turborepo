@@ -1606,7 +1606,7 @@ gametogenesis
 giblet
 gastralgia
 gastreas
-gramper
+gramper 1
 glaucosuria
 gyrinid
 glassteel
