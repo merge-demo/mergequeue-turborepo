@@ -2649,7 +2649,7 @@ dogies 1
 dcollet
 dhurnas 1
 dishonourer
-digynous
+digynous 1
 dudeens
 deconcentration
 decondition 2
@@ -12258,7 +12258,7 @@ disenchanted
 delicacies
 debarks
 disgracious
-diplegias 1
+diplegias 2
 durbar
 dovecotes
 druttle
