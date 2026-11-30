@@ -2649,7 +2649,7 @@ dogies 1
 dcollet
 dhurnas 1
 dishonourer
-digynous
+digynous 1
 dudeens
 deconcentration
 decondition 2
