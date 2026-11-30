@@ -5158,7 +5158,7 @@ elytrorrhaphy
 earbob
 epicarp 1
 encyclic
-erava
+erava 1
 essonite
 exceedingness
 endothermically 1
