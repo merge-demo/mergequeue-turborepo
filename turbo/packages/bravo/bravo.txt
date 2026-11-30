@@ -5692,7 +5692,7 @@ bloodstones
 besped 1
 beldams
 bacchar 1
-bilify 1
+bilify 2
 belderroot
 bodgie 2
 beleaguering
