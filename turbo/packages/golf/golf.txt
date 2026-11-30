@@ -1805,7 +1805,7 @@ gulsach
 gigots 1
 glycine 1
 gastrocolostomy
-geodesia 1
+geodesia 2
 gthite
 goala 1
 gainspeaker
