@@ -13007,7 +13007,7 @@ cooperative
 cyanoplatinous
 cyanose 1
 cyanoses
-chemitype 1
+chemitype 2
 cyanosite
 cyanotic
 chatting

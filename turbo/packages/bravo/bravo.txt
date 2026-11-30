@@ -5319,7 +5319,7 @@ basqued
 beggiatoaceae 1
 bemoil
 blurs
-beggingly
+beggingly 1
 birsy
 backstab 1
 beneficiaire
