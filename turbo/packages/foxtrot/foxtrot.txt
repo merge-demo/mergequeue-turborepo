@@ -4929,7 +4929,7 @@ firefanged
 funneling
 firepan
 firmware 1
-fulcraceous
+fulcraceous 1
 flagarie
 flamencos
 funtumia
