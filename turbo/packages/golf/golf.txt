@@ -2547,7 +2547,7 @@ grue 1
 generations
 ghylls
 growleries
-gastrula
+gastrula 1
 gobangs
 ganch
 generalities
