@@ -12024,7 +12024,7 @@ chort
 chortle 2
 chondrodite
 chortlers
-cheating
+cheating 1
 cooee
 chortosterol
 chaunters 1
