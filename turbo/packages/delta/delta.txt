@@ -12258,7 +12258,7 @@ disenchanted
 delicacies
 debarks
 disgracious
-diplegias 1
+diplegias 2
 durbar
 dovecotes
 druttle
