@@ -14645,7 +14645,7 @@ divvy
 derating
 depressing
 diallel
-decentre
+decentre 1
 decameter 1
 draftees 1
 dora
