@@ -7930,7 +7930,7 @@ foreshot
 ficelle 1
 fumatoriums
 fibrinogenous
-fitness
+fitness 1
 freestones
 foreshow
 fistulous
