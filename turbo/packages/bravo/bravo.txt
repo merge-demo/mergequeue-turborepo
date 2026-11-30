@@ -15852,7 +15852,7 @@ bradykinesia 1
 barding
 botulinuses
 broking
-bushfighter
+bushfighter 1
 brainwash 1
 belittled 1
 battiks
