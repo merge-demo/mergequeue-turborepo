@@ -3932,7 +3932,7 @@ demonographies
 dampang
 decides 1
 disintensify
-duplex
+duplex 1
 devitalise 1
 deputized
 distune
