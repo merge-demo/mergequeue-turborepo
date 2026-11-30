@@ -6871,7 +6871,7 @@ grallatores 1
 gastight 2
 groupthink 1
 gynecomorphous 1
-glyoxyl
+glyoxyl 1
 goodlier 1
 germany 1
 greekdom 1
