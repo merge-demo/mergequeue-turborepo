@@ -7471,7 +7471,7 @@ forebode 1
 fauld
 fest 1
 forebodes
-forebody
+forebody 1
 frostweed
 fibrosity
 flaser
