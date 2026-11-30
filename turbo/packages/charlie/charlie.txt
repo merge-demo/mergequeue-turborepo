@@ -8242,7 +8242,7 @@ caucused
 caricetum
 cuddles 1
 councillary
-customarily
+customarily 1
 chalder
 coholder
 chaleh
