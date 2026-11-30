@@ -8757,7 +8757,7 @@ aminopolypeptidase
 alleviatingly 1
 alleviative
 antimaniacal
-antimacassars
+antimacassars 1
 allegedly
 alleviatory
 asterophyllite
