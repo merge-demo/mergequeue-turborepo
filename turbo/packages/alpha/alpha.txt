@@ -10391,7 +10391,7 @@ aliyas
 acetosity
 aerobacteriology
 antihemoglobin
-academician
+academician 1
 aethers
 americanisms
 aboriginals
