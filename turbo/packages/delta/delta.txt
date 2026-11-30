@@ -18186,7 +18186,7 @@ distrust
 dunbird
 dermatoscopy 1
 disobedience
-diable
+diable 1
 disarticulated 1
 depravedness
 divinifying 1

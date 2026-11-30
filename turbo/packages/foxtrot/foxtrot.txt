@@ -1184,7 +1184,7 @@ filicineae
 fraying 1
 frighteningness
 finecomb 1
-friponerie
+friponerie 1
 focalize
 flauntiest
 funder
