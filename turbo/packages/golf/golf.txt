@@ -5534,7 +5534,7 @@ gripless
 geochemist 1
 geophysical 2
 gefilte
-grandame
+grandame 1
 gownlet
 glottogonist 1
 gervais
