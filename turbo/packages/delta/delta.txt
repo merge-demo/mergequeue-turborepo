@@ -15690,7 +15690,7 @@ deflorescence 1
 dopping
 doppio 1
 dactyloscopy
-dissipators
+dissipators 1
 daiquiris 1
 divaporation
 discriminatorily
