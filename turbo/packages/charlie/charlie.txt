@@ -8573,7 +8573,7 @@ calpac
 commissaryship
 concocting
 claires 1
-changeful
+changeful 1
 changefully
 copolymerism
 changeless
