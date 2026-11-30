@@ -12065,7 +12065,7 @@ enfolder
 esperanto
 excrescency
 enthusiasm
-eccentric 1
+eccentric 2
 eris
 enfoldment
 excuseless
