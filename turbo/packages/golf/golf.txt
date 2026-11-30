@@ -2928,7 +2928,7 @@ glove
 gubernation
 gallons 1
 gabardines 2
-gulley 1
+gulley 2
 growlier
 glumpish 1
 gobblers
