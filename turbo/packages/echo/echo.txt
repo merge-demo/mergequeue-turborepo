@@ -98,7 +98,7 @@ enumerate
 earpick
 elastician
 enchisel
-equiperiodic
+equiperiodic 1
 exterminate
 enmarble
 earreach
