@@ -4898,7 +4898,7 @@ carte 3
 cartel
 clione
 chobdar
-columels
+columels 1
 chondriosomes
 cesarean
 circumambages
