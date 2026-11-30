@@ -11172,7 +11172,7 @@ forefather
 fiddly
 force 1
 frowy 1
-fungia
+fungia 1
 fades
 fungicide
 fremdness 3
