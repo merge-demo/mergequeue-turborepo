@@ -15807,7 +15807,7 @@ authorization 1
 appetizingly
 antipyics
 antipyonin
-antithrombin
+antithrombin 1
 alert 1
 antipyretics
 antipyrin
