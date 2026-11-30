@@ -1017,7 +1017,7 @@ darkies
 drupel
 darkish
 drillmasters 1
-draughtsmen
+draughtsmen 1
 darkled
 detoxifier 1
 disquietudes 1
