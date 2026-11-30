@@ -9833,7 +9833,7 @@ friskle
 foreappointment
 fricace 2
 fricandeaux
-fuliginously
+fuliginously 1
 foozlers
 foredestine 1
 fulminate
