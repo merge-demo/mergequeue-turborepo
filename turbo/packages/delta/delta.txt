@@ -17467,7 +17467,7 @@ docents 2
 dipleurogenesis
 drowning
 drowses
-drowsier
+drowsier 1
 dumous
 damnyankee
 disestimation
