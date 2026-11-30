@@ -1826,7 +1826,7 @@ gullah
 gatekeeper
 grizel 1
 glummer 1
-gibbles
+gibbles 1
 gabbier
 gatekeepers
 grandeurs
