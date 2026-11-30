@@ -9194,7 +9194,7 @@ enterprising
 emunctory
 enfork
 enchodus
-elates
+elates 1
 electrographite
 empiricism
 exotropia
