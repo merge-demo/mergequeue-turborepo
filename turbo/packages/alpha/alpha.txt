@@ -4090,7 +4090,7 @@ anahau
 admitting
 admixed
 applausive 1
-abomasal
+abomasal 1
 admixt
 admixtion
 anakinetomer
