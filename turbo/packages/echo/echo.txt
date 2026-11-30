@@ -9227,7 +9227,7 @@ ergonomist
 erotographomania
 errantly 1
 emeritus
-erotomaniac
+erotomaniac 1
 erotomaniacal
 excression
 embryogenesis
