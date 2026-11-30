@@ -14574,7 +14574,7 @@ crosby 1
 cystofibroma
 chronoscope
 cystogenesis
-catabibazon
+catabibazon 1
 catholicness
 cystogram 1
 checkerboard
