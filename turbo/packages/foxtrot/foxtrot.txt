@@ -2214,7 +2214,7 @@ fluorinates 1
 foals 1
 feminineness
 frivolity
-fcy
+fcy 1
 feudee 1
 freshmanhood
 fikie
