@@ -12900,7 +12900,7 @@ angletouch 1
 abysses
 antiquarianly 1
 angletwitch
-allays
+allays 1
 anglewise
 avenger
 academies
