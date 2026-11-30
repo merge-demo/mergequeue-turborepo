@@ -6764,7 +6764,7 @@ geryonia 1
 graze 1
 garle
 ghazi
-gonococci
+gonococci 1
 glossopharyngeus 1
 gratuitous
 granogabbro
