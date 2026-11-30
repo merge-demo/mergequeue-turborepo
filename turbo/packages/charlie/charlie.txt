@@ -5786,7 +5786,7 @@ concourses 1
 catechumens
 catechumenship
 codo
-catechutannic
+catechutannic 1
 conquest
 coumarate
 categorematical
