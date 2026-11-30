@@ -1786,7 +1786,7 @@ farsalah 1
 forlorn 1
 foundery
 frivolously 2
-fetid
+fetid 1
 fackings 1
 fosslfying
 fakofo
