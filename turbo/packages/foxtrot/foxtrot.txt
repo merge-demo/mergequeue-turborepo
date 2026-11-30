@@ -7087,7 +7087,7 @@ feh
 frigid 1
 foundress
 feeder
-ferly 2
+ferly 3
 flanging
 footballs 2
 flinchers
