@@ -28951,7 +28951,7 @@ cribworks
 cardinalate
 convocated
 chrysal
-chaityas
+chaityas 1
 curtseyed 1
 crancelin
 crimmy
