@@ -9154,7 +9154,7 @@ faceplate 1
 futilize 1
 fucus
 fledged
-fumously 1
+fumously 2
 firebugs
 fertilising 2
 forgivers 1
