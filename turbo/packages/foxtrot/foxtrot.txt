@@ -1044,7 +1044,7 @@ farmeress
 fireling
 flerrying 1
 farmerly 2
-funambulating
+funambulating 1
 forrel
 fletcherize
 folates

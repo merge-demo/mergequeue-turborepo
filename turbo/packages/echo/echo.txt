@@ -8,7 +8,7 @@ endecha
 electrochronograph
 engirding
 epidermoid 2
-erigeron
+erigeron 1
 evaporometer
 emigate
 erosivity 1
