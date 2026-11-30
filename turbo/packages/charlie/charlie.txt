@@ -21723,7 +21723,7 @@ corcir
 cigars
 condo 1
 condoled
-condolence 1
+condolence 2
 calyptro
 condolent
 cruiserweight
