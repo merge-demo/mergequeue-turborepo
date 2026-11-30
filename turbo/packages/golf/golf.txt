@@ -2857,7 +2857,7 @@ gygis
 genuflects
 glanduliform
 glossiphonidae
-geol
+geol 1
 guilefulness
 ganglionic
 gyrate 1
