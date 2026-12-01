@@ -10462,7 +10462,7 @@ diphthongation 1
 dilutedness
 dendrodra
 disordeine
-diphthonging
+diphthonging 1
 diphthongisation 1
 deisticalness 2
 dipterad
