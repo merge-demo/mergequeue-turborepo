@@ -10639,7 +10639,7 @@ empurpling 1
 excamber
 elopers
 epithet
-excusingly
+excusingly 1
 eastlake 1
 extricating
 exclamatorily
