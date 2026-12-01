@@ -5731,7 +5731,7 @@ flocking
 flited 2
 fragmentist 1
 frontate 1
-funiculate
+funiculate 1
 foge 1
 freckliness 1
 finebent 1
