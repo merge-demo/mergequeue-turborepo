@@ -7275,7 +7275,7 @@ dishevely 1
 durene
 dampproof 1
 depilate
-dairies
+dairies 1
 dialogically
 dalesmen
 disemploying
