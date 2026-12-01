@@ -1432,7 +1432,7 @@ desocialize
 dawnlike
 disoccident
 decenniums 1
-dearsenicize
+dearsenicize 1
 deprest
 disparagingly 1
 deported
