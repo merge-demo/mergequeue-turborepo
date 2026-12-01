@@ -1134,7 +1134,7 @@ cardiant
 caveatee 1
 calcispongiae
 chromatosphere 1
-calcite
+calcite 1
 carollers
 cuppers
 cloddiness
