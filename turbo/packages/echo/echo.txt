@@ -6470,7 +6470,7 @@ enswathement 1
 elementariness 1
 embowered
 evidently
-ephelis
+ephelis 1
 envisaging
 epistropheal
 erythrochroism

@@ -9036,7 +9036,7 @@ grimme
 girasols
 grillroom
 gleet 2
-gerent 1
+gerent 2
 gripper 1
 girthline 2
 glutination 1
