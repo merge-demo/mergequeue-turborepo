@@ -8535,7 +8535,7 @@ germaneness
 geonoma 1
 gravicembalos
 gamphrel
-garrotter
+garrotter 1
 glutton
 gravida
 gynecomasty 1
