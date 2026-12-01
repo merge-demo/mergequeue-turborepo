@@ -5330,7 +5330,7 @@ albedograph 1
 afforce
 atheisticalness
 alkines
-affordable
+affordable 1
 argoletier
 attestation
 afforesting
@@ -11376,7 +11376,7 @@ amphipnous
 ayuntamientos
 aniba
 apochae
-amphibian 1
+amphibian 2
 autoclasis
 attaste
 arachnologist 1
