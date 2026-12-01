@@ -13226,7 +13226,7 @@ epitrophic 1
 eldred
 exheredate 1
 excluders 1
-exoarteritis
+exoarteritis 1
 exanthalose
 explanted 1
 explanting 1
