@@ -477,7 +477,7 @@ enfettering 1
 enregistered
 extincting
 edifiers
-expellers
+expellers 1
 excavations
 embrangling 1
 ecderon
