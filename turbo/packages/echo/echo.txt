@@ -8621,7 +8621,7 @@ enframe 1
 europiums
 electrodynamometer
 elinguating
-ectal
+ectal 1
 equilibrates
 exonerators 1
 ethylamide
