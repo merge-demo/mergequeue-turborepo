@@ -18385,7 +18385,7 @@ canmaking
 componentry
 cognitional
 cognitive
-cognitively
+cognitively 1
 cokelike
 cognizable
 cognizant
