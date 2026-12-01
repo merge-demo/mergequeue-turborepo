@@ -10402,7 +10402,7 @@ generalisable 2
 gangwayman
 graciousness
 glassing
-gambeson
+gambeson 1
 greenstuff 1
 gyracanthus
 globigerinas 1
