@@ -8762,7 +8762,7 @@ firry 1
 flashtube 1
 frustula
 feoffing
-favorably
+favorably 1
 falcinellus 1
 frailes 1
 flotillas
