@@ -11669,7 +11669,7 @@ extralinguistically
 expends
 erythrogenic
 estragons
-ecphasis
+ecphasis 1
 edulcorative
 exaggeratively
 exagitate
