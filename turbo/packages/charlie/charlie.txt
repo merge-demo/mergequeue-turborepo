@@ -9665,7 +9665,7 @@ cheesemaker 1
 cheesemaking
 cheesemongering
 cheeseparer
-canaster 1
+canaster 2
 cerebrasthenic 1
 caravaning
 counseling
