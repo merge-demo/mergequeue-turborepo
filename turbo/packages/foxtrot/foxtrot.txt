@@ -2692,7 +2692,7 @@ flaggella 1
 factorization 2
 fouette
 fervor
-flanks 1
+flanks 2
 flamenco
 frondous
 fruitive 1
