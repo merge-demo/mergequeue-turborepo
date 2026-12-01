@@ -5229,7 +5229,7 @@ fulfil
 fourling
 fleas 1
 fluxroot 1
-fratcheous
+fratcheous 1
 fluctuosity 2
 foetiferous 1
 fylker
