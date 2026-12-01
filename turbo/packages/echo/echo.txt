@@ -10952,7 +10952,7 @@ echinus
 eperva 1
 euproctis
 endophasia 1
-excluder
+excluder 1
 eoan
 emydea
 estufa
