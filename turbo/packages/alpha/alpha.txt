@@ -12748,7 +12748,7 @@ antimedicative 1
 agnamed 1
 anelectric
 allograft
-anger
+anger 1
 adiaphoresis
 acrasieae
 afterhelp
