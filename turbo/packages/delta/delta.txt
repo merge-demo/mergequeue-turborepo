@@ -478,7 +478,7 @@ dishorner
 danaidae
 daledh
 dandelions
-depreciatively
+depreciatively 1
 dame
 deveining
 declivous
