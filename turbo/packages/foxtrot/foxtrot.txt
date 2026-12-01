@@ -1335,7 +1335,7 @@ fineleaf
 fyttes
 famose 1
 frescoer
-flyable
+flyable 1
 frantically
 fluxible
 fatherly
