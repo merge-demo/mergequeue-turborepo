@@ -1976,7 +1976,7 @@ diced
 dermatoma 1
 drover 1
 demyelinate
-deflection 1
+deflection 2
 descloizite
 disbenchment
 decadary
