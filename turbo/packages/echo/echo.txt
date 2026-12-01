@@ -11131,7 +11131,7 @@ epaulet
 entity
 eadi
 endeavored
-epexegetical
+epexegetical 1
 evulse 2
 entropionize
 entocarotid 1

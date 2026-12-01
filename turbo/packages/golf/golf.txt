@@ -8650,7 +8650,7 @@ garlands
 galerum 1
 gawkishly
 gree
-glean
+glean 1
 goiabada
 gismondite 1
 gutterling
