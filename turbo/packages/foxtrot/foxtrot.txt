@@ -6684,7 +6684,7 @@ fictive 1
 filipina
 fremt
 fomalhaut
-fiscs
+fiscs 1
 funiculitis 1
 folliculin
 featherpated
