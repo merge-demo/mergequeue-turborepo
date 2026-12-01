@@ -6880,7 +6880,7 @@ despecialization 1
 disembarrassed
 dispute 2
 domineer 1
-despecificate
+despecificate 1
 despecification
 desperado
 denda
