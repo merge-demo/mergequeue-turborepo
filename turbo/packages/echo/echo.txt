@@ -12222,7 +12222,7 @@ ensigns 1
 epiphanizing 1
 extralateral
 elevener
-erodable
+erodable 1
 edriasteroidea
 ergotine 1
 encourage
