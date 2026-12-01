@@ -1036,7 +1036,7 @@ expeditions
 eucharistically 1
 exadversum
 erugo 1
-etchareottine
+etchareottine 1
 excisable
 eyeless 1
 entreasure
