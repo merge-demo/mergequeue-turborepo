@@ -22815,7 +22815,7 @@ crinid
 caffeine
 cotyledonoid 1
 chelonid
-caulicles
+caulicles 1
 consentable 1
 consentaneous
 consentaneousness
