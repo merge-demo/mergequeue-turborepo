@@ -10414,7 +10414,7 @@ emoters 1
 echinate 1
 ethrogim
 ehatisaht
-etymic 1
+etymic 2
 ergosterin
 electroreduction 1
 endomyces
