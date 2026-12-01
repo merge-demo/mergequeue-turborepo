@@ -16472,7 +16472,7 @@ barbouillage 1
 bloodshotten
 bendys
 beggable
-bejazz
+bejazz 1
 besmell
 brevetting
 brumal
