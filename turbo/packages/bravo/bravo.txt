@@ -2755,7 +2755,7 @@ bellypiece 2
 batholitic 2
 bubastite
 backward 1
-beltline
+beltline 1
 bullbat
 brayers
 bismutoplagionite
@@ -14451,7 +14451,7 @@ brainteaser
 brainward
 ballistae
 biontic
-bathhouse
+bathhouse 1
 brow
 brachygraphy
 baldmoney 1
