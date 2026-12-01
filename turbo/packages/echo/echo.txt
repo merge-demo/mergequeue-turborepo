@@ -951,7 +951,7 @@ ecumenicism
 expulser
 embalming
 evader
-entailments
+entailments 1
 euchrone 1
 effronteries 1
 erythroblastotic
