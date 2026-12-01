@@ -10245,7 +10245,7 @@ defunctive
 dioctahedral
 dioctophyme
 deave
-distritbuted
+distritbuted 1
 defaulting 1
 diodontidae 2
 dioecy
