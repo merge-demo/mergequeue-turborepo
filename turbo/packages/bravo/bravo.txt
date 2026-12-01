@@ -7865,7 +7865,7 @@ bogman
 biface 1
 bark 1
 bhar
-balconette 1
+balconette 2
 bronzy 1
 bursautee
 bibble 2

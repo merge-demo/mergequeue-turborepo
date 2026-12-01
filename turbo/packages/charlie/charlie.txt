@@ -3141,7 +3141,7 @@ capella 1
 coatimondie
 closemouth 1
 caper
-caperbush
+caperbush 1
 capercaillie
 chaulmoogric
 colored
