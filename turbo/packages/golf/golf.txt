@@ -9271,7 +9271,7 @@ grogshop
 gigmaness
 geosyncline 1
 gnathalgia 1
-gynecologic
+gynecologic 1
 guignol 1
 glopnen 1
 gerland 1
