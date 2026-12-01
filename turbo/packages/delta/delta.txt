@@ -1437,7 +1437,7 @@ deprest
 disparagingly 1
 deported
 dawnward
-dud 1
+dud 2
 drooliest
 dawpate
 diminished 1
