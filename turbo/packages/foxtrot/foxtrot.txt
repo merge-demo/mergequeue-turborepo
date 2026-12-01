@@ -3471,7 +3471,7 @@ formboard 1
 foraminifer
 favillae
 fumaroid
-fibbed
+fibbed 1
 figshell
 franked 1
 flankard 1
