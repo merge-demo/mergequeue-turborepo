@@ -134,7 +134,7 @@ frigidaria 2
 fifthly
 fellaheen
 fulgurate
-facks
+facks 1
 forefront 1
 fumitories 2
 frowzier
