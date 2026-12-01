@@ -1696,7 +1696,7 @@ flews
 fadeaways
 frisker 1
 fearedness
-fluidizes 1
+fluidizes 2
 fathometer
 frypan 1
 fellest
