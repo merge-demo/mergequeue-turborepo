@@ -6635,7 +6635,7 @@ dilatations 2
 dactylis 1
 dodecasyllabic 1
 dioptres
-diminutely 1
+diminutely 2
 defoliation
 desesperance
 desexualizing 2
@@ -7275,7 +7275,7 @@ dishevely 1
 durene
 dampproof 1
 depilate
-dairies
+dairies 1
 dialogically
 dalesmen
 disemploying
