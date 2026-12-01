@@ -10239,7 +10239,7 @@ glycogenase
 generating
 guimbard
 gorsehatch
-gershom
+gershom 1
 gomontia
 geechee
 gonophore
