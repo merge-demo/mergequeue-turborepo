@@ -983,7 +983,7 @@ fulgorid
 fictionization
 fardel
 foxhound
-fusion
+fusion 1
 fardelet
 futtah
 forrad
