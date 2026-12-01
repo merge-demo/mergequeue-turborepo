@@ -10514,7 +10514,7 @@ amphipodous
 amical
 amarettos
 attachments
-answerableness
+answerableness 1
 anticlimactically
 amice
 anatriptic
