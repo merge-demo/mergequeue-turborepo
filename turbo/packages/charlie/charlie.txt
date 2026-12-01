@@ -3345,7 +3345,7 @@ camaldolensian 1
 commissariat 1
 coderives 1
 caponize
-crispate
+crispate 1
 caponized
 caponizer
 copyfitter
