@@ -10960,7 +10960,7 @@ forgetness 1
 floristic
 furfuran
 fusoid 1
-foreseing
+foreseing 1
 fooled
 fulzie
 favositidae
