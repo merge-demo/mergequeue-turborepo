@@ -8156,7 +8156,7 @@ druidism
 didodecahedral
 digitalism
 demulcent
-desertful
+desertful 1
 disconvenient
 dedentition
 dacitic
