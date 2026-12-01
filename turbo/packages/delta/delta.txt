@@ -8502,7 +8502,7 @@ diantre
 dispensableness
 desilvering
 disquisitively
-drighten
+drighten 1
 divesture
 dantomania 1
 disaccharides
