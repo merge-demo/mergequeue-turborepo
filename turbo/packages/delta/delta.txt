@@ -9369,7 +9369,7 @@ depurged
 disinflating 1
 diffract
 defense
-diffractively
+diffractively 1
 deruralize
 doubleted
 diffractiveness
