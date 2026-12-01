@@ -4300,7 +4300,7 @@ factive 1
 fet
 flamethrower
 fluxive
-fruticous 1
+fruticous 2
 funditor 1
 fructiferousness 1
 fretworked 1
