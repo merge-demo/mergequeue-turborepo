@@ -8542,7 +8542,7 @@ eastlin 1
 etherify
 existing 1
 enviable
-epizoa
+epizoa 1
 entoglossal
 emblement 1
 ethylenoid
