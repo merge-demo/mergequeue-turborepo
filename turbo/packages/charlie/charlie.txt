@@ -25646,7 +25646,7 @@ colombian
 confinedness
 completed 1
 corpuscularity
-corpuscule 1
+corpuscule 2
 corpusculous
 chairlift
 corradial
