@@ -8771,7 +8771,7 @@ gadid 1
 glimpsers 1
 grandchildren 2
 gelatinochloride 2
-gunslinger
+gunslinger 1
 garbles
 generable
 gerful
