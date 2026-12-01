@@ -1954,7 +1954,7 @@ gauged
 grovet
 goclenian
 germicides 1
-glucosidal 1
+glucosidal 2
 gorbellied 1
 glutetei
 gruft
