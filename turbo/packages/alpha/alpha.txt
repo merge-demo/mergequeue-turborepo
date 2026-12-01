@@ -17427,7 +17427,7 @@ autocratically
 apotheosised
 azon
 apotheosized 1
-apothesine
+apothesine 1
 anteportico
 amercers
 aeromedical
