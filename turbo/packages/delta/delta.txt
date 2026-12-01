@@ -11836,7 +11836,7 @@ dbl
 disk
 dissociableness
 discurtain
-discusses
+discusses 1
 disciplinate
 defigure
 discussion 1
