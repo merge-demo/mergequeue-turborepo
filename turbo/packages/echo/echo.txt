@@ -2567,7 +2567,7 @@ eggplant 1
 electron
 elastins
 exenteration
-erucic
+erucic 1
 escapeful 1
 ethchlorvynol
 escarmouche 2
