@@ -10102,7 +10102,7 @@ fennec 1
 functions
 fritz
 furnisher 1
-fremontia
+fremontia 1
 fenian
 fordam
 faki
