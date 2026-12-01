@@ -8400,7 +8400,7 @@ dysphasic
 diallings
 dehair
 dovefoot
-deliracy
+deliracy 1
 disciplines 1
 deliveror
 ditties
