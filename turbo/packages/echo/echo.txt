@@ -12044,7 +12044,7 @@ enwwove
 excoriations 1
 epiclike
 enforcible
-elflike 1
+elflike 2
 exotoxins
 expurgatorial 1
 embalmed

@@ -1759,7 +1759,7 @@ bismutite
 bibliokelpt 1
 balthasar 1
 baltheus 1
-burse
+burse 1
 blends
 baltimore
 bumblebeefishes
