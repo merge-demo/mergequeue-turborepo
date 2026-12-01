@@ -4446,7 +4446,7 @@ entrepas 1
 econometrically
 encarnalizing 1
 encarpa 1
-encarpus
+encarpus 1
 endrin
 enworthy
 entirely
