@@ -4810,7 +4810,7 @@ demonography
 denature
 dramseller
 deactivator 2
-dismality
+dismality 1
 dissimilation
 dissecting 1
 decocting
