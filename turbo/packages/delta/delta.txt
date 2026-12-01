@@ -15772,7 +15772,7 @@ dorr
 deflorations
 dorsa
 dentiparous
-demountability
+demountability 1
 dabbers
 dramatizer
 diallela
