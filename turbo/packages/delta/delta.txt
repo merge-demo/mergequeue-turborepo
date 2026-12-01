@@ -6378,7 +6378,7 @@ deruinate 1
 derust 1
 decameronic
 dispathy
-dervishism
+dervishism 1
 des
 dispensative
 desensitized
