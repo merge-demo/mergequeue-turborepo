@@ -10632,7 +10632,7 @@ feudalizable
 flaxwoman
 forerunner
 farceurs
-flative
+flative 1
 forseen 1
 fractile 1
 ferity
