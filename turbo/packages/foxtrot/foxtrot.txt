@@ -4009,7 +4009,7 @@ fecket 1
 facades
 forwean
 forefaces
-feute
+feute 1
 fallible
 feudatorial
 foredawn
