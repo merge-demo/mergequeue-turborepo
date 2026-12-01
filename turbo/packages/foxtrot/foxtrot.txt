@@ -3957,7 +3957,7 @@ fingerer
 flaunch
 fingerers 1
 feed 2
-fono 1
+fono 2
 fixature 1
 florissant 1
 freehanded
