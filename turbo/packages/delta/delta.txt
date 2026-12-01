@@ -11896,7 +11896,7 @@ defectively
 deductile
 diseased
 deifying
-dissyllabify
+dissyllabify 1
 dianoetic
 dandiacal
 disarming

@@ -11325,7 +11325,7 @@ eth
 eveline
 equidifferent 1
 epitrochlear 1
-evenfall
+evenfall 1
 ennerve
 electroscission
 eupnoeic
