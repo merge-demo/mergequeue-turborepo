@@ -1727,7 +1727,7 @@ adjutage
 aporia 1
 abases
 aschaffite
-antrotympanic
+antrotympanic 1
 arneb
 accoy 1
 aspersion
