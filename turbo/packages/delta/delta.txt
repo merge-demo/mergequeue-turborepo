@@ -10180,7 +10180,7 @@ dink
 distractile
 dinka
 decatizing
-delitescency 1
+delitescency 2
 despise
 deemed
 dinkier 1
