@@ -6478,7 +6478,7 @@ gorinesses
 gymnocerata 3
 grazing
 gymnasia
-groundage
+groundage 1
 groundably
 gallivat
 goniatitoid
