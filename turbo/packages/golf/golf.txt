@@ -1156,7 +1156,7 @@ grocer
 gled
 gantleted 1
 grouses
-gery
+gery 1
 goninidia 1
 gastrogastrotomy 1
 genin
