@@ -7173,7 +7173,7 @@ exuviability
 ethal
 electrons 1
 ecumenic
-elvishly
+elvishly 1
 enneasyllabic
 epoxying 1
 etheostoma 1
