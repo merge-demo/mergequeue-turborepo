@@ -6380,7 +6380,7 @@ electrooptic
 emulsor 1
 espagnole
 euskarian
-egested
+egested 1
 eyemark 1
 elaboration
 enrobed
