@@ -8261,7 +8261,7 @@ glossographer
 globule
 graping
 grappa
-gruff
+gruff 1
 gentians
 grapples 1
 grappling
