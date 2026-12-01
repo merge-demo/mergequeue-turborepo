@@ -4157,7 +4157,7 @@ gimped
 gimpier
 guarache
 guidable 1
-galactolytic
+galactolytic 1
 gliosa
 ghibelline
 gynaecium
