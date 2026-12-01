@@ -11302,7 +11302,7 @@ enforcively
 evapotranspiration
 ecaudata
 esiphonal
-ergatoid
+ergatoid 1
 evenglow 1
 erenach
 eneid
