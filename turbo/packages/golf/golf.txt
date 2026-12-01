@@ -4724,7 +4724,7 @@ gomeril
 galleta
 genarch 1
 gameness 1
-glar
+glar 1
 gypsy
 givingness 1
 globes 1
