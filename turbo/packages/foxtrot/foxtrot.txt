@@ -3565,7 +3565,7 @@ foremention
 filemaker
 flymen
 freedstool
-fingerlike
+fingerlike 1
 forgetable 1
 fractabling
 foreskirt
