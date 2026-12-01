@@ -9044,7 +9044,7 @@ frankist
 forespeaker
 featy
 falsification
-flourisher
+flourisher 1
 follyer
 firmance
 furbishable
