@@ -10785,7 +10785,7 @@ castigatories
 cheeter
 chinners
 chinny
-creedist
+creedist 1
 conditionals
 chinnier 1
 chinniest
@@ -13410,7 +13410,7 @@ craspedum
 cigarillos
 cambibia
 categoricalness 1
-calcomp
+calcomp 1
 casting
 cigaritos
 choloepus 1
