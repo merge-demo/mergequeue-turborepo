@@ -26419,7 +26419,7 @@ chlorprophenpyridamine
 coticing 1
 cotidal 1
 cotylar 2
-cotyledonal
+cotyledonal 1
 cotyledonary
 catalyzing
 cotyledons
