@@ -5557,7 +5557,7 @@ extraovular
 enfilades
 escutcheoned
 encasement 1
-enucleator
+enucleator 1
 electrophobia
 erroneousness
 essentiality
