@@ -10324,7 +10324,7 @@ dandyisms
 degeneracy
 dioramic
 diordinal
-duplet
+duplet 1
 disgregation
 dipotassic
 disassimilate
