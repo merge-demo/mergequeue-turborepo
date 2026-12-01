@@ -514,7 +514,7 @@ dextromanual
 diminishingturns 1
 discustom 1
 dromotropic
-douse 1
+douse 2
 drybrush
 disobliged 1
 dalmanites
