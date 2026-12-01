@@ -6946,7 +6946,7 @@ grafter
 grutching 1
 grassflat 1
 goodies 1
-gaseousness
+gaseousness 1
 guayabera 1
 gunnership 1
 grunch
