@@ -9796,7 +9796,7 @@ gnathostoma
 ginglyni
 glomerulonephritis 3
 gnotobiotics
-garpikes
+garpikes 1
 greasewood 1
 generous 1
 gesticulatively
