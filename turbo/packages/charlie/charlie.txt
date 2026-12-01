@@ -2747,7 +2747,7 @@ cannellate
 congruences
 counterembowed
 cannelle
-candyfloss
+candyfloss 1
 chintzes
 castrametation
 chauceriana
