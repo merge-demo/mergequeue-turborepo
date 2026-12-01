@@ -1933,7 +1933,7 @@ friable
 fangot
 froze
 forebearing
-floccule 1
+floccule 2
 fonly 1
 flanchard 1
 forworn
