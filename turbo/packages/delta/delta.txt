@@ -12191,7 +12191,7 @@ deliquesce 1
 dwarfish 1
 dovecots
 disfrocking
-dysfunctional 1
+dysfunctional 2
 documentaries
 dysfunctioning 2
 deltoidal 1
