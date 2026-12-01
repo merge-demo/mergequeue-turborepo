@@ -144,7 +144,7 @@ granulize 1
 gageable 1
 glycolipide
 guerdonable
-guelf
+guelf 1
 gadwalls 1
 gentlewomanly
 gigantology
