@@ -10939,7 +10939,7 @@ forge
 formalins
 factorizing 1
 ferreiro
-foreshadows 1
+foreshadows 2
 fub
 foehn
 flexure
