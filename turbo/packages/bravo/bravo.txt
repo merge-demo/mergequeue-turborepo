@@ -12602,7 +12602,7 @@ bonnier 1
 bonnyish
 beverages
 boogeyman
-balance 1
+balance 2
 bonnnes
 bonnwis
 bionomist
