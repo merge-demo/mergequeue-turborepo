@@ -9605,7 +9605,7 @@ entfaoilff
 epiphenomenalism 1
 enchiridions
 ecclesiophobia
-euphuistically
+euphuistically 1
 esoterist
 exaggerators 2
 evildoers 1
