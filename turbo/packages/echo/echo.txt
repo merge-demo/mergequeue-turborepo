@@ -1882,7 +1882,7 @@ epimyocardium
 elapsed
 endamage 1
 everwho 1
-eightball 1
+eightball 2
 eclat 1
 earthstar
 epurate
