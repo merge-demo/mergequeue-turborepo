@@ -1680,7 +1680,7 @@ entrusting 1
 eyebalm 1
 estraying 1
 electromotograph 1
-entarthrotic
+entarthrotic 1
 eyeberry
 ethnohistorical 2
 essentialist
