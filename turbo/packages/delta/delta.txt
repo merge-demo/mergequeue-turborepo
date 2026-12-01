@@ -14208,7 +14208,7 @@ disprofess
 deteriorism
 demobilizing 1
 deeds 1
-delegation
+delegation 1
 diplococci 1
 diploic
 disuniting
