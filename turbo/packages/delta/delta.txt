@@ -7589,7 +7589,7 @@ durandarte
 devas
 duole
 ditch 1
-devastating
+devastating 1
 dancingly
 devastation 1
 disabler
