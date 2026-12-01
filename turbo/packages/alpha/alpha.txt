@@ -9837,7 +9837,7 @@ acolyctine 1
 adry
 agglomerator 1
 amanitopsis
-antireforming
+antireforming 1
 aspergillums
 arteriectomy 1
 aeroplane 1
