@@ -3086,7 +3086,7 @@ barvel 1
 besmearing 2
 brocage
 baleful
-beduin
+beduin 1
 brainwashing
 braza
 bimetal 1
