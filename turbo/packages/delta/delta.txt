@@ -479,7 +479,7 @@ danaidae
 daledh
 dandelions
 depreciatively 1
-dame
+dame 1
 deveining
 declivous
 decistere 1
