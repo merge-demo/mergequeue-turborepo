@@ -287,7 +287,7 @@ exorcizes 1
 exteriority
 elderly
 eightsome
-exploitation
+exploitation 1
 echos
 epicedial
 exhumation 1
