@@ -1687,7 +1687,7 @@ declines
 dispond
 dendrodic 1
 duckstone
-distringas
+distringas 1
 dobl 1
 decoding 1
 disturber
