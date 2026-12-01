@@ -5188,7 +5188,7 @@ densify
 disqualifications
 didelphic
 desmodactyli 1
-dengue 1
+dengue 2
 disobligingly
 dabbled
 densifies
