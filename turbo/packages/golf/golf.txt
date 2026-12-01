@@ -3759,7 +3759,7 @@ galliass
 grungier
 gastrosuccorrhea 1
 gibbosely
-gloriously
+gloriously 1
 gelastocoridae 1
 gnattier
 guarders 1

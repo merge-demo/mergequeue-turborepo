@@ -16962,7 +16962,7 @@ bugout
 bugs 1
 bugweed
 blacktopped 1
-bugwort 1
+bugwort 2
 banca 1
 biographic
 baganda 1
