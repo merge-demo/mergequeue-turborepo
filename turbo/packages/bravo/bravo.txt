@@ -15075,7 +15075,7 @@ besanctify
 bepuzzle 1
 bountifully
 bolling
-biseptate
+biseptate 1
 blastophore 1
 bregma
 bordel
