@@ -4249,7 +4249,7 @@ escarping
 escambio
 emulousness
 elegancy
-eumeristic
+eumeristic 1
 expolish
 expendible
 endoglobular
