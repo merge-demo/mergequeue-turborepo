@@ -6721,7 +6721,7 @@ bedull
 bayesian
 browsability
 bismuthine 2
-broomstaff 1
+broomstaff 2
 blitter
 balaamitical 1
 beeishness
