@@ -21438,7 +21438,7 @@ asp
 aspace
 asparagic
 afikomen
-asparagin
+asparagin 1
 arachnactis
 asparamic
 archaeogeology
