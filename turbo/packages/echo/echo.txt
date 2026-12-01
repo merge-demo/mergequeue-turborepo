@@ -13786,7 +13786,7 @@ ecorch
 extolling
 enouncement
 elephas
-extolls
+extolls 1
 eskimos 1
 endospermic
 extorters
