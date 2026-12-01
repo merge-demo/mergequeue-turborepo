@@ -14226,7 +14226,7 @@ disbranching
 disuses
 demisacrilege 1
 disutility
-disutilize
+disutilize 1
 doldrum
 dramatists
 dicer
