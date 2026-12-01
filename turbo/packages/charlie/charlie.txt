@@ -21,7 +21,7 @@ corkmaking
 caught
 cabaletta 1
 cestas 2
-chertiest
+chertiest 1
 crackerberries
 cereus
 caragheen

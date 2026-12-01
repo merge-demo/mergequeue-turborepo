@@ -11076,7 +11076,7 @@ fixups 1
 functionated
 fructed
 frowner
-frameae
+frameae 1
 fellsman 1
 flaminica 1
 fractionated
