@@ -10414,7 +10414,7 @@ bowpin
 blanc
 beneath
 baltimorite
-bergomask
+bergomask 1
 bumbler
 ballist
 brays
