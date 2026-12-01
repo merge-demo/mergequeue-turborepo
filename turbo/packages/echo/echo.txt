@@ -13996,7 +13996,7 @@ erythromania 1
 eisegetic
 encoignures
 embryo
-ecchymosis
+ecchymosis 1
 emboitement 1
 euler 1
 epitoniidae 1
