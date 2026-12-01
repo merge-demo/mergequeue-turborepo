@@ -5591,7 +5591,7 @@ federal
 frontonasal
 forensal 1
 flageolet 3
-fascicled
+fascicled 1
 formerness
 fourgons 1
 flight

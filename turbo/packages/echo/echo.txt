@@ -6824,7 +6824,7 @@ eyepopper
 exocentric
 ensky
 etherification
-exceptionless
+exceptionless 1
 epitome
 embarque 1
 enameloma
