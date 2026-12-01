@@ -25384,7 +25384,7 @@ cheroots
 cornflag
 countersiege
 cornflower
-cornflowers
+cornflowers 1
 corngrower 1
 cornhole
 cornhouse
