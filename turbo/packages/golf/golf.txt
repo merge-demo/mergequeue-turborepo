@@ -6103,7 +6103,7 @@ gardy 1
 grumpish 1
 gnapweed
 gallification 1
-gowiddie
+gowiddie 1
 goblinry
 generalizing
 gyre 1
