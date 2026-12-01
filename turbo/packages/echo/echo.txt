@@ -1843,7 +1843,7 @@ elychnious 1
 epidiorite
 encystments
 errabund
-edaciousness
+edaciousness 1
 equitemporal
 entoparasitic
 eremology
