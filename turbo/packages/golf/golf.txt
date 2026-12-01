@@ -3992,7 +3992,7 @@ gabendum
 ginorite 2
 giantish 1
 glum
-gurney
+gurney 1
 gastritic
 grisettes
 gelatines
