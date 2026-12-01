@@ -1501,7 +1501,7 @@ greediest 1
 groose
 guaxima
 glandless 1
-gorlin 1
+gorlin 2
 gregarinidal 1
 grisounite
 gestureless
