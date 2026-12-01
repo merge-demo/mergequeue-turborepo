@@ -14820,7 +14820,7 @@ biotech
 braziletto 1
 belletristic
 brazilite
-buffed 1
+buffed 2
 bloodweed
 bobization 2
 brickmaker
