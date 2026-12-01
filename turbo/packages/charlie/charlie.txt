@@ -2368,7 +2368,7 @@ chinbones
 canaries
 cohobates
 canarine
-canarium
+canarium 1
 cuprocyanide
 centers
 canarsee
