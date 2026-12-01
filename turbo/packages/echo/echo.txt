@@ -13451,7 +13451,7 @@ euprepia
 embolomerous 1
 echinosphaeritidae
 expropriable
-endome
+endome 1
 epirogenetic 1
 expropriate 2
 egalitarian
