@@ -511,7 +511,7 @@ antapology
 abjugate
 abjunct
 aeolidae
-absents
+absents 1
 amassment
 angiorrhagia 1
 assonantal
