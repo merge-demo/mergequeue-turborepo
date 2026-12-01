@@ -62,7 +62,7 @@ gatherum
 gibbon
 glauconia
 griller
-gamboler
+gamboler 1
 gogga
 gonidiophore 1
 galeenies
