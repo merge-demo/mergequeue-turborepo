@@ -1554,7 +1554,7 @@ deputising 2
 dyssodia 1
 deadfalls
 deviler
-dim
+dim 1
 denominant 1
 deadheartedly 1
 deadheartedness
