@@ -4779,7 +4779,7 @@ fissurellidae
 feuillants 1
 fortunetelling
 flocculable
-feltmonger 1
+feltmonger 2
 flaunching
 freshened
 fooling
@@ -10632,7 +10632,7 @@ feudalizable
 flaxwoman
 forerunner
 farceurs
-flative
+flative 1
 forseen 1
 fractile 1
 ferity
