@@ -3613,7 +3613,7 @@ alces
 anomaloscope
 adenoacanthoma
 adenocarcinomas
-antipellagric
+antipellagric 1
 adenochrome
 abnumerable
 allopathies
