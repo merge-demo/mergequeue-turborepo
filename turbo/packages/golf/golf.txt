@@ -9990,7 +9990,7 @@ gelatinify 1
 galago
 gaslike
 gateau
-germfree
+germfree 1
 gudame
 gibberose
 gone
