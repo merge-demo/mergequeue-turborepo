@@ -8111,7 +8111,7 @@ garderobe 2
 goldbeating 1
 gaspergous
 genteeler
-gynaeolater
+gynaeolater 1
 gulfed 1
 gloat
 granulators 1
