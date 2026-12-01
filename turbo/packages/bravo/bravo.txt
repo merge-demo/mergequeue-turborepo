@@ -2463,7 +2463,7 @@ bowk
 barehead
 bridebed 1
 bisexuality
-bogles
+bogles 1
 bactericidal
 birchbark 1
 blencher
