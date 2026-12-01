@@ -8794,7 +8794,7 @@ galleys
 gentianaceous 1
 gallus
 globate 2
-gourmandism
+gourmandism 1
 gm
 gunne
 greegrees
