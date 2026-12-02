@@ -1403,7 +1403,7 @@ exterous
 endowing
 erasions 1
 ericoid
-entosterna
+entosterna 1
 excoct
 encashable 1
 efflorescing
