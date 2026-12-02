@@ -10397,7 +10397,7 @@ glottic 1
 gaucheness
 gonake
 gayish
-greypate
+greypate 1
 generalisable 2
 gangwayman
 graciousness
