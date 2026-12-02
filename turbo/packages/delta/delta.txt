@@ -7484,7 +7484,7 @@ decocainize
 deutencephalon
 dumfounding
 dehgan 1
-deuteranope 1
+deuteranope 2
 deuteration 1
 denucleate
 demarcator
