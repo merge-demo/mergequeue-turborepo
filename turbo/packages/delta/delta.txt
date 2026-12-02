@@ -3424,7 +3424,7 @@ defoedation
 defogged
 disyllable
 dormered
-drogh
+drogh 1
 didelphous 1
 dorism
 defoil 1
