@@ -9724,7 +9724,7 @@ altiplanicie
 aerobated
 aphthonite
 antennule
-anglicans
+anglicans 1
 alvar
 anecdotist
 asmack
