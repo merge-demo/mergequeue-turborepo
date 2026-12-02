@@ -53,7 +53,7 @@ cabaret 1
 cabasa
 corder
 cabbage
-chuffily
+chuffily 1
 commends
 coup
 chlorophyll
