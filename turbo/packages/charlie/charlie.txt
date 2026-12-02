@@ -29213,7 +29213,7 @@ cogboat
 characid 1
 crippleness
 crippler
-cripples
+cripples 1
 creaser 1
 capillarity 1
 cystomatous
