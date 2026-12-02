@@ -28879,7 +28879,7 @@ chubasco
 crumblement 1
 crevet
 crevette
-creviced
+creviced 1
 chorus
 cussers
 chestful
