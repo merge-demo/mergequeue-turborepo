@@ -2074,7 +2074,7 @@ babylonia
 bemock
 betraise
 bankrupture
-basilissa
+basilissa 1
 blatherskites 1
 banksian 3
 blowtubes
