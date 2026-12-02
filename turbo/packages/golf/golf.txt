@@ -2488,7 +2488,7 @@ gangrened 1
 genitalic 2
 girdlelike
 gaucher
-geb
+geb 1
 golds
 gradienter
 gotch 2
