@@ -325,7 +325,7 @@ grundsil 2
 galeorhinus 1
 guyana 2
 galliferous
-gastrocoele 1
+gastrocoele 2
 galabeah
 gazolyte
 grandpappy
