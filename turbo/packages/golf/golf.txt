@@ -2849,7 +2849,7 @@ genioglossus 1
 genuflecting 3
 gaberdine
 geog 1
-guildship
+guildship 1
 gratifier 1
 guser
 gullish 1
