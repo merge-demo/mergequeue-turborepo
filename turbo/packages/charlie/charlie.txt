@@ -11791,7 +11791,7 @@ chatelet 1
 catamountain
 chazzen
 cycloidal
-coaster
+coaster 1
 copaljocote
 choosers 1
 choosier
