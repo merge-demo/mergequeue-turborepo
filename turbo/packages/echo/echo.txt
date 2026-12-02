@@ -4966,7 +4966,7 @@ endeavouring
 egression
 endeictic 1
 entropium
-expectable
+expectable 1
 embryotomy
 endellionite 2
 eucephalous
