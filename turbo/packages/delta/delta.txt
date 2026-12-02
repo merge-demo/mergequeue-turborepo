@@ -12425,7 +12425,7 @@ dishonors
 decerned 1
 deficient
 desulfurate
-discontinue
+discontinue 1
 dislocable 1
 diastematic
 dishrags 2
