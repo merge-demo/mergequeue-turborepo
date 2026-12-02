@@ -5475,7 +5475,7 @@ flesh 1
 forbids
 fourteenths
 filchers
-feculae 1
+feculae 2
 floey 1
 fenderless 2
 friezy 1
