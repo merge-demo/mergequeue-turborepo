@@ -4029,7 +4029,7 @@ flatling
 fletchings 1
 furbelows 1
 fungoid
-finishable
+finishable 1
 flemer
 footways
 fabrication
