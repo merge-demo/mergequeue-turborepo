@@ -18102,7 +18102,7 @@ chicory 1
 coenosteum
 cacopharyngia
 coenotype
-coenotypic
+coenotypic 1
 coenotrope
 coenthrone 1
 colatorium
