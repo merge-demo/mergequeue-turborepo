@@ -3988,7 +3988,7 @@ forfeited
 forlay 1
 finical
 flunk
-ferric
+ferric 1
 furazolidone 1
 fumblers 3
 foramina
