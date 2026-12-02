@@ -11982,7 +11982,7 @@ differen
 disenchant
 dowd
 disenchantments 1
-disenchantress
+disenchantress 1
 depluming 1
 difforme 1
 disencharm
