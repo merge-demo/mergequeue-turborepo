@@ -4299,7 +4299,7 @@ fluyt
 factive 1
 fet
 flamethrower
-fluxive
+fluxive 1
 fruticous 2
 funditor 1
 fructiferousness 1
