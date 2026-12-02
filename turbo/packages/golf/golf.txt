@@ -6704,7 +6704,7 @@ gulash
 graminivorous
 galvanolysis 1
 giddyberry 1
-glucide 2
+glucide 3
 groomy
 girlfriends 1
 gascheck 2
