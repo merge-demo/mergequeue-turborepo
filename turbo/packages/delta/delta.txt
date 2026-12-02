@@ -3610,7 +3610,7 @@ dysteleological 1
 degorge
 degradative
 degraded
-degradement
+degradement 1
 dozing
 depsid
 disrupt
