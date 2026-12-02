@@ -7356,7 +7356,7 @@ embue
 exstipulate 1
 ephedra
 epeiric 1
-exciseman
+exciseman 1
 ecclesiastically
 ephesian 1
 execrableness
