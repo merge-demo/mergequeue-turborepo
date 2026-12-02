@@ -2120,7 +2120,7 @@ fireplow
 feldsparphyre
 fountainous 2
 ferrotungsten
-foreprize
+foreprize 1
 fulsome 1
 faculous
 funnel
