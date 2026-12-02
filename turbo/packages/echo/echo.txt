@@ -2738,7 +2738,7 @@ edentate
 envoi
 eleemosynary
 etymology
-emetic
+emetic 1
 engorge
 eleemosynarily 1
 egos
@@ -7049,7 +7049,7 @@ experiencer 1
 enumeration
 elsholtzia 2
 eggroll
-elevators 1
+elevators 2
 euphone
 efficiency
 enlinked 1
@@ -8763,7 +8763,7 @@ electrostatics
 enfume
 epilating 1
 elementarist
-equoidean 1
+equoidean 2
 exhedra
 euphyllite
 eradicable
