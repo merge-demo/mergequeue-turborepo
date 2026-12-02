@@ -7874,7 +7874,7 @@ executioner
 epihyal 1
 exogonium 1
 entogastric
-egis 1
+egis 2
 excitor
 epihydric
 elaeagnaceae
