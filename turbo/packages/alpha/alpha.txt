@@ -16573,7 +16573,7 @@ apast 1
 absolutive
 abiogenesis
 acolytes 1
-avifaunally
+avifaunally 1
 agrimonies
 apathaton 1
 ay

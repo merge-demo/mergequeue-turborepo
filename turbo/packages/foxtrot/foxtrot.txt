@@ -5069,7 +5069,7 @@ fun
 fuligo
 fundless
 fumettes
-foredoes
+foredoes 1
 frsikets
 flagboat
 fishweir 1
