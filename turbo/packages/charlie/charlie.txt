@@ -11416,7 +11416,7 @@ conventionalism
 choak
 choana
 consultations
-choanephora
+choanephora 1
 cystopyelography
 choanocyte 1
 cotta

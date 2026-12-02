@@ -5792,7 +5792,7 @@ enneahedral
 envelopment 1
 extirp
 englut 1
-envenom 1
+envenom 2
 encored
 eyot 1
 excedent
