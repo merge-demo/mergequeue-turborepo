@@ -9658,7 +9658,7 @@ crosiers
 cheesecutter 1
 cognizably
 concursus
-cheeselep 1
+cheeselep 2
 cheeselip 1
 cephalochorda
 cheesemaker 1
