@@ -8999,7 +8999,7 @@ dicotylidae 1
 disenslave
 defrauding
 deinosaur
-drowsiness
+drowsiness 1
 disowns
 decerebrated
 dicotyls
