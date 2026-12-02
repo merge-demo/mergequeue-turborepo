@@ -14818,7 +14818,7 @@ doctor 1
 dumontite
 doctored
 deservingly
-doctorfishes
+doctorfishes 1
 decomponible
 demagogic 1
 dimit
