@@ -8996,7 +8996,7 @@ frumentaceous
 flotsan
 flashbacks 1
 faineantism
-fix
+fix 1
 fractionalize 1
 foreparents
 fleetwing
