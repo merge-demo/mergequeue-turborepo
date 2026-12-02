@@ -9477,7 +9477,7 @@ befitting
 basichromatic 1
 bluegums 3
 belabours
-biophotometer 1
+biophotometer 2
 bullyhuff
 brattach 1
 bathman 1
