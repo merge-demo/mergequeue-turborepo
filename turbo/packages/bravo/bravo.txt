@@ -3215,7 +3215,7 @@ basiarachnitis
 bailing
 brazening
 barcan
-balkanizing
+balkanizing 1
 baboonroot 1
 basiarachnoiditis
 bauld
