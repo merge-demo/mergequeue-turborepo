@@ -1732,7 +1732,7 @@ goric
 glass
 guesses
 gamesman
-guernseys
+guernseys 1
 gastropexy
 ganocephalan
 goosebeak 1
