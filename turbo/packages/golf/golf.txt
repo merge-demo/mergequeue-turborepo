@@ -6495,7 +6495,7 @@ gutsiness 1
 geopotential
 graciles
 grammatophyllum
-grand
+grand 1
 ganglioneural
 grannom 1
 glaucic
@@ -8483,7 +8483,7 @@ gulpers 1
 ginglymus
 gluttoness
 grouchingly 1
-gnosticize
+gnosticize 1
 galyaks
 grownups
 geomedical
