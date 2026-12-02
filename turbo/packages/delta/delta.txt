@@ -5058,7 +5058,7 @@ downgrading 1
 deletion
 drills
 dasyurid
-decennal
+decennal 1
 densation
 dadoed
 doggiest 1
