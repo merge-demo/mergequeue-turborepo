@@ -3641,7 +3641,7 @@ disbowelled
 dewlaps 1
 dehache 1
 dorsoepitrochlear
-dehypnotize
+dehypnotize 1
 dissonant
 disorganising
 desuetude
