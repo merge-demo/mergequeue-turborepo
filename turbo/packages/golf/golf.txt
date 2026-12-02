@@ -9906,7 +9906,7 @@ genevese
 girderless
 glebes
 geoparallelotropic 1
-gateway 1
+gateway 2
 grisailles 1
 granddaddies
 guaranties

@@ -21389,7 +21389,7 @@ adamantly
 annuluses 1
 asyngamy
 analyzing
-asyntactic
+asyntactic 1
 anglophilism
 alkalization
 aviatory
