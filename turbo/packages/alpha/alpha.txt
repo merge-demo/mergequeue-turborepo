@@ -13669,7 +13669,7 @@ ambivalent
 anoestrum
 amygdalothripsis 1
 acidize 1
-aposporogony
+aposporogony 1
 albumenising
 accretion 2
 alluviviums 1
