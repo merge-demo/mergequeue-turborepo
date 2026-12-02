@@ -24715,7 +24715,7 @@ corkscrewing
 canyons
 cell
 coldish
-copping
+copping 1
 croppers
 coppra
 chamidae
