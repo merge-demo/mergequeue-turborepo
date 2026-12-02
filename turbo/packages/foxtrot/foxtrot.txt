@@ -11517,7 +11517,7 @@ flypasts
 firebirds
 forethoughtless 2
 fuscin
-frictional 1
+frictional 2
 fuscohyaline 1
 fundamentally 1
 furthered
