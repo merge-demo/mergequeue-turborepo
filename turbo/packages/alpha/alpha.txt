@@ -923,7 +923,7 @@ absolutory
 acanthopteri
 absolvatory 1
 aestuary 1
-absolves
+absolves 1
 absolving
 abstort
 astriction

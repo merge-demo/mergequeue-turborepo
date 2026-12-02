@@ -762,7 +762,7 @@ consonantising 2
 caggy
 conjurors
 cagier
-cecil
+cecil 1
 collybist
 chelonia
 clairvoyance
