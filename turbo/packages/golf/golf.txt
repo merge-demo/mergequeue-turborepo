@@ -1089,7 +1089,7 @@ gitoxigenin
 gypsums
 gegenion 1
 gunz
-glares
+glares 1
 guarding
 graphicness
 gowdy
