@@ -31353,7 +31353,7 @@ chauldron
 countertrespass
 curia 1
 clodpoles
-curiae
+curiae 1
 cobwebbing
 curiage
 calcisponge
