@@ -19992,7 +19992,7 @@ commeasured 1
 commeddle
 civically
 commelina
-capers
+capers 1
 commem
 commemorate 1
 caules
