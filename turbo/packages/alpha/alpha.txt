@@ -19050,7 +19050,7 @@ aerobes 1
 antipersonnel
 archostegnosis
 archipelagoes
-availingly
+availingly 1
 athetizing
 ammocoete
 archoverseer
