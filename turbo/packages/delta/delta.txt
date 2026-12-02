@@ -6446,7 +6446,7 @@ disqualification
 delignated
 disomatous
 descendent
-dalesfolk
+dalesfolk 1
 dolichosoma
 dunged
 diadromous
