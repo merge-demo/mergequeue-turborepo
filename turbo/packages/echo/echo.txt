@@ -1122,7 +1122,7 @@ environage 1
 endere
 editorialization
 elsa 1
-extricates
+extricates 1
 electralize
 ecphory
 expunction
