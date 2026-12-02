@@ -10899,7 +10899,7 @@ counteradvise
 chiriguano
 chirimia
 cathedralwise
-chirino
+chirino 1
 chirk
 chirkest
 circination
@@ -14874,7 +14874,7 @@ cytospora
 caprioling
 cytost
 conceit 2
-carrotins 1
+carrotins 2
 conveys
 counterpray
 curding
