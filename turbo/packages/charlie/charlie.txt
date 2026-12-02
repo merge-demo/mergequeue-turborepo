@@ -27816,7 +27816,7 @@ chariotee
 circaea
 cozed 1
 cozeier
-cozen
+cozen 1
 cachinnate 1
 cozenages
 cozened 2
