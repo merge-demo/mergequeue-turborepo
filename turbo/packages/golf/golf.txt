@@ -3249,7 +3249,7 @@ gleeful
 geotropically
 galagala
 gaut
-glew
+glew 1
 gossypol
 gyral 1
 gaelicist
