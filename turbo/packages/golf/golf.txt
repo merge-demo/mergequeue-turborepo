@@ -1857,7 +1857,7 @@ gulinulae
 gummosity 1
 gateposts 2
 gatewaying 1
-griddlecakes 1
+griddlecakes 2
 gawain
 ghibellinism
 gnomide 1
