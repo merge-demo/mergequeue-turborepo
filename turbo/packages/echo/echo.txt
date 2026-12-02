@@ -12655,7 +12655,7 @@ exogamies
 ephete
 empyemas
 emissarium
-exogen
+exogen 1
 exaggerativeness
 earldom
 esophagostomy
