@@ -1149,7 +1149,7 @@ defencelessly
 duxelles
 dispersively
 dezinced
-daimios
+daimios 1
 diploconical
 desugar
 dimera
