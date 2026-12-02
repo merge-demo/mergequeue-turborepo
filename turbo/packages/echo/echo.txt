@@ -11717,7 +11717,7 @@ exceptless
 examinatory
 endochrome 1
 encumbering
-equivocacies 1
+equivocacies 2
 examinatorial
 echopraxia
 ethoxyls 1
