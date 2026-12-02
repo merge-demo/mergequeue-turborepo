@@ -8570,7 +8570,7 @@ doozy 1
 diaphorite
 decating
 degreased
-deuterovitellose
+deuterovitellose 1
 decasualisation
 demonship
 decus
