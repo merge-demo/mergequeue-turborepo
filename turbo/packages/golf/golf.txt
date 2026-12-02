@@ -1089,7 +1089,7 @@ gitoxigenin
 gypsums
 gegenion 1
 gunz
-glares
+glares 1
 guarding
 graphicness
 gowdy
@@ -5013,7 +5013,7 @@ glasshouses
 geomoroi
 gasts
 glued 1
-gnarr 1
+gnarr 2
 griecep
 glassies
 galoisian
