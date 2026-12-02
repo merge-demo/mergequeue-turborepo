@@ -4859,7 +4859,7 @@ demophobia
 decolonise
 disbursed 1
 dissentious 2
-dictators
+dictators 1
 demoraliser
 demoralising
 defecter 1
