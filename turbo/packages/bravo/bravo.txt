@@ -13540,7 +13540,7 @@ barometrography
 blundered
 brushback
 bielid 2
-bichromate
+bichromate 1
 beleft
 boisterousness 1
 becursing
