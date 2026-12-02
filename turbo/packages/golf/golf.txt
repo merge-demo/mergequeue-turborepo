@@ -854,7 +854,7 @@ geonegative
 gamboled 1
 gillar
 groof
-goethe
+goethe 1
 guaraunan
 glutinous
 gymnoblastic
