@@ -11659,7 +11659,7 @@ forded 2
 foreknowing 1
 fusus
 feedlot
-fanion 1
+fanion 2
 frisette
 filoselle
 foretalking
