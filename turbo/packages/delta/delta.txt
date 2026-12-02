@@ -7746,7 +7746,7 @@ deoxygenate
 disastimeter
 dogmatization 1
 deadweight 1
-deviser
+deviser 1
 devising
 direption
 detailism
