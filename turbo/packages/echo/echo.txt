@@ -4949,7 +4949,7 @@ ericeticolous
 exilable 1
 equiliria 1
 effacer 1
-emulsifiable
+emulsifiable 1
 embole 2
 endowed
 expertly
