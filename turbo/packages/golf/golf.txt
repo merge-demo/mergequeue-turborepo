@@ -1880,7 +1880,7 @@ gilgai
 goofy
 geodic
 galacturia
-giliak
+giliak 1
 gardenwise
 gentilesse
 gatherers 1
