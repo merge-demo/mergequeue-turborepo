@@ -12857,7 +12857,7 @@ churel
 churidars
 cyclized
 cupidity
-churinga
+churinga 1
 churingas
 churl
 curmurring
