@@ -3859,7 +3859,7 @@ chigger
 consultively
 courie
 carbonylene
-chalukyan
+chalukyan 1
 carbonimeter 1
 carbonimide 1
 choultries
