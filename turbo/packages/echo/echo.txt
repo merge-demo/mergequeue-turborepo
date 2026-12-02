@@ -9399,7 +9399,7 @@ erysipelas 1
 eyehole 1
 enlaced
 emplacement 1
-extraordinarily
+extraordinarily 1
 exactus
 entonic 2
 explainer
