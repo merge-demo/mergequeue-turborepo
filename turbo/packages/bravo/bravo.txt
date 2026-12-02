@@ -8810,7 +8810,7 @@ binaphthyl
 binaries
 betuckered 1
 bulginess
-basilics 1
+basilics 2
 binaural
 blow 1
 binbashi
