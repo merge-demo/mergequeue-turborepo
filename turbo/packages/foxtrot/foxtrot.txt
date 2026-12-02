@@ -11321,7 +11321,7 @@ firedog 1
 feverfew
 firesides
 fraternize 1
-fleabite
+fleabite 1
 faultfinding 1
 fluoroscopic 2
 fossilogist

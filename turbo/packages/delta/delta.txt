@@ -4547,7 +4547,7 @@ drabbest
 deaconship
 disfranchised
 deaness 1
-divaricating
+divaricating 1
 dawsoniaceae
 disagglomeration 1
 disfunction
