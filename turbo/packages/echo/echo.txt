@@ -6496,7 +6496,7 @@ extracorporeally
 egipto
 erbium
 evomit 1
-ensmall
+ensmall 1
 encephalorrhagia
 entamoebic
 encarpium
