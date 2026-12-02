@@ -11300,7 +11300,7 @@ ankylosis
 amphioxuses
 assemblymen
 antistalling
-amphiplatyan
+amphiplatyan 1
 acknowledge
 amphiploidy
 ascicidia
