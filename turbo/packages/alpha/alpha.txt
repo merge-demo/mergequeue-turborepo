@@ -24536,7 +24536,7 @@ acinuni
 androcracy 1
 auxiliate
 azilian
-amaze
+amaze 1
 antefixes
 abiosis
 amusively
