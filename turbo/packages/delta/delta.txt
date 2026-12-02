@@ -8431,7 +8431,7 @@ drivel
 diamagnet 1
 diamagnetic
 diamagnetism
-ditrochee
+ditrochee 1
 deflexed
 dooxidize
 dextro

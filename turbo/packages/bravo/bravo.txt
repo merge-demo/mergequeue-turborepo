@@ -4602,7 +4602,7 @@ berrybush 1
 beday
 babul
 biddable
-bedamned
+bedamned 1
 beweep
 buttwomen
 benzylpenicillin
