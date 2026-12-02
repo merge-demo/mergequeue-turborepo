@@ -9415,7 +9415,7 @@ cheapening
 cheapery
 chlorin 1
 chevon
-commendatory
+commendatory 1
 cheapest
 cheapish
 cheaply
