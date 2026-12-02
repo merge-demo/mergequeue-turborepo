@@ -23955,7 +23955,7 @@ anthropoidea
 antitypy 1
 apologiser 1
 aminolysis 1
-archipelagos
+archipelagos 1
 autoboating
 autognosis
 autobuses 1
