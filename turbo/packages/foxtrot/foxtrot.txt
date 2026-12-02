@@ -11504,7 +11504,7 @@ fructuousness 1
 fashery
 furunculous
 furzeling
-furzy
+furzy 1
 fastest
 flouncy 1
 fluently
