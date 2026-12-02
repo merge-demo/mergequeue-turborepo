@@ -13499,7 +13499,7 @@ dehepatize 1
 dairymaid
 disquietedness
 demoid
-dippable
+dippable 1
 diatomite 1
 delf
 deappetizing 1
