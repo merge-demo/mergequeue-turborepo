@@ -3723,7 +3723,7 @@ exhalatory
 ekhimi
 eeten 1
 ephemerons
-echelette
+echelette 1
 egoistry
 embrittle 1
 enfranchised
