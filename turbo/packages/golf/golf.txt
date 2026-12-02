@@ -4531,7 +4531,7 @@ gagger
 grinter 1
 gladiole
 guardrail 1
-garotter
+garotter 1
 guttiferales
 globalize 1
 genoms
