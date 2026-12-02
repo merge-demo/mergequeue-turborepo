@@ -2634,7 +2634,7 @@ gymnosophist 1
 genethlic
 glossopetra
 goatee
-glossosteresis
+glossosteresis 1
 geoagronomic 2
 geniality
 genetics
