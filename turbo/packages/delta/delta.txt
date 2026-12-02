@@ -356,7 +356,7 @@ daylights
 deutomalar
 desalters
 dayman
-droughtiness
+droughtiness 1
 detruss 1
 daymares
 diarists
