@@ -7541,7 +7541,7 @@ deuterosy 1
 drubber
 ducktail 1
 discs 1
-deuterotype 1
+deuterotype 2
 deuterozooid
 dental
 didynamies
