@@ -3592,7 +3592,7 @@ freijo
 fazing
 foreroom 1
 floatboard
-flagitation
+flagitation 1
 frosting 1
 filially
 filiating
