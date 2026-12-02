@@ -11264,7 +11264,7 @@ discardment 1
 deflectometer
 discards
 dentals 1
-discarnate 1
+discarnate 2
 duskier
 directories
 dodginess
