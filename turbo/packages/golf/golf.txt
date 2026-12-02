@@ -6466,7 +6466,7 @@ genetic
 glaikitness
 gariba
 galvanocautery 1
-golly 1
+golly 2
 gleanings 1
 glucolipine
 gag
