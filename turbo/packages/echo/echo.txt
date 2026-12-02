@@ -6386,7 +6386,7 @@ elaboration
 enrobed
 epist 1
 enunciator
-eluvivia
+eluvivia 1
 elapid
 ensemble
 engastrimyth 1
