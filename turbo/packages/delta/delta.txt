@@ -17962,7 +17962,7 @@ dugs 1
 dugway
 deaerator
 doornboom
-desamidization
+desamidization 1
 dui 1
 duikerboks 1
 droskies
