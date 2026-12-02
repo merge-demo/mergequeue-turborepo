@@ -8730,7 +8730,7 @@ downright
 dinting
 defocusses
 deescalations
-diatomist
+diatomist 1
 dover 1
 debadge
 diaporesis 1
