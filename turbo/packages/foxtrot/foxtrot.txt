@@ -10753,7 +10753,7 @@ frumps
 forcedly
 fuder
 frustrating
-fairing
+fairing 1
 fingerless 1
 frustrative 2
 fohn
