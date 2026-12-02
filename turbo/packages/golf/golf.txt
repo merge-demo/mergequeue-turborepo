@@ -1903,7 +1903,7 @@ guayabo
 gaucho
 geniohyoid 2
 generalists
-gerbillus 2
+gerbillus 3
 germaniums
 groundable
 grails
