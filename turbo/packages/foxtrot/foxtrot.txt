@@ -2002,7 +2002,7 @@ fissipeds 1
 fogging 1
 fedora
 fide
-feere
+feere 1
 flipper 1
 fautor
 fours 1
