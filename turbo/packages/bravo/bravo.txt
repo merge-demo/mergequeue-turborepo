@@ -12067,7 +12067,7 @@ beking
 barbascos
 boyhoods 1
 bebloom
-brankiest
+brankiest 1
 balisaurs
 bromocresol
 blindage
