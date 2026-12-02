@@ -4794,7 +4794,7 @@ grush
 gardenhood 1
 geoffroyin 2
 gritter
-gunnel
+gunnel 1
 gleg
 greenings 1
 goiterogenic
