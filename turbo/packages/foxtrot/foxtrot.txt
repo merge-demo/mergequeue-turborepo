@@ -4917,7 +4917,7 @@ frenetic
 formly 1
 fchar
 fluidised
-foining
+foining 1
 fluoresced 1
 forsooth
 foppishly 1
