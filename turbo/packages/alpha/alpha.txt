@@ -15059,7 +15059,7 @@ antidynastic
 antidiphtheria
 abrocome 1
 anapsida
-acidify
+acidify 1
 antidisciplinarian
 allothigenous 1
 antidisestablishmentarianism 1
