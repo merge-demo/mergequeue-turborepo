@@ -9931,7 +9931,7 @@ diolefine
 droner
 diminution
 deeplier 1
-didactics
+didactics 1
 dramaturgist 1
 deener 1
 diminutive
