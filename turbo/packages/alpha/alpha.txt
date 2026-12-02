@@ -1462,7 +1462,7 @@ applewood
 aborsive
 algid 1
 ann
-alpinery
+alpinery 1
 acclimatizer 1
 adrenalectomy
 amphipneustic
@@ -5794,7 +5794,7 @@ amberjack
 aviation 1
 acrocephalia
 analyticity
-abducentes
+abducentes 1
 abranchiata
 aguey
 agathis 1
