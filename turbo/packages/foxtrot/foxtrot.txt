@@ -4962,7 +4962,7 @@ flowcharting 1
 fute
 fintadores
 fairyisms
-frenulum
+frenulum 1
 forehinting 1
 flyway 2
 feebleheartedly
