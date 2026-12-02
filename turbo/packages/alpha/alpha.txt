@@ -15132,7 +15132,7 @@ apsidal 1
 angariation
 acrothoracica
 antiemetic
-antiempiric
+antiempiric 1
 apothecia
 aggrandiser
 antiapoplectic
