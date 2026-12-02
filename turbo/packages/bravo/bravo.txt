@@ -8054,7 +8054,7 @@ bicylindrical
 boodler
 binoxide 1
 beatus
-bicipital
+bicipital 1
 bewilderedness 1
 borsht
 beslipper
