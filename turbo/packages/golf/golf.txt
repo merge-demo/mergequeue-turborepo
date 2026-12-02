@@ -4242,7 +4242,7 @@ gabfests
 granulate
 glyptotherium
 garryaceae 1
-goboes
+goboes 1
 glabellum
 gynandrian
 gynecophorous
