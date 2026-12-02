@@ -14998,7 +14998,7 @@ bravuraish 1
 blennophlogisma 1
 breathes
 boarstaff
-bottier
+bottier 1
 breathiness
 bookishly 1
 breathingly

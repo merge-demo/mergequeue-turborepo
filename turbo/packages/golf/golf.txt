@@ -10517,7 +10517,7 @@ glimmery
 geodesical
 gratiola 1
 gibs
-gulix
+gulix 1
 grallic
 galeorchis 1
 gilly
