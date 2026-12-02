@@ -12260,7 +12260,7 @@ debarks
 disgracious
 diplegias 2
 durbar
-dovecotes
+dovecotes 1
 druttle
 diaphanie
 disgruntlement 1
