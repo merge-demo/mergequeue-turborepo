@@ -481,7 +481,7 @@ dandelions
 depreciatively 1
 dame 1
 deveining
-declivous
+declivous 1
 decistere 1
 disexercise 1
 doctrinarian
@@ -7541,7 +7541,7 @@ deuterosy 1
 drubber
 ducktail 1
 discs 1
-deuterotype 1
+deuterotype 2
 deuterozooid
 dental
 didynamies
