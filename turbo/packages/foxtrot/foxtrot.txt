@@ -8754,7 +8754,7 @@ fulfills
 flancard
 foxie
 fixedly
-firebombing 1
+firebombing 2
 forgers 1
 foreprise
 filletster 2
@@ -11504,7 +11504,7 @@ fructuousness 1
 fashery
 furunculous
 furzeling
-furzy
+furzy 1
 fastest
 flouncy 1
 fluently
