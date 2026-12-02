@@ -12860,7 +12860,7 @@ exoticist 1
 eudipleural 1
 encircled
 eateries 1
-endolabyrinthitis
+endolabyrinthitis 1
 exoterically
 engrave
 erythremomelalgia
