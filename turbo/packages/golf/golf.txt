@@ -8483,7 +8483,7 @@ gulpers 1
 ginglymus
 gluttoness
 grouchingly 1
-gnosticize
+gnosticize 1
 galyaks
 grownups
 geomedical
