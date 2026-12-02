@@ -2339,7 +2339,7 @@ celeomorph
 canalizing
 couplings
 charmers
-canalla
+canalla 1
 compulsivity
 canalled
 cometography
@@ -13307,7 +13307,7 @@ compactification
 czarist
 cyclorama
 cycloramic
-coaling
+coaling 1
 cyclorrhapha
 curatize
 cycloscope

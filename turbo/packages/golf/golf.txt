@@ -35,7 +35,7 @@ globose
 gouty
 goodlike
 gabioned
-glutamate 1
+glutamate 2
 gmelina 2
 gnash
 guestimate 1
@@ -3141,7 +3141,7 @@ greedygut
 gets
 geoscientists
 geochronologically
-gellant
+gellant 1
 gavotte
 glowered
 ginnings
