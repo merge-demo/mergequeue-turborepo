@@ -23792,7 +23792,7 @@ austrianize
 aldermanry 1
 austrians 1
 austric
-acromyodic
+acromyodic 1
 anglophile
 arteriodialysis
 autarkical
