@@ -3060,7 +3060,7 @@ fibrinose 1
 fibrinosis 1
 fibro 1
 fantasia 1
-fiercehearted 1
+fiercehearted 2
 flintily
 frontispiece 1
 fortifyingly
@@ -4917,7 +4917,7 @@ frenetic
 formly 1
 fchar
 fluidised
-foining
+foining 1
 fluoresced 1
 forsooth
 foppishly 1
