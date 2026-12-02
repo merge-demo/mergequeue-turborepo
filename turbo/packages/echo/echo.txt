@@ -11560,7 +11560,7 @@ endotheloid
 endocrine
 educt 1
 evolutionists
-exculpatorily
+exculpatorily 1
 elaeocarpus
 extorted 1
 earringed
