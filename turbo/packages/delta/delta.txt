@@ -14463,7 +14463,7 @@ defunctionalization
 diadoumenos
 disdeify 1
 daltonian
-diverters
+diverters 1
 disillusionized
 defaulter
 duopolist
