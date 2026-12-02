@@ -9780,7 +9780,7 @@ eachwhere
 entrepot
 exfoliated 1
 equalisation 1
-ejectamenta 1
+ejectamenta 2
 extenuator 1
 envermeil
 emplanement
