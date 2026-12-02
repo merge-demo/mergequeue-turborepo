@@ -8619,7 +8619,7 @@ equilibrant
 extractively
 enframe 1
 europiums
-electrodynamometer
+electrodynamometer 1
 elinguating
 ectal 1
 equilibrates
