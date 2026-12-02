@@ -10860,7 +10860,7 @@ dwayne
 disthene
 disguisable
 dicaryophyte
-damns
+damns 1
 drudging 1
 dirty
 donates 1
