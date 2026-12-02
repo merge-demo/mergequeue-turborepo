@@ -1334,7 +1334,7 @@ effeir
 eriocomi
 effeminise
 electrochronometer
-especial
+especial 1
 explosives 1
 eelspear
 effeminising
