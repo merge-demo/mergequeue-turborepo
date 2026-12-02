@@ -4441,7 +4441,7 @@ ginning 2
 garvance 1
 giraffe
 gynocardic 1
-gowk
+gowk 1
 glossokinesthetic
 graeculus
 gummed
