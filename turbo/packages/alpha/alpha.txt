@@ -8564,7 +8564,7 @@ assise
 amylophagia
 availabile 2
 allabuta 1
-antiphonal
+antiphonal 1
 alamannic
 archaeologically
 allagite
