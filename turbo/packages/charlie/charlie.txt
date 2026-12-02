@@ -921,7 +921,7 @@ cakavci
 cakchikel
 cushily
 cakette
-chaptalization
+chaptalization 1
 cakewalked
 cakewalker
 cakewalking 1
