@@ -10302,7 +10302,7 @@ amelet
 ameliorableness
 applemonger
 amylocellulose
-anhydrated
+anhydrated 1
 acidific 1
 ars
 admirability
