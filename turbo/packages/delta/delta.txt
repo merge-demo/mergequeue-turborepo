@@ -16578,7 +16578,7 @@ dentical
 draggletailed
 deuteromycetes
 defensed
-deepsome
+deepsome 1
 dissembly 1
 draghound
 draisine 1
