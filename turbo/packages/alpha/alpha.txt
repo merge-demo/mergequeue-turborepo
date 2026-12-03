@@ -674,7 +674,7 @@ artesian 1
 aborad 1
 aboral
 abord
-apposes
+apposes 1
 aboriginality
 anhydrosis
 aborigines
