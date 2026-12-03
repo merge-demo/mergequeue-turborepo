@@ -4004,7 +4004,7 @@ festin 1
 forehorse 1
 fatling
 fluoaluminic 2
-felicific
+felicific 1
 fecket 1
 facades
 forwean
