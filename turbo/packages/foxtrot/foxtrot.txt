@@ -10863,7 +10863,7 @@ functionless
 fontanels
 furoin
 fishpool 1
-forficate 1
+forficate 2
 flaminian
 fortified
 fumblingly 1
