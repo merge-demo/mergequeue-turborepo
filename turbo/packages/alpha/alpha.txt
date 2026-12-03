@@ -3898,7 +3898,7 @@ adjectives
 acetine
 anagogy
 agyiomania
-anaerobiotically
+anaerobiotically 1
 adjoinant 1
 abecedary
 anticipated 1
