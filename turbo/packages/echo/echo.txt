@@ -1684,7 +1684,7 @@ entarthrotic 1
 eyeberry
 ethnohistorical 2
 essentialist
-electrothermancy
+electrothermancy 1
 ellan 1
 esophagi
 eddoes
