@@ -19102,7 +19102,7 @@ arabine
 abderian
 antivenine
 alit 1
-ascophorous
+ascophorous 1
 aristocraticness
 allocute 1
 absorbant
