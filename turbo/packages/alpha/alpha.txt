@@ -14898,7 +14898,7 @@ arnoldist
 aburagiri
 ankaratrite
 ambassadress
-afflictive 2
+afflictive 3
 anticlerical
 anticlericalism
 acidophilous
