@@ -17237,7 +17237,7 @@ berrylike 1
 bolograph
 bumbailiffship
 basidigitalia
-batardeau
+batardeau 1
 bulten 1
 bandores
 bromacetate
