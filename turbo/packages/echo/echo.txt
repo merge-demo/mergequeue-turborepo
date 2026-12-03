@@ -7424,7 +7424,7 @@ excepts 1
 employes
 elenctic
 escapers
-entanglement
+entanglement 1
 ebulliate 2
 endogenously
 extraperiodic
