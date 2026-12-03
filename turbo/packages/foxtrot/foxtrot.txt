@@ -10507,7 +10507,7 @@ frostings
 fanzine
 finises
 fervencies
-floggable
+floggable 1
 felsosphaerite 1
 frostroot 1
 floe
