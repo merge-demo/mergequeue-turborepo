@@ -4261,7 +4261,7 @@ deplores
 demagnetizing
 devoutness
 durning 1
-delimit 1
+delimit 2
 duckhood
 dequeue
 dronel
