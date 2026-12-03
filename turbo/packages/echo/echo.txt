@@ -6859,7 +6859,7 @@ embarked 1
 eucryptite
 epic
 electrochemical
-entomophthorales
+entomophthorales 1
 erythrodextrin
 enfeoffed 1
 ectrodactylism

@@ -9903,7 +9903,7 @@ dissonancy 2
 dissinew
 decimeter
 downcourt 1
-dodecatoic
+dodecatoic 1
 dipneustal
 dogmata
 diminisher 1
