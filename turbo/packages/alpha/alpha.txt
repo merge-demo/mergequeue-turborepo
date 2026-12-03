@@ -10469,7 +10469,7 @@ amphicytula
 apa
 autogenetic 1
 alkanna
-abbeys
+abbeys 1
 acceptances
 adstipulation
 apoplectoid
