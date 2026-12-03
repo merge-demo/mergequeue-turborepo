@@ -1694,7 +1694,7 @@ balmorals
 bensh
 bathless
 byganging
-barchan
+barchan 1
 buqsha
 bitterest
 brilliantness
