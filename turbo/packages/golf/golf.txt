@@ -10681,7 +10681,7 @@ glochidiate
 gurk
 gellants 1
 groundbird
-geostatic
+geostatic 1
 gurnet 1
 gildings 1
 girdlers
