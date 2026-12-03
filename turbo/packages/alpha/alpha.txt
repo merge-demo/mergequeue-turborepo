@@ -2428,7 +2428,7 @@ ackees 1
 artinite
 apprehensibility
 adance
-apiculus
+apiculus 1
 apeptic
 azygos
 afterfeed
