@@ -9407,7 +9407,7 @@ gemmate
 garroted 1
 gymnodontes
 gluttingly
-gotchy
+gotchy 1
 greekery
 gallybeggar 1
 gradable
