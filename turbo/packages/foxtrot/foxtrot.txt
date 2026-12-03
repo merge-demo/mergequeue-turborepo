@@ -5977,7 +5977,7 @@ fernland
 footlog 1
 fusty
 foolscaps 1
-felspars
+felspars 1
 flacon
 foo
 fidiculae
