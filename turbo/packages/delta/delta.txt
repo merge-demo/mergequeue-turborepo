@@ -14956,7 +14956,7 @@ disarmer 1
 dollarwise
 displodes
 diathetic
-dialoger
+dialoger 1
 defrauders
 doesn
 desiccatory 1
