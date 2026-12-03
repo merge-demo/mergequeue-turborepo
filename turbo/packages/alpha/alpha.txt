@@ -17938,7 +17938,7 @@ approach 1
 anthracotheriidae 1
 approachable 1
 administration
-amphirhine
+amphirhine 1
 amblypod
 aliesterase
 alcoholist
