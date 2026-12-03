@@ -10062,7 +10062,7 @@ connature
 cheslep
 crestings 1
 clothesbrush
-chimney
+chimney 1
 chemise
 chesoun
 counterfugue
