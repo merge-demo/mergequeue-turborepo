@@ -10743,7 +10743,7 @@ gedackt 1
 geckotoid
 gye
 globulin 1
-gd 1
+gd 2
 gorsebird
 grovelers
 gouge 1
