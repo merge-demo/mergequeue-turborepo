@@ -6393,7 +6393,7 @@ agrogeological
 aurung
 ancylostoma 1
 anteopercle
-acoine
+acoine 1
 afro 1
 automatograph
 adsorbate
