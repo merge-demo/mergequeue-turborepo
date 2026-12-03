@@ -8061,7 +8061,7 @@ beslipper
 bespatterer
 bicircular
 bitemporal 1
-byname 1
+byname 2
 bobsleigh
 bick 2
 bicycler 1
