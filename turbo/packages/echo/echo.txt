@@ -5541,7 +5541,7 @@ exhaustedly
 ethions
 enophthalmos 1
 expandability
-episcopality
+episcopality 1
 ecphrasis
 endoergic
 enfevering
