@@ -10669,7 +10669,7 @@ bidery
 blawn
 bronchiole
 brigittine
-beardlessness
+beardlessness 1
 blaze
 borzois
 bridgeheads
