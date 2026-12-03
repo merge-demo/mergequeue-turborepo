@@ -6930,7 +6930,7 @@ fadeless
 fendy
 firecracker
 frizzler
-flexographically
+flexographically 1
 faintling
 faineance
 fernshaw
