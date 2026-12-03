@@ -4074,7 +4074,7 @@ decimalise
 despeche
 diagenetically
 doggerelled
-delinter
+delinter 1
 deliquiate 1
 deliquium
 demisolde 1
