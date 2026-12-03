@@ -5222,7 +5222,7 @@ blastodisk
 bypasser
 bachelry
 beleed
-behoove
+behoove 1
 besmircher
 blennocele
 befringe 1
