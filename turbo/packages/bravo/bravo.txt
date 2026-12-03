@@ -6561,7 +6561,7 @@ bushelful 1
 blenniiformes
 bolar
 berakah
-bosnisch 1
+bosnisch 2
 bewelcome 2
 bavarois
 blameable
