@@ -5903,7 +5903,7 @@ entwine 1
 epitomise
 edeitis 2
 externalise
-enhancing
+enhancing 1
 enharbour
 electrometallurgy
 exocytosis
