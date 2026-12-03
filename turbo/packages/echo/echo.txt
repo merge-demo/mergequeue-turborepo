@@ -6157,7 +6157,7 @@ elephantiac
 enneagons
 enthrallment 1
 electropoion
-ectoparasitic
+ectoparasitic 1
 endotoxin 1
 erns
 embronze
