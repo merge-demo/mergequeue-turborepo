@@ -7755,7 +7755,7 @@ devisor
 decrier 1
 dowie
 devitalizes 1
-decime
+decime 1
 drawler
 dribblers
 dillesk
