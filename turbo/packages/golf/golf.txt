@@ -1272,7 +1272,7 @@ glenwood 2
 granage 1
 ged
 gavall
-goethites
+goethites 1
 gromatical 2
 gyrator 1
 glyphographer
