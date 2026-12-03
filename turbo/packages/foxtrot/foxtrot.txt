@@ -6396,7 +6396,7 @@ fainted
 flatcap
 fairs 2
 farfel 1
-fistulariidae
+fistulariidae 1
 finery
 flapjack
 fisherboat
