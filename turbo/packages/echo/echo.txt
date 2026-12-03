@@ -6456,7 +6456,7 @@ evolutes
 ectodermic
 enlister
 expenselessness
-enstar
+enstar 1
 enrapturing
 embassies 1
 espanoles
