@@ -7613,7 +7613,7 @@ forthtell
 flickers
 ferruginean
 foregift 2
-feyness 2
+feyness 3
 foregleam
 faction
 forst 1
