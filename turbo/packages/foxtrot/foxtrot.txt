@@ -2093,7 +2093,7 @@ fell 1
 fretters
 fissipalmate 1
 forebodies 1
-facture
+facture 1
 finetop
 favorless
 fleshen
