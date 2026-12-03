@@ -10820,7 +10820,7 @@ chintses
 chintz
 chaperons 1
 chintze
-cystal
+cystal 1
 chintzy
 califs 1
 caulomer
