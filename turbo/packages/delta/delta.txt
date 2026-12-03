@@ -9617,7 +9617,7 @@ dihydrostreptomycin
 dihydrotachysterol
 dhaks
 dihydroxyacetone
-depolishing
+depolishing 1
 defaceable 1
 dihydroxysuccinic
 dulse
