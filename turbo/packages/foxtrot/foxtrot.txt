@@ -11093,7 +11093,7 @@ falconet 1
 flangeless 1
 forbidder 1
 foreknowableness 1
-functionation
+functionation 1
 fane 1
 factfinder
 flagellated
