@@ -15687,7 +15687,7 @@ claviger
 carshops
 coy 2
 compunctive
-carlisle
+carlisle 1
 clavipectoral
 chips
 clavolet
