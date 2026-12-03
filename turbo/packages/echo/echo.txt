@@ -10673,7 +10673,7 @@ effetmen 1
 enveloper
 extirpatory
 electrotelegraphy
-evolve
+evolve 1
 eva 1
 euglenaceae
 extrasyllabic 1
