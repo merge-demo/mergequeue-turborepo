@@ -8922,7 +8922,7 @@ fourpence
 farcist
 flavine
 fernless
-fableist
+fableist 1
 fabricate
 flabellarium 1
 fourragere
