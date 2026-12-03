@@ -4870,7 +4870,7 @@ gradual
 growliness
 glaired
 gangway 1
-guvacoline
+guvacoline 1
 galeorhinidae 1
 gidyea 1
 giantize 1

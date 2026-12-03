@@ -10253,7 +10253,7 @@ epicurish
 estafet
 evectic
 economical
-elucidatory
+elucidatory 1
 eyey
 endoscopist
 entrust
