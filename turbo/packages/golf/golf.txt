@@ -703,7 +703,7 @@ gynandromorphous 2
 greeters
 gaspereaus
 grunters
-galoshe
+galoshe 1
 gimmals
 grassworm
 goldney 3
