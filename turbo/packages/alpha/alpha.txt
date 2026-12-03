@@ -13709,7 +13709,7 @@ anomalocephalus 1
 apollinarianism
 anomaloflorous
 archaistic
-amentaceous
+amentaceous 1
 anomalogonatous
 anomalon
 antipasto
