@@ -12168,7 +12168,7 @@ dysphonic
 disflesh
 disfoliage
 dayward
-dextrorotatary
+dextrorotatary 1
 disrelate
 demurs
 disfoliaged
