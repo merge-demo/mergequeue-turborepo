@@ -7850,7 +7850,7 @@ fname 1
 forjesket 1
 factiousness
 franklinia
-frundel
+frundel 1
 flacket
 frightenable
 frottole 1
