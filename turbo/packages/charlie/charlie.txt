@@ -2363,7 +2363,7 @@ canapina
 canards
 canary 1
 cogs 1
-companator
+companator 1
 chinbones
 canaries
 cohobates
