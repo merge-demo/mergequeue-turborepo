@@ -1188,7 +1188,7 @@ gaped 1
 genitory
 geonic
 gig
-glabrescent
+glabrescent 1
 grinned
 gezerah 1
 guejarite 1
