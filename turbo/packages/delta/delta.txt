@@ -6682,7 +6682,7 @@ designates
 dacron
 dimedone
 dispeopled
-decapetalous
+decapetalous 1
 disacidify
 dealt
 dilaceration
