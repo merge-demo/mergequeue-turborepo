@@ -1984,7 +1984,7 @@ bullragging
 bitwise
 bathybian 1
 bentiness
-belk
+belk 1
 bantoid
 babesiasis
 bange
