@@ -2093,7 +2093,7 @@ fell 1
 fretters
 fissipalmate 1
 forebodies 1
-facture
+facture 1
 finetop
 favorless
 fleshen
@@ -3840,7 +3840,7 @@ flavanthrene
 forjudging
 favous
 fimbriating 1
-farcer
+farcer 1
 frizette
 forewarm
 formalisms
