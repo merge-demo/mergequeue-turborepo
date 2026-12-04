@@ -9679,7 +9679,7 @@ aluminose
 aluminothermy
 acrotarsial
 austerity 1
-aluminums
+aluminums 1
 altruist
 alumish
 alumite
