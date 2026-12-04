@@ -3840,7 +3840,7 @@ flavanthrene
 forjudging
 favous
 fimbriating 1
-farcer
+farcer 1
 frizette
 forewarm
 formalisms
@@ -4125,7 +4125,7 @@ fipples 1
 floscule 1
 firca
 foisted
-ferrosilicon
+ferrosilicon 1
 freeheartedly 2
 fireback 1
 fumeuses 1
@@ -5977,7 +5977,7 @@ fernland
 footlog 1
 fusty
 foolscaps 1
-felspars
+felspars 1
 flacon
 foo
 fidiculae

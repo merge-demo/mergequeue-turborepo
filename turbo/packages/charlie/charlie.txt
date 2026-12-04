@@ -10062,7 +10062,7 @@ connature
 cheslep
 crestings 1
 clothesbrush
-chimney
+chimney 1
 chemise
 chesoun
 counterfugue
@@ -12747,7 +12747,7 @@ chummier
 chummies
 chumminess 1
 chump
-chumpa
+chumpa 1
 conglobing 1
 chumpaka
 communalisation
@@ -22009,7 +22009,7 @@ cystoscope 1
 congruistic
 ceramiaceous
 confirmor
-canastas
+canastas 1
 confirms 1
 ceraunite
 confiscatable
