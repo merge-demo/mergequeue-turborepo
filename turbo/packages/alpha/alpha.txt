@@ -2428,7 +2428,7 @@ ackees 1
 artinite
 apprehensibility
 adance
-apiculus
+apiculus 1
 apeptic
 azygos
 afterfeed
@@ -11309,7 +11309,7 @@ ains
 ameen
 aforesaid
 aggrandizable
-alienating 1
+alienating 2
 abfarads
 avidious
 amphiprostylar
