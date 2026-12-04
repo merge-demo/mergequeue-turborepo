@@ -3652,7 +3652,7 @@ gelastic
 grapsus
 ghostfishes
 garrisonism
-gallinae
+gallinae 1
 gnathite 1
 goalmouth
 geophagia

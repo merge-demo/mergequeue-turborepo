@@ -10503,7 +10503,7 @@ dipyridyl
 duper
 daughter
 dividingly
-diplantidian 1
+diplantidian 2
 drynaria
 diplarthrism
 dilapidator
@@ -17106,7 +17106,7 @@ dingwall
 devastative
 drierman 1
 deconcentrated
-dryfoot 1
+dryfoot 2
 drift
 distriction
 diaboleptic

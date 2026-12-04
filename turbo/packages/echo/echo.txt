@@ -5544,7 +5544,7 @@ expandability
 episcopality 1
 ecphrasis
 endoergic
-enfevering
+enfevering 1
 emitters 1
 edwardeanism
 estheticism
@@ -8929,7 +8929,7 @@ endosmotically
 epicanthi
 exteroceptive 1
 etymological
-erythematic
+erythematic 1
 ericas
 eastwardly
 exaltedly 3
@@ -12919,7 +12919,7 @@ expediential
 enwinds 1
 electroneutrality 1
 echea 1
-erythropenia
+erythropenia 1
 engr
 eosaurus 1
 erne 1
