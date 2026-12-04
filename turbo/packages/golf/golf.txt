@@ -1066,7 +1066,7 @@ ganglionated
 gymnoconia 2
 gift 1
 gymnospermism 1
-gruffish
+gruffish 1
 guck
 gremial 1
 gynomonoecism
