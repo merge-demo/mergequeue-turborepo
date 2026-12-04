@@ -14306,7 +14306,7 @@ circumstant
 coelacanthid
 chronometry 1
 circumstantiality
-circumstantialities
+circumstantialities 1
 circumstantialness
 chipmunk
 circumstantiate
