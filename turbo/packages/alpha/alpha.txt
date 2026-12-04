@@ -19442,7 +19442,7 @@ athwartwise
 authorship
 augurial
 argentry
-antiparliamentarist
+antiparliamentarist 1
 argh
 anlaute
 aplopappus 1
