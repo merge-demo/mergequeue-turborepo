@@ -256,7 +256,7 @@ firedamp 1
 fadge 1
 furfuramide
 furniment
-fermery 1
+fermery 2
 frau
 fiduciary
 fellagha 1
@@ -11674,7 +11674,7 @@ foxskins
 functionalized
 fluavil
 fructiform 2
-fresne
+fresne 1
 foundationary 1
 frwy 1
 fluorochrome 1

@@ -8547,7 +8547,7 @@ entoglossal
 emblement 1
 ethylenoid
 endopleura
-enorganic 1
+enorganic 2
 epibenthos
 easts
 exclusively
