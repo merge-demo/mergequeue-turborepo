@@ -7649,7 +7649,7 @@ flourishment
 foziest 1
 fruition
 foreturn 2
-flotter 1
+flotter 2
 furriness 1
 florences
 forspeak
