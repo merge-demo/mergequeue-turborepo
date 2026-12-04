@@ -5718,7 +5718,7 @@ foredeserved
 farth
 fringepod 1
 flyspecking
-folate
+folate 1
 filliping
 forelive 1
 footlessness
@@ -6074,7 +6074,7 @@ frondeur
 fervidity
 formulated
 freighter
-frettation
+frettation 1
 foreruns
 fatshedera
 fatheaded

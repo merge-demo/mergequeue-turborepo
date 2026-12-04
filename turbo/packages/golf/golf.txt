@@ -1075,7 +1075,7 @@ gentlewomanhood 1
 gipsology 2
 gomphiasis
 gasserian
-grays
+grays 1
 glossic
 gangplows
 geomalic 1
@@ -5478,7 +5478,7 @@ growls 1
 groggeries 1
 gyrovagi
 gently 1
-grassfinch 1
+grassfinch 2
 griefs
 gauffers 1
 guttiferous 1
@@ -10290,7 +10290,7 @@ guitarist
 gentlewomanish 3
 gibblegabble 1
 gastrulating 1
-guitarists 1
+guitarists 2
 grossularite
 galvanomagnet 1
 gandhian
