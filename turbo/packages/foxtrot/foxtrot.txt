@@ -1541,7 +1541,7 @@ fauntleroy 1
 filmdoms 2
 freely
 faurd 1
-foreseat
+foreseat 1
 feedbox 1
 flippant
 foulish
@@ -7613,7 +7613,7 @@ forthtell
 flickers
 ferruginean
 foregift 2
-feyness 2
+feyness 3
 foregleam
 faction
 forst 1
