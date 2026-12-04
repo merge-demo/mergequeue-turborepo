@@ -6668,7 +6668,7 @@ binal
 bodegon
 blattiform
 beribanded
-birdy
+birdy 1
 bargeboard
 barbarious
 beriberis
