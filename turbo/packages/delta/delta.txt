@@ -2417,7 +2417,7 @@ designs
 decyne 1
 drydenian
 diaeresis
-decipherability
+decipherability 1
 dooryards
 dand
 doctrinarily
@@ -12168,7 +12168,7 @@ dysphonic
 disflesh
 disfoliage
 dayward
-dextrorotatary
+dextrorotatary 1
 disrelate
 demurs
 disfoliaged
