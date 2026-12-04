@@ -9098,7 +9098,7 @@ assagais 1
 aftermarriage
 alochia
 acylamido
-antisoporific
+antisoporific 1
 alcahest
 alloxan
 absterged 1
