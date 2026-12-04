@@ -179,7 +179,7 @@ glassworm 1
 goliardic
 gerontocratic 2
 gooseliver
-garoted
+garoted 1
 glamour
 greyhen
 groggily 2

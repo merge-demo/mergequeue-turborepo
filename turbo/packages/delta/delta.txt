@@ -2173,7 +2173,7 @@ despiritualize 1
 differing 1
 directorship 1
 dissympathy
-decarburized
+decarburized 1
 disgraceful 3
 decarnated
 dongolese
@@ -8110,7 +8110,7 @@ detrusive 1
 du
 diabolization
 depilates
-disambiguate
+disambiguate 1
 decongestants 1
 disventure 2
 deepener
