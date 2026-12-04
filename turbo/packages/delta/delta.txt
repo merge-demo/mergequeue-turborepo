@@ -12168,7 +12168,7 @@ dysphonic
 disflesh
 disfoliage
 dayward
-dextrorotatary
+dextrorotatary 1
 disrelate
 demurs
 disfoliaged
@@ -17106,7 +17106,7 @@ dingwall
 devastative
 drierman 1
 deconcentrated
-dryfoot 1
+dryfoot 2
 drift
 distriction
 diaboleptic
