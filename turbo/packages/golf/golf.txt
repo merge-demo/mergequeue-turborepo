@@ -7974,7 +7974,7 @@ gasterosteoid 1
 guanosine 1
 granada
 glazy
-gossiping
+gossiping 1
 gables
 grandmotherly 1
 groutnoll
