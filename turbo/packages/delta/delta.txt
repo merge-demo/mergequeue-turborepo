@@ -9554,7 +9554,7 @@ dignitary
 dignitarian
 demophoon
 doubloons
-dignities
+dignities 1
 dignotion
 dependants
 desmitis
