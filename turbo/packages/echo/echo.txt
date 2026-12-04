@@ -8000,7 +8000,7 @@ exorganic
 enzymically 1
 eolian 1
 endocannibalism 1
-erotopathic
+erotopathic 1
 epiotic
 eutannin
 exopterygota
