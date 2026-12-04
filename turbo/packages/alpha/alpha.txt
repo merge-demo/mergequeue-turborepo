@@ -15653,7 +15653,7 @@ antioptionist
 abysm
 antiorthodoxy 1
 antioxidants 1
-atoneable
+atoneable 1
 amygdalectomy 1
 andamentos 1
 aphetic
