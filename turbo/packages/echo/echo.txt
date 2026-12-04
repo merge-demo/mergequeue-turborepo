@@ -12443,7 +12443,7 @@ exhortations
 entomostracan
 exhortingly
 exhorts 1
-exaltations
+exaltations 1
 exhumate
 egoisms
 elusoriness
