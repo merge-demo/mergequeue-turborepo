@@ -7742,7 +7742,7 @@ bezzo
 bhabar 1
 belemnites
 bacchanalization
-bromonaphthalene 1
+bromonaphthalene 2
 behypocrite
 bridging
 bhagavat
@@ -15675,7 +15675,7 @@ buskle
 butat
 brittleness
 batrachotoxin
-belder
+belder 1
 britzska
 branchage
 bangiaceae
