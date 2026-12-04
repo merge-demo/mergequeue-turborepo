@@ -1301,7 +1301,7 @@ fossoria
 fluctuous
 feminophobe
 falconoid
-fop
+fop 1
 fleeced
 former 2
 feminizing 2
@@ -3362,7 +3362,7 @@ foreyards
 fusilades
 falern
 forcut 1
-fopling 1
+fopling 2
 ferruginous
 fossilification
 flappering
