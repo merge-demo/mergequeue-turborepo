@@ -6386,7 +6386,7 @@ elaboration
 enrobed
 epist 1
 enunciator
-eluvivia
+eluvivia 1
 elapid
 ensemble
 engastrimyth 1
@@ -12478,7 +12478,7 @@ entomophthorous
 exiguously
 exilarchate
 expiated
-ethicality
+ethicality 1
 exilement 2
 escalading
 exility 1
