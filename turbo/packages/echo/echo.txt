@@ -708,7 +708,7 @@ encephalolith
 employing
 enspell
 equidistant 1
-eidently
+eidently 1
 enode
 eyefuls
 enterozoa 1
@@ -13659,7 +13659,7 @@ empicture
 eerier 2
 eliminates
 enfurrow
-earths
+earths 1
 extenuations
 enskying
 exorcisation 1
