@@ -2544,7 +2544,7 @@ faithbreach
 fishpot
 fretter
 forewarningly
-forequarter
+forequarter 1
 fluvicoline 2
 farrand
 flimp
@@ -3805,7 +3805,7 @@ flebotomy
 forthfare 1
 faut
 fazendeiro 1
-freewheeler 1
+freewheeler 2
 fillemot
 flutes
 formulised 1

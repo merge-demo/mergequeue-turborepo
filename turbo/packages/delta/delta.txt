@@ -14095,7 +14095,7 @@ distributionist
 divariant
 deservingness
 dittoed
-diprismatic
+diprismatic 1
 distributor
 dermal
 distributorship
@@ -14987,7 +14987,7 @@ diathermacy 1
 defogs
 dogdoms
 deprogram
-demogorgon
+demogorgon 1
 dissolving
 dogear
 drumly 1
