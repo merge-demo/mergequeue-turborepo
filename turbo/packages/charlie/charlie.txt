@@ -16845,7 +16845,7 @@ clubland
 clubman
 cloveroot
 clubmate
-corosif
+corosif 1
 chiccory
 coexists
 crosswort

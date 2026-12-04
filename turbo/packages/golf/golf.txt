@@ -6983,7 +6983,7 @@ gavel
 gummer 1
 goofily 1
 gamelote 1
-gladioli 1
+gladioli 2
 gentil
 gumshoes
 gastronomes
