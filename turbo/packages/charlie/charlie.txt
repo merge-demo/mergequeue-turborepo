@@ -9294,7 +9294,7 @@ custos
 chauk 1
 calodaemon
 catagmatic 1
-chaukidari
+chaukidari 1
 castrate
 chullo
 chaulmaugra
@@ -14190,7 +14190,7 @@ clumplike
 ccesser
 circumforaneous
 circumfulgent
-coast 1
+coast 2
 conrector
 circumgenital
 clubhouse
@@ -28212,7 +28212,7 @@ calabrese
 competitress
 coulisse
 cystatrophia
-cururo
+cururo 1
 cranreuch
 chromaphil
 cellulose
