@@ -6475,7 +6475,7 @@ deschool 1
 decoyed
 dirtbird 1
 dreggily 1
-distomiasis
+distomiasis 1
 discourages 1
 descort
 debruise
@@ -15538,7 +15538,7 @@ doloriferous
 dedicatee
 draffman
 drafty 1
-decahedra
+decahedra 1
 draegerman
 dudley
 dessert
@@ -15906,7 +15906,7 @@ dulcian
 dempster 2
 dosses
 dossy
-deradenoncus
+deradenoncus 1
 dossier
 dormition
 devilwood 1
