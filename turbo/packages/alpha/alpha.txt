@@ -871,7 +871,7 @@ absenters
 antisensuousness 1
 aflatus 1
 amurcosity
-absentminded
+absentminded 1
 absentness
 avicennism
 aiver 1
