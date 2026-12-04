@@ -1408,7 +1408,7 @@ gametange
 gossipee
 gype
 gipsying
-guilloche
+guilloche 1
 genitals 1
 garreteer 2
 greenless
@@ -6654,7 +6654,7 @@ growable 1
 gromatic 3
 geochronometry 1
 gibbergunyah 1
-gymnosperm
+gymnosperm 1
 grattage
 gewgawed 2
 grittle
@@ -9524,7 +9524,7 @@ gastrocentrous
 grouts
 gabblers
 grouze 1
-glycans
+glycans 1
 glume
 gerbe 1
 gastornithidae

@@ -1727,7 +1727,7 @@ dishwiping
 deathify
 diobol
 deathiness
-dasewe
+dasewe 1
 discantus 1
 duckpond
 deathless 1
@@ -16229,7 +16229,7 @@ description
 diploidion
 dividualism
 destuff 1
-duplicated 1
+duplicated 2
 diseasing
 deplete
 dendroceratina 1

@@ -1476,7 +1476,7 @@ frightful 1
 focussing
 fistulose
 forestial
-featly
+featly 1
 faultfind 1
 fasciculite
 feoffees
@@ -5050,7 +5050,7 @@ figlike
 fishline 1
 fosses
 fetialis 1
-foveated
+foveated 1
 fezes
 foreseers
 frsiket
