@@ -871,7 +871,7 @@ absenters
 antisensuousness 1
 aflatus 1
 amurcosity
-absentminded
+absentminded 1
 absentness
 avicennism
 aiver 1
@@ -5034,7 +5034,7 @@ ageratums
 attenders
 alexinic
 aerostatic
-aerostatical
+aerostatical 1
 anthracin
 appertain 1
 advancements
@@ -9098,7 +9098,7 @@ assagais 1
 aftermarriage
 alochia
 acylamido
-antisoporific
+antisoporific 1
 alcahest
 alloxan
 absterged 1

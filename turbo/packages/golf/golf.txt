@@ -1272,7 +1272,7 @@ glenwood 2
 granage 1
 ged
 gavall
-goethites
+goethites 1
 gromatical 2
 gyrator 1
 glyphographer
@@ -7689,7 +7689,7 @@ grouf 1
 grewsome
 gliomatous 2
 generalism
-gyassa
+gyassa 1
 gentium 1
 gin
 girba
