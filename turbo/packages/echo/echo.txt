@@ -1454,7 +1454,7 @@ ethmovomer
 emeline
 emication
 ergonomic 1
-epanorthotic
+epanorthotic 1
 emunct
 exenteritis 2
 envelop

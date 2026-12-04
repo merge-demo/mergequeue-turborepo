@@ -1541,7 +1541,7 @@ fauntleroy 1
 filmdoms 2
 freely
 faurd 1
-foreseat
+foreseat 1
 feedbox 1
 flippant
 foulish
@@ -6553,7 +6553,7 @@ fingerstone 1
 fascioliasis
 feelies
 frawn 1
-flagrante 1
+flagrante 2
 frogfish
 flapperism
 forestaffs
