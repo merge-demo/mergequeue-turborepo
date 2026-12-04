@@ -19729,7 +19729,7 @@ aristotype
 aristotle
 arytenoepiglottic 1
 amphiblestritis
-alfuro
+alfuro 1
 ambatch
 antinihilistic
 arithmancy
