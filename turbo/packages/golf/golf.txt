@@ -3189,7 +3189,7 @@ gie 1
 geologers 1
 grattoirs
 gotiglacial
-guerdoning
+guerdoning 1
 gephyrea 1
 gular
 glumal

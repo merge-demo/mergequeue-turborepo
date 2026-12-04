@@ -13709,7 +13709,7 @@ anomalocephalus 1
 apollinarianism
 anomaloflorous
 archaistic
-amentaceous
+amentaceous 1
 anomalogonatous
 anomalon
 antipasto
@@ -15653,7 +15653,7 @@ antioptionist
 abysm
 antiorthodoxy 1
 antioxidants 1
-atoneable
+atoneable 1
 amygdalectomy 1
 andamentos 1
 aphetic
