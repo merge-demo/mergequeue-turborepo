@@ -11402,7 +11402,7 @@ disclosure
 diplomaed
 duplicitous
 didache
-disclusion 1
+disclusion 2
 deadnesses
 dispauper
 designlessness
@@ -15906,7 +15906,7 @@ dulcian
 dempster 2
 dosses
 dossy
-deradenoncus
+deradenoncus 1
 dossier
 dormition
 devilwood 1
