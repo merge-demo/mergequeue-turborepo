@@ -3333,7 +3333,7 @@ flotsam
 freeloader 1
 fluorescer 1
 fulmined
-fiedlerite
+fiedlerite 1
 fifth 1
 feist 1
 flooding

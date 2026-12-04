@@ -525,7 +525,7 @@ dawen
 dalton
 denomination
 dermaskeleton
-darn
+darn 1
 dama
 damageability
 damageably
