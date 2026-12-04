@@ -1260,7 +1260,7 @@ bambacciata 1
 balaena 1
 blindedly
 bequeaths
-barrowful
+barrowful 1
 bulleting
 berascals
 bendy 1

@@ -2900,7 +2900,7 @@ autolimnetic
 aneurysms
 anapsid
 ammoniureted 1
-adept
+adept 1
 awkwardest
 alienist
 across
