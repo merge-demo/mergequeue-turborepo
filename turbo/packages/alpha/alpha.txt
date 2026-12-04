@@ -1412,7 +1412,7 @@ autarkic
 amoebae
 accessariness
 amidothiazole
-axilemmata
+axilemmata 1
 accessioner
 accessive
 anoplocephalic
@@ -1787,7 +1787,7 @@ argilloferruginous
 auditorily 1
 antieducationist
 acensuada 1
-acetyl
+acetyl 1
 acensuador 1
 assay
 agathism
@@ -23940,7 +23940,7 @@ asepticizing
 autoassimilation 1
 antarchistic
 aubergistes 1
-anisopleurous 1
+anisopleurous 2
 allayer
 anethole
 atheologically
