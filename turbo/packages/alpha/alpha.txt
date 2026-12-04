@@ -5034,7 +5034,7 @@ ageratums
 attenders
 alexinic
 aerostatic
-aerostatical
+aerostatical 1
 anthracin
 appertain 1
 advancements
@@ -19860,7 +19860,7 @@ adeptest
 acquereur
 armies
 abthainry
-affenspalte
+affenspalte 1
 armiferous
 agnoetism
 agnoetae
