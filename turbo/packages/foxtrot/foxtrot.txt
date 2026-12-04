@@ -8935,7 +8935,7 @@ fox
 fears
 fantaddish
 fuster
-freakishness 1
+freakishness 2
 fourrier
 flagellates
 foelike
