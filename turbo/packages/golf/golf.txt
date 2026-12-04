@@ -3123,7 +3123,7 @@ glucina 1
 gelosin
 grassplot 2
 georgemas
-germanite 2
+germanite 3
 gurgles
 georgics
 glycosyl 2
