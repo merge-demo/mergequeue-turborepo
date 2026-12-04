@@ -1541,7 +1541,7 @@ fauntleroy 1
 filmdoms 2
 freely
 faurd 1
-foreseat
+foreseat 1
 feedbox 1
 flippant
 foulish
