@@ -4010,7 +4010,7 @@ carcinomatosis
 cellophane 1
 cholers 1
 cornhusk
-carcinomatous
+carcinomatous 1
 carcinomorphic
 cholericness
 carcinophagous
@@ -17049,7 +17049,7 @@ canceling
 cultureless
 contestably
 cormoid
-chorobates
+chorobates 1
 countertrench
 colpostat
 curstful 1
@@ -19597,7 +19597,7 @@ circumaction
 coitional
 cervicohumeral
 columning
-chadless
+chadless 1
 cuttling
 columnist
 columnistic
