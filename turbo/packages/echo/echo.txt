@@ -2289,7 +2289,7 @@ eyebeams
 expert
 essene 1
 entheal
-endosteum
+endosteum 1
 eval
 escalatory 1
 epidemiologist
@@ -3402,7 +3402,7 @@ endocrinologist 1
 euryphage
 enc
 eavedropper 1
-embark 1
+embark 2
 epichorial 1
 embarkations
 epitomize
@@ -8593,7 +8593,7 @@ exrx
 essancias
 endophytically 1
 eyebolts 1
-eumerogenesis
+eumerogenesis 1
 endocarp 1
 estrogen
 equidistribution

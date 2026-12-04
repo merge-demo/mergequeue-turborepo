@@ -325,7 +325,7 @@ grundsil 2
 galeorhinus 1
 guyana 2
 galliferous
-gastrocoele 1
+gastrocoele 2
 galabeah
 gazolyte
 grandpappy
@@ -7974,7 +7974,7 @@ gasterosteoid 1
 guanosine 1
 granada
 glazy
-gossiping
+gossiping 1
 gables
 grandmotherly 1
 groutnoll
