@@ -2179,7 +2179,7 @@ gastrotomy
 grainer
 gaze 1
 genteelly 2
-gunslinging
+gunslinging 1
 glout
 gastrotrichan
 guacos
