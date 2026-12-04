@@ -16372,7 +16372,7 @@ breadthen
 baddeleyite
 bacchius 1
 botryolite
-bevil
+bevil 1
 backarrow
 benchmarking
 balalaikas
@@ -17237,7 +17237,7 @@ berrylike 1
 bolograph
 bumbailiffship
 basidigitalia
-batardeau
+batardeau 1
 bulten 1
 bandores
 bromacetate
