@@ -17839,7 +17839,7 @@ attababy
 apposition
 aphrodision 1
 alpujarra 1
-appositive
+appositive 1
 accusatory 2
 annexed
 amobarbital
