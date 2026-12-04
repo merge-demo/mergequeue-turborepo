@@ -7570,7 +7570,7 @@ blastocolla
 barrelmaking
 boneache
 bourbonism
-bibbing
+bibbing 1
 bestower
 betaine
 businessman
@@ -9960,7 +9960,7 @@ bitterheartedness
 becapped
 birdlife
 bitterishness
-babylike
+babylike 1
 begulfs
 buildup 1
 bitterness
