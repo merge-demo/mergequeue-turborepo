@@ -13712,7 +13712,7 @@ dosimeter
 duecento
 decertify
 disulphuric
-dialkyl 1
+dialkyl 2
 danegeld
 diatomiferous
 diplasion
