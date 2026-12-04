@@ -4111,7 +4111,7 @@ gilding
 gypsum
 gouda
 guarapo
-globuloid
+globuloid 1
 gelinotte
 graphemic
 germin 1
