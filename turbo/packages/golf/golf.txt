@@ -7576,7 +7576,7 @@ gopherman
 gravimetrically
 greengroceries
 gloeosporium
-goodyness
+goodyness 1
 gemmula
 grus 1
 grabhook
