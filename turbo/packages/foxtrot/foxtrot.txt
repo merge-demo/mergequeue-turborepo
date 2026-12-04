@@ -6074,7 +6074,7 @@ frondeur
 fervidity
 formulated
 freighter
-frettation
+frettation 1
 foreruns
 fatshedera
 fatheaded
