@@ -588,7 +588,7 @@ flagstaff
 frighteningly 1
 furmety
 forelocks 1
-faufel
+faufel 1
 forlornity 1
 fallowist
 foretasted
