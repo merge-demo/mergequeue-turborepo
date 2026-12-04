@@ -10164,7 +10164,7 @@ eulogise
 etherially
 extravagances
 eyedropper
-exertion
+exertion 1
 endodermis 1
 expressness
 endocarpoid 1
