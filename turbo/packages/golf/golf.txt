@@ -4,7 +4,7 @@ generalcy
 ghostfish
 greenleek 1
 googul 1
-gummous
+gummous 1
 gunrooms
 gabber
 gabbers
@@ -300,7 +300,7 @@ gummier 1
 gaintwist 1
 grypanian
 giglot
-geobotany
+geobotany 1
 gynaecian 1
 grainy
 gargoylism 2
