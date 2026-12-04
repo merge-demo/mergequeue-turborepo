@@ -5636,7 +5636,7 @@ dispansive
 dermoossification
 dictyoid
 discern
-dreamingful
+dreamingful 1
 dried 2
 dipneumonous
 decastich
