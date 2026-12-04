@@ -10820,7 +10820,7 @@ chintses
 chintz
 chaperons 1
 chintze
-cystal
+cystal 1
 chintzy
 califs 1
 caulomer
@@ -18981,7 +18981,7 @@ collectivities
 charonic
 crenele 1
 caloricity
-collectivize 1
+collectivize 2
 collectivized 1
 collectivizes
 collectivizing
