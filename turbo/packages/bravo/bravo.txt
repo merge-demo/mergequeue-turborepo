@@ -6668,7 +6668,7 @@ binal
 bodegon
 blattiform
 beribanded
-birdy
+birdy 1
 bargeboard
 barbarious
 beriberis
@@ -12673,7 +12673,7 @@ bellical
 buhrs 1
 bec
 bolivares
-booger 1
+booger 2
 blancher
 bonilass
 barklyite

@@ -10667,7 +10667,7 @@ eugenie
 eugenism
 epikouros 1
 elatedness
-erioglaucine 1
+erioglaucine 2
 elaterins
 effetmen 1
 enveloper
@@ -10870,7 +10870,7 @@ equilibrations 1
 eyeful
 edea
 exion
-empair 1
+empair 2
 esclandre
 exsolve
 eutectic 1
@@ -12443,7 +12443,7 @@ exhortations
 entomostracan
 exhortingly
 exhorts 1
-exaltations
+exaltations 1
 exhumate
 egoisms
 elusoriness
