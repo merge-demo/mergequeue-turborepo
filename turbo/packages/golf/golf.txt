@@ -10432,7 +10432,7 @@ gilia 1
 goudy
 gesneraceous
 gomphodont
-geobiologic
+geobiologic 1
 gumdigging
 glaives 1
 gumdrop
