@@ -9617,7 +9617,7 @@ dihydrostreptomycin
 dihydrotachysterol
 dhaks
 dihydroxyacetone
-depolishing
+depolishing 1
 defaceable 1
 dihydroxysuccinic
 dulse
@@ -13911,7 +13911,7 @@ druthers
 distichal
 demisable 2
 diadelphia
-distichlis 1
+distichlis 2
 dephased
 discina
 distil

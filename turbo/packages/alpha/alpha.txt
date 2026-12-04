@@ -2428,7 +2428,7 @@ ackees 1
 artinite
 apprehensibility
 adance
-apiculus
+apiculus 1
 apeptic
 azygos
 afterfeed
@@ -5182,7 +5182,7 @@ aflicker
 authoritarianism
 amores
 affectations 1
-affected 1
+affected 2
 adorners
 affectibility 1
 affecting
@@ -11309,7 +11309,7 @@ ains
 ameen
 aforesaid
 aggrandizable
-alienating 1
+alienating 2
 abfarads
 avidious
 amphiprostylar
