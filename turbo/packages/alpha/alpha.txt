@@ -17402,7 +17402,7 @@ astrean
 allay 1
 aestivated
 antalkali
-alhambresque
+alhambresque 1
 apothecaryship
 archosyrinx 1
 alkalamide
@@ -25123,7 +25123,7 @@ antiamylase
 axillar
 axing
 anagenesis 1
-acrosarc
+acrosarc 1
 anhistic
 areography
 axinite
