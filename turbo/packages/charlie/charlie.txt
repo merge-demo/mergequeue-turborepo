@@ -498,7 +498,7 @@ cadences
 cadencies 1
 cadencing
 cibolero 1
-casitas
+casitas 1
 cadenette
 corregidores
 cellobiose
