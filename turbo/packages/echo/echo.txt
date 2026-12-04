@@ -2129,7 +2129,7 @@ emperish 1
 equilibrio
 epipubes 1
 equiangle
-elastomers 1
+elastomers 2
 elastose 1
 epeisodia
 embryologists
@@ -5980,7 +5980,7 @@ escaped
 emetomorphine
 ectomere
 eudromias 1
-equivaliant
+equivaliant 1
 elevatingly
 eurypharyngidae 1
 eudemon
