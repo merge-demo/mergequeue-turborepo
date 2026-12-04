@@ -3758,7 +3758,7 @@ embryoism 1
 embryon 2
 ethnish
 endoceratite 1
-eyeglasses
+eyeglasses 1
 ejulate
 embrowning
 embrues 1
