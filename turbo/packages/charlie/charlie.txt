@@ -27219,7 +27219,7 @@ countervair
 coprocessor
 countervallation
 countervalue
-coxarthrocace
+coxarthrocace 1
 clausular
 countervenom
 countervibration
@@ -27345,7 +27345,7 @@ courlan 2
 charging
 couronne 1
 coleseed
-crustaceal
+crustaceal 1
 course
 codirectorship
 cosmology 1

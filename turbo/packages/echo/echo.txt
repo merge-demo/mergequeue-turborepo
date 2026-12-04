@@ -3352,7 +3352,7 @@ expresses
 examination
 environed
 elegies
-encheer
+encheer 1
 ermit
 enrace 1
 emasculators 2
@@ -8547,7 +8547,7 @@ entoglossal
 emblement 1
 ethylenoid
 endopleura
-enorganic 1
+enorganic 2
 epibenthos
 easts
 exclusively
