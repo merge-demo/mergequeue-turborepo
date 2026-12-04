@@ -674,7 +674,7 @@ artesian 1
 aborad 1
 aboral
 abord
-apposes
+apposes 1
 aboriginality
 anhydrosis
 aborigines
@@ -17545,7 +17545,7 @@ adelomorphous
 agraphias
 appeasingly
 anthologists
-antiegotism
+antiegotism 1
 appellability
 amidward 1
 auricle
