@@ -22009,7 +22009,7 @@ cystoscope 1
 congruistic
 ceramiaceous
 confirmor
-canastas
+canastas 1
 confirms 1
 ceraunite
 confiscatable
