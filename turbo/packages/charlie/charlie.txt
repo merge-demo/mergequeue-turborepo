@@ -6719,7 +6719,7 @@ celemines
 celery
 cypres
 celerities
-celeste
+celeste 1
 celiosalpingotomy
 centrical
 cadiueio 1
