@@ -10606,7 +10606,7 @@ diphtheritic 1
 diplonema
 deuteric 1
 detritus
-dunnaged
+dunnaged 1
 diplont
 decamping
 delisting
