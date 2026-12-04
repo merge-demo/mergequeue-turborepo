@@ -1229,7 +1229,7 @@ frigidity
 fenders 2
 flexural
 flinched
-furious
+furious 1
 fatuities
 feodatory 1
 freieslebenite
@@ -7649,7 +7649,7 @@ flourishment
 foziest 1
 fruition
 foreturn 2
-flotter 1
+flotter 2
 furriness 1
 florences
 forspeak
