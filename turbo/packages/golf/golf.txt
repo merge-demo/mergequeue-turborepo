@@ -2871,7 +2871,7 @@ gileadite 2
 galvvanoscopy
 gliomas
 gumlah 1
-genuflex
+genuflex 1
 glyptal
 gynaeceum
 groggier 2
