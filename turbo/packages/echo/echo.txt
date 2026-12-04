@@ -1392,7 +1392,7 @@ emissions
 encycl
 expungeable 1
 extraterrestrial 1
-engrailment 2
+engrailment 3
 earl
 electrodialyses
 electrometrically
