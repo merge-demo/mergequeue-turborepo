@@ -3287,7 +3287,7 @@ gelotoscopy
 glent 1
 grabbable
 glosseme
-gula 1
+gula 2
 gabback
 geneticists
 germanized 2
