@@ -12071,7 +12071,7 @@ enfoldment
 excuseless
 extispex 1
 endemisms
-excreta
+excreta 1
 escheator
 endued
 engulfs 1

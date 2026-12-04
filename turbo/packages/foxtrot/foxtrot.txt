@@ -8965,7 +8965,7 @@ feeling
 freakery 1
 flimflammer
 fistle
-fragile
+fragile 1
 frotting
 fregatidae
 fooder
