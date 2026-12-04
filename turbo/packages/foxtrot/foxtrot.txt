@@ -10799,7 +10799,7 @@ fascisticize
 flutter
 finials
 fulgentness
-fanaticize
+fanaticize 1
 flittermice
 films
 freehandedness
