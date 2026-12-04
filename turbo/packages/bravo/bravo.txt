@@ -2609,7 +2609,7 @@ bochism
 bidentate 1
 broadwives
 biscuit 2
-barytes
+barytes 1
 ballons
 balanophoraceous
 baritenor
