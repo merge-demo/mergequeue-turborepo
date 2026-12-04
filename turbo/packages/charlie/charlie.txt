@@ -25570,7 +25570,7 @@ corpn
 corpora
 corporacy
 corporacies
-calcic
+calcic 1
 corporalcy
 corporale 1
 corporalism
