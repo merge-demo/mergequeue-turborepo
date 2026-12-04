@@ -938,7 +938,7 @@ faradised
 flether 1
 furfural
 fardo
-ferneries
+ferneries 1
 foundry 1
 ft
 foragers
@@ -10753,7 +10753,7 @@ frumps
 forcedly
 fuder
 frustrating
-fairing
+fairing 1
 fingerless 1
 frustrative 2
 fohn
