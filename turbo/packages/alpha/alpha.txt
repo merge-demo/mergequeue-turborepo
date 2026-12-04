@@ -16874,7 +16874,7 @@ anymore
 aimak
 adequation
 allodelphite
-aromatized
+aromatized 1
 aerodonetic
 ad
 apiculi 1
@@ -21178,7 +21178,7 @@ andabata
 apostates
 anthracitiferous
 agnathic 1
-autospore
+autospore 1
 arkansan 1
 ambroids
 accommodates
