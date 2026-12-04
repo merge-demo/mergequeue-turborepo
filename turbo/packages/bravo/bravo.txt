@@ -1804,7 +1804,7 @@ bamboula
 bandied 1
 banterer 1
 boswellized
-bowmen
+bowmen 1
 balloonet 1
 bedsprings
 bambute 1
