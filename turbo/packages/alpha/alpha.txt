@@ -21021,7 +21021,7 @@ ascescency
 ascescent
 asceses
 ascetic
-asceticism
+asceticism 1
 alpasotes
 anthropopsychism
 ascian
@@ -24399,7 +24399,7 @@ accessorizing 1
 avouches
 arces
 altruistic
-autosomal
+autosomal 1
 alopecic
 arbalo
 autosomes
