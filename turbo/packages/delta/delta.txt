@@ -5636,7 +5636,7 @@ dispansive
 dermoossification
 dictyoid
 discern
-dreamingful
+dreamingful 1
 dried 2
 dipneumonous
 decastich
@@ -7056,7 +7056,7 @@ destour
 demonial
 destrer 1
 destressed
-decalescent 1
+decalescent 2
 degras 1
 dorsocaudal
 desynchronizing
