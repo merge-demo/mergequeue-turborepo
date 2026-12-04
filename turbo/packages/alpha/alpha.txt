@@ -20449,7 +20449,7 @@ autoptical 1
 antiskidding
 assistances
 amatito
-aerialness 1
+aerialness 2
 antimodernness
 appendicalgia
 antigod
@@ -20519,7 +20519,7 @@ accomplishment
 autotoxemia
 aerophilatelic
 arteriometer
-arteriomotor 1
+arteriomotor 2
 aesculus
 antiasthmatic
 arteriorenal 1
@@ -20843,7 +20843,7 @@ avoset
 annapurna 1
 archdisturber
 adossed 1
-arundiferous 1
+arundiferous 2
 avouter
 adversifoliate
 adpao 1

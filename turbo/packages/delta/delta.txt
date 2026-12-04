@@ -4929,7 +4929,7 @@ disroot
 desexing
 dethronable
 deposed
-dinamode 1
+dinamode 2
 decussion
 delustered
 diplopy
@@ -7535,7 +7535,7 @@ deuteroproteose 1
 drawout
 derner
 dunziekte
-deontologist 2
+deontologist 3
 desilverization
 deuterosy 1
 drubber
