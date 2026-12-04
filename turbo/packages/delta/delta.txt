@@ -5368,7 +5368,7 @@ damyankee
 deditician
 deodorization
 darsonvalism 1
-displumes
+displumes 1
 deodorize 1
 duplexes
 deodorized
@@ -14095,7 +14095,7 @@ distributionist
 divariant
 deservingness
 dittoed
-diprismatic
+diprismatic 1
 distributor
 dermal
 distributorship
