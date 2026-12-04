@@ -8929,7 +8929,7 @@ endosmotically
 epicanthi
 exteroceptive 1
 etymological
-erythematic
+erythematic 1
 ericas
 eastwardly
 exaltedly 3
