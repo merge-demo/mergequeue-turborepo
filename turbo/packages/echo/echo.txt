@@ -7424,7 +7424,7 @@ excepts 1
 employes
 elenctic
 escapers
-entanglement
+entanglement 1
 ebulliate 2
 endogenously
 extraperiodic
@@ -8000,7 +8000,7 @@ exorganic
 enzymically 1
 eolian 1
 endocannibalism 1
-erotopathic
+erotopathic 1
 epiotic
 eutannin
 exopterygota
@@ -13892,7 +13892,7 @@ etamine
 exosmosis
 emollient
 endolymphangial 1
-extradited
+extradited 1
 extradomestic 2
 extradosed 2
 entireties
