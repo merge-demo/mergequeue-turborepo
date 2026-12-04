@@ -16261,7 +16261,7 @@ deteriorate
 downface
 downstair 1
 duodenocystostomy
-deadlocking 1
+deadlocking 2
 dacryolite
 dipsaceous
 denominationalist
