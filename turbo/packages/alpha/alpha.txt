@@ -6103,7 +6103,7 @@ agamospore
 agitatrix
 agitprops
 aglance
-anchoritess
+anchoritess 1
 aglaozonia 1
 agleaf 1
 aglee
@@ -23995,7 +23995,7 @@ antiproton
 align
 acetobacter
 autoclave
-allemands
+allemands 1
 aspheric
 autocollimators
 autocombustion
