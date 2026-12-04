@@ -9863,7 +9863,7 @@ amarantaceous
 abumbral
 antigraph
 aloes
-amaranth
+amaranth 1
 anchylosing
 amaranthaceae
 adlai
@@ -15608,7 +15608,7 @@ antinihilist
 attacked
 allegorister
 awfulness
-anandrous 1
+anandrous 2
 archangels
 antinome
 antinomical
