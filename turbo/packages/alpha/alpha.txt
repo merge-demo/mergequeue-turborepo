@@ -5034,7 +5034,7 @@ ageratums
 attenders
 alexinic
 aerostatic
-aerostatical
+aerostatical 1
 anthracin
 appertain 1
 advancements
