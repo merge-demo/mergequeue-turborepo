@@ -9841,7 +9841,7 @@ antireforming 1
 aspergillums
 arteriectomy 1
 aeroplane 1
-aposthia
+aposthia 1
 amanous
 antiauxin
 amante
