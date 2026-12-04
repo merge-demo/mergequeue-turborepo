@@ -10024,7 +10024,7 @@ dogfought 1
 definitization
 digoneutic
 dynamitard
-disqualify
+disqualify 1
 diana
 dynamitical
 duroy
@@ -12784,7 +12784,7 @@ dandlingly
 delimiters
 desirously
 decompressive
-deblocking
+deblocking 1
 dunk
 debouch
 dissensions 1
