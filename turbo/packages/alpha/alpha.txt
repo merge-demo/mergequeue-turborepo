@@ -10469,7 +10469,7 @@ amphicytula
 apa
 autogenetic 1
 alkanna
-abbeys
+abbeys 1
 acceptances
 adstipulation
 apoplectoid
@@ -13484,7 +13484,7 @@ annexational
 areaways
 alette
 annexationism
-annexations
+annexations 1
 annexion
 abnormalise
 avoidless
