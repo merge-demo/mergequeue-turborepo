@@ -1180,7 +1180,7 @@ baiza
 baizas
 bespin 1
 beseech
-bajardo
+bajardo 1
 birrs
 beaugregory
 bupleurol
@@ -16755,7 +16755,7 @@ butterwoman
 bumpity
 buckwheats
 brazilin
-battlement
+battlement 1
 bemuddy 1
 bucolically 2
 bucolicism
