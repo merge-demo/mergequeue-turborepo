@@ -7061,7 +7061,7 @@ forgeability
 fumishing
 foolproof
 foolproofness
-ferret
+ferret 1
 fibulare 1
 frocking 1
 filipinization 1
