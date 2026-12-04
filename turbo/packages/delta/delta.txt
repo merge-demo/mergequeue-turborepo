@@ -7923,7 +7923,7 @@ delawarean
 dex
 democritean 1
 downside
-disobligingness
+disobligingness 1
 dresden
 daintith
 dexes
@@ -10503,7 +10503,7 @@ dipyridyl
 duper
 daughter
 dividingly
-diplantidian 1
+diplantidian 2
 drynaria
 diplarthrism
 dilapidator
