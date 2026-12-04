@@ -3061,7 +3061,7 @@ arsonate
 abdominoanterior
 alligatoring
 averish
-aught
+aught 1
 apickpack
 aphanophyre
 alienable
@@ -6036,7 +6036,7 @@ abecedaire
 acyesis
 automobilism
 aging
-amidmost 1
+amidmost 2
 agynic
 aortographies
 audacious
