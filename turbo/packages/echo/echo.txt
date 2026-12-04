@@ -9840,7 +9840,7 @@ eclipsation
 eatage
 esterization 2
 ezan
-esterize 1
+esterize 2
 euciliate
 enterocrinin
 exhumated
