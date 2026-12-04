@@ -179,7 +179,7 @@ glassworm 1
 goliardic
 gerontocratic 2
 gooseliver
-garoted
+garoted 1
 glamour
 greyhen
 groggily 2
@@ -4303,7 +4303,7 @@ glittersome 1
 ganancial 1
 glycogeny
 gashy 2
-gutlike 2
+gutlike 3
 gastrocoloptosis
 ginglymodi 2
 gozill
