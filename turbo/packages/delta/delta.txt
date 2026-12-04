@@ -15951,7 +15951,7 @@ dl 1
 debacles
 dauntlessness
 denaturational 2
-desuete
+desuete 1
 dendrobatinae
 deviant
 dissonancies
