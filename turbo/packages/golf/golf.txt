@@ -4,7 +4,7 @@ generalcy
 ghostfish
 greenleek 1
 googul 1
-gummous
+gummous 1
 gunrooms
 gabber
 gabbers
@@ -6574,7 +6574,7 @@ grumphies 1
 governessdom
 glummy 1
 garous
-glegnesses 1
+glegnesses 2
 gyrostachys
 gyrohorizon
 gonaduct 1
