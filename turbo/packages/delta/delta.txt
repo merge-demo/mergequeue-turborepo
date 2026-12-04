@@ -7984,7 +7984,7 @@ demanganize
 deliberate
 dextrousness 1
 dispergating
-duodecuple
+duodecuple 1
 dataset 1
 disallowance
 dismembered
