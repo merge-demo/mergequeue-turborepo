@@ -23742,7 +23742,7 @@ avowance
 alto
 auspice
 alacrity
-authenticated
+authenticated 1
 asouth 1
 aerohydroplane 1
 amorphozoa
