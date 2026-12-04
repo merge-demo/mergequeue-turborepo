@@ -4624,7 +4624,7 @@ borborus
 bedaubing 1
 beltlines 1
 bloodstone 1
-belial
+belial 1
 biddelian
 beats
 bioscientist
