@@ -9631,7 +9631,7 @@ anklong
 aeroembolism 1
 ascence
 alulim
-anthogenesis
+anthogenesis 1
 alumel 1
 amarna
 agrom 1
