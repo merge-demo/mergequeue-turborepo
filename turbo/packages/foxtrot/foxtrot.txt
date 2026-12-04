@@ -6065,7 +6065,7 @@ focalisation 1
 fungillus
 fouls 1
 foudroyant
-flossiest
+flossiest 1
 filibusterism
 financially
 flossiness 2
