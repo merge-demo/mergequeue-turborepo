@@ -4857,7 +4857,7 @@ demophilism
 disqualified
 demophobia
 decolonise
-disbursed 1
+disbursed 2
 dissentious 2
 dictators 1
 demoraliser
@@ -10860,7 +10860,7 @@ dwayne
 disthene
 disguisable
 dicaryophyte
-damns
+damns 1
 drudging 1
 dirty
 donates 1
