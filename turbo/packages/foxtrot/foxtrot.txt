@@ -3798,7 +3798,7 @@ furnitureless 2
 foreflap 1
 filterableness 1
 fractable 1
-facette
+facette 1
 fairyism
 fluoridisation 1
 flebotomy
