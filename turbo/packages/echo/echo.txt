@@ -8450,7 +8450,7 @@ eurystheus 2
 etym
 exocannibalism
 epigrammatical
-eryops
+eryops 1
 embroidering
 epos
 elianic
@@ -10253,7 +10253,7 @@ epicurish
 estafet
 evectic
 economical
-elucidatory
+elucidatory 1
 eyey
 endoscopist
 entrust

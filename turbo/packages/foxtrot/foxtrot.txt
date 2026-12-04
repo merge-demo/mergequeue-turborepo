@@ -419,7 +419,7 @@ friendliwise
 festive
 frondless
 flints 1
-fibrotic
+fibrotic 1
 festae 1
 fibroligamentous
 fauchards 2
@@ -1719,7 +1719,7 @@ fleeching
 fingertip
 foreordaining
 forehandsel
-fearsomeness 1
+fearsomeness 2
 foreshape
 feased
 fumigant 2
