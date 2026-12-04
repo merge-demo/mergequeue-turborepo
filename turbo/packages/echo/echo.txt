@@ -7575,7 +7575,7 @@ ebbet
 extricate
 epichorion 1
 estacade
-epicycle 1
+epicycle 2
 epicyemate
 eeyuch
 experiments

@@ -4649,7 +4649,7 @@ datatypes
 dunt
 desperateness
 disnaturalize
-dolente
+dolente 1
 diamondwise
 diffareation
 disrelish
@@ -4929,7 +4929,7 @@ disroot
 desexing
 dethronable
 deposed
-dinamode 1
+dinamode 2
 decussion
 delustered
 diplopy
