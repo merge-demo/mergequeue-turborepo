@@ -8730,7 +8730,7 @@ downright
 dinting
 defocusses
 deescalations
-diatomist
+diatomist 1
 dover 1
 debadge
 diaporesis 1
@@ -10431,7 +10431,7 @@ diplomatism 1
 duenna
 dashikis
 demibath 1
-diphonia 2
+diphonia 3
 dismiss 1
 drowsy 1
 duumvirs
@@ -10860,7 +10860,7 @@ dwayne
 disthene
 disguisable
 dicaryophyte
-damns
+damns 1
 drudging 1
 dirty
 donates 1

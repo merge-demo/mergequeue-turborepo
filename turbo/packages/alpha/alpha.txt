@@ -1787,7 +1787,7 @@ argilloferruginous
 auditorily 1
 antieducationist
 acensuada 1
-acetyl
+acetyl 1
 acensuador 1
 assay
 agathism
@@ -8816,7 +8816,7 @@ antehypophysis 1
 alcidae
 alliterates
 await
-actious 1
+actious 2
 apodixis
 alliterationist
 avens
@@ -23940,7 +23940,7 @@ asepticizing
 autoassimilation 1
 antarchistic
 aubergistes 1
-anisopleurous 1
+anisopleurous 2
 allayer
 anethole
 atheologically
