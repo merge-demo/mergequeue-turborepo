@@ -5765,7 +5765,7 @@ englacial
 expose
 embossments
 esophagomalacia
-emaciation
+emaciation 1
 expective
 eddying
 eelpouts
@@ -9372,7 +9372,7 @@ eulogistic
 elkoshite
 esseda
 escalloped 1
-ethylates 1
+ethylates 2
 excerptible
 excresce 1
 escalope
@@ -12655,7 +12655,7 @@ exogamies
 ephete
 empyemas
 emissarium
-exogen
+exogen 1
 exaggerativeness
 earldom
 esophagostomy
