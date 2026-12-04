@@ -1984,7 +1984,7 @@ bullragging
 bitwise
 bathybian 1
 bentiness
-belk
+belk 1
 bantoid
 babesiasis
 bange
@@ -4425,7 +4425,7 @@ bourgeois 1
 bunyip
 byworks 3
 backswing
-bonairness
+bonairness 1
 brolly
 bagne
 bounties 1
@@ -8054,7 +8054,7 @@ bicylindrical
 boodler
 binoxide 1
 beatus
-bicipital
+bicipital 1
 bewilderedness 1
 borsht
 beslipper
@@ -10177,7 +10177,7 @@ bunkload
 bacchant
 bilaminate
 bellied
-bootleggers 2
+bootleggers 3
 bedells
 bloodguilty
 blackbird
