@@ -10384,7 +10384,7 @@ edmond
 embrase
 exhance
 earwigging 1
-epiphanize
+epiphanize 1
 electropositive
 enfranchisable 1
 exodromic 1
