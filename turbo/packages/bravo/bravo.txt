@@ -17678,7 +17678,7 @@ bylaws
 brodyaga
 balancement 1
 bevomits
-birgus
+birgus 1
 blackfin
 blueings
 bonuses 2
