@@ -6982,7 +6982,7 @@ bewildering 1
 beshrews
 bebrine 2
 beshroud
-brachiostrophosis
+brachiostrophosis 1
 barrooms
 bigmitt
 borlase
