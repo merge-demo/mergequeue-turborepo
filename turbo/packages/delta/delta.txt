@@ -18082,7 +18082,7 @@ dictograph
 donsy
 dag 2
 dilling
-disentangles
+disentangles 1
 dulseman
 dulwilly
 desultorious
