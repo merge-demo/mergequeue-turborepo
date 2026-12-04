@@ -13423,7 +13423,7 @@ astringe
 aristulate
 archphylarch
 ankusha
-anomala
+anomala 1
 anlace
 albinistic 1
 anlagen
