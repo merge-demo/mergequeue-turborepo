@@ -7646,7 +7646,7 @@ disjeune
 devexity
 dividedly
 dobzhansky
-deafly
+deafly 1
 drumbled 1
 deunam
 debell
