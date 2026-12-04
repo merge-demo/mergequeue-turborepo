@@ -1719,7 +1719,7 @@ fleeching
 fingertip
 foreordaining
 forehandsel
-fearsomeness 1
+fearsomeness 2
 foreshape
 feased
 fumigant 2
@@ -2066,7 +2066,7 @@ foggara
 filibuster
 famishes
 finnmark 1
-foremasthand 1
+foremasthand 2
 felicity 1
 fructidor 1
 freeform

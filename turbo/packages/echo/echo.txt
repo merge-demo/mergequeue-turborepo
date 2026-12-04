@@ -5541,7 +5541,7 @@ exhaustedly
 ethions
 enophthalmos 1
 expandability
-episcopality
+episcopality 1
 ecphrasis
 endoergic
 enfevering
@@ -8450,7 +8450,7 @@ eurystheus 2
 etym
 exocannibalism
 epigrammatical
-eryops
+eryops 1
 embroidering
 epos
 elianic
