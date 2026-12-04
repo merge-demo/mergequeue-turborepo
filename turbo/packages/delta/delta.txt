@@ -7768,7 +7768,7 @@ diptychon
 dignation 1
 devoice
 duvet
-desires
+desires 1
 dadburned
 decolourising
 depopulative
