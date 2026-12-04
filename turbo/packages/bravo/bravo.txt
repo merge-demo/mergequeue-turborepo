@@ -17687,7 +17687,7 @@ burleycue
 burlesquer
 boviculture
 burlesquing 1
-burlet
+burlet 1
 butterfly
 biotically
 badmen
