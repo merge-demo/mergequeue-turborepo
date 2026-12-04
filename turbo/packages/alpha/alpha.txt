@@ -445,7 +445,7 @@ anicular
 abilo
 acinetinan
 abintestate
-apathist
+apathist 1
 abiogenetical
 abiogenetically
 apothems 1
@@ -8816,7 +8816,7 @@ antehypophysis 1
 alcidae
 alliterates
 await
-actious 1
+actious 2
 apodixis
 alliterationist
 avens
@@ -14020,7 +14020,7 @@ ante
 avener
 alameda
 anteact
-acajou 1
+acajou 2
 achloropsia
 anteater
 astrologian 1
