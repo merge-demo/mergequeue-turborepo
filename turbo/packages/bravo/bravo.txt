@@ -7570,7 +7570,7 @@ blastocolla
 barrelmaking
 boneache
 bourbonism
-bibbing
+bibbing 1
 bestower
 betaine
 businessman
@@ -15675,7 +15675,7 @@ buskle
 butat
 brittleness
 batrachotoxin
-belder
+belder 1
 britzska
 branchage
 bangiaceae
