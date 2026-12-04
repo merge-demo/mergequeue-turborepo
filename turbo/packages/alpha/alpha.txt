@@ -20255,7 +20255,7 @@ arrivals
 attriting
 atracheate 1
 alimonied
-arrivist
+arrivist 1
 attender
 acropodia
 amphiblastula
