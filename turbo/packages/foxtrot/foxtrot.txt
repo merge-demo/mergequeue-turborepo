@@ -938,7 +938,7 @@ faradised
 flether 1
 furfural
 fardo
-ferneries
+ferneries 1
 foundry 1
 ft
 foragers
