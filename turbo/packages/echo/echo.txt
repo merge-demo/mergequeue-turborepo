@@ -9655,7 +9655,7 @@ espinal
 electrogalvanic
 expressmen
 enters
-eustatic
+eustatic 1
 ensearcher
 espingole
 execrative
