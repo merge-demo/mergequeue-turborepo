@@ -2738,7 +2738,7 @@ edentate
 envoi
 eleemosynary
 etymology
-emetic
+emetic 1
 engorge
 eleemosynarily 1
 egos

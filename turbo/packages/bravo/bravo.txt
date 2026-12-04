@@ -4425,7 +4425,7 @@ bourgeois 1
 bunyip
 byworks 3
 backswing
-bonairness
+bonairness 1
 brolly
 bagne
 bounties 1
@@ -7316,7 +7316,7 @@ betain 1
 bibiru
 broddle
 blanked 1
-buckshees
+buckshees 1
 barkevikite
 betakes 1
 betaking 1
@@ -16970,7 +16970,7 @@ baliti
 berceuse
 blackbeard
 benzalaniline
-borax
+borax 1
 burdensomely 1
 buick
 blunder
