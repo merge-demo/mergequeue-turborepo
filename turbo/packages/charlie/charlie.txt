@@ -19551,7 +19551,7 @@ columbine
 climactic 1
 chamfrons
 cusp
-centriole
+centriole 1
 crocky
 copesetic 1
 columbotantalate
