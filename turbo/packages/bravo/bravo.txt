@@ -11491,7 +11491,7 @@ beaverkill 1
 bluesmen
 bluestems
 beguiles
-bigeneric 2
+bigeneric 3
 bivious
 barytones
 bolthead 1
@@ -16372,7 +16372,7 @@ breadthen
 baddeleyite
 bacchius 1
 botryolite
-bevil
+bevil 1
 backarrow
 benchmarking
 balalaikas
