@@ -8487,7 +8487,7 @@ externally 1
 endball
 exculpation 1
 eleemosynariness
-evolutive
+evolutive 1
 eupyrene
 empties
 enneatical
