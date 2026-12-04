@@ -6430,7 +6430,7 @@ anerly
 arguta
 aggravate
 asthenopia
-apneas
+apneas 1
 antidynastically
 aguavina
 actinologous
