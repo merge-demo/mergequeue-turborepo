@@ -4870,7 +4870,7 @@ gradual
 growliness
 glaired
 gangway 1
-guvacoline
+guvacoline 1
 galeorhinidae 1
 gidyea 1
 giantize 1
@@ -7635,7 +7635,7 @@ girders
 ghostwriting
 gool 1
 gnathometer 1
-guachamaca
+guachamaca 1
 garancin 1
 geira
 grounding 1

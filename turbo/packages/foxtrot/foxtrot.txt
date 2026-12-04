@@ -419,7 +419,7 @@ friendliwise
 festive
 frondless
 flints 1
-fibrotic
+fibrotic 1
 festae 1
 fibroligamentous
 fauchards 2
