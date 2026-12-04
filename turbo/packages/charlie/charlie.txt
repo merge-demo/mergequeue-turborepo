@@ -28360,7 +28360,7 @@ crawdad
 crawdads
 collector
 crawfishing
-crawfoots
+crawfoots 1
 corviform 1
 crawl
 cashdrawer
