@@ -25742,7 +25742,7 @@ corrige
 corrigenda 1
 compossibility
 corrigible 1
-chainbearer
+chainbearer 1
 curassows
 corrigibleness
 citrines
