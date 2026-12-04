@@ -3686,7 +3686,7 @@ excogitates
 emaciated 1
 expatiatory
 erythrons
-enwheel 1
+enwheel 2
 everse 2
 everywheres
 evangelistically
