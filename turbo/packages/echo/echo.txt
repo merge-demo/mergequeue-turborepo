@@ -5980,7 +5980,7 @@ escaped
 emetomorphine
 ectomere
 eudromias 1
-equivaliant
+equivaliant 1
 elevatingly
 eurypharyngidae 1
 eudemon
@@ -7131,7 +7131,7 @@ endocolitis
 engrossed
 established
 epimere
-examples
+examples 1
 edriophthalmous
 envisioning
 epistolising
