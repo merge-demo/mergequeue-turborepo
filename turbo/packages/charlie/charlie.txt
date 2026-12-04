@@ -27390,7 +27390,7 @@ chuck
 cholee 1
 cabinetmaker
 courtin
-catastatic
+catastatic 1
 courting
 courtly
 courtlier 1
