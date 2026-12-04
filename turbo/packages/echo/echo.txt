@@ -3352,7 +3352,7 @@ expresses
 examination
 environed
 elegies
-encheer
+encheer 1
 ermit
 enrace 1
 emasculators 2
