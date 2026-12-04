@@ -1774,7 +1774,7 @@ fashioning
 fusels 1
 fusobacterium
 fireworms 1
-fedn
+fedn 1
 featherfew
 fluoridates
 fn
@@ -5364,7 +5364,7 @@ foldboater
 foreclosed
 fissured
 faconde 1
-floccillation
+floccillation 1
 ferrocyanide
 faverel
 figged

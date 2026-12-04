@@ -7790,7 +7790,7 @@ glagol
 gestion
 guanche
 goons
-graisse 1
+graisse 2
 geerah 1
 gufa
 greenkeeper
@@ -10068,7 +10068,7 @@ gorgerin 1
 gratia
 gigabits 1
 guillotiner
-gibblegable 1
+gibblegable 2
 gossampine 1
 guerrillas 2
 griseofulvin 1
