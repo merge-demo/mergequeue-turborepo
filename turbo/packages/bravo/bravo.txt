@@ -6477,7 +6477,7 @@ benzothiazoline
 bitripartite
 bregmata 1
 benzothiodiazole
-bergamiol
+bergamiol 1
 bumpering
 backcloth
 barangay
