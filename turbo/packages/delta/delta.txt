@@ -2988,7 +2988,7 @@ dealings 1
 dies
 dismantling
 deepfreeze
-dilettantish
+dilettantish 1
 deepgoing 1
 dawsoniaceous 1
 debaucheries
@@ -5090,7 +5090,7 @@ denicotinizes
 dilettanist
 drumsler
 denyer
-didromy
+didromy 1
 dolphinfish
 damia
 decarburation 1
