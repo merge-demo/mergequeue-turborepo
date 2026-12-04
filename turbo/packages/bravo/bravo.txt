@@ -6776,7 +6776,7 @@ bori
 betimes
 blastocheme 1
 berossos
-beround
+beround 1
 balloonfish
 bendability 1
 berreaves

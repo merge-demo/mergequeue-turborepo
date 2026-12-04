@@ -9526,7 +9526,7 @@ antivenins
 alternatively 1
 alternativeness
 acaleph
-alternatives
+alternatives 1
 apparence 1
 angioblast
 alternifoliate
