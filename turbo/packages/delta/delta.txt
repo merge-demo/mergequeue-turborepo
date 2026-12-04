@@ -5636,7 +5636,7 @@ dispansive
 dermoossification
 dictyoid
 discern
-dreamingful
+dreamingful 1
 dried 2
 dipneumonous
 decastich
@@ -15303,7 +15303,7 @@ delusory
 dwamish 1
 dolores
 decemflorous
-dispenditure
+dispenditure 1
 dochter
 delusional
 dialler
