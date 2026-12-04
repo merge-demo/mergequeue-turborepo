@@ -10803,7 +10803,7 @@ gonenesses
 glibbery
 geniolatry
 globoseness 1
-goldtail
+goldtail 1
 glaring
 gingellies
 globulicide

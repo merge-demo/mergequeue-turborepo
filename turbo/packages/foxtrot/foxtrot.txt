@@ -2667,7 +2667,7 @@ foremelt
 feasing 1
 ferulaceous 1
 ferular 1
-foreimpression
+foreimpression 1
 fireshaft 1
 faunistic
 feruled 2
@@ -8922,7 +8922,7 @@ fourpence
 farcist
 flavine
 fernless
-fableist
+fableist 1
 fabricate
 flabellarium 1
 fourragere
