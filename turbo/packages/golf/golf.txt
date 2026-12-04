@@ -6654,7 +6654,7 @@ growable 1
 gromatic 3
 geochronometry 1
 gibbergunyah 1
-gymnosperm
+gymnosperm 1
 grattage
 gewgawed 2
 grittle
