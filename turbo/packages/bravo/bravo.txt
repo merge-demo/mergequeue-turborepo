@@ -1180,7 +1180,7 @@ baiza
 baizas
 bespin 1
 beseech
-bajardo
+bajardo 1
 birrs
 beaugregory
 bupleurol
@@ -1917,7 +1917,7 @@ bandle 1
 blastoff
 bushcraft
 bandmaster
-brainsickly
+brainsickly 1
 bando
 besieger 1
 bareheaded
