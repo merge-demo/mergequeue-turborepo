@@ -12199,7 +12199,7 @@ disarmers 1
 durous
 detector
 dampers
-despoticly
+despoticly 1
 didest
 deviators 1
 dysfunctions 1
@@ -18612,7 +18612,7 @@ demicannon
 djasakid 2
 dissonantly 1
 dusttight
-dustuk
+dustuk 1
 decentring 1
 decimalising
 dustups
