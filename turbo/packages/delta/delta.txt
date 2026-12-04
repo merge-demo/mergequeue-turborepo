@@ -15939,7 +15939,7 @@ distasting
 deprivers
 doted
 doters
-discoverer 1
+discoverer 2
 donable
 dotes
 dispreads
