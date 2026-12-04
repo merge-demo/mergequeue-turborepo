@@ -4857,7 +4857,7 @@ demophilism
 disqualified
 demophobia
 decolonise
-disbursed 1
+disbursed 2
 dissentious 2
 dictators 1
 demoraliser
@@ -12784,7 +12784,7 @@ dandlingly
 delimiters
 desirously
 decompressive
-deblocking
+deblocking 1
 dunk
 debouch
 dissensions 1
