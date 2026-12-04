@@ -5844,7 +5844,7 @@ catenas 1
 caudaite
 catenate
 crooisite
-catenating
+catenating 1
 catenation
 catenative
 capomo
@@ -31220,7 +31220,7 @@ cupule 1
 cookhouse
 ceratophyte
 ceramicists
-cupules
+cupules 1
 curvatures
 convulsible
 chickenhood
