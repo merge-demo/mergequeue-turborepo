@@ -5478,7 +5478,7 @@ growls 1
 groggeries 1
 gyrovagi
 gently 1
-grassfinch 1
+grassfinch 2
 griefs
 gauffers 1
 guttiferous 1
@@ -7623,7 +7623,7 @@ goals 1
 germinancy
 gramarye
 gastropyloric
-guigne
+guigne 1
 gaffes 1
 gaucy
 girdler
