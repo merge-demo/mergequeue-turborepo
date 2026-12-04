@@ -17422,7 +17422,7 @@ antiarchi
 apothegmatist
 acy
 atriensis
-antiattrition
+antiattrition 1
 autocratically
 apotheosised
 azon
