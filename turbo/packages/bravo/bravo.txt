@@ -6668,7 +6668,7 @@ binal
 bodegon
 blattiform
 beribanded
-birdy
+birdy 1
 bargeboard
 barbarious
 beriberis
@@ -7519,7 +7519,7 @@ babushkas
 begirdled
 basebred
 betulinic
-betumbled
+betumbled 1
 blitheful
 balconied
 bengals
@@ -18263,7 +18263,7 @@ bice
 bagworm
 bronzier
 butternuts
-batea
+batea 1
 bunuelo
 baggage
 basque
