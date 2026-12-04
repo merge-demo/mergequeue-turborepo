@@ -2986,7 +2986,7 @@ dermapteran 1
 deeper
 dealings 1
 dies
-dismantling
+dismantling 1
 deepfreeze
 dilettantish
 deepgoing 1
