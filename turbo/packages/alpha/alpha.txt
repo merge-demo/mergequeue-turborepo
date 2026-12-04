@@ -9724,7 +9724,7 @@ altiplanicie
 aerobated
 aphthonite
 antennule
-anglicans
+anglicans 1
 alvar
 anecdotist
 asmack
@@ -20687,7 +20687,7 @@ artichoke
 acidimetrical
 afghani
 aspirates
-acanthial
+acanthial 1
 aulostomid
 anywise 1
 arefy
