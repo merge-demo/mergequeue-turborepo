@@ -1437,7 +1437,7 @@ gymnasiums 1
 governless
 glumpiest 1
 germinate
-guild
+guild 1
 garbages 1
 gulfy
 grosgrained 2
@@ -9702,7 +9702,7 @@ gastrogenic
 grievant 1
 goldeneyes
 goodwills
-gargantuan
+gargantuan 1
 guidonian 1
 georgiana
 gandurah
