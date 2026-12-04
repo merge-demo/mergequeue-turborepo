@@ -6475,7 +6475,7 @@ deschool 1
 decoyed
 dirtbird 1
 dreggily 1
-distomiasis
+distomiasis 1
 discourages 1
 descort
 debruise
