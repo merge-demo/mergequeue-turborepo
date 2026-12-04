@@ -3805,7 +3805,7 @@ flebotomy
 forthfare 1
 faut
 fazendeiro 1
-freewheeler 1
+freewheeler 2
 fillemot
 flutes
 formulised 1
