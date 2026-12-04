@@ -7312,7 +7312,7 @@ enact 1
 each
 enwood
 exp
-electrooptics
+electrooptics 1
 escaping 1
 epanisognathism 1
 expositively 2
@@ -13659,7 +13659,7 @@ empicture
 eerier 2
 eliminates
 enfurrow
-earths
+earths 1
 extenuations
 enskying
 exorcisation 1
