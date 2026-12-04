@@ -871,7 +871,7 @@ absenters
 antisensuousness 1
 aflatus 1
 amurcosity
-absentminded
+absentminded 1
 absentness
 avicennism
 aiver 1
@@ -9167,7 +9167,7 @@ acarodermatitis
 applejack 1
 allwork
 antianarchic
-afrikaner
+afrikaner 1
 anthroposophic
 antdom
 anticaste
