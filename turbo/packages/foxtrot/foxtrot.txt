@@ -5718,7 +5718,7 @@ foredeserved
 farth
 fringepod 1
 flyspecking
-folate
+folate 1
 filliping
 forelive 1
 footlessness
@@ -10507,7 +10507,7 @@ frostings
 fanzine
 finises
 fervencies
-floggable
+floggable 1
 felsosphaerite 1
 frostroot 1
 floe
