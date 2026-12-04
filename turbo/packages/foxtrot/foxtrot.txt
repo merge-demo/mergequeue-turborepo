@@ -11674,7 +11674,7 @@ foxskins
 functionalized
 fluavil
 fructiform 2
-fresne
+fresne 1
 foundationary 1
 frwy 1
 fluorochrome 1
