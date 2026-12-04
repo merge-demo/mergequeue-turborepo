@@ -6103,7 +6103,7 @@ agamospore
 agitatrix
 agitprops
 aglance
-anchoritess
+anchoritess 1
 aglaozonia 1
 agleaf 1
 aglee
@@ -9724,7 +9724,7 @@ altiplanicie
 aerobated
 aphthonite
 antennule
-anglicans
+anglicans 1
 alvar
 anecdotist
 asmack
