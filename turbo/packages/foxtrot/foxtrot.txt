@@ -7196,7 +7196,7 @@ foreboom 1
 feudalising 1
 flanderkin
 fb
-fecial 2
+fecial 3
 flashback 1
 famishing 1
 fiorded 1
@@ -10799,7 +10799,7 @@ fascisticize
 flutter
 finials
 fulgentness
-fanaticize
+fanaticize 1
 flittermice
 films
 freehandedness
