@@ -2313,7 +2313,7 @@ barbellulate
 boozing
 blunderings
 blossombill
-bicarbonates
+bicarbonates 1
 bermuda
 besoothed
 beearn 2
