@@ -7084,7 +7084,7 @@ evadible 2
 extemporizing
 envaye
 episcenia
-excerpting
+excerpting 1
 erpetology 1
 empanelled 1
 envelope
@@ -10129,7 +10129,7 @@ expressiveness
 earphones
 epagomenic
 elegante 1
-exenterated
+exenterated 1
 eboe
 epilation 1
 embaying
