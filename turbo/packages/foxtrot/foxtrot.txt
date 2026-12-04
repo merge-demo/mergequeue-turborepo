@@ -256,7 +256,7 @@ firedamp 1
 fadge 1
 furfuramide
 furniment
-fermery 1
+fermery 2
 frau
 fiduciary
 fellagha 1
@@ -5144,7 +5144,7 @@ froom 1
 furoid
 flatlands 1
 fiberized
-fatigued 2
+fatigued 3
 falangism
 flywheels 1
 fjords
