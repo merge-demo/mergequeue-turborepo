@@ -12676,7 +12676,7 @@ chandler 1
 cessions
 congenitally
 chuddah
-courtesied
+courtesied 1
 countermarch
 creameries
 cassone
