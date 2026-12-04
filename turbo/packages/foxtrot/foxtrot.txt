@@ -10239,7 +10239,7 @@ flowerful
 forehatch
 flossier 1
 frighted
-fibrose
+fibrose 1
 franconian
 finespun
 formolit
