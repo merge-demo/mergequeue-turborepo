@@ -5310,7 +5310,7 @@ eucopepoda 1
 endogamy 1
 excudate
 endoscopes
-equivocalities
+equivocalities 1
 eradicators
 egeran
 emmeniopathy
@@ -9655,7 +9655,7 @@ espinal
 electrogalvanic
 expressmen
 enters
-eustatic
+eustatic 1
 ensearcher
 espingole
 execrative

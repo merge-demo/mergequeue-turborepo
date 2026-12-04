@@ -3988,7 +3988,7 @@ beachdrops
 biliment 1
 bowed 1
 bumpiest 1
-bisulphate
+bisulphate 1
 backstays
 bratty
 boltspreet
@@ -10619,7 +10619,7 @@ blackprint
 baretta 1
 bacteriocin
 blathers 1
-biomicroscopy
+biomicroscopy 1
 bivinyls
 bezoardic
 bespeech
