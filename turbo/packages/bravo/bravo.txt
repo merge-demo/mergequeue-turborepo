@@ -4429,7 +4429,7 @@ bonairness 1
 brolly
 bagne
 bounties 1
-breakwater
+breakwater 1
 balloter
 bullshit
 beanweed
@@ -6561,7 +6561,7 @@ bushelful 1
 blenniiformes
 bolar
 berakah
-bosnisch 1
+bosnisch 2
 bewelcome 2
 bavarois
 blameable
@@ -7742,7 +7742,7 @@ bezzo
 bhabar 1
 belemnites
 bacchanalization
-bromonaphthalene 1
+bromonaphthalene 2
 behypocrite
 bridging
 bhagavat
