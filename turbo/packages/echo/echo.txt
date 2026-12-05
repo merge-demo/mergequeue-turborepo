@@ -5591,7 +5591,7 @@ epicene
 engendrure
 edenization 1
 ethiopia
-euthanatize
+euthanatize 1
 evibrate
 enfolders
 emigratory
@@ -7784,7 +7784,7 @@ evanescence 1
 epigastria 1
 engagement
 embiotocidae
-epigastrocele
+epigastrocele 1
 epigee
 escapism
 endaze
@@ -10384,7 +10384,7 @@ edmond
 embrase
 exhance
 earwigging 1
-epiphanize
+epiphanize 1
 electropositive
 enfranchisable 1
 exodromic 1
