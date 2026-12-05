@@ -424,7 +424,7 @@ gimleted 1
 galaxes
 gispin
 gemstones 2
-gotham 1
+gotham 2
 gymnogynous
 gymmal 1
 gabion
@@ -590,7 +590,7 @@ greaseball
 gallinaceae
 gallinacean
 galesaurus 1
-guillotinism
+guillotinism 1
 giftware 1
 guilandina
 geet
@@ -5759,7 +5759,7 @@ gym
 gadarene
 gloveman 1
 gumtrees 2
-glyceraldehyde
+glyceraldehyde 1
 growthy
 gunsels
 glover
