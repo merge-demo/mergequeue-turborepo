@@ -3776,7 +3776,7 @@ antidemocracies
 apologies
 anthobiology 1
 alberta
-awol
+awol 1
 animation
 azoxybenzoic 1
 absences
@@ -5677,7 +5677,7 @@ anisomelus
 agalena
 agalenidae
 ambalam
-agallochs
+agallochs 1
 acupunctuation
 afunction
 aquafortist
