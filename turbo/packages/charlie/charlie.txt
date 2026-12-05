@@ -19024,7 +19024,7 @@ collets
 colletside
 chastenment
 combustibilities
-cresorcin
+cresorcin 1
 collibert
 confineless
 colonialise 1
@@ -28852,7 +28852,7 @@ creticism
 coturnix
 cretics
 cinematographically
-cretify
+cretify 1
 cronartium
 cavalla 1
 communitary
