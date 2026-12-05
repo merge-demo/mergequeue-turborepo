@@ -18024,7 +18024,7 @@ busk
 barlock
 bromise
 busket
-baseness
+baseness 1
 buskined
 beadmen
 bellmouthed
