@@ -318,7 +318,7 @@ devotionalness
 dipsacaceae
 daydawn
 drugged
-deciphered
+deciphered 1
 dermopterous
 disequilibration
 daidlie
@@ -13615,7 +13615,7 @@ dechloridized
 dissertate 1
 discerping 1
 dreariest
-dendritic
+dendritic 1
 doodia 1
 dissertational
 dissertative

@@ -1957,7 +1957,7 @@ fone
 feeb
 feeblemindedly
 floccing
-falcata
+falcata 1
 femaleness
 flowerlike
 festshrifts
@@ -8096,7 +8096,7 @@ fillister 1
 fathogram
 fumigator
 foretellers 1
-farmland 1
+farmland 2
 foison
 fire
 formulates
