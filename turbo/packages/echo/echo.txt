@@ -2101,7 +2101,7 @@ euphoniously 1
 ebullioscope
 emulge
 excretory
-elastica
+elastica 1
 emboweled 1
 extrapolator
 elastically 1
@@ -7074,7 +7074,7 @@ epapophysial
 evejar 1
 estivage
 estuous
-edicule 1
+edicule 2
 equiprobability
 electrophoric
 earnest
@@ -8216,7 +8216,7 @@ ethnomaniac
 exodontic
 effaceable 2
 extracting
-elydoric
+elydoric 1
 exaltee
 epistasies
 energy

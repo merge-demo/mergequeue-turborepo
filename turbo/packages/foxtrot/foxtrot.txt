@@ -1950,7 +1950,7 @@ foreknower
 flunkeyistic
 familiarizingly
 falsify
-falsum
+falsum 1
 fooyoung
 flagmaker
 fone
@@ -2186,7 +2186,7 @@ fiducia
 fats
 fratercula
 flabellifoliate
-frags
+frags 1
 farmhouse 1
 felts 1
 fishworker 2
