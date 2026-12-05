@@ -1468,7 +1468,7 @@ balistid
 bloodshedding
 birthstone
 bravadoed
-balistidae
+balistidae 1
 bouncer
 balanopreputial 1
 borocarbide 1
@@ -3087,7 +3087,7 @@ besmearing 2
 brocage
 baleful
 beduin 1
-brainwashing
+brainwashing 1
 braza
 bimetal 1
 bedspreads
