@@ -2394,7 +2394,7 @@ boxwork
 benzoylformic 1
 blip
 boutel 2
-bebeeru
+bebeeru 1
 barcone
 baizes 1
 backwraps
@@ -11806,7 +11806,7 @@ bocce
 bugbears
 beefheaded
 burgled
-boilerhouse
+boilerhouse 1
 barcas
 benefactrixes
 boccie

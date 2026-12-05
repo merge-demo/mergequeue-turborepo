@@ -3595,7 +3595,7 @@ glottalize 1
 gigantal 1
 gld
 gasworks
-grouching
+grouching 1
 gedder 1
 gossipy
 gastroenterological
@@ -7254,7 +7254,7 @@ glossotomies
 ginsengs
 giglio 2
 grumness
-gladstonian
+gladstonian 1
 geochronic
 glowbird
 genesiology 1
