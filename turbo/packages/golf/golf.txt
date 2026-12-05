@@ -6872,7 +6872,7 @@ gastight 2
 groupthink 1
 gynecomorphous 1
 glyoxyl 1
-goodlier 1
+goodlier 2
 germany 1
 greekdom 1
 gametophobia 1
