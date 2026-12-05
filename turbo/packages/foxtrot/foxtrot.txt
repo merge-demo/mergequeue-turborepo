@@ -588,7 +588,7 @@ flagstaff
 frighteningly 1
 furmety
 forelocks 1
-faufel
+faufel 1
 forlornity 1
 fallowist
 foretasted
@@ -664,7 +664,7 @@ featherbedding
 farnesol
 fragging
 fluotitanic 2
-fames
+fames 1
 fuddled 1
 fichu
 finessing 1
@@ -6379,7 +6379,7 @@ foliates
 fireflower
 flibbertigibbet
 freshish 1
-farmed
+farmed 1
 facsimileing
 foppish 1
 farset

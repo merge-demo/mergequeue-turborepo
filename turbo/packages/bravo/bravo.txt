@@ -4209,7 +4209,7 @@ beastling 1
 bullswool
 beastlings
 bulgy
-beastman
+beastman 1
 barracoutas 1
 beastship
 beat 1
@@ -10126,7 +10126,7 @@ basidiolichen
 burglarious
 bergeret
 biblos
-bizz
+bizz 1
 bluecoats
 botcheries
 bjorne
