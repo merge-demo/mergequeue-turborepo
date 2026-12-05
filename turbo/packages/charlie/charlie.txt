@@ -12846,7 +12846,7 @@ chilliwack
 curried
 churchwardenism
 columbines
-churchwardenize
+churchwardenize 1
 cal
 constitutionless 1
 churchwardens
