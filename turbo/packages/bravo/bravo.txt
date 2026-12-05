@@ -13902,7 +13902,7 @@ bowleg
 bowleggedness 2
 beedi
 bowles
-balwarra
+balwarra 1
 bowlful 1
 bergamasca 1
 bowlike

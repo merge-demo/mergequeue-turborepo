@@ -8078,7 +8078,7 @@ grantees
 gaurie
 gauzes
 gapeworm
-graduality
+graduality 1
 genuine
 gulch 1
 grayhound
@@ -9538,7 +9538,7 @@ goster
 graphical
 glamorized
 geodynamical
-guidage
+guidage 1
 groveller 2
 gauteite 1
 gallinule
