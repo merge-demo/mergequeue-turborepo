@@ -5518,7 +5518,7 @@ determiners
 discussive
 dictyosiphonaceae
 dedecoration
-deprisure
+deprisure 1
 diploses
 detering
 diamine
