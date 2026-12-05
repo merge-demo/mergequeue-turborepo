@@ -6002,7 +6002,7 @@ acapnial
 alimenation
 alhena
 angelica
-anemophilous 1
+anemophilous 2
 anachronistic
 anticommunistic
 archt
@@ -20916,7 +20916,7 @@ agoniatites
 asbest
 absenter
 anilopyrin
-avowe
+avowe 1
 alexandrianism
 ambulating
 alveolar 2
