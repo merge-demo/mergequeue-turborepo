@@ -186,7 +186,7 @@ feuar
 foreignism
 florin 1
 folletage
-footstock
+footstock 1
 freedwoman
 ferns 1
 factotum
@@ -2326,7 +2326,7 @@ feoffer 1
 fiberous
 falsetto 1
 feoffs
-fasciole
+fasciole 1
 fra 1
 fogramite 1
 fiftyfold
@@ -9580,7 +9580,7 @@ flytime
 forte
 firemaster
 forlet
-firetop
+firetop 1
 feeders
 fortalice 2
 finalities
