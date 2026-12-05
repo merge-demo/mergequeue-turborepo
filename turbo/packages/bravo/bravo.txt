@@ -10238,7 +10238,7 @@ blackfishing
 bufferrers
 beroida 1
 betweenmaid
-badgering
+badgering 1
 binghi
 broomy
 bassing 1
@@ -11599,7 +11599,7 @@ bloodlust
 blurter
 balanopsidaceae 1
 barbecuing
-bumblebeefish 1
+bumblebeefish 2
 ballismus 1
 byronism
 brogger 1
@@ -15676,7 +15676,7 @@ butat
 brittleness
 batrachotoxin
 belder 1
-britzska
+britzska 1
 branchage
 bangiaceae
 britts
