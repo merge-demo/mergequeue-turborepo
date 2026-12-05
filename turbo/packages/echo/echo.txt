@@ -10227,7 +10227,7 @@ elzevirian 2
 elaborates
 extruders 1
 evansite
-epanorthosis
+epanorthosis 1
 errsyn
 experiences 1
 embedded 1
