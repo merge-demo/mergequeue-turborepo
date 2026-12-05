@@ -3287,7 +3287,7 @@ gelotoscopy
 glent 1
 grabbable
 glosseme
-gula 1
+gula 2
 gabback
 geneticists
 germanized 2
@@ -4558,7 +4558,7 @@ gymnanthes
 gluttonism 2
 grecianize 1
 giro
-glossae 1
+glossae 2
 gastronomist 1
 gillhooter 1
 germanyl
@@ -7779,7 +7779,7 @@ glycolipine
 gargoylish
 gisant
 gospeler
-geococcyx
+geococcyx 1
 garlandry
 glucase
 gunline
