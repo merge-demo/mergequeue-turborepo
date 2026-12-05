@@ -8285,7 +8285,7 @@ droob
 dieted
 dissimile
 disinvigorate 1
-defocus
+defocus 1
 dermatopathia
 diaguitas 1
 detestableness 1
@@ -11069,7 +11069,7 @@ denat
 dandyling
 decentness
 drakes
-drollness
+drollness 1
 daturas
 disennui 1
 disarms
@@ -12117,7 +12117,7 @@ decalin
 democratically
 duckiest
 dreggy
-denitrificant
+denitrificant 1
 dramaturgy 1
 disturbant
 discubitory
