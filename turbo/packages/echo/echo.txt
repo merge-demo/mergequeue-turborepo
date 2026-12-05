@@ -12870,7 +12870,7 @@ epicoelian
 enantioses
 ensile
 exotics 1
-exotoxic
+exotoxic 1
 exacerbate 1
 enlarger
 evaporation
