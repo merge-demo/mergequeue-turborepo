@@ -5518,7 +5518,7 @@ determiners
 discussive
 dictyosiphonaceae
 dedecoration
-deprisure
+deprisure 1
 diploses
 detering
 diamine
@@ -12464,7 +12464,7 @@ deboise
 demesne
 dislimb 1
 dicalcium
-disyllabized
+disyllabized 1
 discontinuations
 discourteousness
 disconform

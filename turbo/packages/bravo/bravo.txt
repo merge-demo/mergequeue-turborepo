@@ -5019,7 +5019,7 @@ battleship
 beermonger
 bumpoff
 beestings 2
-beefers
+beefers 1
 bouchon 1
 bombycilla
 breakfasters
@@ -7191,7 +7191,7 @@ bogglingly
 boxiana
 babylonism
 besra
-berhymes 1
+berhymes 2
 bullyboys
 bawling
 bevatron
