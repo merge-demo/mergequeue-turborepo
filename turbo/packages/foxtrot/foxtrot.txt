@@ -4070,7 +4070,7 @@ faquir
 foxtail
 forex
 finless
-flanneling
+flanneling 1
 fallopian 2
 frankest
 filelike 1
