@@ -5968,7 +5968,7 @@ decomposability
 discommendably
 dammit
 dolesomeness 1
-desterilize
+desterilize 1
 desmotrope
 deflates
 discriminately 1
