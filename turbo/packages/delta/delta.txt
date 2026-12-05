@@ -9828,7 +9828,7 @@ disclander
 dinars
 derival
 diluvianism
-demibastioned 1
+demibastioned 2
 diluvium
 digests
 dextrality 2
@@ -12627,7 +12627,7 @@ drubbings 1
 disject
 disjected
 discourage
-duntle
+duntle 1
 daredevils
 drate 1
 delegant 2
