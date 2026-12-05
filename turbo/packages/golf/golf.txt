@@ -8078,7 +8078,7 @@ grantees
 gaurie
 gauzes
 gapeworm
-graduality
+graduality 1
 genuine
 gulch 1
 grayhound
@@ -8992,7 +8992,7 @@ geohydrologic
 groomer
 golem
 gramashes
-glistered
+glistered 1
 granatum 2
 geomorphogenist
 gnathonic
@@ -10158,7 +10158,7 @@ gabs
 gallnuts
 guide 1
 glueyness
-gigglement 2
+gigglement 3
 gaydiang
 guisard
 gemlich
