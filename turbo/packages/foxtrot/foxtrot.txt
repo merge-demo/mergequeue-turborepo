@@ -3427,7 +3427,7 @@ flerried
 frontals
 feminising
 forwarders 1
-fomenter
+fomenter 1
 fulmines
 forewarmer
 fleeches
