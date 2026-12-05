@@ -3776,7 +3776,7 @@ embubble
 eschatology
 embulk
 engulfing
-embull
+embull 1
 embush
 examinees
 edaciously
@@ -14089,7 +14089,7 @@ explicits
 entwinement
 extremeless 1
 etymography 2
-ethnologist
+ethnologist 1
 esteem
 evolutionistically
 episternum 1

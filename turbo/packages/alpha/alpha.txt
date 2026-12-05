@@ -9523,7 +9523,7 @@ animals
 acinarious
 attemperate
 antivenins
-alternatively 1
+alternatively 2
 alternativeness
 acaleph
 alternatives 1
@@ -13114,7 +13114,7 @@ aniente
 anigh
 apprenticeship
 ablach
-alienize
+alienize 1
 antiparliament
 ascus
 anil
@@ -24845,7 +24845,7 @@ asafetida
 achenial
 ascidioida
 avolitional
-avouch
+avouch 1
 avouchable
 atmosphere
 anaptyxis 1
