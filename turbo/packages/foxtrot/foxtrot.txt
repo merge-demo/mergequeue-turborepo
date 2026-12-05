@@ -10781,7 +10781,7 @@ fibrovasal
 frutex 1
 fruticetum
 fecklessness 1
-foreinclined
+foreinclined 1
 fileting
 fouth 1
 fleechment
