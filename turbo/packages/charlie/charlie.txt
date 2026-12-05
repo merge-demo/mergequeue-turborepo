@@ -3424,7 +3424,7 @@ centon 1
 cedarware
 caprificate 1
 canyon
-caprifig
+caprifig 1
 caprifole
 caprifoliaceae
 caprifolium
