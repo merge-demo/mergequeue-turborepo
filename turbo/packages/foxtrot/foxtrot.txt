@@ -540,7 +540,7 @@ fawnery 1
 falcunculus
 foolocracy
 falderals 1
-flossed 2
+flossed 3
 fussier
 familiarity 1
 forewarn 1
@@ -10774,7 +10774,7 @@ frustum
 frutage
 ferren
 faithlessly 1
-footraces 2
+footraces 3
 folious
 firedragon
 fibrovasal
@@ -11261,7 +11261,7 @@ frontispieces 1
 funmaking
 frictions
 flit 1
-flakeless
+flakeless 1
 famble
 faciest
 featherwork
