@@ -13415,7 +13415,7 @@ disquisite
 dermophlebitis 1
 distillment
 diazotic
-diarsenide
+diarsenide 1
 disesteem
 decolourize
 disecondary
