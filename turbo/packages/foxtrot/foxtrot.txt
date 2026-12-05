@@ -1089,7 +1089,7 @@ ferrumination
 faculae
 fontinalaceous
 fam
-foolhardily
+foolhardily 1
 finkel
 fellatrixes
 fudgy 1
@@ -3486,7 +3486,7 @@ forjaskit
 forpined 1
 finnic
 fluctuated
-fended
+fended 1
 fustanella 1
 federary
 figurable
