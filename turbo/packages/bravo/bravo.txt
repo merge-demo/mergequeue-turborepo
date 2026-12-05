@@ -7630,7 +7630,7 @@ bewhiten
 bedrivel 2
 bewhore
 bayong
-bewidow
+bewidow 1
 boke
 breaming
 bemad
