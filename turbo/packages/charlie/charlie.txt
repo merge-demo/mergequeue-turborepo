@@ -6236,7 +6236,7 @@ cauldrons
 cottar
 caulds 1
 camize
-coryzal
+coryzal 1
 caulescent
 caulicle
 castrated 1
@@ -8325,7 +8325,7 @@ chalot
 chaloupe
 cowpunch
 chaluka 1
-catacrotic
+catacrotic 1
 chalumeau
 carnalism
 collegium
