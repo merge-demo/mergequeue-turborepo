@@ -8606,7 +8606,7 @@ deadbeat 1
 dehydrant
 drainless
 duckhouse
-deficit
+deficit 1
 dyarchies
 disjunctor
 davis
@@ -17711,7 +17711,7 @@ deuteroelastose 2
 decaffeinating
 duodecagon
 disinvestiture
-dubber
+dubber 1
 dingus 1
 drabnesses
 dubbin

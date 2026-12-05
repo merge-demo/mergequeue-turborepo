@@ -4997,7 +4997,7 @@ goalkeeper
 golconda
 graduses
 gentility 1
-gecarcinus
+gecarcinus 1
 gv
 gustful
 gularis
@@ -7735,7 +7735,7 @@ gabeller
 grete 1
 gabbais 1
 gemmiferous 1
-grandaunts
+grandaunts 1
 geogony
 graithly 1
 guatemalans 1
