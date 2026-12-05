@@ -2274,7 +2274,7 @@ exormia
 eyelets
 endolymph
 excretal 1
-eger 1
+eger 2
 encased 2
 egest
 ester
