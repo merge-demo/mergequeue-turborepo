@@ -645,7 +645,7 @@ gonangial
 gabionage
 gemmaceous
 gerodontia 1
-gasometry 2
+gasometry 3
 globous
 gestatorial
 gnarled
@@ -7028,7 +7028,7 @@ gliocyte 1
 gutturopalatal
 gelidity 1
 genetous
-ganglioneure
+ganglioneure 1
 ganisters 2
 goosegog 1
 glycerizin 1
