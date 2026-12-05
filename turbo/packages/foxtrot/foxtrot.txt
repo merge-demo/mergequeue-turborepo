@@ -6474,7 +6474,7 @@ foldskirt
 fortifying
 flexuousness
 floggingly 1
-fierabras 1
+fierabras 2
 flytail
 fluting
 freakishly
@@ -8237,7 +8237,7 @@ feldspars 1
 fistulated
 fulltime
 feckly
-fructuose
+fructuose 1
 forgettably
 faverole 1
 fractionalizing
@@ -10863,7 +10863,7 @@ functionless
 fontanels
 furoin
 fishpool 1
-forficate 1
+forficate 2
 flaminian
 fortified
 fumblingly 1

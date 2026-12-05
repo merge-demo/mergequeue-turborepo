@@ -10236,7 +10236,7 @@ dismettled
 dowed
 doggonedest
 discocephalous
-dusts
+dusts 1
 deconcentrating
 disaccustom
 doornail
@@ -17620,7 +17620,7 @@ dopants
 democratism
 diaphragms 1
 destructibleness 2
-dichotomisation
+dichotomisation 1
 disgraced
 druses
 delimitize
