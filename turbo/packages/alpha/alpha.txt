@@ -21686,7 +21686,7 @@ assaultable
 antimissioner 2
 astrospectroscopic
 acetylenogen
-antiquer
+antiquer 1
 assaulter
 attainably 1
 amphibological 1
@@ -25034,7 +25034,7 @@ awned
 angelhood 1
 awner
 acquires
-androgynary
+androgynary 1
 achilary
 akala
 awnless
