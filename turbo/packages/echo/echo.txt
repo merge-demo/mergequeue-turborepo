@@ -3400,7 +3400,7 @@ egoist 1
 embargoes
 endocrinologist 1
 euryphage
-enc
+enc 1
 eavedropper 1
 embark 2
 epichorial 1
