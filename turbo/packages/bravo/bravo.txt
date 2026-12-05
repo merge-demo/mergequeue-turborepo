@@ -5706,7 +5706,7 @@ burbush
 belemnitic
 bairnlier
 belemnoid
-belayed
+belayed 1
 bambinos
 bowssen
 blepharelcosis
@@ -9621,7 +9621,7 @@ budgets
 babool
 bothridium
 barque
-burucha
+burucha 1
 bogue
 bluejack
 battlements
