@@ -9085,7 +9085,7 @@ erythrolein 1
 enteromorpha 1
 ennobled 1
 eschalots
-eyrer
+eyrer 1
 equitangential
 expulse
 endoscopic 2
@@ -12752,7 +12752,7 @@ eloah
 epidemiologically 1
 emulatively 1
 epilogism
-ethers
+ethers 1
 enterococcal
 epistomian 1
 electroindustrial
