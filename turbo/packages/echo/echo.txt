@@ -822,7 +822,7 @@ eral 1
 excrescent 1
 extremest 1
 extradecretal 2
-encrust 1
+encrust 2
 ectypography
 epitheton
 epop
@@ -10901,7 +10901,7 @@ euktolite 1
 evolutoid 1
 euphory 1
 enchondrosis 1
-euphoriant 1
+euphoriant 2
 eaglewood 1
 euploidies
 euphorically 1

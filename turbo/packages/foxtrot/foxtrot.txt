@@ -6147,7 +6147,7 @@ finnicking
 flowingness
 flirting
 forestless
-flowmeter
+flowmeter 1
 facilitates
 fimetarious 2
 forcement
@@ -10975,7 +10975,7 @@ fructifying
 frey
 finally
 fluework 1
-fallfish 1
+fallfish 2
 firmless 1
 fisc 2
 freesias 1
