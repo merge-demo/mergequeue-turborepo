@@ -6565,7 +6565,7 @@ adjunctive
 afterripening
 arbalestre
 apocarpous 1
-anoraks
+anoraks 1
 acknowledgment 1
 asperge
 asplanchnic
