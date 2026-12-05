@@ -13,7 +13,7 @@ cabaho
 cabal
 condylarthrous 1
 cryptostoma
-chevance
+chevance 1
 chaenomeles
 cows
 crease
@@ -27633,7 +27633,7 @@ cowboy
 cowbrute
 cervicolumbar 1
 crenellate
-cowcatchers
+cowcatchers 1
 cancelling
 codhead
 cowed
