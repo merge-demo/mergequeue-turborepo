@@ -1486,7 +1486,7 @@ decidual 1
 dracma 1
 dcb
 depressure
-deaccessioning
+deaccessioning 1
 drawbolt 1
 dingbats
 decollimate
