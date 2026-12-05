@@ -7080,7 +7080,7 @@ electrophoric
 earnest
 enchainments 1
 epiplankton
-evadible 2
+evadible 3
 extemporizing
 envaye
 episcenia
@@ -10963,7 +10963,7 @@ eremites 1
 endocervicitis
 excludes
 electrizing
-eurhythmic 1
+eurhythmic 2
 echeloot 1
 eoside
 eigenfrequency 1

@@ -3855,7 +3855,7 @@ discommunity
 decumbiture
 designating
 deceleron 1
-discomedusan
+discomedusan 1
 disherits
 dekameters
 decumani
@@ -12117,7 +12117,7 @@ decalin
 democratically
 duckiest
 dreggy
-denitrificant
+denitrificant 1
 dramaturgy 1
 disturbant
 discubitory
