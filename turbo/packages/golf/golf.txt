@@ -10175,7 +10175,7 @@ giglots
 granulated 1
 governable
 gloriana 2
-genethliac 1
+genethliac 2
 grovelings
 guido
 ganglioneuroma 1
