@@ -8459,7 +8459,7 @@ bedaze
 balita 1
 blams
 blackcoat
-bikkurim 1
+bikkurim 2
 biosynthetically
 balkier 1
 biogenous
@@ -14381,7 +14381,7 @@ brionies
 brutedom
 burry
 braies
-bleeping 1
+bleeping 2
 busticate 1
 bewared
 blockishness
