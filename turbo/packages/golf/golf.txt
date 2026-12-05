@@ -703,7 +703,7 @@ gynandromorphous 2
 greeters
 gaspereaus
 grunters
-galoshe
+galoshe 1
 gimmals
 grassworm
 goldney 3
@@ -7322,7 +7322,7 @@ graphs
 gaberlunzie
 gymnospermic
 gluon
-gymnolaema
+gymnolaema 1
 gnawers
 gougingly
 goldlike
