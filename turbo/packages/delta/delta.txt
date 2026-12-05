@@ -7638,7 +7638,7 @@ detestability
 deray
 drawers
 diffusional
-develops
+develops 1
 dispermic
 devels
 devenustate
@@ -9612,7 +9612,7 @@ dihydroergotamine
 destructs
 diplexer
 dipoles
-dexterous
+dexterous 1
 dihydrostreptomycin
 dihydrotachysterol
 dhaks
