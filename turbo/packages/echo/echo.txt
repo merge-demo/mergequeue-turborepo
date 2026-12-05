@@ -12374,7 +12374,7 @@ erythrocatalysis
 elderbrotherhood 1
 exhaust
 erythrulose
-exhausted
+exhausted 1
 essenize 1
 energiatye
 emendates
