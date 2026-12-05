@@ -6469,7 +6469,7 @@ equators
 enswathement 1
 elementariness 1
 embowered
-evidently
+evidently 1
 ephelis 1
 envisaging
 epistropheal
