@@ -9148,7 +9148,7 @@ etiolating
 eldern
 episplenitis 1
 exumbrella
-esrog
+esrog 1
 ermanrich
 endotheca
 entailer
@@ -11950,7 +11950,7 @@ enunciable
 enlisting 1
 elsehow
 epistemophiliac
-excises 1
+excises 2
 excystment 2
 encinal 1
 emirs 1
