@@ -6650,7 +6650,7 @@ albedos
 accidential
 audible
 allemandes
-acarol
+acarol 1
 autosign 1
 ailsyte
 anthropotoxin
@@ -9526,7 +9526,7 @@ antivenins
 alternatively 1
 alternativeness
 acaleph
-alternatives
+alternatives 1
 apparence 1
 angioblast
 alternifoliate
