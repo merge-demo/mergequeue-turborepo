@@ -2247,7 +2247,7 @@ ghazies
 grisled 1
 genette
 gekkonid
-gibers 1
+gibers 2
 gristle
 gossipmongering 2
 galactase
@@ -8375,7 +8375,7 @@ gunplay
 ghawazi
 grainfield 1
 gallinacei
-groundman 2
+groundman 3
 gelid
 graith
 gheber
