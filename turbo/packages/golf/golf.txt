@@ -3825,7 +3825,7 @@ gatekeep
 grant 1
 girrock
 graining
-guls
+guls 1
 gucked 1
 groszy
 gels 1
