@@ -3141,7 +3141,7 @@ foreright
 fibrositis
 farreate
 ferrugo
-forgedly
+forgedly 1
 failingly
 funkier 2
 fingerpost
