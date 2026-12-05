@@ -1112,7 +1112,7 @@ exsanguinated 1
 encatarrhaphy
 ejectee
 estragon
-enarm 1
+enarm 2
 elemental
 endopterygotic
 epacts
@@ -12706,7 +12706,7 @@ exodontics 1
 estrogenically
 etoffe
 exonian
-exonerator
+exonerator 1
 eudiometer 1
 elmer
 everbearer

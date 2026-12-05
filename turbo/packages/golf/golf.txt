@@ -5038,7 +5038,7 @@ glycan
 guilders 1
 gravery
 glassmaking 2
-gunfought
+gunfought 1
 glyc
 grav
 gomerec
@@ -7020,7 +7020,7 @@ gazy 1
 garava
 gunther
 geikia
-geometricians
+geometricians 1
 gesellschaft 1
 genericalness
 grayly 1
