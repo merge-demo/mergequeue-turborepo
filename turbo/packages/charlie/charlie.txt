@@ -2497,7 +2497,7 @@ candidness
 candidnesses
 chrismatine
 crawlie
-cantorial
+cantorial 1
 coasters
 candies
 candying
