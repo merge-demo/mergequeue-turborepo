@@ -8620,7 +8620,7 @@ alkoxid 1
 architectonically
 averruncation
 atmophile
-allegations
+allegations 1
 allegers
 anthophyllite
 antiatheistical
@@ -10318,7 +10318,7 @@ abessive 1
 amellus
 anthozooid
 alumine
-amen
+amen 1
 agathosma
 ammonocarbonic
 amenability 1
