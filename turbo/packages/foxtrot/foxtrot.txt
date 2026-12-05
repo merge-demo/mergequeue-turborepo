@@ -6218,7 +6218,7 @@ fluoarsenate
 ferromagnet
 fld
 flatfooting 2
-fustigation 1
+fustigation 2
 fearing
 febronianism 2
 fanteague
