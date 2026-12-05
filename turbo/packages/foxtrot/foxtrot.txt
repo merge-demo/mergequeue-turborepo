@@ -8637,7 +8637,7 @@ freesia 2
 flatfooted
 flaunters
 fryers
-furicane
+furicane 1
 flapless 3
 fathomable 1
 forthgaze 1
@@ -9356,7 +9356,7 @@ footgears
 flarfishes
 firkins
 flatways
-fecal
+fecal 1
 fileted
 foredispose
 fantastical
