@@ -1685,7 +1685,7 @@ gastrograph
 gamebag 1
 gazetteerish
 gordioidea
-glories
+glories 1
 gane
 grassquit
 grooved 1
