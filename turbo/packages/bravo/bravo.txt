@@ -8022,7 +8022,7 @@ beebees
 bardier
 bum
 beauteousness
-berstel 1
+berstel 2
 bilineate
 biceps
 bibliopolism
@@ -17678,7 +17678,7 @@ bylaws
 brodyaga
 balancement 1
 bevomits
-birgus
+birgus 1
 blackfin
 blueings
 bonuses 2
@@ -17687,7 +17687,7 @@ burleycue
 burlesquer
 boviculture
 burlesquing 1
-burlet
+burlet 1
 butterfly
 biotically
 badmen
