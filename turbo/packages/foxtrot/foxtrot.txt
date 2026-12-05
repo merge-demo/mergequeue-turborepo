@@ -10927,7 +10927,7 @@ frighten 1
 foilable
 federacy
 fiscalizing
-fullonian
+fullonian 1
 forweep
 ferrying 3
 froust
