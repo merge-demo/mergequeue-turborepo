@@ -10652,7 +10652,7 @@ generalizeable
 gurgitation
 gasolines 2
 gametogony 1
-gladius
+gladius 1
 goatsbane 1
 galp
 gazaboes 1
