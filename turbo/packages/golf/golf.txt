@@ -2245,7 +2245,7 @@ grounders
 globetrotting
 ghazies
 grisled 1
-genette
+genette 1
 gekkonid
 gibers 2
 gristle
