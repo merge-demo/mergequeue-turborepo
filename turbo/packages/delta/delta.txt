@@ -6736,7 +6736,7 @@ detachments
 dahlias
 desinence
 desinent
-desinential
+desinential 1
 defectious
 desynonymize
 decorticating
