@@ -1593,7 +1593,7 @@ corrobboree
 callorhynchidae
 callosal 1
 carbonized
-chronographs
+chronographs 1
 callose
 crafts
 calloses
