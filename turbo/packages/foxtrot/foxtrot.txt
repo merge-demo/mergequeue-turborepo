@@ -588,7 +588,7 @@ flagstaff
 frighteningly 1
 furmety
 forelocks 1
-faufel
+faufel 1
 forlornity 1
 fallowist
 foretasted
@@ -4664,7 +4664,7 @@ fibroreticulate
 fortitudes
 fixer
 freshhearted
-fixidity
+fixidity 1
 fauchard 1
 fixing
 fister
@@ -8749,7 +8749,7 @@ foenngreek 1
 flossification
 forthbring
 frizzlier 1
-frontosphenoidal 1
+frontosphenoidal 2
 fulfills
 flancard
 foxie
