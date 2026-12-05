@@ -15741,7 +15741,7 @@ dorm
 donec
 downlie 2
 doggoneder
-dormancies
+dormancies 1
 dormers
 dormette
 desolator
