@@ -525,7 +525,7 @@ dawen
 dalton
 denomination
 dermaskeleton
-darn
+darn 1
 dama
 damageability
 damageably
@@ -1264,7 +1264,7 @@ datively
 dreamlore
 danthonia 1
 dusted 1
-diazoic
+diazoic 1
 denari
 datives
 deplane
@@ -11448,7 +11448,7 @@ dekaliter
 dishier
 diplodia
 dicarboxylic 2
-deployments 1
+deployments 2
 disaccharid
 discoideae
 despatchers
