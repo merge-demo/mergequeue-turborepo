@@ -632,7 +632,7 @@ clara
 cataclasis
 chinchiness
 caeremoniarius
-coynye 1
+coynye 2
 callate
 coatimundi
 caesardom
@@ -2242,7 +2242,7 @@ camuning
 cholecystolithotripsy 1
 camus
 camused 1
-camuses
+camuses 1
 cornemuse
 curricled
 coodle
