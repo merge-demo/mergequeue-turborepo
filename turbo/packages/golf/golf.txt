@@ -5038,7 +5038,7 @@ glycan
 guilders
 gravery
 glassmaking 2
-gunfought
+gunfought 1
 glyc
 grav
 gomerec
