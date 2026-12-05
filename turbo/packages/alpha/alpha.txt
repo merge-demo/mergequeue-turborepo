@@ -3284,7 +3284,7 @@ axal
 acutilobate 2
 articulation
 arterioarctia
-acutiplantar
+acutiplantar 1
 autoluminescence
 acrylate 1
 assassin
