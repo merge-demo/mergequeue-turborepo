@@ -3012,7 +3012,7 @@ backwinded
 burrel
 barroom
 barruly
-bedumb
+bedumb 1
 barsac
 backhatch
 beaveries
