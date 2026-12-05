@@ -3107,7 +3107,7 @@ dingey
 doorbell 1
 dinnery
 defeated
-demisemitone
+demisemitone 1
 downs
 diluviate
 dissimulated
