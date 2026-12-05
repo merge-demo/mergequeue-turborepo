@@ -12353,7 +12353,7 @@ cinchonia
 chillagite
 chromatographic
 chromatographically
-cuticularize
+cuticularize 1
 chromatolysis
 conquerable 1
 chromatolytic
