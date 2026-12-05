@@ -6257,7 +6257,7 @@ dermestid
 dermatoneural
 dextrogyration 1
 deject
-delight
+delight 1
 debit
 disseminating
 danubian
