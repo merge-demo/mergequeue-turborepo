@@ -9929,7 +9929,7 @@ droved
 declassee
 diolefine
 droner
-diminution
+diminution 1
 deeplier 1
 didactics 1
 dramaturgist 1
