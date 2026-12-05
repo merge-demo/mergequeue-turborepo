@@ -449,7 +449,7 @@ glucic
 gemsbucks
 gamosepalous 1
 gardenable
-grapefruits
+grapefruits 1
 generalship
 grimace 1
 garrote
