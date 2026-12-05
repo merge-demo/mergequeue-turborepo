@@ -9734,7 +9734,7 @@ boisseau
 bismerpund
 buoyages 1
 bipartisanism
-bewitch 1
+bewitch 2
 bourette
 bismite
 bankrupcy
@@ -11119,7 +11119,7 @@ barlafumble
 blockboard
 beblain
 bavaroy 1
-ballyhooer
+ballyhooer 1
 brazilette 1
 bezoar
 blocked 1
@@ -15741,7 +15741,7 @@ breakfront 2
 broadsiding
 broadspread 1
 broadsword 1
-bamangwato
+bamangwato 1
 bromethyl
 betorcin
 besuit 1
