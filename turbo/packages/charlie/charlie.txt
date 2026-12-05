@@ -8768,7 +8768,7 @@ countermine 1
 chappies
 cantle
 collop
-chappin
+chappin 1
 chartlet
 competes
 catchplate 1
@@ -25570,7 +25570,7 @@ corpn
 corpora
 corporacy
 corporacies
-calcic
+calcic 1
 corporalcy
 corporale 1
 corporalism
