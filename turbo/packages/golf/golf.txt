@@ -3159,7 +3159,7 @@ geoscopic
 geosphere
 guerilla 1
 geochronologist
-guardiancy 1
+guardiancy 2
 germina
 ge 2
 gynophore 1
