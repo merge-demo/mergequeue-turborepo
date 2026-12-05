@@ -7843,7 +7843,7 @@ copperplate
 cyclorrhaphous
 clinician
 cession
-clapotis
+clapotis 1
 cessionaire 1
 castaway
 cessor

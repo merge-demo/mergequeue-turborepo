@@ -5486,7 +5486,7 @@ explait
 energizers
 eyrant
 eosinophilia
-elasmosaurus
+elasmosaurus 1
 eventlessness
 esterifiable
 epiploic
