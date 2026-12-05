@@ -11488,7 +11488,7 @@ bluesman
 bromisms
 bathflower
 beaverkill 1
-bluesmen
+bluesmen 1
 bluestems
 beguiles
 bigeneric 3
@@ -12803,7 +12803,7 @@ bullfice
 baskerville
 bookward 1
 bookwards 1
-byronite
+byronite 1
 bookworm
 booleys
 bardy

@@ -1359,7 +1359,7 @@ ebcdic
 excludability
 earlocks
 emarginula
-ethylated 1
+ethylated 2
 enopla
 eucalyptol
 echelon
@@ -3758,7 +3758,7 @@ embryoism 1
 embryon 2
 ethnish
 endoceratite 1
-eyeglasses
+eyeglasses 1
 ejulate
 embrowning
 embrues 1
