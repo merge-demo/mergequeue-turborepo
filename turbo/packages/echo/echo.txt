@@ -2893,7 +2893,7 @@ escalators
 eleven 1
 extirpates 1
 eegrass
-entrancingly
+entrancingly 1
 enthrall
 erzahler 1
 epitheliomuscular 1
