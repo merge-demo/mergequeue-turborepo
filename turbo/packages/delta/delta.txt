@@ -14345,7 +14345,7 @@ ditty 2
 disdaining 1
 decardinalize
 dispassionate
-didymoid
+didymoid 1
 decrial
 defervescent
 dittying
@@ -16716,7 +16716,7 @@ dramming 1
 dioecious
 darning 1
 debridement
-dorrbeetle
+dorrbeetle 1
 downlinking
 distributedly
 drammock
