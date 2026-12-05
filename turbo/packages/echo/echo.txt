@@ -10142,7 +10142,7 @@ eupion 1
 exemplifier 1
 endive
 earstone 2
-epithalami
+epithalami 1
 errs
 expositress 2
 enumerators 1
@@ -11846,7 +11846,7 @@ eustacy
 excavator
 enlace
 excave
-eructated
+eructated 1
 extancy
 elutes
 exceeded
