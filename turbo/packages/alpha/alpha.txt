@@ -6498,7 +6498,7 @@ anthemed 1
 ahmed 2
 atrienses
 asphalted
-aholds
+aholds 1
 ahom
 achromia
 ahu
@@ -12605,7 +12605,7 @@ algae
 amorists
 anepithymia 1
 awnlike
-ardennite
+ardennite 1
 antidoron
 appenditious
 aligns
@@ -18556,7 +18556,7 @@ abolishers
 abaca
 antinion
 aphrodisian
-animists 1
+animists 2
 apostrophise 1
 androseme
 arborous
