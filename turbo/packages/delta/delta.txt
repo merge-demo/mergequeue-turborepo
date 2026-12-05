@@ -1975,7 +1975,7 @@ diarrhoeic
 diced
 dermatoma 1
 drover 1
-demyelinate
+demyelinate 1
 deflection 2
 descloizite
 disbenchment
@@ -6682,7 +6682,7 @@ designates
 dacron
 dimedone
 dispeopled
-decapetalous
+decapetalous 1
 disacidify
 dealt
 dilaceration
@@ -14273,7 +14273,7 @@ ditchless
 ditchwater
 downdraft
 downplaying
-descamisados
+descamisados 1
 diter 1
 diluter
 ditertiary
@@ -16808,7 +16808,7 @@ dissenters
 dreeing
 disconsonant
 difficult
-devaluated
+devaluated 1
 drawcut
 drawee
 disboscation
