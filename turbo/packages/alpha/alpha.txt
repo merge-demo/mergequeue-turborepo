@@ -10255,7 +10255,7 @@ attorneys
 appendaged
 abray
 amebiform
-anteflexion
+anteflexion 1
 avadana
 alexipyretic
 ambitendent
@@ -14898,7 +14898,7 @@ arnoldist
 aburagiri
 ankaratrite
 ambassadress
-afflictive 2
+afflictive 3
 anticlerical
 anticlericalism
 acidophilous
