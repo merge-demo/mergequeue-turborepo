@@ -533,7 +533,7 @@ favoredness
 fleeces
 forfeiter 1
 factitial
-funambulant
+funambulant 1
 falcons
 falculate
 fawnery 1
@@ -1089,7 +1089,7 @@ ferrumination
 faculae
 fontinalaceous
 fam
-foolhardily
+foolhardily 1
 finkel
 fellatrixes
 fudgy 1
@@ -3486,7 +3486,7 @@ forjaskit
 forpined 1
 finnic
 fluctuated
-fended
+fended 1
 fustanella 1
 federary
 figurable
@@ -6334,7 +6334,7 @@ fixup 1
 fluvio
 floppies 1
 fretten 1
-fluoresceine 1
+fluoresceine 2
 flameless
 factionism 1
 fragrantness
