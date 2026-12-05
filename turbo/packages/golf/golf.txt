@@ -3159,7 +3159,7 @@ geoscopic
 geosphere
 guerilla 1
 geochronologist
-guardiancy 1
+guardiancy 2
 germina
 ge 2
 gynophore 1
@@ -3239,7 +3239,7 @@ genuses
 goldminer
 graywacke
 gruellers 1
-glucemia
+glucemia 1
 geometrising
 geosynclines 2
 goetical 2

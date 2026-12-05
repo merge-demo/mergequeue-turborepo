@@ -16909,7 +16909,7 @@ clumsy
 cloyer
 clumsiest
 clumsily
-coenosteal
+coenosteal 1
 cochlospermum
 choule
 chondromyoma
@@ -25022,7 +25022,7 @@ cordillera
 carbonizes
 cordilleran
 cordilleras
-cordlessly
+cordlessly 1
 crucifyfied
 cordlike
 configured
