@@ -4575,7 +4575,7 @@ gapa 1
 girthing 2
 gaudeamus 2
 gyrodactylus 1
-grapeshot
+grapeshot 1
 gustatorially
 gallup
 greenheart
@@ -7525,7 +7525,7 @@ gallycrow
 ganocephalous
 gilaki 1
 galinaceous
-guserid
+guserid 1
 greywether 1
 gigglier
 gynecophoric
@@ -8754,7 +8754,7 @@ greenswarded
 greenware
 giveth 1
 greenwoods
-geophilus
+geophilus 1
 gekko 1
 ghostess 1
 gulfs

@@ -15622,7 +15622,7 @@ brist 1
 bombproof
 bristled
 bakhtiari
-bavarian
+bavarian 1
 biomagnetism
 burlaps
 biopsychical
