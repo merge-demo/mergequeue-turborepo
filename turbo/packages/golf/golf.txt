@@ -1867,7 +1867,7 @@ gawkihood
 graphemics
 grecizing 1
 gossip
-generalissima
+generalissima 1
 gyrostabilized 1
 gleir
 graptolithina
