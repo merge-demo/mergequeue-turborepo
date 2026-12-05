@@ -6236,7 +6236,7 @@ cauldrons
 cottar
 caulds 1
 camize
-coryzal
+coryzal 1
 caulescent
 caulicle
 castrated 1
@@ -18260,7 +18260,7 @@ claspt
 colpoplastic
 coffinless
 consoled
-chalcographer 1
+chalcographer 2
 coffinmaking
 coffins 1
 coffled

@@ -7851,7 +7851,7 @@ alecost
 alectoria
 agroof
 ateleiosis
-aprosopia
+aprosopia 1
 argumentive
 arbors
 allez
@@ -19292,7 +19292,7 @@ archpresbyter
 archbishopess
 another
 axonometry
-anlas
+anlas 1
 arenicolite
 anagrammed
 arenilitic 1
