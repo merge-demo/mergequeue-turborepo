@@ -2340,7 +2340,7 @@ dillweed 1
 dysgenesis
 dechlorinated
 dee
-discocarp 1
+discocarp 2
 diplographic
 dechristianization
 diluted 1
@@ -4074,7 +4074,7 @@ decimalise
 despeche
 diagenetically
 doggerelled
-delinter
+delinter 1
 deliquiate 1
 deliquium
 demisolde 1
@@ -9929,7 +9929,7 @@ droved
 declassee
 diolefine
 droner
-diminution
+diminution 1
 deeplier 1
 didactics 1
 dramaturgist 1

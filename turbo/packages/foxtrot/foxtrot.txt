@@ -1825,7 +1825,7 @@ folkmots
 flak
 flaithship 2
 frustules 1
-fanfarade
+fanfarade 1
 flyspecks
 fiddler
 fastener
