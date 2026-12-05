@@ -8413,7 +8413,7 @@ earflaps 1
 epinasties
 exchange 1
 evisceration
-equip
+equip 1
 eglogue
 endothecate 1
 entemple 1
