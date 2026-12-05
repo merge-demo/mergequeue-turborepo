@@ -778,7 +778,7 @@ fezzan
 fibroangioma
 frier 2
 ferv 3
-frequently
+frequently 1
 forelouper 1
 fibreboard 1
 footbridge
@@ -9315,7 +9315,7 @@ fastidiousness
 fireguard
 freaks
 foreschool
-francophil
+francophil 1
 flocci
 folcgemot
 flurriment 2

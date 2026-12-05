@@ -155,7 +155,7 @@ bolshevists
 backflap 1
 babloh
 babools
-baboonery 1
+baboonery 2
 baboonish
 butteraceous
 blowzed
@@ -9525,7 +9525,7 @@ byrlawman
 boatbill
 bioinstrumentation
 bathymeter
-basaltine
+basaltine 1
 bemedaled
 bashes 1
 birma
