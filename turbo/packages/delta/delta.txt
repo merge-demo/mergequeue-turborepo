@@ -3327,7 +3327,7 @@ drumslade
 diversifolious
 dissatisfiedness
 deuteronomical
-deflations 1
+deflations 2
 disconfirmed
 desolator
 disperser
@@ -17309,7 +17309,7 @@ decrypts
 disrelated
 dubitation
 dronage
-discovenant
+discovenant 1
 dronepipe
 decurion
 deduct 1
