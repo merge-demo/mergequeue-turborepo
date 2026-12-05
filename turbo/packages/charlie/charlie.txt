@@ -9346,7 +9346,7 @@ chauvinist
 chauvinistic
 clysis
 cumbrance
-colds
+colds 1
 chavante
 chavantean 1
 chavel
@@ -24168,7 +24168,7 @@ cibarium
 consimilating
 convictism
 cresolin
-connexive
+connexive 1
 crystallisable
 convictment
 convicts
