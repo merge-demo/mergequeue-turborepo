@@ -10036,7 +10036,7 @@ eterne
 endangerment
 escargots 1
 eternisation
-elegious
+elegious 1
 extradural
 entomological 1
 epicuticle 1
