@@ -9339,7 +9339,7 @@ aloxite
 alpacas 1
 alpargata
 avertive
-abscind 1
+abscind 2
 alpax
 auris
 alpeen
