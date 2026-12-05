@@ -4604,7 +4604,7 @@ exrupeal
 erethizontidae
 equitably
 epilimnion
-echevin
+echevin 1
 exeunt
 elucubrate
 excellent
@@ -7680,7 +7680,7 @@ expoundable
 epideistic 1
 enthymematical
 enfeebler
-eriocaulaceous 1
+eriocaulaceous 2
 estrus
 emptier
 extruder 1
