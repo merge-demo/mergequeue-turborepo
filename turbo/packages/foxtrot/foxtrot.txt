@@ -10269,7 +10269,7 @@ froise
 frokin
 fleetness
 feme 2
-filum
+filum 1
 felons 1
 fistinut 1
 frolic
@@ -10687,7 +10687,7 @@ fidicinal 1
 flatulent
 foodstuffs
 fieldworker
-flagless
+flagless 1
 fist
 footler
 famish
