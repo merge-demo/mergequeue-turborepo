@@ -1338,7 +1338,7 @@ especial 1
 explosives 1
 eelspear
 effeminising
-effeminize
+effeminize 1
 effeminizing 1
 exhibitionize 1
 electrogilding 1
