@@ -11638,7 +11638,7 @@ frizzled
 fineness 1
 fructoses
 frized
-feists
+feists 1
 flyability 1
 fustiness
 fridila
