@@ -3801,7 +3801,7 @@ epilogs
 electives 1
 estonia
 entrusts
-emeers 1
+emeers 2
 emeership
 emend
 exscribe
@@ -7092,7 +7092,7 @@ exurbanites
 extortion
 effusely
 extemporaneously
-endpaper
+endpaper 1
 envelops 1
 euphorbiaceous 1
 enduing 1
