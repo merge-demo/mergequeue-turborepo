@@ -7074,7 +7074,7 @@ epapophysial
 evejar 1
 estivage
 estuous
-edicule 1
+edicule 2
 equiprobability
 electrophoric
 earnest
