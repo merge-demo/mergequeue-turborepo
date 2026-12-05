@@ -525,7 +525,7 @@ dawen
 dalton
 denomination
 dermaskeleton
-darn
+darn 1
 dama
 damageability
 damageably
@@ -15741,7 +15741,7 @@ dorm
 donec
 downlie 2
 doggoneder
-dormancies
+dormancies 1
 dormers
 dormette
 desolator
