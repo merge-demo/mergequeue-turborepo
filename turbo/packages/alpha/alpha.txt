@@ -13398,7 +13398,7 @@ annalistic
 antiinflammatory
 ankylodontia
 assumption 1
-auditress
+auditress 1
 ankylopodia
 alamiqui 1
 acridest 1
@@ -19448,7 +19448,7 @@ anlaute
 aplopappus 1
 aphelilions
 allottees 1
-asymbolia
+asymbolia 1
 astrophysics
 argify
 argyle

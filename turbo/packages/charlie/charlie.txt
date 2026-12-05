@@ -29856,7 +29856,7 @@ compatience 1
 columellar
 cowslipped 1
 candys
-callow
+callow 1
 chronogrammatist
 crossbeam
 clarifications

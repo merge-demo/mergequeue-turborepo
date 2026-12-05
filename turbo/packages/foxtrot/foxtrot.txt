@@ -2127,7 +2127,7 @@ funnel
 favours 1
 forloin 1
 foddered 1
-fellatrice
+fellatrice 1
 fluoresage 1
 frigate 1
 fletch
@@ -6387,7 +6387,7 @@ fluorimetric 1
 fluorobenzene
 fructifies 1
 frizing 1
-foreship
+foreship 1
 frivoled
 frogeye 1
 fluoaluminate 1
