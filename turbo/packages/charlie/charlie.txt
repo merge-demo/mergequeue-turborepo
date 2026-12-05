@@ -9063,7 +9063,7 @@ cordia
 charpit
 canape
 charpoys
-costing
+costing 1
 cirmcumferential
 charqui 1
 canelike 1
