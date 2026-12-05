@@ -9737,7 +9737,7 @@ erythropoiesis
 extravertish 1
 esdragol
 epimorphic 1
-esselenian
+esselenian 1
 emotionable 1
 eomecon
 eastlings
