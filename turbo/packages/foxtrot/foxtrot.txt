@@ -3125,7 +3125,7 @@ folies
 fibromyoma
 full 1
 fakir
-funduline
+funduline 1
 forbearing
 fibromyotomy 1
 feuding
@@ -3167,7 +3167,7 @@ fibulae
 floodcock 1
 fishman
 furanoses
-footballist 1
+footballist 2
 firma
 ficaries 1
 falconiformes
@@ -7903,7 +7903,7 @@ forgivenesses
 foreshadowed 1
 featherman
 flammivomous
-fishhold
+fishhold 1
 freshing
 forslow 1
 frondesced 1
