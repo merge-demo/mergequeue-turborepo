@@ -6957,7 +6957,7 @@ erian
 eyebrows 1
 ensaint
 ecophysiology
-entre
+entre 1
 elwood 1
 entreasuring
 enforcingly
@@ -10901,7 +10901,7 @@ euktolite 1
 evolutoid 1
 euphory 1
 enchondrosis 1
-euphoriant 1
+euphoriant 2
 eaglewood 1
 euploidies
 euphorically 1
