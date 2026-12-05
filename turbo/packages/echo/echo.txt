@@ -7161,7 +7161,7 @@ emboltement
 enwing 1
 ecclesiasticus 1
 enamines
-eyedness
+eyedness 1
 elytroptosis
 eucharistize
 ecthymatous
