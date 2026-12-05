@@ -7576,7 +7576,7 @@ betaine
 businessman
 bevillain
 befell
-bedote
+bedote 1
 breezeless
 boehmite 1
 bevilled
