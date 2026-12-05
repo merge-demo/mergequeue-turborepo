@@ -12602,7 +12602,7 @@ embossable 1
 exocoelic
 explant 1
 epicardium
-exocoelum
+exocoelum 1
 elbowboard
 epifascial 2
 empresa
