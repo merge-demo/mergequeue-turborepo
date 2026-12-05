@@ -4047,7 +4047,7 @@ gogglebox
 genus 1
 gelechiid 1
 goosemouth
-gaulic
+gaulic 1
 gamekeeper
 gudget
 glorification
