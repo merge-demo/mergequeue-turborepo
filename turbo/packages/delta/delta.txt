@@ -2654,7 +2654,7 @@ dudeens
 deconcentration
 decondition 2
 dicers
-delightedness 1
+delightedness 2
 dialectics 4
 disuniter
 decongestant 1
@@ -4709,7 +4709,7 @@ detours
 dismisser
 demodulating
 designless
-dwaibly 2
+dwaibly 3
 deaconing
 dodecatylic
 deair
