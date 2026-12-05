@@ -6583,7 +6583,7 @@ fairgrass 2
 fruitery
 fellmongering
 fisheye
-funds
+funds 1
 fancymonger
 fatuousness
 focussed 1
