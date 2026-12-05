@@ -2832,7 +2832,7 @@ formalizable
 fisty
 finable
 foresails
-fungid 1
+fungid 2
 familistery 2
 fortuned 1
 fettered 2
