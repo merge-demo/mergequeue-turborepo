@@ -419,7 +419,7 @@ friendliwise
 festive
 frondless
 flints 1
-fibrotic 1
+fibrotic 2
 festae 1
 fibroligamentous
 fauchards 2
@@ -6583,7 +6583,7 @@ fairgrass 2
 fruitery
 fellmongering
 fisheye
-funds
+funds 1
 fancymonger
 fatuousness
 focussed 1
@@ -10945,7 +10945,7 @@ foehn
 flexure
 field
 fetal
-floorage
+floorage 1
 fadridden 1
 fack
 fastigate
