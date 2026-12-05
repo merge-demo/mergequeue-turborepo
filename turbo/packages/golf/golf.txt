@@ -1049,7 +1049,7 @@ glassfuls 1
 gabardine
 gnarl 1
 geriatrics 1
-gentles
+gentles 1
 gastrectomy 1
 glochis
 gossamer
