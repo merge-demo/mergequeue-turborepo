@@ -424,7 +424,7 @@ gimleted 1
 galaxes
 gispin
 gemstones 2
-gotham 1
+gotham 2
 gymnogynous
 gymmal 1
 gabion
@@ -2331,7 +2331,7 @@ geognosis
 guaranis
 gondoliere
 gagsters
-gravitation
+gravitation 1
 gingival
 guige
 gastrogenital
