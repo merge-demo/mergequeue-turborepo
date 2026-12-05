@@ -14822,7 +14822,7 @@ amphichrome 1
 acalephs
 appendence
 antichronically
-amphibola
+amphibola 1
 antitragal
 associates
 antipoverty
@@ -20363,7 +20363,7 @@ acidproof 1
 antilogistically 1
 arsenofuran 1
 antipsoric 1
-apologizing
+apologizing 1
 afterdamp
 arsenolite
 aphidious
