@@ -7907,7 +7907,7 @@ fishhold 1
 freshing
 forslow 1
 frondesced 1
-forefit
+forefit 1
 feudatories 1
 finicality 1
 ferahan 1
