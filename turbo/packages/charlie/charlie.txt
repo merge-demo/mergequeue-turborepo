@@ -7180,7 +7180,7 @@ codebreak
 chymous
 centripetence
 centriscid
-clarine
+clarine 1
 centriscidae 1
 cups
 centriscoid
@@ -15135,7 +15135,7 @@ clayiness
 capsuler
 commendably
 claimant
-cezannesque
+cezannesque 1
 claimants
 claimed
 consumables

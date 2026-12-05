@@ -1789,7 +1789,7 @@ frivolously 2
 fetid 1
 fackings 1
 fosslfying
-fakofo
+fakofo 1
 featherpate
 forsakenly 4
 fetlocks
@@ -3237,7 +3237,7 @@ foochowese
 ftnerr
 freehearted
 fluorinate
-fittit 1
+fittit 2
 foreknowledge
 freestanding
 forthrightly
@@ -7343,7 +7343,7 @@ festiveness
 floodlighting
 forbiddingly 1
 farfels 1
-fewnes
+fewnes 1
 flatworms 1
 floatplane
 frost 1
