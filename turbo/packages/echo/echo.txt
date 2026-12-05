@@ -7724,7 +7724,7 @@ electropolish
 eonisms 1
 electronervous 1
 emmetropia 1
-ean
+ean 1
 eftsoon
 endrins 2
 exterritorially
@@ -14081,7 +14081,7 @@ effortfulness
 errantry
 entoplastral
 epigastral
-embryoscopic
+embryoscopic 1
 equilibrative
 ebonize
 eyght
