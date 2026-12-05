@@ -4997,7 +4997,7 @@ goalkeeper
 golconda
 graduses
 gentility 1
-gecarcinus
+gecarcinus 1
 gv
 gustful
 gularis
