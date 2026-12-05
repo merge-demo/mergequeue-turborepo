@@ -558,7 +558,7 @@ gamest 1
 gazometer 2
 gnatflower
 galempong
-gableended
+gableended 1
 gravamem 1
 ganglionless 1
 gadinine 1
@@ -1685,7 +1685,7 @@ gastrograph
 gamebag 1
 gazetteerish
 gordioidea
-glories
+glories 1
 gane
 grassquit
 grooved 1
