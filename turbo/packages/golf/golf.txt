@@ -4256,7 +4256,7 @@ glazieries
 glazings
 grieves
 gippy 1
-grads 2
+grads 3
 gluttonous
 garganeys
 gustativeness
@@ -8070,7 +8070,7 @@ glomming
 groaning
 garigue
 gamiest
-gratulating
+gratulating 1
 gasteromycetes
 grievingly 1
 galliot
