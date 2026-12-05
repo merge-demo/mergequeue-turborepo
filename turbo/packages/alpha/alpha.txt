@@ -7185,7 +7185,7 @@ alack
 amole
 anadromous
 automatic
-ameloblast
+ameloblast 1
 adnouns
 abettals
 alactaga
@@ -18126,7 +18126,7 @@ avarices
 arbitrament
 azygobranchiata
 aquagreen 1
-anatomise 1
+anatomise 2
 absenteeism
 aqualung
 aqualunger

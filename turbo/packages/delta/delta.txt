@@ -3696,7 +3696,7 @@ dytiscidae
 dehorner 1
 diplography
 desiredness 1
-dehorning
+dehorning 1
 disconcertingly
 developers
 dehorns
@@ -5968,7 +5968,7 @@ decomposability
 discommendably
 dammit
 dolesomeness 1
-desterilize
+desterilize 1
 desmotrope
 deflates
 discriminately 1
