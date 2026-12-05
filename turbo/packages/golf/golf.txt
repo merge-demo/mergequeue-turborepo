@@ -8584,7 +8584,7 @@ goslarite
 gregge 2
 guidwilly 1
 gracilaria 1
-gotos
+gotos 1
 goldanged
 glomus 1
 gimbaling
