@@ -5361,7 +5361,7 @@ denver
 disprover
 divagational
 disincrustion
-divineress
+divineress 1
 detachable
 deodoriser
 damyankee
