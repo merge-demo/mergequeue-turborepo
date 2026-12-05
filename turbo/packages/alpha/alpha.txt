@@ -646,7 +646,7 @@ askers
 archibenthos
 abollae
 aboma 1
-abomasum
+abomasum 1
 apadana
 abomasus 2
 alkylize 1
