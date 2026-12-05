@@ -4478,7 +4478,7 @@ fluctuant
 ferrotitanium 1
 faddy 1
 flatting 1
-forlane
+forlane 1
 fertilizers
 forsay
 ferrovanadium
@@ -8909,7 +8909,7 @@ footle 1
 feldspath 1
 freebooting
 feverwort
-filament
+filament 1
 favositoid
 formally
 felty 2
