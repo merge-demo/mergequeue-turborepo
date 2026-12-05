@@ -870,7 +870,7 @@ fantasmal
 fundus
 fantasms 1
 forsloth 1
-finked
+finked 1
 flowage 1
 fibronuclear
 flakes
@@ -7268,7 +7268,7 @@ fopperly
 fraternized
 formaldoxime
 freeness 2
-foujdar
+foujdar 1
 facers
 fourgon
 flushermen 1

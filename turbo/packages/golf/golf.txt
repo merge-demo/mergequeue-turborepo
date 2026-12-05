@@ -3825,7 +3825,7 @@ gatekeep
 grant 1
 girrock
 graining
-guls
+guls 1
 gucked 1
 groszy
 gels 1
@@ -5784,7 +5784,7 @@ gather
 greekish 2
 gedrite
 golliwog
-geocarpic 1
+geocarpic 2
 gastriloquy
 ginglymoarthrodia 1
 glt 1
