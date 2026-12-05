@@ -2397,7 +2397,7 @@ cremnophobia
 cancellations
 charitableness
 chutzpadik 1
-cunctation
+cunctation 1
 coruminacan
 coachsmithing
 canceller
@@ -17620,7 +17620,7 @@ chickadees 1
 coccothraustes
 coccothraustine
 coccothrinax
-calabozo
+calabozo 1
 cocculiferous
 cost
 cocculus
