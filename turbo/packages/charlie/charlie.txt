@@ -10960,7 +10960,7 @@ coinhabit
 chironomus
 chiroplasty
 churchgo
-commenceable
+commenceable 1
 chiropody
 cheekish
 chiropodial
