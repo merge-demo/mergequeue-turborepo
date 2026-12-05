@@ -3460,7 +3460,7 @@ deformability
 disknow
 distomum
 demographical
-deformable
+deformable 1
 darkey
 deformation
 dreadfuls
@@ -17551,7 +17551,7 @@ drumliest
 desisting
 drumline 1
 depolarised
-disinflationary
+disinflationary 1
 disappeared
 drumlinoid
 decelerated

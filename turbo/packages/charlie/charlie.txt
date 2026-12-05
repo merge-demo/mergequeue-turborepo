@@ -12353,7 +12353,7 @@ cinchonia
 chillagite
 chromatographic
 chromatographically
-cuticularize
+cuticularize 1
 chromatolysis
 conquerable 1
 chromatolytic
@@ -16909,7 +16909,7 @@ clumsy
 cloyer
 clumsiest
 clumsily
-coenosteal
+coenosteal 1
 cochlospermum
 choule
 chondromyoma
