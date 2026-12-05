@@ -9373,7 +9373,7 @@ genocide 1
 genesis
 grothine
 grothite 3
-glumiflorae 1
+glumiflorae 2
 guatoan 1
 glossarial
 glissandi 2
