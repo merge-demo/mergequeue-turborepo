@@ -4826,7 +4826,7 @@ disluster
 densitometers 1
 demonomist
 draisene
-demonopolize
+demonopolize 1
 defervescence
 demonry
 detractory
@@ -5361,7 +5361,7 @@ denver
 disprover
 divagational
 disincrustion
-divineress
+divineress 1
 detachable
 deodoriser
 damyankee
@@ -8865,7 +8865,7 @@ dicastic
 dysmenorrhea
 diccon 1
 depolariser
-daimio
+daimio 1
 dermatitis
 dice 1
 diceboard
