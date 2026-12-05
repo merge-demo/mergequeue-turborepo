@@ -13423,7 +13423,7 @@ astringe
 aristulate
 archphylarch
 ankusha
-anomala
+anomala 1
 anlace
 albinistic 1
 anlagen
@@ -24197,7 +24197,7 @@ antiatheist
 alalite
 autoluminescent
 ahistoric
-axseeds
+axseeds 1
 azyme
 automata
 aerarian

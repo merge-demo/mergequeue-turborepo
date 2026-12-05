@@ -4249,7 +4249,7 @@ escarping
 escambio
 emulousness
 elegancy
-eumeristic 1
+eumeristic 2
 expolish
 expendible
 endoglobular
@@ -9381,7 +9381,7 @@ enchiladas 1
 engraced 1
 expatriates
 embryogenic
-epoptic
+epoptic 1
 erythrolitmin 1
 eventail
 embosoms

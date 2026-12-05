@@ -5288,7 +5288,7 @@ dipmeter
 drub
 duplications
 demonio
-delhi
+delhi 1
 disemburden 2
 diazenithal
 devaluating
