@@ -11845,7 +11845,7 @@ betrinket
 birthing
 bard
 briareus
-browbeater
+browbeater 1
 bulrushlike
 bootlegging
 banking
