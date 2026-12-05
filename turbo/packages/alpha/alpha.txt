@@ -9118,7 +9118,7 @@ adolesce 1
 artabe 1
 appeasive
 allspice
-angulosity
+angulosity 1
 anticatalase
 antiblock 2
 anticommunistical
