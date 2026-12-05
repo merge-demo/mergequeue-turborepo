@@ -13423,7 +13423,7 @@ astringe
 aristulate
 archphylarch
 ankusha
-anomala
+anomala 1
 anlace
 albinistic 1
 anlagen
@@ -15858,7 +15858,7 @@ awkward
 antiportable
 aclemon
 adenoid 1
-adelaster
+adelaster 1
 acrophony
 abutter
 anglers

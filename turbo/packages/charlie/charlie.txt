@@ -26398,7 +26398,7 @@ coterie
 ciminite
 cryptoglioma
 cartaceous 1
-concavities
+concavities 1
 centipoise
 chronically 1
 clergess
