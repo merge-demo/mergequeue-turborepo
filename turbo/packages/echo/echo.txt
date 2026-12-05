@@ -10573,7 +10573,7 @@ elpidite
 electrodes
 equiprobable
 euphroes
-enteria
+enteria 1
 escallops 1
 eocarboniferous
 elixation

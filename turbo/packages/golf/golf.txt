@@ -6376,7 +6376,7 @@ glycogenetic
 goitral
 guam
 gamboges
-gortonian
+gortonian 1
 galuth
 gaine 3
 grasswidowhood

@@ -2549,7 +2549,7 @@ fluvicoline 2
 farrand
 flimp
 ferricyanide
-fervency 1
+fervency 2
 freshmanship
 feedsman
 femorotibial
@@ -7516,7 +7516,7 @@ fevering 1
 fodientia 2
 forecommend 1
 foreconclude
-flagonet
+flagonet 1
 figworts
 floggers
 ficoidal
