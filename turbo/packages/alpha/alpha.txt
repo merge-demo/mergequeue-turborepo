@@ -12913,7 +12913,7 @@ abscise
 arverni
 anatabine 1
 anthrapurpurin
-aditio 1
+aditio 2
 ameer
 anglify
 alkalometry
@@ -17839,7 +17839,7 @@ attababy
 apposition
 aphrodision 1
 alpujarra 1
-appositive
+appositive 1
 accusatory 2
 annexed
 amobarbital
@@ -19835,7 +19835,7 @@ anticomplex
 aspires
 anmia
 autumnal
-acanthite
+acanthite 1
 arseniopleite
 anthropogeographic
 actually
