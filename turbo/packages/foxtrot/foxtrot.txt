@@ -8946,7 +8946,7 @@ february
 frangibleness 1
 froren
 fumaria
-flatirons 1
+flatirons 2
 forra
 firethorn
 fourther
@@ -10945,7 +10945,7 @@ foehn
 flexure
 field
 fetal
-floorage
+floorage 1
 fadridden 1
 fack
 fastigate
