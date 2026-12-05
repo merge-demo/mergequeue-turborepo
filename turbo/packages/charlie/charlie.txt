@@ -21964,7 +21964,7 @@ canteens
 coinsurable
 coexclusive
 clinohedrite
-configurating
+configurating 1
 configuration
 configurationally
 configurations
@@ -25742,7 +25742,7 @@ corrige
 corrigenda 1
 compossibility
 corrigible 1
-chainbearer
+chainbearer 1
 curassows
 corrigibleness
 citrines
