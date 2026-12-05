@@ -3997,7 +3997,7 @@ dominants
 dermatomycosis
 damning
 denier
-darknesses
+darknesses 1
 domicil
 dismissible
 delicatessen
@@ -15309,7 +15309,7 @@ delusional
 dialler
 diffuse
 diasporas
-dolphin
+dolphin 1
 dirling
 diospyros 1
 dolphinlike
