@@ -13076,7 +13076,7 @@ balling
 barf
 blizzard
 borecoles 1
-buddhic
+buddhic 1
 bored
 borsches
 boehmenist

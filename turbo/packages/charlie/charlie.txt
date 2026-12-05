@@ -18260,7 +18260,7 @@ claspt
 colpoplastic
 coffinless
 consoled
-chalcographer 1
+chalcographer 2
 coffinmaking
 coffins 1
 coffled
@@ -19398,7 +19398,7 @@ colorisms
 cystous
 coloristically
 cytophysiology
-cadded
+cadded 1
 comer 1
 consulate
 cheaping
