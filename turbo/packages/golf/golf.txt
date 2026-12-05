@@ -2486,7 +2486,7 @@ guttersnipes 2
 gibbetwise
 gangrened 1
 genitalic 2
-girdlelike
+girdlelike 1
 gaucher
 geb 1
 golds
