@@ -982,7 +982,7 @@ edaphology
 edaphon
 ecchymotic
 entr
-expositors
+expositors 1
 endorsing
 excel 1
 enquiring

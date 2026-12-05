@@ -533,7 +533,7 @@ favoredness
 fleeces
 forfeiter 1
 factitial
-funambulant
+funambulant 1
 falcons
 falculate
 fawnery 1
