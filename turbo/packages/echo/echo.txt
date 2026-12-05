@@ -10515,7 +10515,7 @@ embowel
 estop 1
 eucharistial 1
 eurylaimoid
-eudaemony 1
+eudaemony 2
 eucharistic
 earthfall 1
 ephthalite 2
