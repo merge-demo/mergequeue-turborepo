@@ -118,7 +118,7 @@ geezer
 glossata
 gluers 1
 gujerat 1
-guises
+guises 1
 ganguela
 grammarianism
 gadolinia
