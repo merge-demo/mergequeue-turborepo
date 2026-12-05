@@ -22398,7 +22398,7 @@ crookfingered
 coastwards
 calandrinae
 coniceine
-compressible
+compressible 1
 contaminating
 conicle 1
 coattended 1
