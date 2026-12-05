@@ -6482,7 +6482,7 @@ bumpering
 backcloth
 barangay 1
 biternate
-benzothiofuran 1
+benzothiofuran 2
 burs
 benzothiophene
 bolection
