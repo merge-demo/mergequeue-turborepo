@@ -20918,7 +20918,7 @@ coolamon
 carnivallike
 comedos
 comprehense 1
-cherkess
+cherkess 1
 comprehensibly
 cymbocephalous
 comprehensive
@@ -30878,7 +30878,7 @@ cathop
 cosmologygy
 culpeo
 compar
-culpose 1
+culpose 2
 considerability 1
 cypselid
 culsdesac
