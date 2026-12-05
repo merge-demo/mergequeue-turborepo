@@ -17551,7 +17551,7 @@ drumliest
 desisting
 drumline 1
 depolarised
-disinflationary
+disinflationary 1
 disappeared
 drumlinoid
 decelerated
