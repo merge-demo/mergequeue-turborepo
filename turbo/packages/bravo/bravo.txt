@@ -10238,7 +10238,7 @@ blackfishing
 bufferrers
 beroida 1
 betweenmaid
-badgering
+badgering 1
 binghi
 broomy
 bassing 1
