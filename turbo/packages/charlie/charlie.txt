@@ -10409,7 +10409,7 @@ clear
 crackskull
 cored
 chondrotome
-chiffre 3
+chiffre 4
 chigetai
 chigga
 comedones
@@ -29047,7 +29047,7 @@ criminous
 conscribed
 criminously
 criminousness
-crimmer
+crimmer 1
 copilot 2
 claiming
 cephalocaudal
