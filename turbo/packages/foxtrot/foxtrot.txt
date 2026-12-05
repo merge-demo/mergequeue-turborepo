@@ -2300,7 +2300,7 @@ febrility
 fast
 fixities
 figgier
-fixatifs
+fixatifs 1
 flagitious 1
 foehnlike 2
 felis
@@ -2978,7 +2978,7 @@ featest
 fiar
 freeloaders 1
 fricasseeing
-fruticant 1
+fruticant 2
 fiaroblast
 foreordained
 flirts 1
@@ -4438,7 +4438,7 @@ feetfirst
 fluency
 fingerlings
 fibroglioma
-fannings
+fannings 1
 freeloads
 febricity 1
 fishplate
