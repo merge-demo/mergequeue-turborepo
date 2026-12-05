@@ -450,7 +450,7 @@ daysmen
 disthrall
 daswen
 disdainful
-daytimes 1
+daytimes 2
 disburthen
 disaccharide
 daywrit
@@ -14229,7 +14229,7 @@ disutility
 disutilize 1
 doldrum
 dramatists
-dicer
+dicer 1
 damage
 daboia
 defenselessly
