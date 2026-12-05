@@ -6543,7 +6543,7 @@ cachemia
 coryphaeus
 cchaddoorck
 ccid
-ccitt
+ccitt 1
 custodial 1
 caic
 commentation 3
