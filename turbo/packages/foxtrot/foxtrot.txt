@@ -6387,7 +6387,7 @@ fluorimetric 1
 fluorobenzene
 fructifies 1
 frizing 1
-foreship
+foreship 1
 frivoled
 frogeye 1
 fluoaluminate 1
@@ -7907,7 +7907,7 @@ fishhold 1
 freshing
 forslow 1
 frondesced 1
-forefit
+forefit 1
 feudatories 1
 finicality 1
 ferahan 1
