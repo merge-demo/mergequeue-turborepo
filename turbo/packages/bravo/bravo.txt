@@ -367,7 +367,7 @@ backfires 1
 brontolite
 brume 1
 bradypepsy 1
-backfiring
+backfiring 1
 basichromatinic
 backflowing
 backframe
@@ -7638,7 +7638,7 @@ barbudos
 bricole 1
 brobdingnag
 bewilderedly 2
-bemadams 1
+bemadams 2
 boasting
 bollixes
 bribri
