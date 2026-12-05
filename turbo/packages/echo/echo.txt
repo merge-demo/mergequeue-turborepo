@@ -1052,7 +1052,7 @@ eidolon
 exacted 1
 edger
 edgeshot 2
-ermani
+ermani 1
 edgeway 1
 embalmment
 ephrathite
@@ -2005,7 +2005,7 @@ expeditious
 excitableness
 eucleidae
 epilate
-ektexine 1
+ektexine 2
 elabor
 episternite 1
 evictees
@@ -2274,7 +2274,7 @@ exormia
 eyelets
 endolymph
 excretal 1
-eger 1
+eger 2
 encased 2
 egest
 ester
