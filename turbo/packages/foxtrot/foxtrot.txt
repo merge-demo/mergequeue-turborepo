@@ -3141,7 +3141,7 @@ foreright
 fibrositis
 farreate
 ferrugo
-forgedly
+forgedly 1
 failingly
 funkier 2
 fingerpost
@@ -6890,7 +6890,7 @@ freeway 2
 formaldehydesulphoxylic 1
 foll 1
 facia 2
-fedarie
+fedarie 1
 formalisation
 forbode
 fastball 1

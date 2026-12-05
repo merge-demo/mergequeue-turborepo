@@ -5631,7 +5631,7 @@ cataphoresis
 cataphoria
 cataphract
 counterargue
-cosmetology
+cosmetology 1
 cataphracted
 cataphrenia
 crook 1
@@ -8178,7 +8178,7 @@ cellarous
 chalastogastra
 crakes
 chalazian
-cranely
+cranely 1
 cuckooflower 1
 cyanol
 counterferment
