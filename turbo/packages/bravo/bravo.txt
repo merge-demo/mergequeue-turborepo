@@ -6837,7 +6837,7 @@ buprestidan
 bradylalia
 bertie
 bertolonia
-bioacoustics 2
+bioacoustics 3
 bandalore
 basigenous 1
 bertrum
@@ -11488,7 +11488,7 @@ bluesman
 bromisms
 bathflower
 beaverkill 1
-bluesmen
+bluesmen 1
 bluestems
 beguiles
 bigeneric 3
