@@ -18083,7 +18083,7 @@ apterygota
 arcanist 1
 abstricts 2
 apteryla
-adjure
+adjure 1
 alternance
 agentship
 aptest 1
