@@ -7499,7 +7499,7 @@ five
 filemaking
 ferroboron 1
 factorizations
-forespake
+forespake 1
 foreroyal 1
 fallacious
 fasciation
