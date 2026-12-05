@@ -6423,7 +6423,7 @@ gorgonized
 governor
 geyseric
 golder
-glimpse
+glimpse 1
 goldfinny
 guising
 gardenesque
