@@ -2043,7 +2043,7 @@ electrograph
 embroilments 2
 eyeblink 1
 entresol 1
-eldin
+eldin 1
 electrolyzation 1
 embitterments
 echoencephalography
