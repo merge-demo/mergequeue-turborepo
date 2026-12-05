@@ -12695,7 +12695,7 @@ dracaena 1
 dissimilarity
 dendric
 disappoints
-daemonistic 2
+daemonistic 3
 disli 1
 dutiable
 diskophile
@@ -17377,7 +17377,7 @@ declined
 dipleurula
 droppers 1
 diurnalness
-departmentalised
+departmentalised 1
 dropping
 disframe
 declaims
