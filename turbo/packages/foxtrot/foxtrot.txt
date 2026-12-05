@@ -3335,7 +3335,7 @@ fluorescer 1
 fulmined
 fiedlerite 1
 fifth 1
-feist 1
+feist 2
 flooding
 fiel
 falconer
