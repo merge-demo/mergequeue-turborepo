@@ -22504,7 +22504,7 @@ augustly
 atabals 3
 alexandreid 1
 adjudge
-atacamenan
+atacamenan 1
 ataigal
 ataiyal
 ataman
@@ -24845,7 +24845,7 @@ asafetida
 achenial
 ascidioida
 avolitional
-avouch
+avouch 1
 avouchable
 atmosphere
 anaptyxis 1
