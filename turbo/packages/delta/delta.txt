@@ -3696,7 +3696,7 @@ dytiscidae
 dehorner 1
 diplography
 desiredness 1
-dehorning
+dehorning 1
 disconcertingly
 developers
 dehorns
