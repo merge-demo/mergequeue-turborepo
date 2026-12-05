@@ -8061,7 +8061,7 @@ beslipper
 bespatterer
 bicircular
 bitemporal 1
-byname 1
+byname 2
 bobsleigh
 bick 2
 bicycler 1
@@ -16143,7 +16143,7 @@ buoy
 burgoo
 brassier
 breathful
-bundweed
+bundweed 1
 budget
 bolsterers 1
 bratstvo
