@@ -1867,7 +1867,7 @@ gawkihood
 graphemics
 grecizing 1
 gossip
-generalissima
+generalissima 1
 gyrostabilized 1
 gleir
 graptolithina
@@ -5545,7 +5545,7 @@ gametal 2
 ginks 1
 groovers
 gipsyry
-gravestone 1
+gravestone 2
 governance 1
 goller
 giantesque
