@@ -16794,7 +16794,7 @@ autopore
 aphorist 1
 ailuropus
 autoportraiture
-aphorize
+aphorize 1
 aphorizes 1
 ancienter
 approve
