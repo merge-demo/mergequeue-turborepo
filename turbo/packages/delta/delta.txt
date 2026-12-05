@@ -9224,7 +9224,7 @@ disinsectization 2
 dislegitimate
 digitaliform 2
 diemakers
-daphnioid
+daphnioid 1
 duckie
 dehumidifying
 dossils

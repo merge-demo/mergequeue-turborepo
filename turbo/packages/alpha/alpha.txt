@@ -5940,7 +5940,7 @@ adversary
 apprehensive
 atelorachidia
 anhaematopoiesis
-aerogeology
+aerogeology 1
 amphithecial
 adit
 amazonstone 1
@@ -15105,7 +15105,7 @@ applied
 archcheater
 analcimes
 alluvions
-abaci 1
+abaci 2
 adjectivitis
 axofugal
 atrocious 1
