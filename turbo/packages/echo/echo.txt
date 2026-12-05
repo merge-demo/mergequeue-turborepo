@@ -13216,7 +13216,7 @@ ephraimite
 embosser 1
 ephydra
 expiscation
-ekphorias
+ekphorias 1
 explainable 2
 expropriated
 explainableness 1
