@@ -6423,7 +6423,7 @@ gorgonized
 governor
 geyseric
 golder
-glimpse
+glimpse 1
 goldfinny
 guising
 gardenesque
@@ -7861,7 +7861,7 @@ galik
 guepard
 graved 1
 grammatistical
-gratinated 1
+gratinated 2
 grammatite
 gumbo 1
 gelatification
@@ -10189,7 +10189,7 @@ groundly 1
 geladas 1
 grimy
 gutti
-gayeties
+gayeties 1
 gooneys
 gtd
 giustamente 1
