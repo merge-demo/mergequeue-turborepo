@@ -5951,7 +5951,7 @@ granulous 1
 gutterman
 guffawing
 gyve
-graspers
+graspers 1
 giallolino
 greige 1
 gainstrive
@@ -10444,7 +10444,7 @@ gastronomically
 gummaking
 gjetost
 gallotannic
-gelatine 1
+gelatine 2
 gentleheartedly
 gundalow
 greetings
