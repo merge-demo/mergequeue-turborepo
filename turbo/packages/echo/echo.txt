@@ -4604,7 +4604,7 @@ exrupeal
 erethizontidae
 equitably
 epilimnion
-echevin
+echevin 1
 exeunt
 elucubrate
 excellent
