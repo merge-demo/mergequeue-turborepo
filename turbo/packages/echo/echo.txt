@@ -11486,7 +11486,7 @@ equipotent
 echinopanax
 exhibited
 embowerment
-electromyogram 1
+electromyogram 2
 emendate
 engouled
 eunuchize
@@ -12150,7 +12150,7 @@ exuviating
 electroshock
 exploits
 ethnogeography 1
-etageres
+etageres 1
 egally 1
 embastioned
 elasmobranchian

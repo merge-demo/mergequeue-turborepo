@@ -1838,7 +1838,7 @@ featureliness
 furrows 1
 figureheadship
 fellahin 1
-firebreaks
+firebreaks 1
 feudalize
 flabellum
 fating 1
@@ -11645,7 +11645,7 @@ fridila
 fraudulently
 fussily
 friscal
-fusulae 2
+fusulae 3
 fulfillment
 feathery
 fusure
