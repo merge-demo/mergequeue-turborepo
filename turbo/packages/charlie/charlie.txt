@@ -7579,7 +7579,7 @@ cerebronic
 cerebroparietal
 cerebropedal
 coppy 1
-cerebropsychosis 1
+cerebropsychosis 2
 calade
 coincidentally
 calool
@@ -10653,7 +10653,7 @@ chanteys
 chimeric
 coptic
 calci
-cavies
+cavies 1
 coagment
 caribou
 chimes
