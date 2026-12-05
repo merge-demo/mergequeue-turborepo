@@ -4445,7 +4445,7 @@ gowk 1
 glossokinesthetic
 graeculus
 gummed
-gypsywise 1
+gypsywise 2
 guzzling
 grufted
 gyromele 2
