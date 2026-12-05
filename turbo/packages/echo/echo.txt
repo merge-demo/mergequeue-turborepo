@@ -10604,7 +10604,7 @@ electroendosmose
 electrotherapies
 endorse 1
 enuretic
-eucritic
+eucritic 1
 eudaemon 1
 eurous 1
 ecroulement
@@ -11511,7 +11511,7 @@ esophagus
 evincive
 excavationist
 echnida
-evite 2
+evite 3
 estrone
 easinesses
 emissi 1
