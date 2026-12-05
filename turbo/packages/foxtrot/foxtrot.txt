@@ -4370,7 +4370,7 @@ flubdubberies
 fishbolts
 ferash 1
 flechette
-funt
+funt 1
 floorshifts
 flagged 1
 frenums
@@ -8237,7 +8237,7 @@ feldspars 1
 fistulated
 fulltime
 feckly
-fructuose
+fructuose 1
 forgettably
 faverole 1
 fractionalizing

@@ -10230,7 +10230,7 @@ differentialize
 dermatologists
 deceasing
 dioceses
-disenjoy
+disenjoy 1
 drakestone 1
 dismettled
 dowed
@@ -17620,7 +17620,7 @@ dopants
 democratism
 diaphragms 1
 destructibleness 2
-dichotomisation
+dichotomisation 1
 disgraced
 druses
 delimitize
