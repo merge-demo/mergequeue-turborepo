@@ -3457,7 +3457,7 @@ biophysically
 boatshop
 bleaching
 belzebuth
-bedlamize
+bedlamize 1
 bummers
 bastardry
 briny
@@ -10865,7 +10865,7 @@ bassan
 biosynthetic 2
 blepharosynechia
 buckism
-blepharosphincterectomy
+blepharosphincterectomy 1
 bunchberry
 boanergism
 blepharostenosis
