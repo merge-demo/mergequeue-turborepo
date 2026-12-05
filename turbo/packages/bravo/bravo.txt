@@ -7978,7 +7978,7 @@ befall
 bibliosoph
 bibliothecae 1
 bibliothecarian
-bungalows
+bungalows 1
 batoka
 butanone
 bowlders
@@ -14885,7 +14885,7 @@ blackwork
 betrample
 bechalking
 berms 1
-beefs
+beefs 1
 bingies
 beanpoles
 bloodthirstier
