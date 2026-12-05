@@ -7768,7 +7768,7 @@ diptychon
 dignation 1
 devoice
 duvet
-desires
+desires 1
 dadburned
 decolourising
 depopulative
@@ -12485,7 +12485,7 @@ demesnes
 dipsosaurus
 dualization
 disimpark 1
-disimpassioned
+disimpassioned 1
 disempower
 dispersoidological
 disimprison
