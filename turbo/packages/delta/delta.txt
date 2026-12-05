@@ -1549,7 +1549,7 @@ docked
 diadelphian
 drippings 1
 dihydrochloride
-dices
+dices 1
 deputising 2
 dyssodia 1
 deadfalls
