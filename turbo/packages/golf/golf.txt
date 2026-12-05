@@ -971,7 +971,7 @@ gentlewomen
 glycyphyllin 1
 geocentrical
 gamogamy
-gastriloquism
+gastriloquism 1
 gitanemuck
 gunstone 1
 glomeruli
@@ -3215,7 +3215,7 @@ gebur
 giron
 goldenseal 1
 girtonian
-ghosty
+ghosty 1
 gundelet
 gilgul 2
 goldenwing 1
