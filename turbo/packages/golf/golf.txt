@@ -2928,7 +2928,7 @@ glove
 gubernation
 gallons 1
 gabardines 2
-gulley 2
+gulley 3
 growlier
 glumpish 1
 gobblers
@@ -4748,7 +4748,7 @@ galgal
 gweducks
 gargoylishly
 gangliar 1
-gratillity
+gratillity 1
 gobiiform
 glucogenic
 glassware
