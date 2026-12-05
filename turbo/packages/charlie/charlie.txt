@@ -28913,7 +28913,7 @@ capsheaf 1
 chaetognathan
 crex 1
 cry
-crikey
+crikey 1
 cryable
 cholestane
 cryanesthesia 1
