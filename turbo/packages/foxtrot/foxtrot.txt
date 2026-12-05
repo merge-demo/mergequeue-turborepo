@@ -9070,7 +9070,7 @@ floozies
 fr
 falling 1
 flintlike 1
-furdle
+furdle 1
 funambulated 1
 faulkner 1
 frizzers 1
