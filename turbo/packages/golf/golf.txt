@@ -5784,7 +5784,7 @@ gather
 greekish 2
 gedrite
 golliwog
-geocarpic 1
+geocarpic 2
 gastriloquy
 ginglymoarthrodia 1
 glt 1
