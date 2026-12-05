@@ -2482,7 +2482,7 @@ glandules 1
 goading 1
 grewia
 grots
-guttersnipes 1
+guttersnipes 2
 gibbetwise
 gangrened 1
 genitalic 2
@@ -6508,7 +6508,7 @@ gromwell
 gamelans
 groaner
 gleeman
-gastrologists
+gastrologists 1
 guaiocum
 gomer
 gesten
