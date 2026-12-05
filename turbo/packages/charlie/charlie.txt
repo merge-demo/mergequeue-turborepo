@@ -13,7 +13,7 @@ cabaho
 cabal
 condylarthrous 1
 cryptostoma
-chevance
+chevance 1
 chaenomeles
 cows
 crease
