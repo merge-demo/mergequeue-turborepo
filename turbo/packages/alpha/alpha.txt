@@ -6266,7 +6266,7 @@ anacoenoses
 arthrodynic
 adience
 agpaitic
-agr
+agr 1
 attirement
 angaries
 agrace
@@ -14683,7 +14683,7 @@ arrgt
 antiarthritic
 apepsia
 avos
-archetypic
+archetypic 1
 armholes
 ageism 2
 antibacchii
@@ -23742,7 +23742,7 @@ avowance
 alto
 auspice
 alacrity
-authenticated
+authenticated 1
 asouth 1
 aerohydroplane 1
 amorphozoa
