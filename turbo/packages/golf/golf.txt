@@ -3215,7 +3215,7 @@ gebur
 giron
 goldenseal 1
 girtonian
-ghosty
+ghosty 1
 gundelet
 gilgul 2
 goldenwing 1
