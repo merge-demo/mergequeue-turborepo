@@ -9063,7 +9063,7 @@ cordia
 charpit
 canape
 charpoys
-costing
+costing 1
 cirmcumferential
 charqui 1
 canelike 1
@@ -24890,7 +24890,7 @@ coralene
 craving
 coralist
 coralita
-coralla
+coralla 1
 clavodeltoid
 corallian
 corallidae
