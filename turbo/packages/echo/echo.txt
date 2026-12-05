@@ -982,7 +982,7 @@ edaphology
 edaphon
 ecchymotic
 entr
-expositors
+expositors 1
 endorsing
 excel 1
 enquiring
@@ -10604,7 +10604,7 @@ electroendosmose
 electrotherapies
 endorse 1
 enuretic
-eucritic
+eucritic 1
 eudaemon 1
 eurous 1
 ecroulement
