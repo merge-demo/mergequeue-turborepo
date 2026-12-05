@@ -9236,7 +9236,7 @@ goldin 1
 gigglesome
 groceryman
 goitre 1
-gardnap
+gardnap 1
 giltcup
 grapnels 1
 grockle
