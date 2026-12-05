@@ -10164,7 +10164,7 @@ eulogise
 etherially
 extravagances
 eyedropper
-exertion
+exertion 1
 endodermis 1
 expressness
 endocarpoid 1
@@ -10518,7 +10518,7 @@ eurylaimoid
 eudaemony 1
 eucharistic
 earthfall 1
-ephthalite 1
+ephthalite 2
 empaper 1
 enswathed 1
 eucharists
