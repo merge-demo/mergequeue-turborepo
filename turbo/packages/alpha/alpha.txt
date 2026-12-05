@@ -14962,7 +14962,7 @@ apagoges
 athletehood
 anticonstitutional
 alexas
-anathematism
+anathematism 1
 anticonstitutionally
 amorosity
 advertized 1
@@ -16463,7 +16463,7 @@ anusvara
 antiegoist
 apulmonic
 almightily
-autolysin
+autolysin 1
 armoire
 aeron
 anvils
