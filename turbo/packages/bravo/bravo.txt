@@ -2791,7 +2791,7 @@ bookit
 been
 baroneting 1
 byously
-baronetize
+baronetize 1
 ballistocardiographic
 bufo 1
 benzeneazobenzene
