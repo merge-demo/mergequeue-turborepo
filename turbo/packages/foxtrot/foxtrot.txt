@@ -10945,7 +10945,7 @@ foehn
 flexure
 field
 fetal
-floorage
+floorage 1
 fadridden 1
 fack
 fastigate
