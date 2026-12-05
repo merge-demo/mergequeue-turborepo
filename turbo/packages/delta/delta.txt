@@ -6570,7 +6570,7 @@ distillage
 diaporthe
 dermatrophy
 darkhearted 1
-dicarboxylate
+dicarboxylate 1
 demembration 1
 diallelus
 demerol
@@ -15062,7 +15062,7 @@ diskery
 desmic
 delightable
 dimply
-doggish
+doggish 1
 doggle 1
 drownings
 doggo
