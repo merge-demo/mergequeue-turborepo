@@ -1046,7 +1046,7 @@ destandardize
 doublehandedness
 diplohedral
 dishes
-diacodium
+diacodium 1
 deas
 disobliging
 dutra
@@ -3460,7 +3460,7 @@ deformability
 disknow
 distomum
 demographical
-deformable
+deformable 1
 darkey
 deformation
 dreadfuls
@@ -7942,7 +7942,7 @@ dextral 1
 directed
 dextran
 dextranase 1
-doublelunged 1
+doublelunged 2
 disallowable
 downsteepy
 diuresis
