@@ -1453,7 +1453,7 @@ acclimates
 acclimatisation
 archaisms
 amortize 1
-acclimatise
+acclimatise 1
 acclimatiser
 acclimatising
 aegagrus

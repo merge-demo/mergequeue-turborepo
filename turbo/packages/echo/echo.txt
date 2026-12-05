@@ -11871,7 +11871,7 @@ excellence
 enomoty
 eosophobia
 eternizes
-excelsior
+excelsior 1
 eventfulness
 earthily
 emotivism 1
