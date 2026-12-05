@@ -1825,7 +1825,7 @@ folkmots
 flak
 flaithship 2
 frustules 1
-fanfarade
+fanfarade 1
 flyspecks
 fiddler
 fastener
@@ -6678,7 +6678,7 @@ flaughter 1
 fellator
 frangulaceae
 follyproof
-filamentous
+filamentous 1
 foramens 1
 fictive 1
 filipina
