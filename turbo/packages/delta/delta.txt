@@ -14229,7 +14229,7 @@ disutility
 disutilize 1
 doldrum
 dramatists
-dicer
+dicer 1
 damage
 daboia
 defenselessly
@@ -17220,7 +17220,7 @@ directorially
 driveler
 decemberish
 drivelingly
-driveller 1
+driveller 2
 devulcanization
 drivenness 1
 drivepipe
