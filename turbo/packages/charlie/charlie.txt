@@ -4370,7 +4370,7 @@ carinae
 carinal 1
 cavum
 carinas
-chrysene 1
+chrysene 2
 carinate
 carinated
 chologenetic
@@ -25815,7 +25815,7 @@ corrosived
 corrosively 2
 corrosiveness
 corrosives 1
-chironomy
+chironomy 1
 calcars
 corrosivity
 colophonate
@@ -31717,7 +31717,7 @@ cur
 classy
 cuspis
 cusps
-cuspule
+cuspule 1
 crests
 coopery
 cond
