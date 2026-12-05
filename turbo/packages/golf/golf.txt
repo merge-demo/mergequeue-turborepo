@@ -10251,7 +10251,7 @@ grownup 1
 gauzelike 1
 guanases 2
 globulitic
-goers
+goers 1
 galeproof
 gynecocratic
 gregarious
