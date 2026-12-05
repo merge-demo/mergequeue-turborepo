@@ -3083,7 +3083,7 @@ dilogical
 duxes 1
 disestablisher
 disbodied 1
-demihuman
+demihuman 1
 defamy 1
 desmoneme
 delicious
