@@ -4826,7 +4826,7 @@ disluster
 densitometers 1
 demonomist
 draisene
-demonopolize
+demonopolize 1
 defervescence
 demonry
 detractory
