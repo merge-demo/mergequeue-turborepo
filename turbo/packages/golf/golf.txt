@@ -2245,7 +2245,7 @@ grounders
 globetrotting
 ghazies
 grisled 1
-genette
+genette 1
 gekkonid
 gibers 2
 gristle
@@ -4021,7 +4021,7 @@ gibbosity
 gaboon 1
 gentleman
 gratifications 2
-gibboseness 1
+gibboseness 2
 gim 1
 gambolling
 gerundively
@@ -5405,7 +5405,7 @@ gentlest
 grill
 gilenyie
 granddad 1
-gyrfalcons
+gyrfalcons 1
 gonadic 1
 gandhiism 1
 gliffy
