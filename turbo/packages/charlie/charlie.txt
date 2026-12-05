@@ -16845,7 +16845,7 @@ clubland
 clubman
 cloveroot
 clubmate
-corosif
+corosif 1
 chiccory
 coexists
 crosswort
@@ -24168,7 +24168,7 @@ cibarium
 consimilating
 convictism
 cresolin
-connexive
+connexive 1
 crystallisable
 convictment
 convicts
