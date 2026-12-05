@@ -4070,7 +4070,7 @@ faquir
 foxtail
 forex
 finless
-flanneling
+flanneling 1
 fallopian 2
 frankest
 filelike 1
@@ -10272,7 +10272,7 @@ feme 2
 filum 1
 felons 1
 fistinut 1
-frolic
+frolic 1
 fermentation 2
 forensics
 fistulatome
