@@ -14837,7 +14837,7 @@ atmas
 astrognosy
 autospray
 abstinent
-apenteric 1
+apenteric 2
 antimachinery
 anticyclic
 arrondi
