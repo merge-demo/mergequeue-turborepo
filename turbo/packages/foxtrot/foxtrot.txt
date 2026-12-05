@@ -4438,7 +4438,7 @@ feetfirst
 fluency
 fingerlings
 fibroglioma
-fannings
+fannings 1
 freeloads
 febricity 1
 fishplate
