@@ -16367,7 +16367,7 @@ duplation 1
 defilade
 defrost
 downstrokes
-downtake
+downtake 1
 distemper
 duodecane
 dewret 1
