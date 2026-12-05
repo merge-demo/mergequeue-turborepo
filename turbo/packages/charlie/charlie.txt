@@ -30240,7 +30240,7 @@ cruised 1
 controllers
 cruises
 cruising
-cruive
+cruive 1
 cruller
 coelodont
 chubbedness
