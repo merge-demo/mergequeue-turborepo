@@ -1280,7 +1280,7 @@ calendrical
 calendula
 calendulas
 calendulin
-chivalries
+chivalries 1
 charpais
 coolabah
 calenture 1
@@ -29588,7 +29588,7 @@ croaky
 combated
 cebine
 croakier
-croakily
+croakily 1
 croaking
 consociation
 croape

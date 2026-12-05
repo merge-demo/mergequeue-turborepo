@@ -3674,7 +3674,7 @@ delustrant 1
 dackering
 deprivation
 dehisce 1
-dispersedness
+dispersedness 1
 dasymeter
 dichromism
 deglutinate
@@ -10120,7 +10120,7 @@ destriers
 desilicating
 danai
 dusks
-denigrator
+denigrator 1
 distills 1
 dislip
 devulgarize
