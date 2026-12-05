@@ -14345,7 +14345,7 @@ ditty 2
 disdaining 1
 decardinalize
 dispassionate
-didymoid
+didymoid 1
 decrial
 defervescent
 dittying
