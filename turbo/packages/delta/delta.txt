@@ -3012,7 +3012,7 @@ deucedly
 dowress
 decarbonized
 desegregation
-disassimilation
+disassimilation 1
 deers
 deerstalkers
 detailist
@@ -15309,7 +15309,7 @@ delusional
 dialler
 diffuse
 diasporas
-dolphin
+dolphin 1
 dirling
 diospyros 1
 dolphinlike
