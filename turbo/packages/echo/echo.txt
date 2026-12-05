@@ -6693,7 +6693,7 @@ electrophysics
 endarteritis 1
 entertainment 1
 endosepsis
-epicenters
+epicenters 1
 equines
 espaliers
 epithecal
@@ -9104,7 +9104,7 @@ embadomonas 1
 enlightens
 erythrophleine
 emigrate
-erythropia
+erythropia 1
 enveil
 escrowee
 ephors
