@@ -886,7 +886,7 @@ encourager
 ectoproctous
 extradition 1
 enteroptosis
-engineery
+engineery 1
 eumolpique
 endopolyploidy
 ectosarc
@@ -2968,7 +2968,7 @@ epihydrinic
 elides
 electrotropism
 epistoler
-entomology
+entomology 1
 elidible
 etagere
 eligibles
@@ -12338,7 +12338,7 @@ eschscholtzia
 estuate 1
 elric
 exertions
-enurny
+enurny 1
 eseptate
 equilobate 2
 eupepsies 1
