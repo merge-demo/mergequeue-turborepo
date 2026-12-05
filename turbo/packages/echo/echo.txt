@@ -10948,7 +10948,7 @@ eupotamic
 encoignure
 equivocalness
 echiurid
-echinus
+echinus 1
 eperva 1
 euproctis
 endophasia 1
