@@ -1455,7 +1455,7 @@ filasse
 firmness 1
 futhork
 foothil
-familiarise
+familiarise 1
 floorwalkers
 fringing 1
 fadmongering
