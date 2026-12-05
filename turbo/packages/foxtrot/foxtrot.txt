@@ -8805,7 +8805,7 @@ fluidities
 fatty
 ferrotypes
 forebye
-facioscapulohumeral
+facioscapulohumeral 1
 foreigners
 frenzily
 flashers
