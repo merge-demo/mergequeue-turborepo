@@ -2115,7 +2115,7 @@ campanularidae
 campanulatae
 clueless
 chondrosarcomata
-campanulous
+campanulous 1
 cowbells
 campbell
 campbellisms
@@ -14544,7 +14544,7 @@ catholicism
 cystidium
 candescent
 cenobite
-cyath
+cyath 1
 cystiform
 clockmutch
 cystigerous

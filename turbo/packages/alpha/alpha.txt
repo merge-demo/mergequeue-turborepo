@@ -5186,7 +5186,7 @@ affected 2
 adorners
 affectibility 1
 affecting
-aerophore
+aerophore 1
 archinformer
 antitangent
 autopoint 1
@@ -17454,7 +17454,7 @@ ahrendahronon
 appoints
 app
 accollee 1
-antirun
+antirun 1
 atreptic 1
 appalachians
 automower
@@ -25212,7 +25212,7 @@ anticlactic
 axophyte 1
 assassinatress
 aardvarks
-adight 1
+adight 2
 assentatorily
 atomists
 altrose
