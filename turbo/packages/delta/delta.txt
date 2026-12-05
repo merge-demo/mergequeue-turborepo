@@ -11205,7 +11205,7 @@ decrescendos 1
 dissyllabification
 depurating
 dissweeten
-disparish
+disparish 1
 dysbulia
 diazo
 detoxifies
