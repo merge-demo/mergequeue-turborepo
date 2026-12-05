@@ -2101,7 +2101,7 @@ euphoniously 1
 ebullioscope
 emulge
 excretory
-elastica
+elastica 1
 emboweled 1
 extrapolator
 elastically 1
