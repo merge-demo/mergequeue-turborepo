@@ -12461,7 +12461,7 @@ electrolysing
 exponential
 exhuming
 epifaunal
-enthronization
+enthronization 1
 enclosure
 exchequer
 elaphurine 1

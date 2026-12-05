@@ -8165,7 +8165,7 @@ damocles
 disposer 1
 decalcified
 disbind 1
-deywoman
+deywoman 1
 dermalith 1
 diaconal
 disenorm
@@ -13415,7 +13415,7 @@ disquisite
 dermophlebitis 1
 distillment
 diazotic
-diarsenide
+diarsenide 1
 disesteem
 decolourize
 disecondary
