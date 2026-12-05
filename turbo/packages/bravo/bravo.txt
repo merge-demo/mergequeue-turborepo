@@ -2893,7 +2893,7 @@ barrage
 barnmen 2
 banger
 brushland 1
-barraging
+barraging 1
 bailer
 braca
 battener
@@ -7630,7 +7630,7 @@ bewhiten
 bedrivel 2
 bewhore
 bayong
-bewidow
+bewidow 1
 boke
 breaming
 bemad
@@ -13463,7 +13463,7 @@ beray
 bionomics
 benefaction 1
 bars
-bryophytes 1
+bryophytes 2
 bigential
 bhutatathata 1
 bednights
@@ -16598,7 +16598,7 @@ belling
 bubastid
 backorder
 blightingly
-belligerencies 1
+belligerencies 2
 benedictory 1
 brachiocrural
 brinjarries

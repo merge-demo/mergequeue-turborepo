@@ -11007,7 +11007,7 @@ frostiest
 flintiest
 foreproffer
 foreweep 1
-feastly
+feastly 1
 furfurol
 feign
 fumbles
