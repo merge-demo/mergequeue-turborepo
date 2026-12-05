@@ -146,7 +146,7 @@ euphausiidae
 examining 1
 endlong
 enchylema
-enzygotic 2
+enzygotic 3
 emargination 1
 envoys 1
 exorcise
