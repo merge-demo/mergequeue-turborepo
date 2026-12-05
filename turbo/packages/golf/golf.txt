@@ -2235,7 +2235,7 @@ gaster 1
 gonfalonierate
 gibbets
 gastrocatarrhal
-goodbyes 1
+goodbyes 2
 generosities 1
 gibby
 galactohemia
