@@ -16463,7 +16463,7 @@ bladesmith
 buttonholder 1
 bestick
 betrace 1
-balbriggan
+balbriggan 1
 batitinan 1
 bellwine
 bebless
@@ -17631,7 +17631,7 @@ burgomastership 1
 burgundy
 bishareen
 burhel
-basileus
+basileus 1
 bombic
 bisson
 bisie 2
