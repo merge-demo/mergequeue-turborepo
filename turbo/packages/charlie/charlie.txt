@@ -1280,7 +1280,7 @@ calendrical
 calendula
 calendulas
 calendulin
-chivalries
+chivalries 1
 charpais
 coolabah
 calenture 1
