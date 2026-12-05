@@ -9804,7 +9804,7 @@ guayabi
 goitcho 1
 gymnotid 1
 gesturing 1
-glebous
+glebous 1
 guesstimated
 guayaqui
 gawcie
