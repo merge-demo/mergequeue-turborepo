@@ -3125,7 +3125,7 @@ folies
 fibromyoma
 full 1
 fakir
-funduline
+funduline 1
 forbearing
 fibromyotomy 1
 feuding
