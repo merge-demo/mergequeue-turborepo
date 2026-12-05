@@ -2422,7 +2422,7 @@ anthrapyridine 1
 analysts
 antilipase
 aphrite 1
-apantesis
+apantesis 1
 accus
 ackees 1
 artinite
