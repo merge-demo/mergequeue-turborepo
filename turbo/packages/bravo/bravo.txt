@@ -6480,7 +6480,7 @@ benzothiodiazole
 bergamiol
 bumpering
 backcloth
-barangay
+barangay 1
 biternate
 benzothiofuran 1
 burs
@@ -14004,7 +14004,7 @@ ballcarrier
 brontops
 bismuthic
 bemeal
-brabanter
+brabanter 1
 blindfolder
 borderlander
 bloviates
