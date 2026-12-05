@@ -14003,7 +14003,7 @@ allopolyploid
 ampalaya
 altogether
 astronomien 1
-actualising
+actualising 1
 antarchist 1
 azoxazole
 antievolutional
