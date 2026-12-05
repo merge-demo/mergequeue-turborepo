@@ -2552,7 +2552,7 @@ acontia 1
 aircraftman
 acroterteria
 addda 1
-assumingness 1
+assumingness 2
 acopyrine
 acopon
 atrabiliar
@@ -6430,7 +6430,7 @@ anerly
 arguta
 aggravate
 asthenopia
-apneas
+apneas 1
 antidynastically
 aguavina
 actinologous
@@ -14380,7 +14380,7 @@ amianthium
 amoebic
 aguelike
 anthony
-analysation
+analysation 1
 acrostically
 amylodyspepsia
 aerometric
