@@ -257,7 +257,7 @@ abc
 angiohypotonia
 abcoulomb
 abietineous
-automative 1
+automative 2
 aba
 apodictic 1
 aggraded
@@ -13254,7 +13254,7 @@ animosity
 aftosas
 ancestors 2
 aegithognathous
-animus
+animus 1
 administrationist
 animuses 1
 anomaly
@@ -18560,7 +18560,7 @@ animists 2
 apostrophise 1
 androseme
 arborous
-arborvitaes
+arborvitaes 1
 arcticwards
 amidine
 arrises
