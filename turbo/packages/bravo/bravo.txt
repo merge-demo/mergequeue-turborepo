@@ -6482,7 +6482,7 @@ bumpering
 backcloth
 barangay 1
 biternate
-benzothiofuran 1
+benzothiofuran 2
 burs
 benzothiophene
 bolection
@@ -13084,7 +13084,7 @@ boreen
 bowerly
 breezing
 burdash
-boreiad
+boreiad 1
 bugseeds
 boodleism
 borel
@@ -13103,7 +13103,7 @@ beanstalk
 backblocks 1
 buffeting
 bicorporal 2
-beryls
+beryls 1
 bobbling 1
 bassarisk 1
 basifixed
