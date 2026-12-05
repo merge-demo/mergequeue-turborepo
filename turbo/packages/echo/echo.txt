@@ -4174,7 +4174,7 @@ encallow
 euterpe
 extraessentially
 exchangeable
-emphasizing
+emphasizing 1
 emporeutic
 enaliosaur
 ergotized 1
@@ -5263,7 +5263,7 @@ epitomatory
 etaerio
 excommunicated
 entreatable
-editors
+editors 1
 elaterin
 endopodite 1
 exagitation

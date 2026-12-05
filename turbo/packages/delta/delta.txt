@@ -7496,7 +7496,7 @@ dearnesses
 driftingly
 daemonology
 disrupting
-dairi 1
+dairi 2
 dentiloquy
 daphnetin 1
 decapper
@@ -15963,7 +15963,7 @@ dissocial
 dialogize
 dasein
 devalue
-dukhn
+dukhn 1
 decarbonate
 dotkin
 dudish
