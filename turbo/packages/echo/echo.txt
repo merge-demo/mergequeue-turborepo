@@ -10475,7 +10475,7 @@ event
 etrog
 extinguish
 equatoreal
-etruscology
+etruscology 1
 excalation
 endosteally
 equation 1
