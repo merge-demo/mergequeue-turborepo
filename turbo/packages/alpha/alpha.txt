@@ -2141,7 +2141,7 @@ airlessness
 achiness 1
 axfetch
 althaeas 1
-achinesses 1
+achinesses 2
 aching
 achiotes
 altruism
@@ -17238,7 +17238,7 @@ animalculine 1
 anticipators
 apophyllite
 appreciant
-archicarp
+archicarp 1
 acoma
 amorous
 averruncate
