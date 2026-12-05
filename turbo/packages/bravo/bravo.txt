@@ -8231,7 +8231,7 @@ bayaderes
 bespurred 1
 bier 2
 broid
-briolet
+briolet 1
 baleens
 byronically
 bindoree
@@ -17292,7 +17292,7 @@ backlighting
 bleachers
 bedegar
 benzinduline 1
-bursitos
+bursitos 1
 bunts
 boniest
 bauxite

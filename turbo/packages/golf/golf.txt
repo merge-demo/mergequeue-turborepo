@@ -4281,7 +4281,7 @@ glomerular
 gingerness
 guestimated
 greing 2
-griping 1
+griping 2
 gouging 3
 gurgulio
 graphy 2
@@ -5965,7 +5965,7 @@ gonifs 1
 gemmates 2
 gastroenterocolostomy 1
 goldbricker
-gibetting
+gibetting 1
 grin 1
 gentry 1
 gullet 1
