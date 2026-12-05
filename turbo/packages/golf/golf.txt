@@ -3027,7 +3027,7 @@ geminate 1
 guiding 1
 geomantically
 garnerage
-gluconeogenesis
+gluconeogenesis 1
 guts 2
 galvayning
 gaggler
@@ -4021,7 +4021,7 @@ gibbosity
 gaboon 1
 gentleman
 gratifications 2
-gibboseness 1
+gibboseness 2
 gim 1
 gambolling
 gerundively
