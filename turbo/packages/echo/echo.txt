@@ -2968,7 +2968,7 @@ epihydrinic
 elides
 electrotropism
 epistoler
-entomology
+entomology 1
 elidible
 etagere
 eligibles
