@@ -1128,7 +1128,7 @@ depotentiate
 defilers
 decadarchy
 dashplate
-dropflower
+dropflower 1
 duracine
 dasyatis
 daylit
@@ -12573,7 +12573,7 @@ diamonding
 daffed
 disintegrated
 dipterological 1
-denotation
+denotation 1
 dispersoid
 disfavorer
 diamantoid 1
