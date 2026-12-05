@@ -9235,7 +9235,7 @@ forename 1
 footmenfootpad 1
 fungologist
 febris
-fumarine
+fumarine 1
 foldwards
 fasinite 1
 fogrum
