@@ -3045,7 +3045,7 @@ defacer
 danes
 dentiscalp
 designated 1
-degradand
+degradand 1
 delightfully
 disagrees
 defaces
@@ -12228,7 +12228,7 @@ deking
 deforester
 disinherit
 delphinine 1
-ditone
+ditone 1
 disgavelling
 deorsumvergence
 damndest
@@ -12485,7 +12485,7 @@ demesnes
 dipsosaurus
 dualization
 disimpark 1
-disimpassioned
+disimpassioned 1
 disempower
 dispersoidological
 disimprison
