@@ -1950,7 +1950,7 @@ foreknower
 flunkeyistic
 familiarizingly
 falsify
-falsum
+falsum 1
 fooyoung
 flagmaker
 fone
@@ -2326,7 +2326,7 @@ feoffer 1
 fiberous
 falsetto 1
 feoffs
-fasciole
+fasciole 1
 fra 1
 fogramite 1
 fiftyfold
@@ -9580,7 +9580,7 @@ flytime
 forte
 firemaster
 forlet
-firetop
+firetop 1
 feeders
 fortalice 2
 finalities
