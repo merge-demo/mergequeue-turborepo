@@ -2980,7 +2980,7 @@ ensepulchering 1
 encephalopsychesis 1
 exister
 extraovate
-eliminable
+eliminable 1
 etymologizing
 eliminate
 etiologies 1
@@ -10948,7 +10948,7 @@ eupotamic
 encoignure
 equivocalness
 echiurid
-echinus
+echinus 1
 eperva 1
 euproctis
 endophasia 1
