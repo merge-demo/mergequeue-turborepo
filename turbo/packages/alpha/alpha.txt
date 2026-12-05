@@ -16259,7 +16259,7 @@ anilid 1
 antitintinnabularian
 averroist
 antitypal
-antityphoid
+antityphoid 1
 amaroid
 ankyloproctia
 antitypical
@@ -23786,7 +23786,7 @@ australioid
 anticonservatively
 allicit
 amatorious 1
-allelomorphism
+allelomorphism 1
 acicular
 austrianize
 aldermanry 1
