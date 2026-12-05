@@ -1957,7 +1957,7 @@ fone
 feeb
 feeblemindedly
 floccing
-falcata
+falcata 1
 femaleness
 flowerlike
 festshrifts
@@ -4478,7 +4478,7 @@ fluctuant
 ferrotitanium 1
 faddy 1
 flatting 1
-forlane
+forlane 1
 fertilizers
 forsay
 ferrovanadium
