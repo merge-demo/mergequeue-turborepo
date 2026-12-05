@@ -8749,7 +8749,7 @@ foenngreek 1
 flossification
 forthbring
 frizzlier 1
-frontosphenoidal 1
+frontosphenoidal 2
 fulfills
 flancard
 foxie
