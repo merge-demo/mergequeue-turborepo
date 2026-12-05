@@ -11269,7 +11269,7 @@ duskier
 directories
 dodginess
 downsome
-desponsage
+desponsage 1
 diesel
 disadvantagedness
 discases
