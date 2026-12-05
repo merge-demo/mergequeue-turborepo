@@ -870,7 +870,7 @@ fantasmal
 fundus
 fantasms 1
 forsloth 1
-finked
+finked 1
 flowage 1
 fibronuclear
 flakes
@@ -2188,7 +2188,7 @@ fratercula
 flabellifoliate
 frags
 farmhouse 1
-felts
+felts 1
 fishworker 2
 fastidiosity 1
 felwort
