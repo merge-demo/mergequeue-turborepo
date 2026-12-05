@@ -1120,7 +1120,7 @@ ataghans
 abetting
 allegros
 abwab 1
-aureateness
+aureateness 1
 ac
 anguliferous
 acacatechol
@@ -6973,7 +6973,7 @@ aitutakian
 algerine
 activize
 aminoplast
-attle
+attle 1
 avocationally 1
 atokal
 aedilities
