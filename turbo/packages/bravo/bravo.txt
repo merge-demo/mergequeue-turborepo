@@ -12265,7 +12265,7 @@ balms
 billet
 bolshevist
 biopoesis
-bolshevize
+bolshevize 1
 bilboas
 bolshevized 1
 borocaine
