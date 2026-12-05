@@ -10120,7 +10120,7 @@ destriers
 desilicating
 danai
 dusks
-denigrator
+denigrator 1
 distills 1
 dislip
 devulgarize
@@ -15193,7 +15193,7 @@ doleance
 delectably
 dolefully
 detainment
-drawlier
+drawlier 1
 deathfulness
 dolefuls
 dotate
