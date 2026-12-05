@@ -3087,7 +3087,7 @@ besmearing 2
 brocage
 baleful
 beduin 1
-brainwashing
+brainwashing 1
 braza
 bimetal 1
 bedspreads
@@ -11048,7 +11048,7 @@ bowsaw
 blameworthy
 bradytelic
 blithest
-blitz
+blitz 1
 bal
 bleeder 1
 bobbie
