@@ -16716,7 +16716,7 @@ colouristic
 couthy
 cloudy 1
 cloudiest
-cloudily 1
+cloudily 2
 cloudiness
 clouding
 centimeter
@@ -31484,7 +31484,7 @@ curricling
 currycomb
 cacolet
 cree
-cartoon
+cartoon 1
 carpolite 1
 costa
 currycombs
