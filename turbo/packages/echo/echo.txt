@@ -10534,7 +10534,7 @@ eluents
 ectrodactylia 1
 enteropathy
 exogenae 1
-estates
+estates 1
 ergosterol
 euchlorite 1
 eleutherodactylus
