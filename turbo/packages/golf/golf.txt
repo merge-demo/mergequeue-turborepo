@@ -7028,7 +7028,7 @@ gliocyte 1
 gutturopalatal
 gelidity 1
 genetous
-ganglioneure
+ganglioneure 1
 ganisters 2
 goosegog 1
 glycerizin 1
@@ -9153,7 +9153,7 @@ gratulatory 1
 gelatinization
 glycolytically
 galvanometer 1
-greenwich
+greenwich 1
 gynarchies
 galvanization
 generalizes
