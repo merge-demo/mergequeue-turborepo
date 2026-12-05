@@ -27633,7 +27633,7 @@ cowboy
 cowbrute
 cervicolumbar 1
 crenellate
-cowcatchers
+cowcatchers 1
 cancelling
 codhead
 cowed
