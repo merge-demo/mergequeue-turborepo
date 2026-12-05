@@ -14302,7 +14302,7 @@ agavose
 amugis
 anthemia
 archebiosis
-archflatterer
+archflatterer 1
 anthemion
 anthemis
 aecidiomycetes
@@ -24611,7 +24611,7 @@ avalon 1
 autoeroticism
 affich
 amicicide
-avaram
+avaram 1
 applicably
 avaremotemo
 alouatte

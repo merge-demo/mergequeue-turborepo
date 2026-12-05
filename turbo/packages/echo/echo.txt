@@ -5153,7 +5153,7 @@ euphorbiaceae
 extrapolate
 electromedical 1
 endoenzyme
-epitrochoid
+epitrochoid 1
 elytrorrhaphy
 earbob
 epicarp 1
@@ -10164,7 +10164,7 @@ eulogise
 etherially
 extravagances
 eyedropper
-exertion
+exertion 1
 endodermis 1
 expressness
 endocarpoid 1
