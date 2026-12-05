@@ -5949,7 +5949,7 @@ filleter
 fets
 fanwright 1
 fomites
-ferguson 1
+ferguson 2
 favism
 firkin 1
 fawn
