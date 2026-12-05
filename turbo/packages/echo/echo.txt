@@ -7278,7 +7278,7 @@ ejicient
 enclitics
 exlex 1
 elechi 1
-engird
+engird 1
 excheat 1
 encharnel
 emigres 1
@@ -11871,7 +11871,7 @@ excellence
 enomoty
 eosophobia
 eternizes
-excelsior
+excelsior 1
 eventfulness
 earthily
 emotivism 1
