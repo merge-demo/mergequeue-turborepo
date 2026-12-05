@@ -9391,7 +9391,7 @@ arbitratorship
 alectoridine 1
 amphicarpus 1
 alphyls
-agpaite
+agpaite 1
 anticonfederationism
 acupress
 acarinosis
@@ -11403,7 +11403,7 @@ acappella
 alphabetizers
 algors
 alohas
-apiator 1
+apiator 2
 abuzz
 amphore
 admedian
