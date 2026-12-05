@@ -7371,7 +7371,7 @@ exuviate 1
 exonship
 epithetical 1
 extollment 2
-everywhither
+everywhither 1
 earthmoving
 equipollency
 eyres
