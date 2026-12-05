@@ -8640,7 +8640,7 @@ fryers
 furicane
 flapless 3
 fathomable 1
-forthgaze
+forthgaze 1
 forthgo
 fustiest
 ferreling

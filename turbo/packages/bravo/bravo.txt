@@ -6814,7 +6814,7 @@ bisects
 bersagliere
 brittles
 bin 1
-boeotia 1
+boeotia 2
 berserks
 bringer
 barnumize
