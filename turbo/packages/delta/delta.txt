@@ -1487,7 +1487,7 @@ dracma 1
 dcb
 depressure
 deaccessioning
-drawbolt 1
+drawbolt 2
 dingbats
 decollimate
 draughts
@@ -15763,7 +15763,7 @@ dornicks 1
 datival
 dornock
 desanded
-demolishes
+demolishes 1
 dumka
 dorp
 diphthongalize
