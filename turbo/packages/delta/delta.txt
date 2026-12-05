@@ -14863,7 +14863,7 @@ dimmers
 demarks 1
 drafters
 dodecasemic
-documentarist
+documentarist 1
 documentational
 decarbonator
 dictyograptus 1
