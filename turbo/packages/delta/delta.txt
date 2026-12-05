@@ -17989,7 +17989,7 @@ dulce
 disquietedly 2
 desulphurising 2
 dulcetly
-debtful
+debtful 1
 digladiation
 dulcets
 discordantly
