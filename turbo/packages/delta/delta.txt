@@ -13913,7 +13913,7 @@ demisable 2
 diadelphia
 distichlis 2
 dephased
-discina
+discina 1
 distil
 derisive 1
 distyle
