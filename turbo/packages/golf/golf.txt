@@ -9153,7 +9153,7 @@ gratulatory 1
 gelatinization
 glycolytically
 galvanometer 1
-greenwich
+greenwich 1
 gynarchies
 galvanization
 generalizes
@@ -10539,7 +10539,7 @@ gard
 gunk
 grateman
 grilling
-guillemot
+guillemot 1
 graverobber
 gimpy 1
 glowworm

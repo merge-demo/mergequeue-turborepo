@@ -5800,7 +5800,7 @@ ependymitis
 ectropionizing
 epistolised
 englutted 1
-edeoscopy
+edeoscopy 1
 enceintes
 euchre
 enterons 1
@@ -6859,7 +6859,7 @@ embarked 1
 eucryptite
 epic
 electrochemical
-entomophthorales
+entomophthorales 1
 erythrodextrin
 enfeoffed 1
 ectrodactylism
