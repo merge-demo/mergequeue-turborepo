@@ -20916,7 +20916,7 @@ agoniatites
 asbest
 absenter
 anilopyrin
-avowe
+avowe 1
 alexandrianism
 ambulating
 alveolar 2
@@ -21548,7 +21548,7 @@ anthypophora
 apotypic
 admonishingly
 anthroxan
-asphyxias
+asphyxias 1
 anticlassically
 auxoaction
 antiphase
