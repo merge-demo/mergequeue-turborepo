@@ -5019,7 +5019,7 @@ battleship
 beermonger
 bumpoff
 beestings 2
-beefers
+beefers 1
 bouchon 1
 bombycilla
 breakfasters
