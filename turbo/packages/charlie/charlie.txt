@@ -4297,7 +4297,7 @@ caryatid
 caryatidal
 cigaresque
 caryatids
-conserving
+conserving 1
 cariban
 caribbean
 caribbeans
@@ -11243,7 +11243,7 @@ canaut
 chloridellidae
 chlorides
 covers
-chloridic
+chloridic 1
 chloridized
 collochemistry
 chemotropism

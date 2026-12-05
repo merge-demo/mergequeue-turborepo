@@ -1383,7 +1383,7 @@ gastrostegal
 gravitometer
 garnetter
 glyconeogenetic
-guttular
+guttular 1
 governs 3
 ganodonta 1
 garnison
