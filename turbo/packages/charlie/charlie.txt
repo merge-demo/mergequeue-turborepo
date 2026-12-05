@@ -17053,7 +17053,7 @@ chorobates 1
 countertrench
 colpostat
 curstful 1
-comptometer
+comptometer 1
 censorial
 coachsmith
 caponisation
