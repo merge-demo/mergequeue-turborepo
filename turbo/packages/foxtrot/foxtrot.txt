@@ -3340,7 +3340,7 @@ flooding
 fiel
 falconer
 forgetive
-firmisternia
+firmisternia 1
 funicle
 fieldish 1
 funereality
@@ -8935,7 +8935,7 @@ fox
 fears
 fantaddish
 fuster
-freakishness 1
+freakishness 2
 fourrier
 flagellates
 foelike
