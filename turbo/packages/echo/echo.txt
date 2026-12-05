@@ -146,7 +146,7 @@ euphausiidae
 examining 1
 endlong
 enchylema
-enzygotic 2
+enzygotic 3
 emargination 1
 envoys 1
 exorcise
@@ -1526,7 +1526,7 @@ emmetropism 1
 egesta 2
 eggberries
 enfranchising
-endotheliolysin 2
+endotheliolysin 3
 eurythermal 1
 eyeable
 excrementitious
@@ -9905,7 +9905,7 @@ earmarks
 estimations
 eprosy 1
 exhaustively
-envelopers
+envelopers 1
 emmensite
 earthnuts 1
 enterritoriality 1
@@ -12520,7 +12520,7 @@ embarcation
 eunicid
 epicalyx
 etymologized
-euphemy
+euphemy 1
 emissaria
 enhalos
 eugeny 1
