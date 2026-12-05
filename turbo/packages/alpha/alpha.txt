@@ -13013,7 +13013,7 @@ angareeb
 apolitically
 apologist
 afar
-angulous
+angulous 1
 aporose
 antepone 1
 anticomplementary
@@ -14822,7 +14822,7 @@ amphichrome 1
 acalephs
 appendence
 antichronically
-amphibola
+amphibola 1
 antitragal
 associates
 antipoverty
