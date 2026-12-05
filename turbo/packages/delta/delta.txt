@@ -12699,7 +12699,7 @@ daemonistic 3
 disli 1
 dutiable
 diskophile
-disperiwig
+disperiwig 1
 diacromyodian
 desecrater 2
 disliked 1
