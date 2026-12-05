@@ -9525,7 +9525,7 @@ byrlawman
 boatbill
 bioinstrumentation
 bathymeter
-basaltine
+basaltine 1
 bemedaled
 bashes 1
 birma
