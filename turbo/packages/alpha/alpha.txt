@@ -5197,7 +5197,7 @@ apostasies
 arbutinase
 atoneness
 affectional
-affectionally
+affectionally 1
 affectionateness
 affectioned
 anemographic
@@ -24622,7 +24622,7 @@ astyllen
 arecolidin
 abnegative
 arab 1
-aeraria
+aeraria 1
 ascebc
 actinophore 1
 antilactase
@@ -24935,7 +24935,7 @@ awardment
 amyosthenic
 ablaqueate
 aizoaceae
-argema
+argema 1
 autogenic
 agrote
 acheilary
