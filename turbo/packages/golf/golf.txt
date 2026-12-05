@@ -10495,7 +10495,7 @@ geyserite 1
 gaggers 1
 garbardine
 germigene
-gnome
+gnome 1
 graveman
 gonocytes 1
 genuineness 1
