@@ -2847,7 +2847,7 @@ faeries
 forepreparation
 fetwa 1
 ferlies 1
-fetterlock 1
+fetterlock 2
 foretype
 flatfish
 forewing
