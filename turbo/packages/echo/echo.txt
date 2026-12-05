@@ -9104,7 +9104,7 @@ embadomonas 1
 enlightens
 erythrophleine
 emigrate
-erythropia
+erythropia 1
 enveil
 escrowee
 ephors
@@ -12185,7 +12185,7 @@ epiphonemas
 eudemonist
 exacervation 2
 excogitation
-enflame
+enflame 1
 entrechats
 emanated 3
 embrighten 1

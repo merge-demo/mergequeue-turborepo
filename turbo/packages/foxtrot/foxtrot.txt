@@ -6820,7 +6820,7 @@ fierasferidae
 fatted 1
 foliose
 flachery
-flittingly
+flittingly 1
 foliot
 forthby
 ferritungstite 1
