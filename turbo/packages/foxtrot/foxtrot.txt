@@ -1897,7 +1897,7 @@ flybrush
 fishable 1
 fingerflower
 fontanelle 1
-fumbling
+fumbling 1
 foism
 fruitless
 feta 1
