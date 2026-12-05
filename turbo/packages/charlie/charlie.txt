@@ -2242,7 +2242,7 @@ camuning
 cholecystolithotripsy 1
 camus
 camused 1
-camuses
+camuses 1
 cornemuse
 curricled
 coodle
@@ -19024,7 +19024,7 @@ collets
 colletside
 chastenment
 combustibilities
-cresorcin
+cresorcin 1
 collibert
 confineless
 colonialise 1
