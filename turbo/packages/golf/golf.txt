@@ -3854,7 +3854,7 @@ geckotid
 gobian
 gordyaean
 gonozooid
-graupel
+graupel 1
 genioplasty
 gateworks
 gazelline
@@ -9119,7 +9119,7 @@ glassfish
 gripey
 gusain
 glaceed
-garapata
+garapata 1
 geogonic 2
 gouldian
 glauconitization
