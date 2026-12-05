@@ -4009,7 +4009,7 @@ dogcarts
 delicense
 dynamometamorphosed 1
 deliciouses
-deliciousness 1
+deliciousness 2
 debouches 1
 delict 1
 deaquation
