@@ -11163,7 +11163,7 @@ epigraphist 1
 evanesced
 eternalism
 exuberantly
-enspheres
+enspheres 1
 electroacoustically 1
 econometrist
 evanesces
