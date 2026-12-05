@@ -16716,7 +16716,7 @@ colouristic
 couthy
 cloudy 1
 cloudiest
-cloudily 1
+cloudily 2
 cloudiness
 clouding
 centimeter

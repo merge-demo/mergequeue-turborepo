@@ -6134,7 +6134,7 @@ enlumine 1
 entheos
 ergoplasm
 excommunicant 1
-entozoans
+entozoans 1
 epicentre
 eaved
 earlywood
@@ -6872,7 +6872,7 @@ ethically
 ellipsoidal
 endangered
 electrum 2
-etiquettes 1
+etiquettes 2
 endamageable
 epispore
 eisteddfods
