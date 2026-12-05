@@ -60,7 +60,7 @@ durham
 dacryosyrinx
 deglamorized
 down 1
-doggerelizer
+doggerelizer 1
 dactylically
 disputants
 dactylics
