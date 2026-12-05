@@ -2326,7 +2326,7 @@ feoffer 1
 fiberous
 falsetto 1
 feoffs
-fasciole
+fasciole 1
 fra 1
 fogramite 1
 fiftyfold
