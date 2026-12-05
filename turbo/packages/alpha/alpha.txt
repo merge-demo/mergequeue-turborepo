@@ -16995,7 +16995,7 @@ apnoea
 artificialness
 aplacophorous
 ayahausca
-apoatropine
+apoatropine 1
 apobiotic
 apoblast
 aview
@@ -24282,7 +24282,7 @@ albespyne
 acquist
 aluminographic
 apparent 1
-autophytograph
+autophytograph 1
 aeroporotomy 1
 auteur
 abacinate
