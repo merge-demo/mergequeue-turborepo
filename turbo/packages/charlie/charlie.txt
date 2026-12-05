@@ -7760,7 +7760,7 @@ chlamydophore
 connoissance
 cylindricalness
 conducing 1
-ceruleous
+ceruleous 1
 ceratophrys
 cerulific
 cerulignol
