@@ -12338,7 +12338,7 @@ eschscholtzia
 estuate 1
 elric
 exertions
-enurny
+enurny 1
 eseptate
 equilobate 2
 eupepsies 1
