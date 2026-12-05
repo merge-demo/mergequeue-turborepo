@@ -22398,7 +22398,7 @@ crookfingered
 coastwards
 calandrinae
 coniceine
-compressible
+compressible 1
 contaminating
 conicle 1
 coattended 1
@@ -28360,7 +28360,7 @@ crawdad
 crawdads
 collector
 crawfishing
-crawfoots
+crawfoots 1
 corviform 1
 crawl
 cashdrawer

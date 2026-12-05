@@ -2895,7 +2895,7 @@ extirpates 1
 eegrass
 entrancingly
 enthrall
-erzahler
+erzahler 1
 epitheliomuscular 1
 eyewear 1
 elevenses
@@ -3484,7 +3484,7 @@ expiative 2
 eleutherosepalous
 ennuis
 expediters
-expuition
+expuition 1
 emblanch 2
 emblaze
 emblazed
