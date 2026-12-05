@@ -1931,7 +1931,7 @@ estoppal
 eurypterid
 elaphe 1
 essenical
-ejected 2
+ejected 3
 epitasis
 eupatorine 1
 epinette
@@ -6398,7 +6398,7 @@ espaliered
 expugn
 ethinyls 1
 ensiled
-embezzler 1
+embezzler 2
 endopod
 engineering
 enlargers
@@ -12461,7 +12461,7 @@ electrolysing
 exponential
 exhuming
 epifaunal
-enthronization
+enthronization 1
 enclosure
 exchequer
 elaphurine 1
