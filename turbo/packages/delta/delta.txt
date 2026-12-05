@@ -8606,7 +8606,7 @@ deadbeat 1
 dehydrant
 drainless
 duckhouse
-deficit
+deficit 1
 dyarchies
 disjunctor
 davis
