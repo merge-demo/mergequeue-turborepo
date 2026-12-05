@@ -9905,7 +9905,7 @@ earmarks
 estimations
 eprosy 1
 exhaustively
-envelopers
+envelopers 1
 emmensite
 earthnuts 1
 enterritoriality 1
