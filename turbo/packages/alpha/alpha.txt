@@ -14665,7 +14665,7 @@ anthropomorphism
 antiarins
 actuate
 aggressively
-aerothermodynamics 1
+aerothermodynamics 2
 attendees
 arauna
 agaricine 1
@@ -20268,7 +20268,7 @@ anauxite
 adjacence 1
 avicide
 androecium
-arrivistes
+arrivistes 1
 assuager
 ardencies
 arrogant
