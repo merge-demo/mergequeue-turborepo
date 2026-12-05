@@ -2708,7 +2708,7 @@ comedowns 1
 coff
 combinatorics
 cutey
-canman
+canman 1
 churr
 cannabic
 crubeen
