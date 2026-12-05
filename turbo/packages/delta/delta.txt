@@ -11051,7 +11051,7 @@ disappreciate
 detergents 1
 disappreciation 1
 deciatine
-disapprobatory
+disapprobatory 1
 disappropriate
 diabolisation
 drakonite
