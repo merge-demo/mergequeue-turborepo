@@ -8178,7 +8178,7 @@ cellarous
 chalastogastra
 crakes
 chalazian
-cranely
+cranely 1
 cuckooflower 1
 cyanol
 counterferment
