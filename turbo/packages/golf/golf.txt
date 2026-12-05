@@ -645,7 +645,7 @@ gonangial
 gabionage
 gemmaceous
 gerodontia 1
-gasometry 2
+gasometry 3
 globous
 gestatorial
 gnarled
@@ -9538,7 +9538,7 @@ goster
 graphical
 glamorized
 geodynamical
-guidage
+guidage 1
 groveller 2
 gauteite 1
 gallinule

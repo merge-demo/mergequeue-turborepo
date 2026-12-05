@@ -10775,7 +10775,7 @@ deoxidized
 dirdums 1
 demirelief 1
 directdiscourse
-doyleys
+doyleys 1
 diastereoisomeric 2
 dulanganes
 dimerizes
