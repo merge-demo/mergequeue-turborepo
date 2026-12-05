@@ -3027,7 +3027,7 @@ geminate 1
 guiding 1
 geomantically
 garnerage
-gluconeogenesis
+gluconeogenesis 1
 guts 2
 galvayning
 gaggler
