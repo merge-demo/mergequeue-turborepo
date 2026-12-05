@@ -14526,7 +14526,7 @@ cladophyllum 1
 chondrule 1
 chackling
 cylindrite
-cysticercoidal
+cysticercoidal 1
 cysticercosis
 cysticerus
 cysticolous
