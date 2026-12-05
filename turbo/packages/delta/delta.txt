@@ -1046,7 +1046,7 @@ destandardize
 doublehandedness
 diplohedral
 dishes
-diacodium
+diacodium 1
 deas
 disobliging
 dutra
@@ -5518,7 +5518,7 @@ determiners
 discussive
 dictyosiphonaceae
 dedecoration
-deprisure
+deprisure 1
 diploses
 detering
 diamine
