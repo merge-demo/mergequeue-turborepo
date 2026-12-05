@@ -12123,7 +12123,7 @@ anastate
 anastatus
 anastigmat 2
 anastigmatic 2
-alvah 1
+alvah 2
 alichel
 afterbreast 1
 acrodynia 1
@@ -21548,7 +21548,7 @@ anthypophora
 apotypic
 admonishingly
 anthroxan
-asphyxias
+asphyxias 1
 anticlassically
 auxoaction
 antiphase
