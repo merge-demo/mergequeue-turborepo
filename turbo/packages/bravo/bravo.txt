@@ -2613,7 +2613,7 @@ barytes
 ballons
 balanophoraceous
 baritenor
-barberry
+barberry 1
 bucerotinae
 bulletined 1
 bedevils
