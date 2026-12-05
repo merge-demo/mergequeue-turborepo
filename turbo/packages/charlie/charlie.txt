@@ -7180,7 +7180,7 @@ codebreak
 chymous
 centripetence
 centriscid
-clarine
+clarine 1
 centriscidae 1
 cups
 centriscoid
@@ -9346,7 +9346,7 @@ chauvinist
 chauvinistic
 clysis
 cumbrance
-colds
+colds 1
 chavante
 chavantean 1
 chavel
