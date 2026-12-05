@@ -772,7 +772,7 @@ fluxions 1
 fustilarian
 frazzled
 frig 1
-fernleaf
+fernleaf 1
 fetidness
 fezzan
 fibroangioma
@@ -3125,7 +3125,7 @@ folies
 fibromyoma
 full 1
 fakir
-funduline
+funduline 1
 forbearing
 fibromyotomy 1
 feuding
@@ -3333,7 +3333,7 @@ flotsam
 freeloader 1
 fluorescer 1
 fulmined
-fiedlerite
+fiedlerite 1
 fifth 1
 feist 1
 flooding
