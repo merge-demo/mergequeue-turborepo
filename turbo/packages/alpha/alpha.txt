@@ -18560,7 +18560,7 @@ animists 2
 apostrophise 1
 androseme
 arborous
-arborvitaes
+arborvitaes 1
 arcticwards
 amidine
 arrises
