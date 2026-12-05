@@ -9839,7 +9839,7 @@ carvone
 chemiotaxis
 cupriferous
 chemiotropic
-concretion
+concretion 1
 chemiotropism 1
 crinet
 cryptogenic
