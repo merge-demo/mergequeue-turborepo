@@ -3674,7 +3674,7 @@ delustrant 1
 dackering
 deprivation
 dehisce 1
-dispersedness
+dispersedness 1
 dasymeter
 dichromism
 deglutinate
