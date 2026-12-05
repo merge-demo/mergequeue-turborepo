@@ -4670,7 +4670,7 @@ eyeopener
 extraterritorially
 encyclopedia
 enwoman
-encyclopediacal
+encyclopediacal 1
 equestrianship 1
 exceptionability 1
 evolutionize
@@ -10475,7 +10475,7 @@ event
 etrog
 extinguish
 equatoreal
-etruscology
+etruscology 1
 excalation
 endosteally
 equation 1
@@ -12106,7 +12106,7 @@ electorates
 extracloacal
 edrioasteroid
 excerpter
-eubacterium
+eubacterium 1
 ency
 efficacies
 excruciating

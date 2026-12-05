@@ -21488,7 +21488,7 @@ attrib 1
 associationist
 abdicating
 asperly
-acupuncturation
+acupuncturation 1
 appendicostomy
 amphiprostyle
 autolyzes
