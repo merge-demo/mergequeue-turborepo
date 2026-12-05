@@ -6543,7 +6543,7 @@ cachemia
 coryphaeus
 cchaddoorck
 ccid
-ccitt
+ccitt 1
 custodial 1
 caic
 commentation 3
@@ -7875,7 +7875,7 @@ cesural
 cetaceans
 calpolli
 clericate
-collieshangie
+collieshangie 1
 conversive
 cetane
 cetanes 1
@@ -10796,7 +10796,7 @@ ceaseless
 caretta
 chinoa
 chinoidin
-coped 1
+coped 2
 confusers
 ceorls
 chinoleine
