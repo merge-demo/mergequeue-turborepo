@@ -17631,7 +17631,7 @@ burgomastership 1
 burgundy
 bishareen
 burhel
-basileus
+basileus 1
 bombic
 bisson
 bisie 2
