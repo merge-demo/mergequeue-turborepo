@@ -4370,7 +4370,7 @@ carinae
 carinal 1
 cavum
 carinas
-chrysene 1
+chrysene 2
 carinate
 carinated
 chologenetic
