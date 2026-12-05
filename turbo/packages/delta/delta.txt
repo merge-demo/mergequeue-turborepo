@@ -3012,7 +3012,7 @@ deucedly
 dowress
 decarbonized
 desegregation
-disassimilation
+disassimilation 1
 deers
 deerstalkers
 detailist
