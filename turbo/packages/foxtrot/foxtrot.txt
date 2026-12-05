@@ -10272,7 +10272,7 @@ feme 2
 filum 1
 felons 1
 fistinut 1
-frolic
+frolic 1
 fermentation 2
 forensics
 fistulatome
