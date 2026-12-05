@@ -6570,7 +6570,7 @@ distillage
 diaporthe
 dermatrophy
 darkhearted 1
-dicarboxylate
+dicarboxylate 1
 demembration 1
 diallelus
 demerol
@@ -17799,7 +17799,7 @@ disfigurements
 deposita
 decurt
 ducky
-diversional
+diversional 1
 diffrangible
 dicyanide
 dashnakist

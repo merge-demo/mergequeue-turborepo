@@ -3694,7 +3694,7 @@ entrancer
 eternised
 exergues
 embryological
-endocoeliac 1
+endocoeliac 2
 embosking
 embryologist
 elocutionist
@@ -6390,7 +6390,7 @@ eluvivia 1
 elapid
 ensemble
 engastrimyth 1
-engrained
+engrained 1
 evaluator 1
 electrocontractility
 enanguish

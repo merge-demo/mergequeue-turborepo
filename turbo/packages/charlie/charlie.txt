@@ -2397,7 +2397,7 @@ cremnophobia
 cancellations
 charitableness
 chutzpadik 1
-cunctation
+cunctation 1
 coruminacan
 coachsmithing
 canceller
@@ -11469,7 +11469,7 @@ choiceful
 cantatrici
 cyclitols 1
 choicely
-campodeidae
+campodeidae 1
 choiceness
 choil
 chymistry
