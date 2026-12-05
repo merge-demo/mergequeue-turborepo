@@ -925,7 +925,7 @@ endorsements
 electrophoretic
 ectropion
 ectropium
-eluvia
+eluvia 1
 erogenesis
 effatum
 ectrosyndactyly
@@ -3027,7 +3027,7 @@ elitist
 epidotes
 elytroposis 1
 elytrorhagia
-euglandina
+euglandina 1
 elytrostenosis
 elytrotomy
 emeer
