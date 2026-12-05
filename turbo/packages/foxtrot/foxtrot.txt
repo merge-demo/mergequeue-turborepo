@@ -4047,7 +4047,7 @@ foramination
 flagellist
 festoony
 flindersia 1
-freefd 1
+freefd 2
 finitism
 finitive 1
 felapton
@@ -6426,7 +6426,7 @@ fruitages
 fissilingual
 flatboat 2
 fording
-fetishists
+fetishists 1
 frosted 1
 flourlike
 fortes
