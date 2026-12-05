@@ -20757,7 +20757,7 @@ antipragmatically 1
 ambach
 artificialism
 amesaces
-artificialities
+artificialities 1
 artillery 2
 arborescent
 artilleries
