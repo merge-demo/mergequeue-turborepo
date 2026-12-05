@@ -4955,7 +4955,7 @@ denaro
 dawdy
 dejectedness
 denasalize
-disconsolateness
+disconsolateness 1
 dialypetalae 2
 disgusting
 dictamen
