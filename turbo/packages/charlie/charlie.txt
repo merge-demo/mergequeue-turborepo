@@ -25815,7 +25815,7 @@ corrosived
 corrosively 2
 corrosiveness
 corrosives 1
-chironomy
+chironomy 1
 calcars
 corrosivity
 colophonate
