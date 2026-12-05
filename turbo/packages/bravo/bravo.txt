@@ -4262,7 +4262,7 @@ beaumont 1
 bromol
 blanketeer
 beaupere 1
-beausire 1
+beausire 2
 batetela
 bilharziasis
 brid 2
@@ -6814,7 +6814,7 @@ bisects
 bersagliere
 brittles
 bin 1
-boeotia 1
+boeotia 2
 berserks
 bringer
 barnumize
