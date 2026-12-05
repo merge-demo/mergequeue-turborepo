@@ -20268,7 +20268,7 @@ anauxite
 adjacence 1
 avicide
 androecium
-arrivistes
+arrivistes 1
 assuager
 ardencies
 arrogant
