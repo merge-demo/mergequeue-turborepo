@@ -2640,7 +2640,7 @@ decompoundable
 diffractional
 decompoundly
 delinquent
-downstairs
+downstairs 1
 desmoma
 decompress
 decompresses
@@ -9903,7 +9903,7 @@ dissonancy 2
 dissinew
 decimeter
 downcourt 1
-dodecatoic
+dodecatoic 1
 dipneustal
 dogmata
 diminisher 1
@@ -11117,7 +11117,7 @@ disattune 1
 defiling
 diplomacy
 disguster
-disavail 1
+disavail 2
 dayroom
 discomforted
 dissaves
