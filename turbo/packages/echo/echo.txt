@@ -5800,7 +5800,7 @@ ependymitis
 ectropionizing
 epistolised
 englutted 1
-edeoscopy
+edeoscopy 1
 enceintes
 euchre
 enterons 1
