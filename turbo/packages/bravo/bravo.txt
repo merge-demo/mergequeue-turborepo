@@ -16753,7 +16753,7 @@ balaic
 brownstones
 butterwoman
 bumpity
-buckwheats
+buckwheats 1
 brazilin
 battlement 1
 bemuddy 1
@@ -17678,7 +17678,7 @@ bylaws
 brodyaga
 balancement 1
 bevomits
-birgus
+birgus 1
 blackfin
 blueings
 bonuses 2
