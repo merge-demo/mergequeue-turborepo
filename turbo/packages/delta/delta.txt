@@ -9224,7 +9224,7 @@ disinsectization 2
 dislegitimate
 digitaliform 2
 diemakers
-daphnioid
+daphnioid 1
 duckie
 dehumidifying
 dossils
@@ -12736,7 +12736,7 @@ dislluminate 1
 dubbings
 difference
 dislocability 1
-dosimetry 1
+dosimetry 2
 dustcloth 1
 dehydratase 1
 doggrels
