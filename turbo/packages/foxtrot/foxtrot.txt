@@ -3427,7 +3427,7 @@ flerried
 frontals
 feminising
 forwarders 1
-fomenter
+fomenter 1
 fulmines
 forewarmer
 fleeches
@@ -5118,7 +5118,7 @@ fermerer
 famulli
 fragrancies 1
 forewords
-furler 1
+furler 2
 fregit
 farmhousey
 fraile

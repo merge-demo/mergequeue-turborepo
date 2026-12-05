@@ -25885,7 +25885,7 @@ corseque
 contralti
 carraran
 clypeate 2
-corkscrewed
+corkscrewed 1
 climax
 chloe
 communing
