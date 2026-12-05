@@ -13668,7 +13668,7 @@ bladder
 blab
 bloodsucker
 baud
-bande 1
+bande 2
 binocs 2
 blendcorn
 balkingly 1
@@ -16471,7 +16471,7 @@ brushful
 barbouillage 1
 bloodshotten
 bendys
-beggable
+beggable 1
 bejazz 1
 besmell
 brevetting
