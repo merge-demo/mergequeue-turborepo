@@ -2806,7 +2806,7 @@ elves
 elenchize
 electrodispersive 2
 ecthlipsis
-eath 1
+eath 2
 electrocutes
 effeminately
 etymol
