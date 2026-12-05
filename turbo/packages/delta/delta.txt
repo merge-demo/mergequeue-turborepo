@@ -8937,7 +8937,7 @@ demonstrably
 dub
 dail
 dihydride
-dinkies
+dinkies 1
 dated 2
 dichroitic 1
 dichromasia
