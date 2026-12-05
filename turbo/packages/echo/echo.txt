@@ -3694,7 +3694,7 @@ entrancer
 eternised
 exergues
 embryological
-endocoeliac 1
+endocoeliac 2
 embosking
 embryologist
 elocutionist
@@ -11163,7 +11163,7 @@ epigraphist 1
 evanesced
 eternalism
 exuberantly
-enspheres
+enspheres 1
 electroacoustically 1
 econometrist
 evanesces
