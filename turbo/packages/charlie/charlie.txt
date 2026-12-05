@@ -17620,7 +17620,7 @@ chickadees 1
 coccothraustes
 coccothraustine
 coccothrinax
-calabozo
+calabozo 1
 cocculiferous
 cost
 cocculus
@@ -30952,7 +30952,7 @@ caroid
 costate
 catchiest
 cacatua
-culturologist
+culturologist 1
 chloroform 1
 clews 1
 culverhouse
