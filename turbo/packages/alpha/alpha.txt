@@ -19835,7 +19835,7 @@ anticomplex
 aspires
 anmia
 autumnal
-acanthite
+acanthite 1
 arseniopleite
 anthropogeographic
 actually
