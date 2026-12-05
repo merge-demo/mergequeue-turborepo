@@ -5197,7 +5197,7 @@ apostasies
 arbutinase
 atoneness
 affectional
-affectionally
+affectionally 1
 affectionateness
 affectioned
 anemographic
@@ -6973,7 +6973,7 @@ aitutakian
 algerine
 activize
 aminoplast
-attle
+attle 1
 avocationally 1
 atokal
 aedilities
@@ -18357,7 +18357,7 @@ ascidiozoa
 asperifolious
 anabaptistical
 alowe
-aragonspath 1
+aragonspath 2
 araignee
 arain
 arterialised 1
