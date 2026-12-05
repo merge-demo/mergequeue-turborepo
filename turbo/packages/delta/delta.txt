@@ -1043,7 +1043,7 @@ darlingness
 darndest 1
 darnels
 destandardize
-doublehandedness
+doublehandedness 1
 diplohedral
 dishes
 diacodium 1
