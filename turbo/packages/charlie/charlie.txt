@@ -3310,7 +3310,7 @@ capnomancy
 capnomor
 cirripede
 cowgram
-connivant
+connivant 1
 celli
 capo
 chaufers
@@ -19080,7 +19080,7 @@ collinsite 1
 colliquable
 colliquate
 collyria
-collyrite
+collyrite 1
 carder
 collyrium
 cedes
@@ -22200,7 +22200,7 @@ commassee
 crematoriums
 cresotate
 connusable
-characterizer
+characterizer 1
 campanularian
 choicer
 cloxacillin
