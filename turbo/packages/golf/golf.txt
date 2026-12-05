@@ -6149,7 +6149,7 @@ glamorousness
 gladdening
 goalpost
 geopony 1
-gagster 1
+gagster 2
 geadephaga
 guinde 3
 gliriform 3
@@ -6932,7 +6932,7 @@ goof 1
 gwantus 2
 goofah
 gip
-guaiac 1
+guaiac 2
 greystone
 gebanga
 gauntries
