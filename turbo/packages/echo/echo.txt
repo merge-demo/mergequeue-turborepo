@@ -6924,7 +6924,7 @@ empiriocritcism 1
 eleganter
 extrapolations
 endarteria
-election
+election 1
 empt 3
 enounces
 entozoologically
@@ -8216,7 +8216,7 @@ ethnomaniac
 exodontic
 effaceable 2
 extracting
-elydoric
+elydoric 1
 exaltee
 epistasies
 energy
