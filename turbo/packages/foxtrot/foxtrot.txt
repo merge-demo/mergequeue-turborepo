@@ -1437,7 +1437,7 @@ firewood 3
 forbar 1
 ferreted
 fattest
-finickin
+finickin 1
 floorer
 follow
 fanwork
@@ -1897,7 +1897,7 @@ flybrush
 fishable 1
 fingerflower
 fontanelle 1
-fumbling
+fumbling 1
 foism
 fruitless
 feta 1
