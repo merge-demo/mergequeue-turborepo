@@ -10022,7 +10022,7 @@ damply
 dedal
 dogfought 1
 definitization
-digoneutic
+digoneutic 1
 dynamitard
 disqualify 1
 diana
