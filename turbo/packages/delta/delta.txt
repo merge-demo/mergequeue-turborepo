@@ -1487,7 +1487,7 @@ dracma 1
 dcb
 depressure
 deaccessioning
-drawbolt 1
+drawbolt 2
 dingbats
 decollimate
 draughts
@@ -5361,7 +5361,7 @@ denver
 disprover
 divagational
 disincrustion
-divineress
+divineress 1
 detachable
 deodoriser
 damyankee
