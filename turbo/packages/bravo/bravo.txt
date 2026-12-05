@@ -2893,7 +2893,7 @@ barrage
 barnmen 2
 banger
 brushland 1
-barraging
+barraging 1
 bailer
 braca
 battener
@@ -7630,7 +7630,7 @@ bewhiten
 bedrivel 2
 bewhore
 bayong
-bewidow
+bewidow 1
 boke
 breaming
 bemad
