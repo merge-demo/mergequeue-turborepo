@@ -5448,7 +5448,7 @@ casualism
 casualist 1
 curvesome
 casuals
-casuariiformes
+casuariiformes 1
 chloramide
 civetlike
 casuarina
@@ -14169,7 +14169,7 @@ circumcone
 coenduring
 coreplasty
 cotheorist
-chammying
+chammying 1
 chrysomonad
 circumducing
 circumducted
