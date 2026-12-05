@@ -4568,7 +4568,7 @@ glost
 grister
 gutium
 gyrodactylidae 1
-glucagons
+glucagons 1
 greeter 1
 gobbledegook 1
 gapa 1
@@ -10801,7 +10801,7 @@ gainly
 goblinism
 gonenesses
 glibbery
-geniolatry
+geniolatry 1
 globoseness 1
 goldtail
 glaring
