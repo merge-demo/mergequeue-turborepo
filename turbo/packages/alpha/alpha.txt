@@ -19448,7 +19448,7 @@ anlaute
 aplopappus 1
 aphelilions
 allottees 1
-asymbolia
+asymbolia 1
 astrophysics
 argify
 argyle

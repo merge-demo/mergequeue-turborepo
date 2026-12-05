@@ -6387,7 +6387,7 @@ fluorimetric 1
 fluorobenzene
 fructifies 1
 frizing 1
-foreship
+foreship 1
 frivoled
 frogeye 1
 fluoaluminate 1
