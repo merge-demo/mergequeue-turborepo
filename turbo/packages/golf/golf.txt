@@ -1459,7 +1459,7 @@ gasalier 1
 gaoler
 gowks
 gamma
-gerousia 1
+gerousia 2
 gove 2
 gynocardia
 gradualness 1
@@ -4111,7 +4111,7 @@ gilding
 gypsum
 gouda
 guarapo
-globuloid
+globuloid 1
 gelinotte
 graphemic
 germin 1
