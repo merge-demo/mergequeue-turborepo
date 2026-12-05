@@ -2350,7 +2350,7 @@ acies
 altometer
 acanthopod
 acyetic
-apprehend 1
+apprehend 2
 albeit
 autocrat
 aciform
@@ -11776,7 +11776,7 @@ anaglyphs
 anaglypta
 aldim
 azomethine
-armorbearer
+armorbearer 1
 appetizement
 acacatechin
 ablator

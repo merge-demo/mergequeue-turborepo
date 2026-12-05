@@ -8685,7 +8685,7 @@ dodges
 druid 1
 deoxyribose
 dismayed
-diphtherotoxin
+diphtherotoxin 1
 dolesomely 1
 dehumanized 1
 diastomatic
@@ -15405,7 +15405,7 @@ dominae
 decarburization
 dittany
 disserviceably
-derisions
+derisions 1
 desperacy
 digestedness
 deforestation 1
