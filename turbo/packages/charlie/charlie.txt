@@ -9809,7 +9809,7 @@ carpologist
 calanid
 chemicker
 chemicoastrological
-chokra
+chokra 1
 chemicobiologic
 collocates
 chemicodynamic
@@ -11173,7 +11173,7 @@ comburimeter
 cymbocephalic
 chloralize
 chloralized 1
-commissioners
+commissioners 1
 chloralosed
 chlorambucil 1
 chloramin
