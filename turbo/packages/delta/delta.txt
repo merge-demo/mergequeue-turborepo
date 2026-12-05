@@ -11838,7 +11838,7 @@ dissociableness
 discurtain
 discusses 1
 disciplinate
-defigure
+defigure 1
 discussion 1
 dominations 1
 drumfires 2
