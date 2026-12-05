@@ -10683,7 +10683,7 @@ endopleural
 elliptic 1
 euripus
 exprobate
-erebus
+erebus 1
 euglenoid 2
 exolve
 electrotypic
@@ -11614,7 +11614,7 @@ electrolytes
 embordering 1
 epulosis
 economics 2
-ew
+ew 1
 exacerbatingly
 expulses
 enjoinment
