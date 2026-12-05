@@ -21025,7 +21025,7 @@ asceticism 1
 alpasotes
 anthropopsychism
 ascian
-amortises
+amortises 1
 adipomata
 apographal
 aeroenterectasia 1

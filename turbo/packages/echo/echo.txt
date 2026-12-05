@@ -2980,7 +2980,7 @@ ensepulchering 1
 encephalopsychesis 1
 exister
 extraovate
-eliminable
+eliminable 1
 etymologizing
 eliminate
 etiologies 1
