@@ -5349,7 +5349,7 @@ dermolysis
 douched 1
 dialysation
 denumerantive
-dendrologous
+dendrologous 1
 disestablished 1
 drumbledore
 disinure
@@ -12699,7 +12699,7 @@ daemonistic 3
 disli 1
 dutiable
 diskophile
-disperiwig
+disperiwig 1
 diacromyodian
 desecrater 2
 disliked 1
@@ -14345,7 +14345,7 @@ ditty 2
 disdaining 1
 decardinalize
 dispassionate
-didymoid
+didymoid 1
 decrial
 defervescent
 dittying
@@ -17377,7 +17377,7 @@ declined
 dipleurula
 droppers 1
 diurnalness
-departmentalised
+departmentalised 1
 dropping
 disframe
 declaims
