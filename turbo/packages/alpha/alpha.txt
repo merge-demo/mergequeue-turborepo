@@ -6890,7 +6890,7 @@ aggrieving
 anatinacea 2
 attestive
 asphyctous 1
-addie
+addie 1
 anisosepalous
 anorthoclase
 ambagiously
@@ -21132,7 +21132,7 @@ ascribable
 ahum
 agrobiologically
 antidogmatical
-ascribe
+ascribe 1
 artificer
 ascriptions
 abuttal

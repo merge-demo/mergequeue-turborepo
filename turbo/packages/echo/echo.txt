@@ -2056,7 +2056,7 @@ elamitish
 episcope 1
 electrophorese
 evilly
-eudialyte
+eudialyte 1
 elanus
 enantiopathia
 extravenate
@@ -5037,7 +5037,7 @@ evens
 endophragmal
 equimolal
 entomb
-enqueued
+enqueued 1
 excuses
 encumbrances 1
 eucosmid
