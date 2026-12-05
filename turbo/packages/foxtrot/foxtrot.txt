@@ -1437,7 +1437,7 @@ firewood 3
 forbar 1
 ferreted
 fattest
-finickin
+finickin 1
 floorer
 follow
 fanwork
@@ -8963,7 +8963,7 @@ fender
 farolito 1
 feeling
 freakery 1
-flimflammer
+flimflammer 1
 fistle
 fragile
 frotting
