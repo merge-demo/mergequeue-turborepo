@@ -9698,7 +9698,7 @@ alumohydrocalcite
 aruspice
 alundum
 artiphyllous
-appendices
+appendices 1
 arcadic
 abulyeit
 amnionia
@@ -22078,7 +22078,7 @@ avenous
 astricting
 antiaristocrat
 adverbs
-asteatosis
+asteatosis 1
 asteep
 asteism 1
 amplexicaudate 1
