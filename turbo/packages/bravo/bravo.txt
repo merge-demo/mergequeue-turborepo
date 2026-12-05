@@ -4481,7 +4481,7 @@ bonspells 1
 beclothe 1
 bestialised
 banting
-bonasus
+bonasus 1
 bhili
 bumblingness 1
 beribers 2
