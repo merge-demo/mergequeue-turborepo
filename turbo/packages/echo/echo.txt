@@ -4841,7 +4841,7 @@ estrous
 excellences
 effulgence
 epigne 1
-expertise
+expertise 1
 encourages 1
 embusy
 escapable

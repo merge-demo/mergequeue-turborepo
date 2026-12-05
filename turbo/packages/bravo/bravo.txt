@@ -7356,7 +7356,7 @@ breve 1
 betels
 beamiest
 bodyworks
-bethanking 1
+bethanking 2
 bessy
 bigotish
 bethankit
@@ -10303,7 +10303,7 @@ blackpatch
 belongings
 beavering
 bilobiate
-boolean
+boolean 1
 bellweather
 bulldogs
 beheads
