@@ -13398,7 +13398,7 @@ annalistic
 antiinflammatory
 ankylodontia
 assumption 1
-auditress
+auditress 1
 ankylopodia
 alamiqui 1
 acridest 1
@@ -24462,7 +24462,7 @@ autotoxic
 autotransformer
 archeologically
 argenol
-attemperately 1
+attemperately 2
 aetheric
 archsynagogue
 anglo
