@@ -1897,7 +1897,7 @@ flybrush
 fishable 1
 fingerflower
 fontanelle 1
-fumbling
+fumbling 1
 foism
 fruitless
 feta 1
@@ -2530,7 +2530,7 @@ freet
 freebee
 freeboot
 fem
-functionalistic 2
+functionalistic 3
 foresightful
 falerno
 fairyhood 1
