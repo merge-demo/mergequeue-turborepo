@@ -6643,7 +6643,7 @@ aileron
 adradius
 aboon
 arakanese
-anatolian
+anatolian 1
 aporetical
 amidoketone
 albedos
@@ -9300,7 +9300,7 @@ adjudicata
 alogically 1
 alogotrophy
 arkose 1
-alderwoman 1
+alderwoman 2
 aloid
 ashfall
 anamorphous
