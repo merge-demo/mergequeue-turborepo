@@ -7796,7 +7796,7 @@ baying
 brunella 1
 buttling
 begrudging 1
-bhungi
+bhungi 1
 blameableness
 boulangerite
 blockages
@@ -8897,7 +8897,7 @@ blondness
 binomials
 betoya
 blunthead
-bractlets
+bractlets 1
 bikinied
 bombycids 1
 bove

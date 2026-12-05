@@ -2530,7 +2530,7 @@ freet
 freebee
 freeboot
 fem
-functionalistic 2
+functionalistic 3
 foresightful
 falerno
 fairyhood 1
@@ -4869,7 +4869,7 @@ fore 1
 factuality
 fabricational
 funks 1
-foldedly
+foldedly 1
 frumpy
 fives
 fibrinate 1
