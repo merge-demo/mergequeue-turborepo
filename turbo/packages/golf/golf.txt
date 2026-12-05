@@ -2486,7 +2486,7 @@ guttersnipes 2
 gibbetwise
 gangrened 1
 genitalic 2
-girdlelike
+girdlelike 1
 gaucher
 geb 1
 golds
@@ -7140,7 +7140,7 @@ gladden 1
 groove
 gestate
 galvayne 1
-grabbers
+grabbers 1
 gnawable 1
 gloryful 1
 granate
