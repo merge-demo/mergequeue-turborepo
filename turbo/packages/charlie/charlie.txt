@@ -6236,7 +6236,7 @@ cauldrons
 cottar
 caulds 1
 camize
-coryzal
+coryzal 1
 caulescent
 caulicle
 castrated 1
