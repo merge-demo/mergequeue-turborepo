@@ -9362,7 +9362,7 @@ foredispose
 fantastical
 facing
 fettler
-foxholes
+foxholes 1
 flacons
 flubbing 1
 fidgeter 1
