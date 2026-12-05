@@ -6932,7 +6932,7 @@ goof 1
 gwantus 2
 goofah
 gip
-guaiac 1
+guaiac 2
 greystone
 gebanga
 gauntries
@@ -10444,7 +10444,7 @@ gastronomically
 gummaking
 gjetost
 gallotannic
-gelatine 1
+gelatine 2
 gentleheartedly
 gundalow
 greetings
