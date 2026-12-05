@@ -11448,7 +11448,7 @@ dekaliter
 dishier
 diplodia
 dicarboxylic 2
-deployments 1
+deployments 2
 disaccharid
 discoideae
 despatchers
