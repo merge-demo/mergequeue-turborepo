@@ -167,7 +167,7 @@ bedazzlement
 babs
 besweeten 1
 bombastic
-babudom
+babudom 1
 butternut
 budgeting
 bustler
@@ -1907,7 +1907,7 @@ battutos
 bevies
 batukite
 bishoplike 1
-backy
+backy 1
 biostatics 1
 beshrew
 bretwaldadom
@@ -4289,7 +4289,7 @@ banff
 bundoc
 beautiful
 blowball
-bhajan
+bhajan 1
 bellhanging
 beautihood
 berbamine
