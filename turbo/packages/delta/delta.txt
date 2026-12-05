@@ -1573,7 +1573,7 @@ desitive
 disembody
 decipolar
 duplicia
-direfulness
+direfulness 1
 disenthralled 1
 deadness 3
 dairyman
@@ -1902,7 +1902,7 @@ depravity
 debride
 distinguishment
 dallas
-deodorant
+deodorant 1
 debriefing
 dowser
 didus 1
@@ -10022,7 +10022,7 @@ damply
 dedal
 dogfought 1
 definitization
-digoneutic
+digoneutic 1
 dynamitard
 disqualify 1
 diana
