@@ -13076,7 +13076,7 @@ balling
 barf
 blizzard
 borecoles 1
-buddhic
+buddhic 1
 bored
 borsches
 boehmenist
@@ -13761,7 +13761,7 @@ boutonnieres 2
 boutons
 barrelful
 bronzed 1
-brachystegia
+brachystegia 1
 bouw
 bodhisattva
 bigmouthed
