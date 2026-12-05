@@ -6565,7 +6565,7 @@ adjunctive
 afterripening
 arbalestre
 apocarpous 1
-anoraks
+anoraks 1
 acknowledgment 1
 asperge
 asplanchnic
@@ -15397,7 +15397,7 @@ apaches
 afterschool 1
 angiocholitis
 asomatophyte
-accentor
+accentor 1
 avaricious
 antilogic
 antilogistic
