@@ -12706,7 +12706,7 @@ exodontics 1
 estrogenically
 etoffe
 exonian
-exonerator
+exonerator 1
 eudiometer 1
 elmer
 everbearer
