@@ -3626,7 +3626,7 @@ attic
 amafingo
 agrimotor
 amerindian
-adenographical
+adenographical 1
 adenohypersthenia
 atry
 archecentric
