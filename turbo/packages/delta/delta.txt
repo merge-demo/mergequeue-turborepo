@@ -15763,7 +15763,7 @@ dornicks 1
 datival
 dornock
 desanded
-demolishes
+demolishes 1
 dumka
 dorp
 diphthongalize

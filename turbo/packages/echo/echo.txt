@@ -682,7 +682,7 @@ eclosions
 ethel
 engaging 1
 excursionism 2
-enumerative 2
+enumerative 3
 ebriated
 esteros
 epithelial
