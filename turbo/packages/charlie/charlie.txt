@@ -1923,7 +1923,7 @@ cardigans
 cornwallises
 camellin
 caser
-cameloidea
+cameloidea 1
 camelopardalis
 consubstantiation
 carcinus
@@ -17005,7 +17005,7 @@ cytotrophy
 cnicin
 cnidae
 cnidarian 1
-cnidian
+cnidian 1
 cnidoblast
 cobbed
 coexplosion
