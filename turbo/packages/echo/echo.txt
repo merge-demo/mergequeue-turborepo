@@ -12520,7 +12520,7 @@ embarcation
 eunicid
 epicalyx
 etymologized
-euphemy
+euphemy 1
 emissaria
 enhalos
 eugeny 1
