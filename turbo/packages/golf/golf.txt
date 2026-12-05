@@ -590,7 +590,7 @@ greaseball
 gallinaceae
 gallinacean
 galesaurus 1
-guillotinism
+guillotinism 1
 giftware 1
 guilandina
 geet
@@ -5759,7 +5759,7 @@ gym
 gadarene
 gloveman 1
 gumtrees 2
-glyceraldehyde
+glyceraldehyde 1
 growthy
 gunsels
 glover
