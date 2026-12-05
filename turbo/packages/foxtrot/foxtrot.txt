@@ -1957,7 +1957,7 @@ fone
 feeb
 feeblemindedly
 floccing
-falcata
+falcata 1
 femaleness
 flowerlike
 festshrifts
