@@ -4268,7 +4268,7 @@ exemplifiable
 etherene
 esotrope
 echoless
-excruciatingly
+excruciatingly 1
 etymologist
 erysibe
 earjewel
