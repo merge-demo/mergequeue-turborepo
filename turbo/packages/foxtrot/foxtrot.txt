@@ -4388,7 +4388,7 @@ frumpily
 factually 2
 fearers
 fraus 2
-fealties
+fealties 1
 fishes
 filibranchiate
 fiancees 1
@@ -6065,7 +6065,7 @@ focalisation 1
 fungillus
 fouls 1
 foudroyant
-flossiest
+flossiest 1
 filibusterism
 financially
 flossiness 2
