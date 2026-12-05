@@ -7180,7 +7180,7 @@ codebreak
 chymous
 centripetence
 centriscid
-clarine
+clarine 1
 centriscidae 1
 cups
 centriscoid
