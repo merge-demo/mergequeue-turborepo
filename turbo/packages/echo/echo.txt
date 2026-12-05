@@ -4985,7 +4985,7 @@ exul
 erects
 effuses 1
 enschedule
-exomphalous
+exomphalous 1
 endemicity
 epichirema
 endemism
