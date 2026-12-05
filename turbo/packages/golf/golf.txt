@@ -9589,7 +9589,7 @@ glaucophanization
 gallize
 goniodorididae
 glassite 1
-gagroot
+gagroot 1
 gobinist
 grumium
 glaucodote 1

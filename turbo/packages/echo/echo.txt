@@ -682,7 +682,7 @@ eclosions
 ethel
 engaging 1
 excursionism 2
-enumerative 2
+enumerative 3
 ebriated
 esteros
 epithelial
@@ -7845,7 +7845,7 @@ epigonous
 efractory
 epinastically 1
 enlaces
-eosines
+eosines 1
 endopsychic
 electrion
 emancipating 1
@@ -11525,7 +11525,7 @@ edital
 evocating
 ensign 1
 engendered 1
-enkerchief
+enkerchief 1
 esterlin
 encia
 executry 1
