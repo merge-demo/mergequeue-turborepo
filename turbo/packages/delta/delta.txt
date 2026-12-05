@@ -2986,7 +2986,7 @@ dermapteran 1
 deeper
 dealings 1
 dies
-dismantling
+dismantling 1
 deepfreeze
 dilettantish 1
 deepgoing 1
@@ -11260,7 +11260,7 @@ dulceness
 dalliers
 difluoride
 discarding 2
-discardment 1
+discardment 2
 deflectometer
 discards
 dentals 1
