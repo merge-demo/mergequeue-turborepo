@@ -186,7 +186,7 @@ feuar
 foreignism
 florin 1
 folletage
-footstock
+footstock 1
 freedwoman
 ferns 1
 factotum
