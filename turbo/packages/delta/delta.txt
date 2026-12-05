@@ -8685,7 +8685,7 @@ dodges
 druid 1
 deoxyribose
 dismayed
-diphtherotoxin
+diphtherotoxin 1
 dolesomely 1
 dehumanized 1
 diastomatic
@@ -9828,7 +9828,7 @@ disclander
 dinars
 derival
 diluvianism
-demibastioned 1
+demibastioned 2
 diluvium
 digests
 dextrality 2
