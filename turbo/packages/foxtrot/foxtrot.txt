@@ -5944,7 +5944,7 @@ floods
 foisons
 fortifiable
 fantaisie 1
-fisk
+fisk 1
 filleter
 fets
 fanwright 1
