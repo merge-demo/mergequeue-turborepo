@@ -1091,7 +1091,7 @@ gegenion 1
 gunz
 glares
 guarding
-graphicness
+graphicness 1
 gowdy
 gestes 1
 galactolipin
@@ -1276,7 +1276,7 @@ goethites 1
 gromatical 2
 gyrator 1
 glyphographer
-gumpus 1
+gumpus 2
 grallina 1
 greyiaceae 1
 grandisonous

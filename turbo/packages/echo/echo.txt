@@ -10683,7 +10683,7 @@ endopleural
 elliptic 1
 euripus
 exprobate
-erebus
+erebus 1
 euglenoid 2
 exolve
 electrotypic
@@ -12333,7 +12333,7 @@ eaning
 eviscerations
 evectant 1
 exertionless 1
-ethernet
+ethernet 1
 eschscholtzia
 estuate 1
 elric
