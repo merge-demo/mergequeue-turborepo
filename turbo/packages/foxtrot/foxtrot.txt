@@ -1455,7 +1455,7 @@ filasse
 firmness 1
 futhork
 foothil
-familiarise
+familiarise 1
 floorwalkers
 fringing 1
 fadmongering
@@ -2089,7 +2089,7 @@ fear
 firmers 1
 flavian 1
 forerehearsed
-fell 1
+fell 2
 fretters
 fissipalmate 1
 forebodies 1
@@ -6218,7 +6218,7 @@ fluoarsenate
 ferromagnet
 fld
 flatfooting 2
-fustigation 1
+fustigation 2
 fearing
 febronianism 2
 fanteague
