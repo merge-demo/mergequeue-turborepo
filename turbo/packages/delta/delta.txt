@@ -13907,7 +13907,7 @@ disthroned 1
 doltish 1
 disty
 dotardy
-druthers
+druthers 1
 distichal
 demisable 2
 diadelphia
