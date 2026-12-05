@@ -498,7 +498,7 @@ cadences
 cadencies 1
 cadencing
 cibolero 1
-casitas
+casitas 1
 cadenette
 corregidores
 cellobiose
@@ -5631,7 +5631,7 @@ cataphoresis
 cataphoria
 cataphract
 counterargue
-cosmetology
+cosmetology 1
 cataphracted
 cataphrenia
 crook 1
@@ -21813,7 +21813,7 @@ coneflower
 confr
 chlorinators 1
 courtiership
-coneys
+coneys 1
 comeback
 cixiidae
 capriccios
@@ -23028,7 +23028,7 @@ consolitoriness
 catalepsies 1
 cirrhus
 convection
-consolute 1
+consolute 2
 calash
 companioned
 convenable

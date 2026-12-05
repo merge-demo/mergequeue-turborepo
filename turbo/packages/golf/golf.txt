@@ -4326,7 +4326,7 @@ gardened
 gerund
 galvanoscope
 ginhouse
-gooselike 1
+gooselike 2
 gelidiaceae 3
 gangrene 1
 gallanilide
@@ -4467,7 +4467,7 @@ gypsophily
 gutters
 gomukhi 2
 gins 3
-glyptology 1
+glyptology 2
 gugal
 grame
 gyrose
