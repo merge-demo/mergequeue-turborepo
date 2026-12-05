@@ -4438,7 +4438,7 @@ feetfirst
 fluency
 fingerlings
 fibroglioma
-fannings
+fannings 1
 freeloads
 febricity 1
 fishplate
@@ -7061,7 +7061,7 @@ forgeability
 fumishing
 foolproof
 foolproofness
-ferret
+ferret 1
 fibulare 1
 frocking 1
 filipinization 1
