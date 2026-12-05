@@ -5186,7 +5186,7 @@ affected 2
 adorners
 affectibility 1
 affecting
-aerophore
+aerophore 1
 archinformer
 antitangent
 autopoint 1
@@ -10238,7 +10238,7 @@ axifugal
 antennulary 1
 antipsychiatry 1
 antimedievalist
-amphisbaena
+amphisbaena 1
 attestors 1
 appendalgia
 amebean 1
