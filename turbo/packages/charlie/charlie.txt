@@ -23318,7 +23318,7 @@ consumated
 consumating
 consumedly
 consumeless 2
-corkiness 1
+corkiness 2
 consumer
 consumerist
 consumes 1
