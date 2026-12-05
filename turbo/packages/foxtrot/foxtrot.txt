@@ -10480,7 +10480,7 @@ ferruling 1
 farrant
 frontiersmen
 flnerie 2
-forbodes
+forbodes 1
 fosterland 1
 fibroin
 foofaraw 1
