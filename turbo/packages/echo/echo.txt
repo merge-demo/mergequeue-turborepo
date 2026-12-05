@@ -35,7 +35,7 @@ enumerated
 estimableness 1
 epidemiological
 electrothermic
-eloping 1
+eloping 2
 erroneously
 eopaleozoic
 emigrational
@@ -10948,7 +10948,7 @@ eupotamic
 encoignure
 equivocalness
 echiurid
-echinus
+echinus 1
 eperva 1
 euproctis
 endophasia 1
