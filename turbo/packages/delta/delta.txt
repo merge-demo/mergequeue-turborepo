@@ -16371,7 +16371,7 @@ downtake 1
 distemper
 duodecane
 dewret 1
-downthrown
+downthrown 1
 denaturation
 douppioni
 delayage
