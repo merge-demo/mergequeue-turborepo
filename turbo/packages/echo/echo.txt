@@ -1483,7 +1483,7 @@ emeraude
 epizootically
 effused
 elasmobranchii
-explanatorily 1
+explanatorily 2
 exonarthex 2
 epics
 enwombing 1
@@ -13340,7 +13340,7 @@ erithacus
 entitled
 exceedingly 2
 enrough
-entreated 1
+entreated 2
 epicotyleal
 encyclopaedias
 ethicist
