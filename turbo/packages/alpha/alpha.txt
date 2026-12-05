@@ -25034,7 +25034,7 @@ awned
 angelhood 1
 awner
 acquires
-androgynary
+androgynary 1
 achilary
 akala
 awnless
