@@ -15062,7 +15062,7 @@ diskery
 desmic
 delightable
 dimply
-doggish
+doggish 1
 doggle 1
 drownings
 doggo
@@ -17309,7 +17309,7 @@ decrypts
 disrelated
 dubitation
 dronage
-discovenant
+discovenant 1
 dronepipe
 decurion
 deduct 1

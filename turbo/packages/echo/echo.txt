@@ -6390,7 +6390,7 @@ eluvivia 1
 elapid
 ensemble
 engastrimyth 1
-engrained
+engrained 1
 evaluator 1
 electrocontractility
 enanguish
@@ -10534,7 +10534,7 @@ eluents
 ectrodactylia 1
 enteropathy
 exogenae 1
-estates
+estates 1
 ergosterol
 euchlorite 1
 eleutherodactylus
