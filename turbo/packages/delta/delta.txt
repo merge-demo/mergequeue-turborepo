@@ -1573,7 +1573,7 @@ desitive
 disembody
 decipolar
 duplicia
-direfulness
+direfulness 1
 disenthralled 1
 deadness 3
 dairyman
