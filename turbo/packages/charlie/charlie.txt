@@ -3661,7 +3661,7 @@ caramelize
 caramelized
 clangoring
 counterpointe
-caramels 1
+caramels 2
 commendam
 carancha 1
 carancho
@@ -4234,7 +4234,7 @@ coauthored
 cashel
 cursillo 1
 careless
-carelessly
+carelessly 1
 carelessness 1
 careme
 carene
@@ -24038,7 +24038,7 @@ conventioner
 chainplate 1
 conventionize
 copperworks
-conidiophore
+conidiophore 1
 conventions
 coralwort
 convents
@@ -29588,7 +29588,7 @@ croaky
 combated
 cebine
 croakier
-croakily
+croakily 1
 croaking
 consociation
 croape

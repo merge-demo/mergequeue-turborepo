@@ -3674,7 +3674,7 @@ delustrant 1
 dackering
 deprivation
 dehisce 1
-dispersedness
+dispersedness 1
 dasymeter
 dichromism
 deglutinate
@@ -9616,7 +9616,7 @@ dexterous 1
 dihydrostreptomycin
 dihydrotachysterol
 dhaks
-dihydroxyacetone
+dihydroxyacetone 1
 depolishing 1
 defaceable 1
 dihydroxysuccinic
