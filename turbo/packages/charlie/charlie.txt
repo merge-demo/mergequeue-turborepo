@@ -5714,7 +5714,7 @@ catches
 catchflies
 criniere
 catchie
-cordelling
+cordelling 1
 cakebread
 catching
 carolean
@@ -26009,7 +26009,7 @@ chelidonian
 cryptomeria
 coseat
 cosecant 1
-conducive
+conducive 1
 cosecants
 collude
 curator
@@ -29047,7 +29047,7 @@ criminous
 conscribed
 criminously
 criminousness
-crimmer
+crimmer 1
 copilot 2
 claiming
 cephalocaudal
