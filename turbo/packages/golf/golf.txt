@@ -1719,7 +1719,7 @@ gunsmiths
 guldens 1
 globeflower 1
 garotting
-gastronosus
+gastronosus 1
 gnarrs 1
 guanabano
 goofier 1
