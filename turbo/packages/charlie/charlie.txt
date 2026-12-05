@@ -20601,7 +20601,7 @@ compered
 cumulous
 compering
 compert
-competed
+competed 1
 competent
 competentness
 competible 1
@@ -23212,7 +23212,7 @@ chocard
 consperg
 cromlechs
 constricted
-cobby
+cobby 1
 carpomania
 constricting
 coelomic
