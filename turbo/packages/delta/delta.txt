@@ -16371,7 +16371,7 @@ downtake 1
 distemper
 duodecane
 dewret 1
-downthrown
+downthrown 1
 denaturation
 douppioni
 delayage
@@ -17551,7 +17551,7 @@ drumliest
 desisting
 drumline 1
 depolarised
-disinflationary
+disinflationary 1
 disappeared
 drumlinoid
 decelerated
