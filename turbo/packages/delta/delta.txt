@@ -15435,7 +15435,7 @@ damoisel
 dines 1
 dominick
 dominies 1
-dominion
+dominion 1
 dinkly
 diplobacillus
 dominionism
