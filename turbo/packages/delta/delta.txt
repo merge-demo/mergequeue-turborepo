@@ -13615,7 +13615,7 @@ dechloridized
 dissertate 1
 discerping 1
 dreariest
-dendritic
+dendritic 1
 doodia 1
 dissertational
 dissertative
@@ -17989,7 +17989,7 @@ dulce
 disquietedly 2
 desulphurising 2
 dulcetly
-debtful
+debtful 1
 digladiation
 dulcets
 discordantly
