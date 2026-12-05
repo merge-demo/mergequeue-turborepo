@@ -23318,7 +23318,7 @@ consumated
 consumating
 consumedly
 consumeless 2
-corkiness 1
+corkiness 2
 consumer
 consumerist
 consumes 1
@@ -29856,7 +29856,7 @@ compatience 1
 columellar
 cowslipped 1
 candys
-callow
+callow 1
 chronogrammatist
 crossbeam
 clarifications
