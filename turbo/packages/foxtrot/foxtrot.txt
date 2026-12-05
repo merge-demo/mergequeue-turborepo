@@ -248,7 +248,7 @@ forwhy
 febrifuge 2
 florigenic
 founder
-feoffeeship
+feoffeeship 1
 forebitten 1
 foetors 1
 faders
@@ -2832,7 +2832,7 @@ formalizable
 fisty
 finable
 foresails
-fungid 1
+fungid 2
 familistery 2
 fortuned 1
 fettered 2
