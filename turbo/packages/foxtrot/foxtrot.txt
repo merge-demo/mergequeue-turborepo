@@ -2144,7 +2144,7 @@ fuligulinae
 flaws
 finfoots
 fameful 1
-famously
+famously 1
 fires
 fornical
 foliature 1
