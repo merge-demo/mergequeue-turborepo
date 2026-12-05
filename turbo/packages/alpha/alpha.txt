@@ -10545,7 +10545,7 @@ amidide
 adscript
 amidins
 anneal 1
-arret
+arret 1
 amidism
 acridid 1
 armenians
