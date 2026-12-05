@@ -7774,7 +7774,7 @@ feronia
 fraternising
 forenoons
 fibrilla
-fluxed
+fluxed 1
 fiddlery
 fablers 1
 fibromyomectomy 1
@@ -9560,7 +9560,7 @@ fortifications
 fivestones
 fungo
 ferrotyper
-forhooy 1
+forhooy 2
 fothering
 flanger
 flagellant 1

@@ -9809,7 +9809,7 @@ carpologist
 calanid
 chemicker
 chemicoastrological
-chokra
+chokra 1
 chemicobiologic
 collocates
 chemicodynamic
@@ -11173,7 +11173,7 @@ comburimeter
 cymbocephalic
 chloralize
 chloralized 1
-commissioners
+commissioners 1
 chloralosed
 chlorambucil 1
 chloramin
@@ -24525,7 +24525,7 @@ chronodeik
 counterquarterly
 copassionate
 countermotion 1
-clampdown
+clampdown 1
 cryotron
 cerographist
 copastor
@@ -31114,7 +31114,7 @@ cunette
 choanite
 catharism 1
 cuneus
-calcedony 1
+calcedony 2
 curvets
 clavae
 copataine
