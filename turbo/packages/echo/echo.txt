@@ -8216,7 +8216,7 @@ ethnomaniac
 exodontic
 effaceable 2
 extracting
-elydoric
+elydoric 1
 exaltee
 epistasies
 energy
