@@ -18025,7 +18025,7 @@ apreynte
 apres
 albigensian
 apricate
-accusingly
+accusingly 1
 apers 1
 aprication
 aeric 1
