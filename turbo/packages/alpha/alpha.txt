@@ -5186,7 +5186,7 @@ affected 2
 adorners
 affectibility 1
 affecting
-aerophore
+aerophore 1
 archinformer
 antitangent
 autopoint 1
