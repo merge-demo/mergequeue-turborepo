@@ -5661,7 +5661,7 @@ fishwife
 flinkite 1
 fluffer
 fasnacht 1
-footpound
+footpound 1
 foreignization 1
 folioliferous
 fluidmeter 1
@@ -6045,7 +6045,7 @@ feringhee
 ferrivorous
 funker
 fizzling
-frecken
+frecken 1
 fingerhook
 fleckier
 forgeman 1
