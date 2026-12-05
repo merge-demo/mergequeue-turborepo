@@ -4789,7 +4789,7 @@ dispersity
 dormmice
 denicotinize
 demagnetized
-devotionary 1
+devotionary 2
 dyspeptically
 diphenylacetylene
 demonishness
@@ -16578,7 +16578,7 @@ dentical
 draggletailed
 deuteromycetes
 defensed
-deepsome
+deepsome 1
 dissembly 1
 draghound
 draisine 1
