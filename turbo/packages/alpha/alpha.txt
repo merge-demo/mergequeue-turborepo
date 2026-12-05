@@ -7185,7 +7185,7 @@ alack
 amole
 anadromous
 automatic
-ameloblast
+ameloblast 1
 adnouns
 abettals
 alactaga
