@@ -534,7 +534,7 @@ gomphocarpus
 gnetaceous 1
 galler
 glycyrize 1
-grandmammy 1
+grandmammy 2
 grandsirs 1
 germanium
 galvanotonic
@@ -4575,7 +4575,7 @@ gapa 1
 girthing 2
 gaudeamus 2
 gyrodactylus 1
-grapeshot
+grapeshot 1
 gustatorially
 gallup
 greenheart
