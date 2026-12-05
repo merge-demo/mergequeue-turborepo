@@ -9679,7 +9679,7 @@ aluminose
 aluminothermy
 acrotarsial
 austerity 1
-aluminums
+aluminums 1
 altruist
 alumish
 alumite
@@ -13598,7 +13598,7 @@ autophagy
 annuller
 axilla
 apprizes
-aquafortis
+aquafortis 1
 annulment
 annuloid
 autoaddress 1
