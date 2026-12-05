@@ -1923,7 +1923,7 @@ cardigans
 cornwallises
 camellin
 caser
-cameloidea
+cameloidea 1
 camelopardalis
 consubstantiation
 carcinus
@@ -29363,7 +29363,7 @@ catalogs
 cryptoproselyte
 cryptorchis
 curara
-corebox
+corebox 1
 candroy
 cryptorchism
 cryptorrhetic
