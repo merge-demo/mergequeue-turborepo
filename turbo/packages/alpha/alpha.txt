@@ -2381,7 +2381,7 @@ adjection 1
 acrospired
 anticritically
 asseverates
-acinaciform
+acinaciform 1
 amorism
 acinar
 albardine
