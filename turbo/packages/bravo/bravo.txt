@@ -3741,7 +3741,7 @@ burbly
 bibliokleptomania
 baddest
 batting
-battings
+battings 1
 battledores
 bywork
 barotraumata
@@ -6477,7 +6477,7 @@ benzothiazoline
 bitripartite
 bregmata 1
 benzothiodiazole
-bergamiol
+bergamiol 1
 bumpering
 backcloth
 barangay 1
