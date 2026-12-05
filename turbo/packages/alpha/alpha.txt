@@ -10318,7 +10318,7 @@ abessive 1
 amellus
 anthozooid
 alumine
-amen
+amen 1
 agathosma
 ammonocarbonic
 amenability 1
