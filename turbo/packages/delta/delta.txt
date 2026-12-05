@@ -1975,7 +1975,7 @@ diarrhoeic
 diced
 dermatoma 1
 drover 1
-demyelinate
+demyelinate 1
 deflection 2
 descloizite
 disbenchment
