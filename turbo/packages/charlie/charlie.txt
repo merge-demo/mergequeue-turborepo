@@ -8768,7 +8768,7 @@ countermine 1
 chappies
 cantle
 collop
-chappin
+chappin 1
 chartlet
 competes
 catchplate 1
