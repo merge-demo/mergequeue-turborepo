@@ -13907,7 +13907,7 @@ disthroned 1
 doltish 1
 disty
 dotardy
-druthers
+druthers 1
 distichal
 demisable 2
 diadelphia
@@ -14805,7 +14805,7 @@ dialogue 1
 dolors 1
 dennet
 docks
-demonologist
+demonologist 1
 depleting
 disulphoxid
 detests 1
@@ -15435,7 +15435,7 @@ damoisel
 dines 1
 dominick
 dominies 1
-dominion
+dominion 1
 dinkly
 diplobacillus
 dominionism
