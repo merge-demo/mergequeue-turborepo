@@ -963,7 +963,7 @@ forceable
 fibrinogenetic 1
 fent
 fabrile
-fruitling 1
+fruitling 2
 farceuses 1
 flenched
 facetiousness
@@ -8805,7 +8805,7 @@ fluidities
 fatty
 ferrotypes
 forebye
-facioscapulohumeral
+facioscapulohumeral 1
 foreigners
 frenzily
 flashers
@@ -11246,7 +11246,7 @@ ferned
 flemished
 fluorescing 1
 funked
-flatbrod
+flatbrod 1
 forbearable
 feuilleton
 filter
