@@ -5177,7 +5177,7 @@ cashkeeper
 crows
 clearest
 cashmere
-cashmeres
+cashmeres 1
 conepates
 claudian
 cimicoid
