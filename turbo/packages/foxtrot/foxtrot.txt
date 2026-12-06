@@ -4339,7 +4339,7 @@ fourflusher 2
 funereally 1
 fellows
 forgetter
-forewomen
+forewomen 1
 foresleeve
 finagle
 feebler 1
