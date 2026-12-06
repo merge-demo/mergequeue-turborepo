@@ -2579,7 +2579,7 @@ grassed 2
 gyrogonite
 gargling
 gametogeny 1
-globiferous
+globiferous 1
 generant
 generate 1
 guitars
