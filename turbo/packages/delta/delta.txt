@@ -2087,7 +2087,7 @@ decameral 1
 daintify
 doline 1
 daunts
-disinheritances
+disinheritances 1
 duddies 1
 despoilment
 decameron 1
@@ -2143,7 +2143,7 @@ dinguses
 decarbonated 1
 decarbonation
 declaratively
-disintegrations
+disintegrations 1
 dante
 disenamor
 dawns
