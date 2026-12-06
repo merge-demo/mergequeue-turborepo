@@ -1788,7 +1788,7 @@ dropseed
 delphinia
 drawknife
 debarking
-digamist
+digamist 1
 dishpanful
 discede
 dwelled
