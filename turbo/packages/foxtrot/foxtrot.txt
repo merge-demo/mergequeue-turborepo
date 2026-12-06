@@ -6010,7 +6010,7 @@ flanker
 fictionise 2
 fluoresce 1
 flagellator
-fustic
+fustic 1
 fleam 2
 finking
 fractal

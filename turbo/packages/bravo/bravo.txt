@@ -16469,7 +16469,7 @@ bellwine
 bebless
 brushful
 barbouillage 1
-bloodshotten
+bloodshotten 1
 bendys
 beggable 1
 bejazz 1
