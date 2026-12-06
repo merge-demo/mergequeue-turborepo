@@ -13337,7 +13337,7 @@ evolvable
 encowl
 enough 1
 erithacus
-entitled
+entitled 1
 exceedingly 2
 enrough
 entreated 2
