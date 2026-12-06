@@ -10225,7 +10225,7 @@ glaucous
 gowpin 1
 gweduck
 gobbet 1
-gunless
+gunless 1
 guillotinist
 geryonid 1
 gematria
