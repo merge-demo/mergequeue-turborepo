@@ -1600,7 +1600,7 @@ fourstrand
 falsettist 1
 fibrinogen 1
 filespec
-favorites
+favorites 1
 furstone
 flavobacterium
 forsee
