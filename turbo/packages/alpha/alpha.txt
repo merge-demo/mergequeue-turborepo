@@ -308,7 +308,7 @@ admiratively 1
 abdominothoracic
 adjective
 acquiescent
-astoundment
+astoundment 1
 abdominous
 articulate
 ampullulae
