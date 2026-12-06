@@ -3131,7 +3131,7 @@ degusting
 divots 1
 diffusimeter
 draughtily
-defecting
+defecting 1
 dezincified 1
 distaff
 doltishness
