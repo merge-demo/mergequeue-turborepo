@@ -11372,7 +11372,7 @@ blowzing 1
 bls
 blub
 blickey
-blubbed
+blubbed 1
 boomeranged
 bootlicker 1
 bursting
