@@ -21187,7 +21187,7 @@ ascertainableness 1
 asem
 ankylotome 1
 anticar
-alphabetics
+alphabetics 1
 asemic
 anagogical
 amabel
