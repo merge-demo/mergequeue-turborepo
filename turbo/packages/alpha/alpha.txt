@@ -2292,7 +2292,7 @@ adderfish 1
 alaric 2
 agreer
 angili
-arthrozoic
+arthrozoic 1
 avoidably
 abruptedly
 arachnephobia
