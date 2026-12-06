@@ -5615,7 +5615,7 @@ dialysed
 derve
 disposit
 deplenish
-dialup
+dialup 1
 depleteable
 ducape
 dichroite 2
@@ -13717,7 +13717,7 @@ danegeld
 diatomiferous
 diplasion
 demetrian 4
-dashnaktzutiun
+dashnaktzutiun 1
 deadfall 1
 dissite
 disintermediation
