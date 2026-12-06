@@ -8171,7 +8171,7 @@ algolagnia
 adjuster
 antimark
 abscised
-anachronous
+anachronous 1
 afterchrome
 algological
 algoman 2
