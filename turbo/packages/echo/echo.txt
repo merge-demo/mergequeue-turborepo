@@ -2538,7 +2538,7 @@ edits
 elections
 euonymous
 endosmose
-edgily
+edgily 1
 egremoigne
 encomiologic 1
 expeditely
