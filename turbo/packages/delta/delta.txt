@@ -14506,7 +14506,7 @@ demonstrableness
 decoupling
 delly 2
 deckhouse 1
-degauss
+degauss 1
 diphyzooid
 devitaminize
 drouk 1
