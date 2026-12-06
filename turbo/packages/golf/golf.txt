@@ -9672,7 +9672,7 @@ gruesome
 galeod 1
 gasp
 gregale
-gratifying
+gratifying 1
 guachipilin
 gamahe
 gropple
