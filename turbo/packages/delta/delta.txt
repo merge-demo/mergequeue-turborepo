@@ -5682,7 +5682,7 @@ debater 1
 duree
 disjoint
 descriptor 1
-decasualizing
+decasualizing 1
 depolymerize
 deadpay
 davened
