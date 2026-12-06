@@ -14710,7 +14710,7 @@ coursy
 cityfied
 countermands
 citifying 1
-cityfolk
+cityfolk 1
 churned
 citigradae
 cigale
