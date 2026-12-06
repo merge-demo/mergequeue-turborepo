@@ -3374,7 +3374,7 @@ equus 1
 energeticalness 1
 eternising
 esquirearchy 1
-enregistration
+enregistration 1
 egal 1
 excursioner
 envelopes
