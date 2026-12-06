@@ -3499,7 +3499,7 @@ gaunter
 gracile 1
 gawish
 gapo
-gilt 1
+gilt 2
 grogginess
 gigtree
 griffe
@@ -9672,7 +9672,7 @@ gruesome
 galeod 1
 gasp
 gregale
-gratifying
+gratifying 1
 guachipilin
 gamahe
 gropple
