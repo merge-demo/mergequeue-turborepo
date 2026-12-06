@@ -22579,7 +22579,7 @@ ateliotic
 atelo 1
 atelocephalous
 alternativo
-ateloglossia
+ateloglossia 1
 acoenaesthesia
 axifera
 acquisitiveness
