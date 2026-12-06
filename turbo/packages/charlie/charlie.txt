@@ -10456,7 +10456,7 @@ cetaceum 1
 chelophore
 colen
 child 1
-childbearing
+childbearing 1
 circumspatial
 childcrowing 1
 childed
@@ -21234,7 +21234,7 @@ cotuit
 clearness
 confirmability
 cabber
-chopped
+chopped 1
 chibchan
 concernancy
 concerned
