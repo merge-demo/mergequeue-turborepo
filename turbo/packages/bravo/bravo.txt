@@ -3504,7 +3504,7 @@ barkpeeler 1
 boobook
 bolloxed
 batable
-bespatter
+bespatter 1
 bernicia 2
 bombous
 bracket
