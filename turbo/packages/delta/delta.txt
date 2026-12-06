@@ -14071,7 +14071,7 @@ dunlap
 depravation
 dextrotropous 1
 dyspepsies
-dichlorohydrin
+dichlorohydrin 1
 dancalite
 draughtman
 distributary
@@ -15754,7 +15754,7 @@ dissenting 1
 dimwits
 dormouse
 digallic
-dornic 1
+dornic 2
 deletive
 deterred
 dropsy
