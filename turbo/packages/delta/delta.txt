@@ -17219,7 +17219,7 @@ driveled
 directorially
 driveler
 decemberish
-drivelingly
+drivelingly 1
 driveller 2
 devulcanization
 drivenness 1
