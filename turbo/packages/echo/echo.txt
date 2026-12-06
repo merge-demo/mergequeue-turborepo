@@ -14054,7 +14054,7 @@ extrathermodynamic 1
 emes 2
 edition 2
 excitonic
-e
+e 1
 enterochromaffin
 extravagance 1
 eupatory
