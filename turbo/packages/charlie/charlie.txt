@@ -13745,7 +13745,7 @@ crestfallen 1
 carrageen
 cochromatography
 cinematically
-cinematizing
+cinematizing 1
 cinematograph
 cinematography
 clarenceuxship
