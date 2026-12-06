@@ -13812,7 +13812,7 @@ ecteron
 enarch
 esparto 1
 eukaryote
-endebt
+endebt 1
 expurgated
 expressionism 1
 elative
