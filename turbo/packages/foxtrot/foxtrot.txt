@@ -1522,7 +1522,7 @@ focusers
 fastidiously 1
 fluoridize
 factionary
-ferruminating
+ferruminating 1
 fural 1
 florigen
 farle
