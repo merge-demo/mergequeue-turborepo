@@ -5900,7 +5900,7 @@ catha
 capillatus 1
 cathay
 cathayan
-cathar
+cathar 1
 cathari
 catharina
 carminite
