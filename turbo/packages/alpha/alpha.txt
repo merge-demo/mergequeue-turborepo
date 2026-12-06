@@ -10163,7 +10163,7 @@ ambrain
 anguria
 antehuman
 apolog
-ambreic
+ambreic 1
 archdiocese
 ambrettolide
 arthralgia 1
