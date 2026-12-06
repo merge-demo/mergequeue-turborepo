@@ -11537,7 +11537,7 @@ battakhin
 begged
 bathometer 1
 bumboatman 2
-behaves
+behaves 1
 broadshare 1
 budder 1
 blufter
