@@ -9992,7 +9992,7 @@ etapes
 exorhason
 endangers
 esmeraldite
-effected
+effected 1
 epichile
 editor 1
 enteropexy 1
