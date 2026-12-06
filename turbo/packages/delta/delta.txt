@@ -11423,7 +11423,7 @@ degumming
 dhunchi
 draconis
 distorted
-desertless
+desertless 1
 dubiety
 diverted
 discobolos 1

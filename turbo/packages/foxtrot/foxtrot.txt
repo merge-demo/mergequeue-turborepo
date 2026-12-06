@@ -2922,7 +2922,7 @@ foliate
 flitchen
 franklinian
 feveret 1
-forefending
+forefending 1
 forefault
 forworden 1
 flicks
