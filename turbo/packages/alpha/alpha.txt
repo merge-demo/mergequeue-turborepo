@@ -15218,7 +15218,7 @@ antifire 1
 amylogens
 antiflattering
 accordantly
-antiflatulent
+antiflatulent 1
 antiflux
 anticlergy 1
 antiforeignism
