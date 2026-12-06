@@ -991,7 +991,7 @@ darics
 devwsor
 darien
 devotionality
-disinclinations 1
+disinclinations 2
 dimmest
 deiform
 drupes
