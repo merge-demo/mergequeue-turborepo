@@ -4153,7 +4153,7 @@ fellowcraft 3
 fibrils
 faintness 1
 foreaccounting
-frequence
+frequence 1
 flunkeydom
 frottola
 fumago
