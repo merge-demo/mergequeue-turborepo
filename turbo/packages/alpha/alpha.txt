@@ -6057,7 +6057,7 @@ amaist
 afounde
 agism
 aposaturn
-affiances
+affiances 1
 aretalogy
 agists
 agit 2
