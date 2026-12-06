@@ -5355,7 +5355,7 @@ drumbledore
 disinure
 discrownment
 disciplinableness
-detd
+detd 1
 dauk
 denver
 disprover
@@ -13645,7 +13645,7 @@ disciplinative
 disship 2
 disshiver
 deletory
-dissiliency
+dissiliency 1
 duodecimos
 dolichurus
 dermatobia
