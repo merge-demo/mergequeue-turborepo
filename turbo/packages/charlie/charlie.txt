@@ -3463,7 +3463,7 @@ calyptras
 capshore
 capsian
 collectress
-ceruses
+ceruses 1
 chullpa
 capsicums
 capsid
@@ -22721,7 +22721,7 @@ conplane 1
 centuriation 1
 counterevidence
 cryosphere 1
-conquerer
+conquerer 1
 conquerers
 conqueress
 conquering
