@@ -13469,7 +13469,7 @@ encampments
 electrolyse
 ensuingly
 encopresis 1
-eatanswill
+eatanswill 1
 elizabethanize 1
 expurgate 1
 equivocate
