@@ -2392,7 +2392,7 @@ epepophysis
 epigastric 1
 eyeflap 1
 envassal
-edda
+edda 1
 excusively 1
 epipetalous 1
 erythroid
