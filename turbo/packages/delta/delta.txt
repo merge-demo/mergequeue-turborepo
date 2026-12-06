@@ -18390,7 +18390,7 @@ dorrs
 divulgers
 detracting
 duogravure 1
-decelerations
+decelerations 1
 dauncy
 dingo
 disheveled
