@@ -20976,7 +20976,7 @@ ascaridiasis
 archeologian
 affects
 ascarids
-adjectivism
+adjectivism 1
 alpinist
 agog
 austenite

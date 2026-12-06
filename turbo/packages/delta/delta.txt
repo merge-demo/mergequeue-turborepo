@@ -4358,7 +4358,7 @@ demele
 dirled
 demembre 1
 dastur 1
-disassembled
+disassembled 1
 dementation
 dementedly
 draughtier 1
@@ -11718,7 +11718,7 @@ dimane 1
 decoupage
 dopamelanin
 discreation 1
-depersonalizes 1
+depersonalizes 2
 disburses
 discredit
 devocalizing
