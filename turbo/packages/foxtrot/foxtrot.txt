@@ -11454,7 +11454,7 @@ fusible
 fluorbenzene
 fideles
 flic
-frizzante 1
+frizzante 2
 frayedly
 furcule 1
 flaffer 1
