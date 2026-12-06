@@ -2107,7 +2107,7 @@ gynostegia
 gawkhammer
 greasehorn 1
 gormandise 1
-guggles
+guggles 1
 gimmicky 1
 giggledom
 grottolike 1
