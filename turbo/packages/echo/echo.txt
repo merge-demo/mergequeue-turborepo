@@ -2898,7 +2898,7 @@ enthrall
 erzahler 1
 epitheliomuscular 1
 eyewear 1
-elevenses
+elevenses 1
 eleventeenth
 eleventh
 evicts
