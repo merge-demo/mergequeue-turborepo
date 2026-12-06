@@ -8344,7 +8344,7 @@ eyetooth
 enthrallments
 ebonised
 educative
-excitomotory
+excitomotory 1
 estivated
 exclusory 1
 epithyme 2
