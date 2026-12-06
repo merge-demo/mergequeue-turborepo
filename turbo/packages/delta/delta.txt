@@ -17869,7 +17869,7 @@ drabbletailed
 duecentist 1
 derbies
 debutante
-destituteness
+destituteness 1
 dysmenorrhagia
 desentimentalize
 doctrine 1
