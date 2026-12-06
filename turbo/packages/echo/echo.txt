@@ -6577,7 +6577,7 @@ episcopalians
 etcher
 entreating 1
 enterocleisis
-electrician
+electrician 1
 equiponderant 1
 excluding
 echinorhynchus
