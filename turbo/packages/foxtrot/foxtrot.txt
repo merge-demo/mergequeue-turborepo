@@ -3953,7 +3953,7 @@ fossil
 footsteps
 focalise
 forfends
-fingerer
+fingerer 1
 flaunch
 fingerers 1
 feed 2
