@@ -26007,7 +26007,7 @@ clumbers
 coseasonal
 chelidonian
 cryptomeria
-coseat
+coseat 1
 cosecant 1
 conducive 1
 cosecants
