@@ -4888,7 +4888,7 @@ caviteno
 ceilinged
 carrottop 1
 carstone
-cart
+cart 1
 counterpoising
 cartable 1
 commutuality
