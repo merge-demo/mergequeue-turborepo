@@ -6795,7 +6795,7 @@ airdrop
 advertizing
 apart
 airdropping
-aired
+aired 1
 anabolic
 ambisexual
 arraignability
@@ -16784,7 +16784,7 @@ algarsyf 1
 aphorise
 aphorismer
 aphorismical
-acanthopore 1
+acanthopore 2
 artamus 1
 agnoete
 aphorismos

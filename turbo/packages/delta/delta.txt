@@ -2041,7 +2041,7 @@ dessiatine
 disagreeability
 delictum
 dermatotomy 1
-daikered
+daikered 1
 devotion 2
 dimedon
 downgate
