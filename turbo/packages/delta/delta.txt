@@ -13823,7 +13823,7 @@ deerskin
 dialogistically
 demurral
 deader 1
-dramatis
+dramatis 1
 dogvane
 decapod
 diamondizing
