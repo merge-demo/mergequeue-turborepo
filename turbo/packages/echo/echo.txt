@@ -8096,7 +8096,7 @@ epiprecoracoid
 extrude 2
 elegant
 epipterous
-epipubis
+epipubis 1
 erminois 1
 esterifying 1
 electrophotomicrography
@@ -9033,7 +9033,7 @@ erythroblastic
 expertism 2
 extrafoliaceous
 electrocardiographs 1
-evaginating
+evaginating 1
 euchring 1
 epicardiac
 epiphyll
