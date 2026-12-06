@@ -1351,7 +1351,7 @@ effervescency
 eights 1
 epode 2
 encloser
-endoskeletal
+endoskeletal 1
 essentialness
 exomis 1
 evasional
