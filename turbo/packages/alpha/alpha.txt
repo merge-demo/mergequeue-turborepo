@@ -17714,7 +17714,7 @@ applejohn
 analogice 1
 antidotism
 apples 1
-applewoman
+applewoman 1
 adopts
 aestethic
 adaptationally
