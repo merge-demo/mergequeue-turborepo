@@ -2163,7 +2163,7 @@ extrovertively
 ethoxycaffeine
 epizoan
 extrabold 1
-endocyclic
+endocyclic 1
 extremeness
 elbowy
 elbowpiece 1
