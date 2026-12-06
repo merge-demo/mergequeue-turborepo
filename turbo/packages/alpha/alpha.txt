@@ -11089,7 +11089,7 @@ amorphousness
 affirmatory
 anguishes
 anthropometer 1
-archegone
+archegone 1
 acroblast
 assais
 amorphus
