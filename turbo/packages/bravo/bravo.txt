@@ -17263,7 +17263,7 @@ bawlers
 bimethyl 1
 bolographically
 bumblers
-bumbles
+bumbles 1
 bacterioblast
 bumbling
 bumbo
