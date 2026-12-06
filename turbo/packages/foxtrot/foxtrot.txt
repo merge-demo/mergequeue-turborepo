@@ -3640,7 +3640,7 @@ freshed
 filigrane 1
 furlana
 frangula
-fannier
+fannier 1
 foregoneness
 frayn
 flagella 1
