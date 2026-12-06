@@ -1180,7 +1180,7 @@ baiza
 baizas
 bespin 1
 beseech
-bajardo 1
+bajardo 2
 birrs
 beaugregory
 bupleurol
