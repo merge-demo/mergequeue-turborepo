@@ -2763,7 +2763,7 @@ gung 1
 granulitic 1
 gippers 1
 grabbled 1
-garbs
+garbs 1
 garnished
 gelotometer
 glottochronological 1
