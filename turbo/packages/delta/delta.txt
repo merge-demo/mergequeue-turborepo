@@ -2571,7 +2571,7 @@ dashes 1
 decoctive
 deaminizing 2
 decoctum
-drudgery
+drudgery 1
 decode 1
 dartars 1
 distributional
