@@ -17582,7 +17582,7 @@ decalcifier 1
 drumstick
 detoxicant
 drunk
-desuperheater 1
+desuperheater 2
 dogbite 1
 drunkenwise 1
 dirtiest
