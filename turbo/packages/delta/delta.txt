@@ -8437,7 +8437,7 @@ dooxidize
 dextro
 decrowns
 daimonology
-decise
+decise 1
 deration
 didymis 1
 diamat
