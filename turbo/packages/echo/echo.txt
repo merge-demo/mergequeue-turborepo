@@ -8704,7 +8704,7 @@ edgemaking 1
 enchain
 endolymphic
 erupting
-enamorate
+enamorate 1
 eradications
 enjoyed 1
 esthesiogenic
