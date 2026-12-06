@@ -12323,7 +12323,7 @@ discerptibleness
 discredited
 dutchess
 detracted
-dactyl
+dactyl 1
 dielectrics 2
 doitrified
 discharged
