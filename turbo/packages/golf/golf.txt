@@ -7548,7 +7548,7 @@ ghastfulness 1
 glucolysis
 gruntle 1
 geophyte 1
-gamash
+gamash 1
 gowdnie
 goalie 2
 gaspiness 2
