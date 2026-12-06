@@ -2767,7 +2767,7 @@ airglow
 apotropaion
 autopista
 acrocephalic
-accompanable
+accompanable 1
 aw 1
 anguished
 acrochordinae 1
