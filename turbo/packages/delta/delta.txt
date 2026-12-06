@@ -6847,7 +6847,7 @@ dryhouse 1
 didymium 2
 drunks
 discolors
-dahabiyeh
+dahabiyeh 1
 deadliest
 drollist
 discomposes

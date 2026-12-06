@@ -13774,7 +13774,7 @@ exodontist
 ethnize
 encloak
 exosperm 2
-evermo
+evermo 1
 entea
 extispicious
 extoling
