@@ -7472,7 +7472,7 @@ deurwaarder
 dogears 1
 dipsadinae
 doorwise
-degger
+degger 1
 dibase
 denitrify 1
 deusan
