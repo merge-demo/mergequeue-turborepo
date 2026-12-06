@@ -9900,7 +9900,7 @@ fibrofatty
 freckly
 ferreters
 fancier
-fructoside
+fructoside 1
 fornices 1
 frogskins
 forepeaks
