@@ -639,7 +639,7 @@ geodetic
 genarchship 1
 gweducs 1
 grottowork
-gallomaniac
+gallomaniac 1
 gonapophysis 1
 gonangial
 gabionage
