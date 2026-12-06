@@ -9504,7 +9504,7 @@ aframerican
 alongships
 antilocapridae
 acidulant 1
-annotatory
+annotatory 1
 arabia
 allochetite
 alternate
