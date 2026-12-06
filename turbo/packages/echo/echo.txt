@@ -8096,7 +8096,7 @@ epiprecoracoid
 extrude 2
 elegant
 epipterous
-epipubis
+epipubis 1
 erminois 1
 esterifying 1
 electrophotomicrography
