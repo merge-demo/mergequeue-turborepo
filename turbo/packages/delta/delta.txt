@@ -17900,7 +17900,7 @@ duenas
 duenesses
 disserted
 diddles
-dyschroia
+dyschroia 1
 duennas
 datable
 dissonous 1
