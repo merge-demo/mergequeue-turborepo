@@ -13367,7 +13367,7 @@ envassalage 2
 encrownment
 emprent
 exsanguinity
-everydeal
+everydeal 1
 elytral 1
 erose
 expository
