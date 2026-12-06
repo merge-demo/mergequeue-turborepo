@@ -4526,7 +4526,7 @@ cordialize
 counterassurance
 carnationist
 carnauba
-carnaubas
+carnaubas 1
 carneau 1
 carnegie
 carnegiea
