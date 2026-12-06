@@ -11476,7 +11476,7 @@ ammines 1
 amputees
 angiographic
 ajugas 2
-attendants
+attendants 1
 anywheres 1
 assets
 aneroids
