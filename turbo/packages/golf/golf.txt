@@ -8181,7 +8181,7 @@ gujar 2
 gelatinise
 geometricize 1
 grandfatherless
-gestative
+gestative 1
 gooseneck
 govern 1
 graphemically 2
