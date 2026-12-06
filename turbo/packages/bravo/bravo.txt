@@ -9374,7 +9374,7 @@ biracial 1
 bavenite
 boldest
 bayldonite
-bifolia
+bifolia 1
 bloviating 1
 beany 1
 bawdry
