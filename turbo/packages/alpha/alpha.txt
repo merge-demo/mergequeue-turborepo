@@ -5610,7 +5610,7 @@ afterwork 1
 agathodemon
 apinage 1
 aint 1
-afterworld
+afterworld 1
 antischool
 aneurine
 aftward
