@@ -2558,7 +2558,7 @@ gain
 guilder
 gynecium 1
 gurle
-gomeisa
+gomeisa 1
 gonochorism 1
 galenites 1
 grosses 2
