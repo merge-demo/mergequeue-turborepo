@@ -5762,7 +5762,7 @@ belies
 believers
 benzotetrazine
 beamful 1
-bloomery
+bloomery 1
 blankite
 budge 2
 bencite 1
