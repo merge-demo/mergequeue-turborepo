@@ -5481,7 +5481,7 @@ fenderless 2
 friezy 1
 fasts
 fullwords
-feliform
+feliform 1
 fiant
 friseurs
 fossed 1
