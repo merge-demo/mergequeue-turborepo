@@ -956,7 +956,7 @@ euchrone 1
 effronteries 1
 erythroblastotic
 enhearse
-eudiagnostic
+eudiagnostic 1
 extensibleness 1
 execution
 eidolology
