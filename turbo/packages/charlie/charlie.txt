@@ -12854,7 +12854,7 @@ churchwardenship
 churchwoman
 churchwomen
 churel
-churidars
+churidars 1
 cyclized
 cupidity
 churinga 1
