@@ -617,7 +617,7 @@ goulashes 1
 gurnets
 gramaries 1
 gazophylacium
-gemmiparously
+gemmiparously 1
 glassed
 gnaphalioid
 gallisin
