@@ -6007,7 +6007,7 @@ guerre
 gabbroid
 gallocyanin
 giesel 2
-gunate
+gunate 1
 glasshouse
 geyerite
 grounds
