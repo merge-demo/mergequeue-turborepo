@@ -6960,7 +6960,7 @@ brott 1
 bilihumin
 begohm
 bornean 1
-bagoong
+bagoong 1
 balky
 brainwater
 beshaming
