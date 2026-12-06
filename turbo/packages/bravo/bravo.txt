@@ -2107,7 +2107,7 @@ bannock
 buyers
 bannocks 1
 boilinglike
-banovina 1
+banovina 2
 banquet
 blindish
 bardiest
