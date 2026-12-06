@@ -10505,7 +10505,7 @@ fatness
 frutescent 1
 frostings
 fanzine
-finises
+finises 1
 fervencies
 floggable 1
 felsosphaerite 1
