@@ -6554,7 +6554,7 @@ fascioliasis
 feelies
 frawn 1
 flagrante 2
-frogfish
+frogfish 1
 flapperism
 forestaffs
 flirtier
