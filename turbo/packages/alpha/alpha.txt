@@ -5282,7 +5282,7 @@ atelic
 apartments 1
 anthriscus
 affirmations 1
-antiegotistically
+antiegotistically 1
 adorant
 arenicolor
 alterations
