@@ -746,7 +746,7 @@ fluxion
 feministics
 fragmentate 2
 fertilizes
-fogscoffer
+fogscoffer 1
 filibegs 1
 flittiness
 falcation
