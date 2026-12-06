@@ -3443,7 +3443,7 @@ gubernance 1
 gaveler 1
 gravimeters 1
 gudgeons
-gowl 1
+gowl 2
 gelatinated
 gastrologer 2
 genoa
@@ -5120,7 +5120,7 @@ genipap 1
 gemman 1
 gassiest 1
 greathearted
-guidwillie
+guidwillie 1
 gainsay 1
 gunbright 1
 gutwise 1
