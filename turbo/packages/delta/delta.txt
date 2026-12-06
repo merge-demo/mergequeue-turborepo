@@ -7906,7 +7906,7 @@ dewless
 daggled
 dewlike 1
 deeps
-deworming
+deworming 1
 deworms
 disponer 1
 dexiotropous
