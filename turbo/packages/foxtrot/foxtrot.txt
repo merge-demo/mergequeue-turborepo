@@ -2911,7 +2911,7 @@ fooleries
 flukiness 1
 freezed
 foxberries
-fac
+fac 1
 floroon
 fenestrato 1
 furloughs
