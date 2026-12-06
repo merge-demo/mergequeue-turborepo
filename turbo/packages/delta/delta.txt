@@ -16157,7 +16157,7 @@ desecrate
 deoxygenize
 drewite
 devisal 1
-dovening
+dovening 1
 dayworker
 disasinate
 desireless
