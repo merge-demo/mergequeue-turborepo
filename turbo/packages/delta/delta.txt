@@ -12757,7 +12757,7 @@ domesticize
 deer
 dysneuria
 dislodgement 2
-desertress
+desertress 1
 disestablishmentarianism
 distasted
 drogher
