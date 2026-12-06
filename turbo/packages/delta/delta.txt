@@ -991,7 +991,7 @@ darics
 devwsor
 darien
 devotionality
-disinclinations 1
+disinclinations 2
 dimmest
 deiform
 drupes
@@ -11110,7 +11110,7 @@ doupioni
 disastrous
 drippy
 dreparnaudia
-dosain 1
+dosain 2
 donating
 disattaint
 disattune 1
