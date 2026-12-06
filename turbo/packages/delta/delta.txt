@@ -2991,7 +2991,7 @@ deepfreeze
 dilettantish 1
 deepgoing 1
 dawsoniaceous 1
-debaucheries
+debaucheries 1
 dolomitize 1
 decontrolling
 disrobe
@@ -11718,7 +11718,7 @@ dimane 1
 decoupage
 dopamelanin
 discreation 1
-depersonalizes 1
+depersonalizes 2
 disburses
 discredit
 devocalizing
