@@ -7573,7 +7573,7 @@ flavoriness
 funipendulous 1
 formant
 ferganite
-frightenedness
+frightenedness 1
 forefeelingly
 frogging
 foreffelt 1
