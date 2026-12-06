@@ -3233,7 +3233,7 @@ gerasene 1
 gesturer
 gigantism
 gametophytic
-goodhearted
+goodhearted 1
 grainedness
 genuses
 goldminer
