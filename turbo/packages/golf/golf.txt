@@ -3352,7 +3352,7 @@ girland
 goniodoris 1
 germon
 ghostcraft
-gagtooth 1
+gagtooth 2
 glaucescence
 grooper
 griseous
