@@ -12135,7 +12135,7 @@ depict
 daystreak
 dilker
 declinations
-depthometer
+depthometer 1
 diacetine
 deadlily
 disfavoured
