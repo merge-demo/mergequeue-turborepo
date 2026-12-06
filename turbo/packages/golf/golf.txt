@@ -4269,7 +4269,7 @@ gymnic 2
 gymnemic 2
 gloeosporiose
 gawks
-geodesist
+geodesist 1
 galeopsis
 gingered
 gaugeable 1

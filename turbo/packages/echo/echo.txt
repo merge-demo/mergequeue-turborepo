@@ -12254,7 +12254,7 @@ elegists
 extemporizer
 exegetics
 exing
-elastase
+elastase 1
 ecphorias
 ensheaths
 electroaffinity
