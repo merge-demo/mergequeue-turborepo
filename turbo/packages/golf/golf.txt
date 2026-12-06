@@ -2273,7 +2273,7 @@ glarry
 gospeller
 gangrel
 grandpaternal
-goops 1
+goops 2
 gen 1
 glamoury
 gigantoblast
