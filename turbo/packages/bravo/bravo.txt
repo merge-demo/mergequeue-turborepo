@@ -13733,7 +13733,7 @@ balija 1
 bouldery 1
 bouser
 bousouki
-bousoukia
+bousoukia 1
 brunswick
 boustrophedon 1
 bloomer 1
