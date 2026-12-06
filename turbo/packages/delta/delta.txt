@@ -7250,7 +7250,7 @@ desiccative 2
 doukhobor
 devisers
 defecters 1
-defecation
+defecation 1
 donnie
 diverge
 dress
