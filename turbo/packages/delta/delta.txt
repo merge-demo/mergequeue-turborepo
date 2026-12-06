@@ -11869,7 +11869,7 @@ dewier
 donatistical
 dopers
 doux 2
-deathblow
+deathblow 1
 dehypnotized
 dingled
 daguerreotypic
