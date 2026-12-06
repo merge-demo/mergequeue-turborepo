@@ -1603,7 +1603,7 @@ deafness
 deairing
 deairs
 disomic
-dealate
+dealate 1
 drupelet 1
 daks
 doe
