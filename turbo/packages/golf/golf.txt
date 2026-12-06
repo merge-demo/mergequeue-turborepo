@@ -3443,7 +3443,7 @@ gubernance 1
 gaveler 1
 gravimeters 1
 gudgeons
-gowl 1
+gowl 2
 gelatinated
 gastrologer 2
 genoa
