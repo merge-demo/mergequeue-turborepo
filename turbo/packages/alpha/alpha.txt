@@ -14693,7 +14693,7 @@ amphitricha
 antibacterial 1
 anaglyptograph
 antiballooner 2
-artisanry
+artisanry 1
 antibasilican
 antibenzaldoxime
 appealer
