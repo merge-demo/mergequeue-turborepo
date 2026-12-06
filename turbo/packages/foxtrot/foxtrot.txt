@@ -976,7 +976,7 @@ formalizer 1
 fillagreed
 fardage
 ferriages
-farded
+farded 1
 foyers
 forride
 fulgorid
