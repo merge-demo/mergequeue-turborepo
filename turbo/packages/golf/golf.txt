@@ -558,7 +558,7 @@ gamest 1
 gazometer 2
 gnatflower
 galempong
-gableended
+gableended 1
 gravamem 1
 ganglionless 2
 gadinine 1
