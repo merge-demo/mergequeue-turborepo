@@ -8404,7 +8404,7 @@ epizoic 1
 eudaemonia
 ensigncy
 equals 1
-epizoon
+epizoon 1
 edemic
 emblossom 2
 exulceration
@@ -8531,7 +8531,7 @@ eupnea
 exsufflicate
 esophagotome
 equatable
-epiphanised
+epiphanised 1
 eudaemons
 ecclesiasticize 2
 essentializing
