@@ -5423,7 +5423,7 @@ fittingness 1
 fault 1
 fleecy 2
 flyblown
-forager
+forager 1
 fashion
 frolickly
 forseek
