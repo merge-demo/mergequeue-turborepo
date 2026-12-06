@@ -6692,7 +6692,7 @@ entertainingly
 electrophysics
 endarteritis 1
 entertainment 1
-endosepsis
+endosepsis 1
 epicenters
 equines
 espaliers
