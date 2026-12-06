@@ -2948,7 +2948,7 @@ bioenvironmentaly
 blind
 benefactor
 begorra
-bureaucratize 1
+bureaucratize 2
 barreling
 bibaciousness 1
 backbiting
