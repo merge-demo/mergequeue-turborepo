@@ -5012,7 +5012,7 @@ gossipmonger 1
 glasshouses
 geomoroi
 gasts
-glued 1
+glued 2
 gnarr 3
 griecep
 glassies
