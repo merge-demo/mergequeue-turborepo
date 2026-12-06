@@ -1984,7 +1984,7 @@ ample 1
 alembroth
 amidoazobenzene
 arizonans
-alap
+alap 1
 acetophenetidin
 acetophenetidine
 anurias
