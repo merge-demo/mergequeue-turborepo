@@ -21937,7 +21937,7 @@ centaurs 1
 counterproductivity
 coseismic
 confidence
-confidency
+confidency 1
 confident
 compressibilities
 crossosomataceae
