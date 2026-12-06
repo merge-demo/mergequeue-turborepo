@@ -8531,7 +8531,7 @@ eupnea
 exsufflicate
 esophagotome
 equatable
-epiphanised
+epiphanised 1
 eudaemons
 ecclesiasticize 2
 essentializing
