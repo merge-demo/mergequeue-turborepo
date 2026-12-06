@@ -12712,7 +12712,7 @@ cutie
 chugged
 chuggers
 ceylonese
-chugging
+chugging 1
 centilitre
 chuje
 ciceronically 1
