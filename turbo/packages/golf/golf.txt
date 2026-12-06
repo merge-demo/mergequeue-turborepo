@@ -8522,7 +8522,7 @@ grasscutter
 goniatitidae
 gallwort
 gith
-gourmand
+gourmand 1
 grabbling
 geranomorph
 gatelike 1
