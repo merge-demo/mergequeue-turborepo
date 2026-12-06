@@ -6010,7 +6010,7 @@ estampedero
 erosion
 ejects
 electroethereal
-earns 1
+earns 2
 eluding
 extrapituitary
 emptily
