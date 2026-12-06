@@ -11349,7 +11349,7 @@ fermage
 furlan
 foreglimpsed
 forswat
-foldure
+foldure 1
 fellic 1
 fibroma
 footsores
