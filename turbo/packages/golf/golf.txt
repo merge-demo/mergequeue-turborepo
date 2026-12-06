@@ -3560,7 +3560,7 @@ gangbuster
 gynostegigia
 gnathobdellae
 gargil 2
-gaelicize
+gaelicize 1
 galany
 guttiform
 gananciales
