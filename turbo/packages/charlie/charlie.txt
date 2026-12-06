@@ -6882,7 +6882,7 @@ calorimetric
 cementatory
 chlorobromomethane 1
 curvirostres 1
-charros
+charros 1
 cementer
 cementification 1
 cementin
