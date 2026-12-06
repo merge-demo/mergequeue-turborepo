@@ -3947,7 +3947,7 @@ dysrhythmia
 delegate
 doorsill
 dispossessory
-delegates
+delegates 1
 delegateship 1
 dermographism
 darst
