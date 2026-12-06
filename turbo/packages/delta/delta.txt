@@ -5615,7 +5615,7 @@ dialysed
 derve
 disposit
 deplenish
-dialup
+dialup 1
 depleteable
 ducape
 dichroite 2
