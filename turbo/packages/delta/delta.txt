@@ -6718,7 +6718,7 @@ deceased 1
 desilt
 disregular 1
 deerweeds
-dihedral
+dihedral 1
 depraving
 dodecatyl
 disally
