@@ -2087,7 +2087,7 @@ decameral 1
 daintify
 doline 1
 daunts
-disinheritances
+disinheritances 1
 duddies 1
 despoilment
 decameron 1
