@@ -6138,7 +6138,7 @@ glistened
 greenhead
 goliaths
 grayout 1
-gambodic
+gambodic 1
 gallotannate
 grooves 1
 greenkeeping
