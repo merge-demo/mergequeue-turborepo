@@ -14384,7 +14384,7 @@ compounds
 cirratulidae
 cortian
 costmary
-cirrhose
+cirrhose 1
 cipolins
 cirri
 cogit
@@ -28490,7 +28490,7 @@ conphaseolin
 craye
 cutability 1
 creativity
-clowns 1
+clowns 2
 creatorhood
 creatotoxism
 columellae
