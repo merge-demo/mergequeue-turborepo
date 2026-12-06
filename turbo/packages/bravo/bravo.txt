@@ -16920,7 +16920,7 @@ biconcavity
 burglar
 buzukia
 bugaboo
-bugan
+bugan 1
 bugbane
 beaume 1
 bathetic
