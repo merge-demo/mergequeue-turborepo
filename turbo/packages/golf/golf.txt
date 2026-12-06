@@ -6185,7 +6185,7 @@ gamopetalae
 galactophagist
 glucosamine
 goaty
-glorifies
+glorifies 1
 glissade
 gonfalons
 gastroenteroanastomosis 1
