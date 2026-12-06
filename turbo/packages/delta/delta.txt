@@ -2143,7 +2143,7 @@ dinguses
 decarbonated 1
 decarbonation
 declaratively
-disintegrations
+disintegrations 1
 dante
 disenamor
 dawns
