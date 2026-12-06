@@ -560,7 +560,7 @@ gnatflower
 galempong
 gableended
 gravamem 1
-ganglionless 1
+ganglionless 2
 gadinine 1
 glucosazone 2
 gallian
