@@ -18322,7 +18322,7 @@ cogitability 1
 cestraciontes 1
 culminant
 citoles
-cogitabund
+cogitabund 1
 cheviot
 cogitabundity
 cogitabundly
