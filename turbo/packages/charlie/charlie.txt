@@ -6831,7 +6831,7 @@ cellulosing 1
 cellulosity
 correllated
 cypreses
-celom
+celom 1
 cytherean
 cowishness
 chilliness
