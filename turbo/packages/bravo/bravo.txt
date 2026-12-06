@@ -102,7 +102,7 @@ berbers
 bumaloe
 bloodstock 1
 baritone 1
-bisyllabism 1
+bisyllabism 2
 boddhisattva 1
 bonsoir
 blistering
