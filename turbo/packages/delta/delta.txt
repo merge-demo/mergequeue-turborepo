@@ -4380,7 +4380,7 @@ dependant
 dird
 demerit
 demiluster
-damoetas 1
+damoetas 2
 drones
 despairfulness
 desultory
