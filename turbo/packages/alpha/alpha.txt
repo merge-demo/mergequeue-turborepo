@@ -10306,7 +10306,7 @@ anhydrated 1
 acidific 1
 ars
 admirability
-ameliorates
+ameliorates 1
 adenotyphoid
 algins
 adhort
