@@ -2541,7 +2541,7 @@ buckler 1
 barguest 2
 barguests 1
 buzylene
-baria 1
+baria 2
 blameful
 baboodom
 bucca
@@ -13866,7 +13866,7 @@ burkite
 broadhead 2
 bedded
 burger
-blenniid
+blenniid 1
 baas
 balaustine
 burettes 1

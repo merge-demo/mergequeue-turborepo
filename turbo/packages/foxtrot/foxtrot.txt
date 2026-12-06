@@ -7779,7 +7779,7 @@ fiddlery
 fablers 1
 fibromyomectomy 1
 florette 1
-fluidimeter
+fluidimeter 1
 fashes 1
 fuzed 1
 frounces
@@ -8278,7 +8278,7 @@ foursome
 fiscalism 1
 fireplaces
 forhaile 1
-featherer
+featherer 1
 floralia
 fod 1
 fraughan 1
