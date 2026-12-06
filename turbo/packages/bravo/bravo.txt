@@ -13846,7 +13846,7 @@ bulbuls
 bulbophyllum
 brephic
 beforetimes
-bower
+bower 1
 bowerbird
 beldam
 bituberculated
