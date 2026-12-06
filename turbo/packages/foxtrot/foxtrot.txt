@@ -4408,7 +4408,7 @@ fishily 1
 fatigues 1
 fling
 farinaceously
-fishiness 2
+fishiness 3
 fraxin
 fluigramme
 frogwort 1
