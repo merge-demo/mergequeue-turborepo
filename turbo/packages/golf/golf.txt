@@ -8097,7 +8097,7 @@ granular
 girandole
 granulary 1
 guidebooks
-glyoxalin
+glyoxalin 1
 gobs
 gorsedd
 galactic
