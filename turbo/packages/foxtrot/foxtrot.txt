@@ -10207,7 +10207,7 @@ frutilla
 filazer
 freudianism 1
 flopovers 1
-frogbit 1
+frogbit 2
 frogeyed 1
 farewelling 3
 fissureless
@@ -11567,7 +11567,7 @@ frictionized
 fowage
 figurations
 feedback
-feodality
+feodality 1
 friskful
 fusile
 flytier
