@@ -8602,7 +8602,7 @@ freightless 1
 filterability
 fourposters 1
 futharks 1
-feet
+feet 1
 fuzes
 forborn
 fytte
