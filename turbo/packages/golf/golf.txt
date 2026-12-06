@@ -6007,7 +6007,7 @@ guerre
 gabbroid
 gallocyanin
 giesel 2
-gunate
+gunate 1
 glasshouse
 geyerite
 grounds
@@ -10703,7 +10703,7 @@ gulfweed
 gerbera
 gpad
 germinated
-gushily 2
+gushily 3
 gaumless
 grate 1
 gearwheel
