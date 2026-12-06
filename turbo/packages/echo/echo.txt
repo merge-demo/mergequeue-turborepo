@@ -8602,7 +8602,7 @@ esu 1
 exect
 embrasuring
 eutaxic
-equidiurnal
+equidiurnal 1
 ethnomanic
 executor
 eleutheromania
