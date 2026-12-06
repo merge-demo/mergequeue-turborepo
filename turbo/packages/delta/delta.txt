@@ -8087,7 +8087,7 @@ dentex 1
 developpes
 decidable
 dichogamic
-dinosaurs
+dinosaurs 1
 diabetometer
 dandyprat
 demetallize
