@@ -5922,7 +5922,7 @@ babylonish
 bluer
 blackman
 basified
-beggardom 1
+beggardom 2
 bretons
 butterbur
 bastide
