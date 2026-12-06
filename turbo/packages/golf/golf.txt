@@ -6028,7 +6028,7 @@ gro
 gnathopodite 1
 gasolenes
 gneissic 1
-gasifying
+gasifying 1
 gruffiness 1
 gemuetlich
 grizelin
