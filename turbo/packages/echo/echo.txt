@@ -110,7 +110,7 @@ eaves
 exsculptate
 egotistically 1
 eartab
-exodermal
+exodermal 1
 euphonised
 echinoderma 1
 exanthemata
