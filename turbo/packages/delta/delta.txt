@@ -5355,7 +5355,7 @@ drumbledore
 disinure
 discrownment
 disciplinableness
-detd
+detd 1
 dauk
 denver
 disprover
