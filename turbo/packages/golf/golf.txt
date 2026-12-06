@@ -3568,7 +3568,7 @@ gantries
 glack
 gawkiness
 galleriidae
-glovers
+glovers 1
 granitification 1
 ghastliness 1
 ghatwazi
