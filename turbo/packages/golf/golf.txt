@@ -1827,7 +1827,7 @@ gatekeeper
 grizel 1
 glummer 1
 gibbles 1
-gabbier
+gabbier 1
 gatekeepers
 grandeurs
 glos 1
