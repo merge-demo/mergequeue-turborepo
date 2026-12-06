@@ -17430,7 +17430,7 @@ calimancos 1
 colibacterin
 chirps
 consolers
-cymbaler
+cymbaler 1
 cobaltocyanic
 cobalts
 carbineers
