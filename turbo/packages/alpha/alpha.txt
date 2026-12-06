@@ -1998,7 +1998,7 @@ autecy
 anticipatory
 arterial
 acetosoluble
-acetostearin
+acetostearin 1
 acetothienone
 antiaesthetic 1
 accessible
