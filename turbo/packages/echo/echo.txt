@@ -10076,7 +10076,7 @@ equidense
 enjoyment
 excretion
 ensepulcher
-exode
+exode 1
 endoparasitism
 epipolize
 englishing
