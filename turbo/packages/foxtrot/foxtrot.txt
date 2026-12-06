@@ -6804,7 +6804,7 @@ frescoers 1
 format 1
 favoringly
 favourableness 2
-facemaking 1
+facemaking 2
 friarhood 3
 fistiness 1
 floridities
