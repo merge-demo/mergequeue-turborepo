@@ -6273,7 +6273,7 @@ gymnorhininae
 goblin
 gettable
 gullible 2
-gigartinaceous
+gigartinaceous 1
 globigerinae
 gunmen
 gargantua 1
