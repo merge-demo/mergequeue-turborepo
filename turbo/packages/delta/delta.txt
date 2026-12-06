@@ -2991,7 +2991,7 @@ deepfreeze
 dilettantish 1
 deepgoing 1
 dawsoniaceous 1
-debaucheries
+debaucheries 1
 dolomitize 1
 decontrolling
 disrobe
