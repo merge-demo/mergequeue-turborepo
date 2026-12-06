@@ -14790,7 +14790,7 @@ antichamber
 allogenically 1
 argyroneta
 archicleistogamy
-anadipsic
+anadipsic 1
 antiscii
 abbreviations
 arricciatos
