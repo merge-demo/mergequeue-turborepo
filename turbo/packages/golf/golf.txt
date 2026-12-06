@@ -2516,7 +2516,7 @@ goshdarn 2
 gremiale 2
 gamogeny
 graven
-gumshield
+gumshield 1
 gradatim
 gastroenterocolitis
 granulitis
