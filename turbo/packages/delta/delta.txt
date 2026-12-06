@@ -3150,7 +3150,7 @@ dandriffs
 determinant
 deracine
 drivelled 1
-distilment
+distilment 1
 detainingly
 deinotherium
 defectors
@@ -10632,7 +10632,7 @@ dactylopteridae
 dissociates
 disco
 divests
-dainful 1
+dainful 2
 disparpled
 dhuti
 duhr
