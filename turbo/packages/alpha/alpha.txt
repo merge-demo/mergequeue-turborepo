@@ -8655,7 +8655,7 @@ asterias
 accentuates
 antibishop
 agametes
-autistic
+autistic 1
 anotropia
 anastomosis 1
 autotheater 1
@@ -14962,7 +14962,7 @@ apagoges
 athletehood
 anticonstitutional
 alexas
-anathematism 1
+anathematism 2
 anticonstitutionally
 amorosity
 advertized 1
