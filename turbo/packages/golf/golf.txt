@@ -8643,7 +8643,7 @@ geyser 1
 glossless
 gobmouthed
 gateado
-gritty 1
+gritty 2
 gres
 gymnosoph
 garlands
