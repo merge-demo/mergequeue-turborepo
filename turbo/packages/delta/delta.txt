@@ -9521,7 +9521,7 @@ digitizes
 digitizing 1
 desorbed
 decimosexto
-downthrow 1
+downthrow 2
 decimated
 draggly
 diastereomer

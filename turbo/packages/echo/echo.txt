@@ -8341,7 +8341,7 @@ eurasia
 enterocolostomy 1
 exuvial
 eyetooth
-enthrallments
+enthrallments 1
 ebonised
 educative
 excitomotory 1
