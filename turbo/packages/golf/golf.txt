@@ -3499,7 +3499,7 @@ gaunter
 gracile 1
 gawish
 gapo
-gilt 1
+gilt 2
 grogginess
 gigtree
 griffe
