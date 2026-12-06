@@ -27501,7 +27501,7 @@ covassal
 cove
 coadunate
 courtzilite
-coved
+coved 1
 clavately
 covey 1
 coveys
