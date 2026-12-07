@@ -13012,7 +13012,7 @@ exterior
 equipollently
 exhaustingly
 expostulatory 1
-estive
+estive 1
 expeded 2
 expatiated
 efflate
