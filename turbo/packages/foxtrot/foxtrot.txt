@@ -6669,7 +6669,7 @@ frescoists 2
 fighters 1
 feast 1
 fellowships
-fogon 1
+fogon 2
 flunks
 fogproof
 frugally
