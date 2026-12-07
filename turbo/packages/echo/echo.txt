@@ -4154,7 +4154,7 @@ empodia
 eclegm
 extracranial 1
 energids
-expungement 1
+expungement 2
 erythrodermia 1
 externum
 encl
