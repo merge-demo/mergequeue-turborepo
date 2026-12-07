@@ -8200,7 +8200,7 @@ flaskets
 formulize 1
 felines
 festering 1
-floroscope
+floroscope 1
 fluidally 1
 forficula 1
 fathomableness
