@@ -5232,7 +5232,7 @@ distress
 dentaphone
 dihexagonal
 demivolte 1
-decorators
+decorators 1
 discomposing
 dentate 2
 disrange 1
