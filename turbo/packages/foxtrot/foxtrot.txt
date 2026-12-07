@@ -7540,7 +7540,7 @@ felicities
 fanfare
 filamented 1
 factual
-fleshquake
+fleshquake 1
 ferrules 1
 forejudger 2
 foredefeated
