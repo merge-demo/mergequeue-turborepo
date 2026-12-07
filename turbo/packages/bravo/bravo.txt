@@ -1315,7 +1315,7 @@ biogasses
 bacao 1
 brochantite 1
 bury
-bedbug
+bedbug 1
 boleite
 bacterioprecipitin
 balearian
