@@ -7121,7 +7121,7 @@ falsework
 footfault 2
 fricassees
 flimflammery 1
-footfolk
+footfolk 1
 ficklewise 1
 fictionised
 fifteener
