@@ -4057,7 +4057,7 @@ departments 1
 diplomyelia
 dishonourably
 dorsicolumn
-dybbuks
+dybbuks 1
 delineated
 dodgasted 1
 died 1
