@@ -3893,7 +3893,7 @@ endodontic 1
 emigration
 egressive
 equivote
-echeneis
+echeneis 1
 eternal 1
 electrotonus
 extraboldface
