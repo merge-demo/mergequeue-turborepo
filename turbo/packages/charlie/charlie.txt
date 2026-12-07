@@ -25915,7 +25915,7 @@ capitalization
 congas
 coeternally 1
 cortexes 1
-cortication
+cortication 1
 cortices 1
 corticiferous
 cordula
