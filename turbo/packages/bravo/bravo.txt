@@ -13780,7 +13780,7 @@ becoom 1
 bries
 bannermen
 baldachinos 1
-burnable 1
+burnable 2
 bejig
 bezil
 bestrowed
