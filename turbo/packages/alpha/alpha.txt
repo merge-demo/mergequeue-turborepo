@@ -5594,7 +5594,7 @@ achromatium 1
 afterthought
 afterthoughts
 afterthrift
-apastron
+apastron 1
 armil
 anchoritically
 absorptivity
