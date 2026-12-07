@@ -10378,7 +10378,7 @@ dotards
 djibouti
 dioxime 1
 diverges 1
-dioxindole
+dioxindole 1
 decoyers
 dipartite
 dipartition 1
