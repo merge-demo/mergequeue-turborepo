@@ -11402,7 +11402,7 @@ amphorae
 acappella
 alphabetizers
 algors
-alohas
+alohas 1
 apiator 2
 abuzz
 amphore
