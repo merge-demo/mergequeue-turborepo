@@ -2026,7 +2026,7 @@ grithman
 gauzy
 galatae
 goloch
-goitrogenicity
+goitrogenicity 1
 gainsayers 1
 gonna
 giggly 1
