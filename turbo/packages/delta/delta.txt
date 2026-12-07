@@ -17351,7 +17351,7 @@ despicableness
 droopiest
 doney
 disphenoid
-divisural
+divisural 1
 drow 2
 delilah 1
 desight 1
