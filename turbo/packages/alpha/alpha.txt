@@ -13597,7 +13597,7 @@ anthems
 autophagy
 annuller
 axilla
-apprizes
+apprizes 1
 aquafortis 1
 annulment
 annuloid
