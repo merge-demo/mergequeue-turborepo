@@ -10996,7 +10996,7 @@ fleshlier 1
 furmities
 flatuous
 floricin
-fumatoria
+fumatoria 1
 flob
 focusses 1
 frontispiecing 1
