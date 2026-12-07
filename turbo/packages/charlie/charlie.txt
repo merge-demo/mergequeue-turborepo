@@ -13915,7 +13915,7 @@ cinquecentist 1
 coquetries
 camias
 crowl
-commemoratory
+commemoratory 1
 cinquefoil
 corporature
 cinquefoils
