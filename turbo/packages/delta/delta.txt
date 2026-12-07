@@ -2137,7 +2137,7 @@ dawn
 draggletailedly 1
 del
 ditheistic
-dehydration
+dehydration 1
 drowsing
 dinguses
 decarbonated 1
