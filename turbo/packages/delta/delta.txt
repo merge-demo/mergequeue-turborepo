@@ -1071,7 +1071,7 @@ darters
 depository
 dearticulation 1
 dedecorate
-defuses 1
+defuses 2
 decanoyl
 downpour
 dysoxidizable
