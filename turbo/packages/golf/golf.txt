@@ -783,7 +783,7 @@ geomorphic 1
 galvanotropism
 guntub
 globulolysis 1
-gaulter
+gaulter 1
 ganymede
 glossolalist
 gutter
