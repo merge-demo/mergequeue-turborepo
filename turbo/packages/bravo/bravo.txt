@@ -11242,7 +11242,7 @@ byways
 bertram
 boxen
 bedclothes 1
-borean
+borean 1
 bronchiloquy 1
 boulevardiers 1
 bicyclists
@@ -13494,7 +13494,7 @@ betweenness 1
 balderdash
 bradyseismism
 basementward 1
-bebouldered
+bebouldered 1
 bandoliered
 barbaloin
 bimestrial
