@@ -13972,7 +13972,7 @@ endokaryogamy
 escheatage
 extraparochial
 equicurve 1
-ectophytic 1
+ectophytic 2
 essoiner
 embezzles
 embrocations
