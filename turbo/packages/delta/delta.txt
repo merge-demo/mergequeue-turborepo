@@ -5335,7 +5335,7 @@ delicatesse
 daffodil
 dendra 1
 decontrol
-delim 1
+delim 2
 deschampsia 1
 dayflies 1
 denudating
@@ -7288,7 +7288,7 @@ detorsion
 deashed
 disagreed
 diclytra 1
-doomage
+doomage 1
 disvulnerability
 determiner
 diameters

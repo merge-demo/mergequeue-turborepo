@@ -3643,7 +3643,7 @@ ghost
 gnathonism
 gasoliner
 glyceral 1
-griphus 2
+griphus 3
 gastronomical
 groover
 gaslighted 2
@@ -10850,7 +10850,7 @@ genesiurgic
 galianes 1
 gunneress
 grewsomer 1
-gamin
+gamin 1
 granoblastic 1
 garruline 1
 gweed
