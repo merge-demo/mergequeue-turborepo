@@ -1110,7 +1110,7 @@ gonangium 1
 gregorianize 1
 ganja 1
 germs 1
-genically
+genically 1
 generatively
 gashouses
 gearshifts 1
