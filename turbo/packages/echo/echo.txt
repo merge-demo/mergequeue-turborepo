@@ -2650,7 +2650,7 @@ eyeseed
 eiry
 exchangeably
 entad
-exemplarity
+exemplarity 1
 electrosmosis
 excelling
 exegetist
