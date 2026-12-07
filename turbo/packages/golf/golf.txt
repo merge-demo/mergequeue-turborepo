@@ -4348,7 +4348,7 @@ gurdwara
 galactopyra
 germanely
 ganggang
-galantine
+galantine 1
 grevillea 1
 goozle 1
 grammatist 1
