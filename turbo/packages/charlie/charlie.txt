@@ -11645,7 +11645,7 @@ cotangents
 cholinolytic
 conventicles
 conjugably 1
-cequi
+cequi 1
 clerkdoms
 cardiopneumatic
 cholla
