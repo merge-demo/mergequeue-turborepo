@@ -21578,7 +21578,7 @@ aspidiske
 autotypies 2
 aspidistra
 aullay 1
-aurorean
+aurorean 1
 aspidistras
 aspidium 1
 aspidobranchiata
