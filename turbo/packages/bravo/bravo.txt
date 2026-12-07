@@ -8489,7 +8489,7 @@ bluebell
 billions 1
 bilbi
 bagirmi 1
-bundu
+bundu 1
 bilby
 banqueteering
 begirdling 2
