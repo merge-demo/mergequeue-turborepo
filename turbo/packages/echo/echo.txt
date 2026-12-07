@@ -11984,7 +11984,7 @@ embosses
 euclase 1
 experimentee
 excitosecretory
-excitovascular
+excitovascular 1
 enamouring
 exclaiming 1
 exclaims
