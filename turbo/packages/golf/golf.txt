@@ -8616,7 +8616,7 @@ grip 1
 ganjas
 gladdy
 grantee 1
-girdlestead
+girdlestead 1
 greaseproofness
 gests
 grizzliness
