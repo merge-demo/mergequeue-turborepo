@@ -6752,7 +6752,7 @@ distruster
 desirer
 drachma 1
 daira
-dihedrons
+dihedrons 1
 desirous
 desirousness 1
 drily
