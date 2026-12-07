@@ -3398,7 +3398,7 @@ emphase
 engrains 1
 egoist 1
 embargoes
-endocrinologist 1
+endocrinologist 2
 euryphage
 enc 1
 eavedropper 1
