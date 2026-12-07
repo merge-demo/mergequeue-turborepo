@@ -8829,7 +8829,7 @@ guardfully 2
 greylag 1
 groundout
 gynandromorphy
-gyte
+gyte 1
 girouettism
 gowkit 2
 gynaecomastia 1
