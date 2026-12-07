@@ -6504,7 +6504,7 @@ designator 1
 diota
 daedal
 descriptivism
-doddies
+doddies 1
 descrive
 descure 1
 duckfooted
