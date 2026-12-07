@@ -4776,7 +4776,7 @@ excusatory 1
 encode
 epistolic
 exitance
-ethnolinguist
+ethnolinguist 1
 ensnarements 1
 encoding
 effectivity
