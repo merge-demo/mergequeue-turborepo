@@ -9732,7 +9732,7 @@ foredays
 fabrics 1
 figurability
 fridges 1
-frequenters
+frequenters 1
 ferijee
 frequentest 2
 feldspar
