@@ -10145,7 +10145,7 @@ froughy
 fumarium
 frivolling
 feasibility
-falchions
+falchions 1
 finalize
 fricatives 1
 fluid
