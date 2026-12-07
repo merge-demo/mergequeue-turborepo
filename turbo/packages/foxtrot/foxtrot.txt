@@ -3588,7 +3588,7 @@ floorway
 files 1
 fiddle
 filesniff 1
-freijo
+freijo 1
 fazing
 foreroom 1
 floatboard
