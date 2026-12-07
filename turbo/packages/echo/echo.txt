@@ -11900,7 +11900,7 @@ enhypostatic 1
 epiphytes
 emissivity
 epiploon
-emends
+emends 1
 eightfoil
 engore
 euploeinae
