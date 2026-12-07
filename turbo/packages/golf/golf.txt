@@ -9293,7 +9293,7 @@ gallipot 1
 gromia
 grinder
 goldy 1
-geomagnetically 1
+geomagnetically 2
 gront
 gorbellies 1
 gamodeme
