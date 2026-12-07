@@ -5680,7 +5680,7 @@ fungitoxicity
 fubsiest
 frasse
 fracturableness
-flipperling
+flipperling 1
 flawlessly 1
 flyproof
 flush
@@ -7085,7 +7085,7 @@ flaglet 1
 frowning
 feh
 frigid 1
-foundress
+foundress 1
 feeder
 ferly 3
 flanging

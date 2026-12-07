@@ -3085,7 +3085,7 @@ baruria
 barvel 1
 besmearing 2
 brocage
-baleful
+baleful 1
 beduin 1
 brainwashing 1
 braza
@@ -11569,7 +11569,7 @@ blameworthiness
 barer
 boswellism
 buckaroos
-blunket
+blunket 1
 brutalism
 blunnen 1
 blunt
