@@ -3951,7 +3951,7 @@ emory
 exopathic 1
 escapologist 1
 enchodontoid
-emirate
+emirate 1
 electromotive
 euxanthin
 eohippus 1
