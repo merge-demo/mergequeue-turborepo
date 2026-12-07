@@ -19547,7 +19547,7 @@ arguing
 admiration 1
 apnea 1
 argulus
-argument
+argument 1
 argumental
 autecious
 anesthesiant 1
