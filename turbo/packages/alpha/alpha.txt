@@ -22271,7 +22271,7 @@ antiamboceptor
 astoop
 abjoint 1
 ariel
-amorphy
+amorphy 1
 aerated
 anticlassicist 1
 anecdotalism
