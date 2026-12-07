@@ -24171,7 +24171,7 @@ autokinesy
 abastard
 autokinesis
 arythmia
-apteryxes
+apteryxes 1
 assuage
 ampalea
 angiocholecystitis
