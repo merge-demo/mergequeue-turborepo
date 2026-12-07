@@ -7714,7 +7714,7 @@ fauvist
 facer
 fanfaronade
 flower
-flanes
+flanes 1
 fortunately
 firearms
 foremast
