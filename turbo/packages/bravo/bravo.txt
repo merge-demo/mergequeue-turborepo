@@ -14297,7 +14297,7 @@ brens
 branchiosaur
 binnite
 becost
-bobber 1
+bobber 2
 bechamels 1
 batheable
 benzazole
@@ -15096,7 +15096,7 @@ blindism 1
 baldricks
 bankruptship
 brushmaker
-bidactylous
+bidactylous 1
 bodiment 2
 bastarda
 begot 1
