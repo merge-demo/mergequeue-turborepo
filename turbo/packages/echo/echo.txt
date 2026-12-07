@@ -11645,7 +11645,7 @@ edeology
 enterophthisis
 erotics
 electrophone
-equimomental
+equimomental 1
 electromechanics 1
 ethnical 1
 exaestuate 1
