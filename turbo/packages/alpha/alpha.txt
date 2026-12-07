@@ -6649,7 +6649,7 @@ amidoketone
 albedos
 accidential
 audible
-allemandes
+allemandes 1
 acarol 1
 autosign 1
 ailsyte
