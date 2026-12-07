@@ -7146,7 +7146,7 @@ atopite
 akre 1
 akrochordite
 allophore
-akroter
+akroter 1
 akroteria
 arithmetization
 aktistetae
