@@ -3401,7 +3401,7 @@ discomfortably 2
 deprecation
 defluent
 debyes
-disassociating
+disassociating 1
 doffed
 dictyoxylon
 doigte
