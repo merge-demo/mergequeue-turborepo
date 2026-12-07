@@ -10318,7 +10318,7 @@ gametic 2
 gamodesmic
 gravitates
 gymnostomous
-gigantostraca
+gigantostraca 1
 gastroenterology
 gridder
 gloomed
