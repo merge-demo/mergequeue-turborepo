@@ -10733,7 +10733,7 @@ gavage 1
 galloot 1
 garnish 1
 gournard
-gagers 1
+gagers 2
 gustiest 1
 geocentrically 1
 galewort
