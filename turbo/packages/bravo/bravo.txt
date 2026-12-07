@@ -10809,7 +10809,7 @@ bebatter
 blennorrhagia
 bollworms
 brags 1
-blennosis
+blennosis 1
 bureaucracy
 beethovenish
 bolectioned 1
