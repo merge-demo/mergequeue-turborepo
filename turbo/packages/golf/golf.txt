@@ -883,7 +883,7 @@ gameless 1
 gammy
 gynecomazia
 ganglionitis
-gilded
+gilded 1
 gulinular
 goldfields
 glycerinize
