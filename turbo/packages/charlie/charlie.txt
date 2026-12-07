@@ -10178,7 +10178,7 @@ croisard
 coussinet
 chia
 chyack
-chianti
+chianti 1
 chiao
 capsicum 1
 chiapanec
