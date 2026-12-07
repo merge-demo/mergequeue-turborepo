@@ -27494,7 +27494,7 @@ cathisma 1
 chadri
 clitellar
 clavier 1
-cuban
+cuban 1
 covariate
 covariates
 covassal
