@@ -13564,7 +13564,7 @@ announce 2
 anglicizes
 announced 1
 agronomial
-astrophyllite
+astrophyllite 1
 announcing 1
 affronting
 annualized
