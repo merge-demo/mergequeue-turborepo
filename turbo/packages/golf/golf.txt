@@ -5134,7 +5134,7 @@ gumboots
 gracility
 geognosist 1
 gleamily
-gabble
+gabble 1
 gharial 1
 gleamingly 1
 garroters 1
