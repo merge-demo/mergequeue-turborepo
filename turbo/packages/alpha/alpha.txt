@@ -2734,7 +2734,7 @@ astringent
 arriba
 arctiid
 any
-ambosexual
+ambosexual 1
 ancistrodon
 archives
 acroamatic
