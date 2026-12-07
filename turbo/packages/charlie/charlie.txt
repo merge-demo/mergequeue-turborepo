@@ -17841,7 +17841,7 @@ congressive
 cochlea
 codfishing
 clysterize
-chrestomathy
+chrestomathy 1
 cachaemia 1
 codheaded
 codiaceae
