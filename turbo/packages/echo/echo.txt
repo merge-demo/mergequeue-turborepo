@@ -13569,7 +13569,7 @@ empanoply
 embroidery 1
 exsibilation
 evadable
-exsiccant 1
+exsiccant 2
 exsiccatae 1
 elucidate
 exsiccating
