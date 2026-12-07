@@ -19135,7 +19135,7 @@ cordless
 cattan
 cuadrilla
 concrescences
-collophane
+collophane 1
 collophanite
 colloquial
 calcareously
