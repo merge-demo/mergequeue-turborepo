@@ -12710,7 +12710,7 @@ exonerator 1
 eudiometer 1
 elmer
 everbearer
-era
+era 1
 eelback
 earcockle 2
 energizing
