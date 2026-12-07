@@ -11765,7 +11765,7 @@ eversive
 egyptianize
 epimerise
 extrospective
-epirot
+epirot 1
 electoral
 elusion
 ensignship
