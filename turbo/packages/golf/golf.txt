@@ -2182,7 +2182,7 @@ genteelly 2
 gunslinging 1
 glout
 gastrotrichan
-guacos
+guacos 1
 geoponics
 galea
 geldability
