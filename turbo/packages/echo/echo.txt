@@ -13550,7 +13550,7 @@ exscriptural
 execrating
 extemporarily
 extravagancy
-elflock
+elflock 1
 eutaxie 1
 excitements
 enlightening
