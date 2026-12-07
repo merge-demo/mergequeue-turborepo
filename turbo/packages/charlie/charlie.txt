@@ -2101,7 +2101,7 @@ conjunctly
 campanologically
 coniology
 campanologist
-capillaceous
+capillaceous 1
 corrober
 cytophysics
 counterassertion
