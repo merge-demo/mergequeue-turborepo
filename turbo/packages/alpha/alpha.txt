@@ -1145,7 +1145,7 @@ academite
 academization
 allayed 1
 assurgency
-ankylotomy
+ankylotomy 1
 audace
 attractive
 affirmed
