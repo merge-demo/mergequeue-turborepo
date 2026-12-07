@@ -5680,7 +5680,7 @@ fungitoxicity
 fubsiest
 frasse
 fracturableness
-flipperling
+flipperling 1
 flawlessly 1
 flyproof
 flush
