@@ -27655,7 +27655,7 @@ capeworks 1
 channellers
 caliver
 cowhided 1
-criminative
+criminative 1
 cowhides
 caravanning
 cancellability 2
