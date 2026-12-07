@@ -12809,7 +12809,7 @@ exines
 extensional
 exostosis
 exostra 2
-ebullition 1
+ebullition 2
 elementary 1
 exostrae 1
 exoteric 1
