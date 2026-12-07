@@ -9265,7 +9265,7 @@ chatti
 carbohydrates
 chattier
 cephalaspis
-cuspidors
+cuspidors 1
 confragose
 chatties 1
 chattiest 2

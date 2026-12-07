@@ -2046,7 +2046,7 @@ fascicule
 flaunting
 forfouchten
 feisty
-featured
+featured 1
 farl 1
 fops 1
 frothiness
