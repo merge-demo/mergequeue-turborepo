@@ -14465,7 +14465,7 @@ disdeify 1
 daltonian
 diverters 1
 disillusionized
-defaulter
+defaulter 1
 duopolist
 denies
 deindividualize
