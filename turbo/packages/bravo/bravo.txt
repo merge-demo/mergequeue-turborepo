@@ -17444,7 +17444,7 @@ bantlings
 buffi 1
 boccies
 baltis
-bunking
+bunking 1
 babeldom
 browny 1
 bunnia
