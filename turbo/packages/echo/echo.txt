@@ -672,7 +672,7 @@ embowment 1
 entourage
 eubasidii
 elmiest
-enhance
+enhance 1
 envier
 eclogic
 egressor
