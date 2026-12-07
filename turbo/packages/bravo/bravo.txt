@@ -6753,7 +6753,7 @@ breadboxes
 boredoms
 buhlwork 1
 bernacle
-bernardina
+bernardina 1
 blackstick
 beglobed 2
 bonneter
