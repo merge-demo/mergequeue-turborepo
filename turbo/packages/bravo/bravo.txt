@@ -3731,7 +3731,7 @@ batterman
 blennemesis 1
 bullockman
 bepinch 1
-batty
+batty 1
 barny 1
 brookflower
 beild 1
