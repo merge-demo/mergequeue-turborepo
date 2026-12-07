@@ -6345,7 +6345,7 @@ blastie
 backgrounds 1
 bentonite
 bents
-benu
+benu 1
 benumbed
 benumbingly 1
 benumbs 2
