@@ -11048,7 +11048,7 @@ foresights
 filiferous 1
 fraction
 fumarate 1
-flammulated
+flammulated 1
 fontainea 1
 frontolysis 1
 fancies
