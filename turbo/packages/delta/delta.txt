@@ -10291,7 +10291,7 @@ decisive
 diseuses
 devises
 demurrers
-diagrammers
+diagrammers 1
 ditton
 diopter
 diopters 1
