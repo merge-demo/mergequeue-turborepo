@@ -6849,7 +6849,7 @@ drunks
 discolors
 dahabiyeh 1
 deadliest
-drollist
+drollist 1
 discomposes
 desoxalic
 dichromasy
