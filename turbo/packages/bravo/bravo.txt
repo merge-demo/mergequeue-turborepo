@@ -13494,7 +13494,7 @@ betweenness 1
 balderdash
 bradyseismism
 basementward 1
-bebouldered
+bebouldered 1
 bandoliered
 barbaloin
 bimestrial
