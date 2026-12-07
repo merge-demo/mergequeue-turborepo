@@ -3974,7 +3974,7 @@ behelp
 bdellovibrio 1
 butanes 1
 bea
-beautification
+beautification 1
 bariums 3
 batrachospermum
 barbeiro 1
