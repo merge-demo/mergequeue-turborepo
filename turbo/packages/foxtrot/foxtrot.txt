@@ -10891,7 +10891,7 @@ feston
 fango
 flayer
 furore
-fullish
+fullish 1
 foeman 2
 frigorifico
 fulgurated 1
