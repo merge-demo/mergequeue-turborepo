@@ -20549,7 +20549,7 @@ chromatophorous 1
 compellable
 cheirognomy
 compelled
-commenced
+commenced 1
 carpogenic
 crumpling
 clarkia
