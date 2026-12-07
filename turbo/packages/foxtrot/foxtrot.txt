@@ -8761,7 +8761,7 @@ filletster 2
 firry 1
 flashtube 1
 frustula
-feoffing
+feoffing 1
 favorably 1
 falcinellus 1
 frailes 1
