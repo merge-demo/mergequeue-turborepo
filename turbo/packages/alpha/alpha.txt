@@ -19741,7 +19741,7 @@ ammonium
 astrobiological
 albarellos
 aucan 2
-arithmetizes
+arithmetizes 1
 acrosticheae
 araeostyle 1
 anteprandial
