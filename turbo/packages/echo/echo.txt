@@ -13246,7 +13246,7 @@ explicably
 expensive
 explicanda
 explicate 1
-enterectomies
+enterectomies 1
 exult
 evasiveness
 explicates
