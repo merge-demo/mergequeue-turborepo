@@ -6994,7 +6994,7 @@ griffes 1
 grillade
 gerundially 2
 grindle
-gomart
+gomart 1
 gigameter 1
 gaudish
 gooseberry
