@@ -52,7 +52,7 @@ coreign
 cabaret 1
 cabasa
 corder
-cabbage
+cabbage 1
 chuffily 1
 commends
 coup
