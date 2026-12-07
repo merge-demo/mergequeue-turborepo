@@ -11345,7 +11345,7 @@ blown
 bananas
 blowoff 2
 blowouts 1
-bedels 2
+bedels 3
 blowproof
 blows
 bleachability 1
