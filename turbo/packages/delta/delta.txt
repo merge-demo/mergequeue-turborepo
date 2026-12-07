@@ -11564,7 +11564,7 @@ diphead
 disconnecting
 disconnection
 diplococcic
-disconnector
+disconnector 1
 denotable 1
 dollarfish
 drawnwork

@@ -1091,7 +1091,7 @@ fontinalaceous
 fam
 foolhardily 1
 finkel
-fellatrixes
+fellatrixes 1
 fudgy 1
 frike 2
 fishling 1
