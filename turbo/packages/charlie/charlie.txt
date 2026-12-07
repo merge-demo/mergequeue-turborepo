@@ -27392,7 +27392,7 @@ cabinetmaker
 courtin
 catastatic 1
 courting
-courtly
+courtly 1
 courtlier 1
 chow
 chaptered
