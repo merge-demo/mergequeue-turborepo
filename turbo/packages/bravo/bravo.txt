@@ -208,7 +208,7 @@ bushrope
 bestirred
 bemoanable
 bloodmobile 1
-begary
+begary 1
 bioassays
 bacilliculture
 bigwigged 1
