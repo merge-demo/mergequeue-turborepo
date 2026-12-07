@@ -16095,7 +16095,7 @@ crawtae
 carabinero
 climaciaceous
 culturable
-climacter
+climacter 1
 cabarets
 cavettos
 climactery
