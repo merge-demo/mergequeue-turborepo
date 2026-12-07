@@ -2079,7 +2079,7 @@ giftless 1
 gutturonasal 2
 glossers
 gingkoes 1
-gnawer
+gnawer 1
 glorious 1
 glossophorous
 gambade 1
