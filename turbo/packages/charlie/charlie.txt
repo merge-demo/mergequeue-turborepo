@@ -26856,7 +26856,7 @@ cruzados
 counterfleury 1
 counterfoil
 counterforce
-cosmopolitanizing
+cosmopolitanizing 1
 carrom
 cavalero
 chugs 1
