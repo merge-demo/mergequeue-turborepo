@@ -7669,7 +7669,7 @@ gnawed 1
 granzita 1
 gypsyesque
 gynostemium
-glaringness 2
+glaringness 3
 getter
 gaspy 1
 gaw
