@@ -13573,7 +13573,7 @@ exsiccant 1
 exsiccatae 1
 elucidate
 exsiccating
-ergusia
+ergusia 1
 exsolving
 epochs
 expectative
