@@ -4672,7 +4672,7 @@ flannelleaf
 fixt
 furca
 flopwing
-fangs
+fangs 1
 fetterer
 fummel
 furtherer
