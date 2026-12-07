@@ -6695,7 +6695,7 @@ delibate 1
 designment
 destitutely
 djelab
-discerptible
+discerptible 1
 draftiness 1
 donicker
 designful 1
