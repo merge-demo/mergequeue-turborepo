@@ -13796,7 +13796,7 @@ cinerator
 circumrotation
 cinereal
 collery 2
-cinerin
+cinerin 1
 cinerous
 correllation
 cingalese 1
