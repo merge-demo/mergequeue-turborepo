@@ -10034,7 +10034,7 @@ granitoidal
 gaslit
 getah 1
 gisler 1
-guerdoner
+guerdoner 1
 greatheart
 grandnephew
 gudge 1
