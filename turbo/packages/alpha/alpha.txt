@@ -15628,7 +15628,7 @@ antiochian
 antiodont 1
 agnomens
 airscapes
-arquebusier
+arquebusier 1
 antiope
 aufait
 aloins
