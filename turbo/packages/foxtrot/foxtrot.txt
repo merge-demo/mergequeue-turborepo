@@ -6472,7 +6472,7 @@ forspread
 furcular
 foldskirt
 fortifying
-flexuousness
+flexuousness 1
 floggingly 1
 fierabras 2
 flytail
