@@ -26403,7 +26403,7 @@ centipoise
 chronically 1
 clergess
 cliffier
-coterminousness
+coterminousness 1
 cotes
 cycloidian 1
 cerenkov 1
