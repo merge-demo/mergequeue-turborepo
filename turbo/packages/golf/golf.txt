@@ -9862,7 +9862,7 @@ guanin
 gagate
 glucuronic
 ghoom 2
-glycerose
+glycerose 1
 gonopodpodia 2
 gifblaar
 graticulation
