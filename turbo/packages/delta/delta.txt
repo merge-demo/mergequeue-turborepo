@@ -522,7 +522,7 @@ discocarpous 1
 dalmatic 1
 dalt
 dawen
-dalton
+dalton 1
 denomination
 dermaskeleton
 darn 1
