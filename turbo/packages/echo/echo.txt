@@ -12810,7 +12810,7 @@ extensional
 exostosis
 exostra 2
 ebullition 2
-elementary 1
+elementary 2
 exostrae 1
 exoteric 1
 exoterica
