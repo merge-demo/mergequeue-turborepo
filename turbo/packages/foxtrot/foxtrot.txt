@@ -7085,7 +7085,7 @@ flaglet 1
 frowning
 feh
 frigid 1
-foundress
+foundress 1
 feeder
 ferly 3
 flanging
