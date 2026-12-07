@@ -7290,7 +7290,7 @@ bestud 1
 boninite
 bot 1
 bipont
-barrancas 1
+barrancas 2
 bandora
 bulwarking
 blowsier
