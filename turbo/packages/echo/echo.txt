@@ -7744,7 +7744,7 @@ engraff 1
 eugenol
 ecce
 epichilia
-ebullioscopy
+ebullioscopy 1
 embosom
 exchanger 1
 epidymides
