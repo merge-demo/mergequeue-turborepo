@@ -8486,7 +8486,7 @@ expansions
 externally 1
 endball
 exculpation 1
-eleemosynariness
+eleemosynariness 1
 evolutive 1
 eupyrene
 empties
