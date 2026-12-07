@@ -6715,7 +6715,7 @@ elogy
 extratarsal
 ectopistes
 elusions
-esparcet
+esparcet 1
 exsuperate
 exophoria
 exhilarate
