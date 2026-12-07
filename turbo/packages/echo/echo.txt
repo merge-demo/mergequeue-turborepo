@@ -5287,7 +5287,7 @@ ethylmorphine 3
 excretolic 2
 enslaves
 endocorpuscular
-endorsed
+endorsed 1
 enchantress
 emendating 3
 effector
