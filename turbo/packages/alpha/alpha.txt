@@ -19789,7 +19789,7 @@ armadilla
 actiniae 1
 acetylide
 anhydridize
-adjudger
+adjudger 1
 archplotter
 armadillos
 astrocyte
