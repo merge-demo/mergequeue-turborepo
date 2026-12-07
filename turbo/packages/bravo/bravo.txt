@@ -5306,7 +5306,7 @@ bringsel 1
 boshas 3
 bullom 1
 brimless 1
-bubbies 1
+bubbies 2
 brachystomous
 batrachoididae 1
 botulinal

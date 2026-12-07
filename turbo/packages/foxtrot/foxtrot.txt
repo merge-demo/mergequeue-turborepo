@@ -9694,7 +9694,7 @@ fafaronade
 fissionability
 festinate
 footmanry 1
-frontrunner 1
+frontrunner 2
 flumerin 1
 faunch
 facework 1
