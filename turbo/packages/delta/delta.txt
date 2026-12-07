@@ -7499,7 +7499,7 @@ disrupting
 dairi 2
 dentiloquy
 daphnetin 1
-decapper
+decapper 1
 deuterium
 declaimed
 dominators
