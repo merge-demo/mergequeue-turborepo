@@ -3076,7 +3076,7 @@ brigantine
 baruch
 bitten
 betatter
-briery 2
+briery 3
 bialate
 bikhaconitine
 biobibliographical
