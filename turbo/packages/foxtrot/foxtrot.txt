@@ -3738,7 +3738,7 @@ fishpound
 fertilizability 1
 funnily
 flippantness
-faultlessly 1
+faultlessly 2
 furoate
 failure 1
 fibula
