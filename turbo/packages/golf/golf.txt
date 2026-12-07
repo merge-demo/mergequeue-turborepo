@@ -543,7 +543,7 @@ gallera
 glossodynamometer
 gesneriaceae
 gogo
-gonadotrophin
+gonadotrophin 1
 gritten 1
 grapiest
 germinates
