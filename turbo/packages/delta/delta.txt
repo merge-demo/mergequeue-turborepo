@@ -14644,7 +14644,7 @@ divulsing
 divvy
 derating
 depressing
-diallel
+diallel 1
 decentre 1
 decameter 1
 draftees 1

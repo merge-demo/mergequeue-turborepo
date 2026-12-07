@@ -1995,7 +1995,7 @@ goschens
 gryphaea 1
 gams 2
 glyptical 1
-gaurian
+gaurian 1
 gasting
 gaurs 1
 gravitative
