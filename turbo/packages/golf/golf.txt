@@ -1745,7 +1745,7 @@ gastrophilism
 gorgeously
 gyrofrequencies
 grivation
-glacify
+glacify 1
 geodesic
 guaiacolize
 geoffrey
