@@ -9850,7 +9850,7 @@ gasholder
 grasshoppers
 gemmae
 goodliest
-growth
+growth 1
 gastrochaena
 ghrush 1
 gladdens 1
