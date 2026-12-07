@@ -2119,7 +2119,7 @@ elasticity
 effortlessly
 equably
 euxenite 1
-elastivity
+elastivity 1
 eucarpic
 eleusine
 exuberancy
