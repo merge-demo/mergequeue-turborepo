@@ -12850,7 +12850,7 @@ eloignment
 erythrolysis 1
 eupomatia
 ern
-ecphorization 1
+ecphorization 2
 emendated
 extinctor 1
 enumerations
