@@ -4760,7 +4760,7 @@ gadi 1
 gein 1
 grapewort
 grubstreet
-gastrosopher
+gastrosopher 1
 glady 1
 gamophagia
 glassen
