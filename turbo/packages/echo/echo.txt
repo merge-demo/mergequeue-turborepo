@@ -9671,7 +9671,7 @@ explicability
 extortionist
 encounterers
 evangelicalism
-eclipsable
+eclipsable 1
 entertain 1
 embryotomies 1
 electrophysiologist
