@@ -1807,7 +1807,7 @@ acephalist
 anonymousness
 adumbratively
 acephalocyst
-alveloz
+alveloz 1
 acephalous 1
 awnings
 alackaday
