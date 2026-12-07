@@ -24627,7 +24627,7 @@ ascebc
 actinophore 1
 antilactase
 avellane
-alloxuric
+alloxuric 1
 autoheterodyne
 aralkyl
 ambassador
