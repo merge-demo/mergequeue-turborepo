@@ -18048,7 +18048,7 @@ bustian 1
 beforehand
 bifistular
 bradypod 1
-bustics
+bustics 1
 barbeque
 banjoist
 bluely
