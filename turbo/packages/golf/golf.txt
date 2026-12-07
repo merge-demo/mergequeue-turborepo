@@ -1360,7 +1360,7 @@ guess 1
 glabreity
 gesturers
 grafting
-gemmel
+gemmel 1
 geostrategic
 gelogenic
 green
