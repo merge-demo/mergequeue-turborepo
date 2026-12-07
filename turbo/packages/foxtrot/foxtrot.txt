@@ -257,7 +257,7 @@ fadge 1
 furfuramide
 furniment
 fermery 2
-frau
+frau 1
 fiduciary
 fellagha 1
 fluyts
@@ -7198,7 +7198,7 @@ flanderkin
 fb
 fecial 3
 flashback 1
-famishing 1
+famishing 2
 fiorded 1
 flumed
 footsy
