@@ -1864,7 +1864,7 @@ bandelette
 banderma
 banderol
 banderole 1
-bindings 1
+bindings 2
 brigading
 banders
 broadlings
