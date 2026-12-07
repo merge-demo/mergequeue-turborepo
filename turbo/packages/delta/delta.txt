@@ -785,7 +785,7 @@ dandled 1
 dopaoxidase 1
 dandler
 defs
-dispurpose 2
+dispurpose 3
 drawn
 devolatilize
 dacryocystotomy 1
@@ -6969,7 +6969,7 @@ despondencies
 despondentness 1
 desponder
 despondingly
-desponds 1
+desponds 2
 debasement 1
 diaster
 dikaryon
