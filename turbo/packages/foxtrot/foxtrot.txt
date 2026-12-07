@@ -8114,7 +8114,7 @@ foregate
 fretless
 ferberite
 fructuosity 1
-fossilology 1
+fossilology 2
 foretrace
 forecastleman
 faddists 1
