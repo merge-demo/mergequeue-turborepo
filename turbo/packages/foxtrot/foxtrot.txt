@@ -2869,7 +2869,7 @@ fackins
 firefighters
 fettucini
 fungiferous
-froglike
+froglike 1
 farsightedly
 flows 2
 fouettes
@@ -9631,7 +9631,7 @@ frondent 2
 fitchered
 freibergite
 fulgorous 1
-fruit
+fruit 1
 flipflop
 foretoken
 faldstool 1
