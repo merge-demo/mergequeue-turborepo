@@ -7495,7 +7495,7 @@ gryllus
 grigri 1
 germanical
 graypate 1
-gloomfully
+gloomfully 1
 glitch
 glottalized 1
 gat
