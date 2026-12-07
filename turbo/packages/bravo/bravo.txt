@@ -9873,7 +9873,7 @@ barbicans 3
 bowdlerization
 barrels 1
 balawa 1
-beamy
+beamy 1
 biternately
 babuls
 bressummer
