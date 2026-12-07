@@ -1873,7 +1873,7 @@ gleir
 graptolithina
 gambles
 gyratory
-gazehound
+gazehound 1
 growlery 1
 gigantostracan
 gilgai
