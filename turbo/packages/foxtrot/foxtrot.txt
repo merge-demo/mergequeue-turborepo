@@ -8251,7 +8251,7 @@ figgy
 freelances 1
 forgivable
 fluidism
-fortunate
+fortunate 1
 farmings
 flagellaria 1
 fractious 1
