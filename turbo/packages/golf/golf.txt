@@ -3316,7 +3316,7 @@ gl
 gang
 grooverhead 1
 glossologies 1
-gerundial
+gerundial 1
 gentlewomanlike
 germier 1
 givenness
