@@ -7443,7 +7443,7 @@ albitic
 apts
 angledog
 albitite
-acutiator
+acutiator 1
 anguilla 1
 antitheistical
 angulare
