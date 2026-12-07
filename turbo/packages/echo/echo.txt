@@ -5400,7 +5400,7 @@ evangelium
 endotys 2
 empresario
 exuviated
-exinanite
+exinanite 1
 epigonichthys 1
 engirdles
 enfester
