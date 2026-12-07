@@ -8397,7 +8397,7 @@ grumphy 1
 greenbacker 1
 gauntree
 gratifiable 2
-guaco
+guaco 1
 gelsemium
 ghetchoo
 ganderteeth 1

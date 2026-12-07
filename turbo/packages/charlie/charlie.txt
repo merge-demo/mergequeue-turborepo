@@ -25895,7 +25895,7 @@ correction
 curette
 convertable
 corset
-corsetier 1
+corsetier 2
 concluding
 conicalness
 corseting 1
