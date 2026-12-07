@@ -3085,7 +3085,7 @@ baruria
 barvel 1
 besmearing 2
 brocage
-baleful
+baleful 1
 beduin 1
 brainwashing 1
 braza
