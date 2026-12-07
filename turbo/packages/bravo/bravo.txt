@@ -17552,7 +17552,7 @@ brisket
 buret 1
 burets
 blowfishes
-bedirtied
+bedirtied 1
 bellonion 1
 buccellarius
 bhima
