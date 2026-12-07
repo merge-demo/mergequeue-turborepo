@@ -8770,7 +8770,7 @@ depeter
 diestruses 3
 deftness
 dinettes
-diabolized 1
+diabolized 2
 dansant
 dictations
 dung
