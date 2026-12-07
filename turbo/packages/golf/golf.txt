@@ -650,7 +650,7 @@ globous
 gestatorial
 gnarled
 grueling
-greener
+greener 1
 gymnocarpic
 grecophil 2
 grapewise 1
