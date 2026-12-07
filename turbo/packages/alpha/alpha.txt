@@ -17527,7 +17527,7 @@ ambidextrousness 1
 acuter
 archaicness
 appearer
-absoluter
+absoluter 1
 alclad
 anhydrize
 anacoluthically
