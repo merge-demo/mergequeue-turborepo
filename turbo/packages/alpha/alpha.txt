@@ -100,7 +100,7 @@ annominate
 auditories 1
 abarticulation
 agyieus
-abase
+abase 1
 antedate
 asap
 anabolism
