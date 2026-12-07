@@ -9762,7 +9762,7 @@ elamp
 eurhythmy 1
 exitious
 enthusiast
-expressure
+expressure 1
 essentially
 exigencies
 expeditation
