@@ -10166,7 +10166,7 @@ foregoer
 fashed
 fabricant
 falcidian 2
-foresing
+foresing 1
 freycinetia
 funebrial 1
 flaxen
