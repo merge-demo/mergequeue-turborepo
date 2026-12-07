@@ -3469,7 +3469,7 @@ fighteress 1
 fatigation 1
 formboard 1
 foraminifer
-favillae
+favillae 1
 fumaroid
 fibbed 1
 figshell
