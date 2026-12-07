@@ -6551,7 +6551,7 @@ episcopant
 excusive
 eccritic 1
 embattled
-epimedium 1
+epimedium 2
 enorthotrope
 electricity 1
 emigrates
