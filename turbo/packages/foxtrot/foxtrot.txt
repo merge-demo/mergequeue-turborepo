@@ -1915,7 +1915,7 @@ forgiver
 farrowing 2
 franklinization
 fanglike 1
-federalism
+federalism 1
 fykes 1
 fecalith 1
 frithborh
