@@ -117,7 +117,7 @@ babyism
 barn
 baconic
 blurrily
-babillard
+babillard 1
 babylon
 backtrace
 blushes
@@ -1123,7 +1123,7 @@ bairdi
 bumbailiff
 budges
 bastiles
-bairn
+bairn 1
 bypassed 1
 brevetted
 bransolder
