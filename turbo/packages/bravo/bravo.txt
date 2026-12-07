@@ -12099,7 +12099,7 @@ bradycauma 1
 bulbilla 1
 boites
 baltetei 1
-balladier
+balladier 1
 bojo
 bokhara
 baronized 1
