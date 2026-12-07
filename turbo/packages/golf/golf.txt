@@ -10425,7 +10425,7 @@ graphiology 1
 gum
 gluiness
 gyneolatry
-geologician
+geologician 1
 gardbrace
 groundsill
 gilia 1
