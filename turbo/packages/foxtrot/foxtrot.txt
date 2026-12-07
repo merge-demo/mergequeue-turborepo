@@ -2869,7 +2869,7 @@ fackins
 firefighters
 fettucini
 fungiferous
-froglike
+froglike 1
 farsightedly
 flows 2
 fouettes
