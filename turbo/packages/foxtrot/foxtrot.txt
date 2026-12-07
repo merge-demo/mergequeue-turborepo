@@ -5125,7 +5125,7 @@ fraile
 flashings 1
 fulgently 1
 flashlight
-frizzly
+frizzly 1
 fellas 1
 frivolous
 fawns
