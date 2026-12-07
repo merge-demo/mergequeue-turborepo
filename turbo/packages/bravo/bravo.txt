@@ -15096,7 +15096,7 @@ blindism 1
 baldricks
 bankruptship
 brushmaker
-bidactylous
+bidactylous 1
 bodiment 2
 bastarda
 begot 1
