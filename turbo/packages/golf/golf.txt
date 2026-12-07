@@ -1530,7 +1530,7 @@ grype 1
 gulfiest
 grandiloquence
 gearless
-garmentmaker 1
+garmentmaker 2
 gurt 1
 granddaughters 2
 guara
