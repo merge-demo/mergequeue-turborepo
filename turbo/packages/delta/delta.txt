@@ -3762,7 +3762,7 @@ duplexed
 despatched 2
 discommender
 diastataxic
-dowdies
+dowdies 1
 daffs
 dallan
 decharm
