@@ -9746,7 +9746,7 @@ fishworm
 flenches 1
 fluentness
 forgiveless
-faerie
+faerie 1
 foresettled
 flyspeck
 flummoxed
