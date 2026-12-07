@@ -6065,7 +6065,7 @@ gordiacean
 girja
 gardinol 1
 gulleries
-gyrous
+gyrous 1
 gurniad 1
 genuflections 1
 gastroid
