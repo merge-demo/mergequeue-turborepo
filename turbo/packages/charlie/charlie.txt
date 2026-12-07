@@ -2929,7 +2929,7 @@ condylos
 crappy
 cantdog
 compensatively 1
-cantefable
+cantefable 1
 childlier
 currawong
 canter
