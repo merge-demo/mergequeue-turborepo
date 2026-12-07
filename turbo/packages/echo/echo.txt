@@ -5631,7 +5631,7 @@ enforces
 endent 2
 endocentric
 edenic
-encouraging
+encouraging 1
 epilogation
 enforest
 epacme
