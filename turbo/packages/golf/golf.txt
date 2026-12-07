@@ -7511,7 +7511,7 @@ gymnast 1
 governmental
 garageman 1
 gladify
-gangman
+gangman 1
 goldsmithing
 gunyah
 geodesies
