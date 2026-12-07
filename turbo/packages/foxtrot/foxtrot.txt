@@ -10615,7 +10615,7 @@ foiling
 foilsman
 filaceous
 fringillaceous 1
-fusht
+fusht 1
 furtive 1
 finickingness
 famular
