@@ -5659,7 +5659,7 @@ fiddlestring
 freestyle
 fishwife
 flinkite 1
-fluffer
+fluffer 1
 fasnacht 1
 footpound 1
 foreignization 1
