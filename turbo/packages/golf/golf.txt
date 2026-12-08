@@ -8257,7 +8257,7 @@ gamestress 1
 graphotype
 grapier
 garrisons
-glossographer
+glossographer 1
 globule
 graping
 grappa
