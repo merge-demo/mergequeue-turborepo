@@ -16592,7 +16592,7 @@ couturier 1
 clops
 compania
 canikin
-confining
+confining 1
 cantref
 coster
 cloque
