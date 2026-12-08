@@ -5767,7 +5767,7 @@ depots
 dasyure
 dictating 1
 deprave 1
-disanagrammatize 1
+disanagrammatize 2
 doxologizing
 dreidel
 dimagnesic
