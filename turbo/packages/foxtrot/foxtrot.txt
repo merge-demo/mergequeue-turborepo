@@ -6638,7 +6638,7 @@ fogdom
 fogfruit 2
 fibrins 1
 fruiteress
-flatterable 1
+flatterable 2
 flintlock
 felloes 1
 flexura
