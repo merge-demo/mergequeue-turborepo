@@ -504,7 +504,7 @@ dalle
 diamylene
 desmotropic 1
 dividing
-dalliances
+dalliances 1
 dallied
 discomforter
 disenthralling
