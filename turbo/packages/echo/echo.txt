@@ -10523,7 +10523,7 @@ empaper 1
 enswathed 1
 eucharists
 epimeral
-emule
+emule 1
 ephebeubea 1
 expiscator 1
 epitoxoid
