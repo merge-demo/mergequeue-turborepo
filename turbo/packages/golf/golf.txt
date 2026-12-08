@@ -5379,7 +5379,7 @@ germanly
 greenness
 glauconiidae 1
 garottes
-glyptodon 1
+glyptodon 2
 glyptodontoid
 glebae
 ghostwrites 1
