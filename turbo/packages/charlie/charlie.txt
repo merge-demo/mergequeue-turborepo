@@ -20099,7 +20099,7 @@ counterterm
 continence
 corpselike
 chesset
-commercial 2
+commercial 3
 commercialised
 centgrave
 chequerwise
