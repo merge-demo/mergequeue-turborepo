@@ -3782,7 +3782,7 @@ azoxybenzoic 1
 absences
 aglaia 1
 adiadokokinesia
-adiagnostic
+adiagnostic 1
 adeniform
 adminicula
 adiaphon
