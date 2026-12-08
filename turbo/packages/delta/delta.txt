@@ -16393,7 +16393,7 @@ drunkery
 downwardly
 devourment
 dispellable
-dogtrotted
+dogtrotted 1
 downgrowth
 deducive
 dultie 1
