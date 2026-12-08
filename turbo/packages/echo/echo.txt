@@ -2735,7 +2735,7 @@ electrostenolytic
 enceint
 electees 1
 edentate
-envoi
+envoi 1
 eleemosynary
 etymology
 emetic 1
