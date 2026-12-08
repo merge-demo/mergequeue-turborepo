@@ -9186,7 +9186,7 @@ antiputrefaction 1
 averter
 accendible
 animations 1
-apollonistic
+apollonistic 1
 approof 1
 alienly
 amebid
