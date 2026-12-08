@@ -755,7 +755,7 @@ galvanology
 geomechanics
 gombeen
 gueridon 2
-goumi
+goumi 1
 genae 1
 galvanoplasty
 grovers
