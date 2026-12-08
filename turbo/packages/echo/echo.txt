@@ -2008,7 +2008,7 @@ epilate
 ektexine 2
 elabor
 episternite 1
-evictees
+evictees 1
 emulsic
 equisonant 1
 expiatory

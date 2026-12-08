@@ -5575,7 +5575,7 @@ ferfel
 flickermouse
 ferrimagnetism
 furbearer
-froebelist
+froebelist 1
 fanaticized
 forefeel
 forinsecal 1
