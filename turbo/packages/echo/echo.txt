@@ -12624,7 +12624,7 @@ effray
 encirclement 1
 excoriate 1
 expostulates
-ecclesiasticalness
+ecclesiasticalness 1
 exoculation
 exoderm
 elohistic
