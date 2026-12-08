@@ -7605,7 +7605,7 @@ doctrinally
 diathermaneity
 disassembling 1
 desoxyribonuclease
-differentiations
+differentiations 1
 develop
 drogoman
 dehydroffroze
