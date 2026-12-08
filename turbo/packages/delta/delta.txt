@@ -870,7 +870,7 @@ disorchard
 dankishness
 discardable 1
 disprovement 1
-delesseria
+delesseria 1
 developability 1
 dannebrog
 diactinism
