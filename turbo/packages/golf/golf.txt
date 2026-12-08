@@ -1350,7 +1350,7 @@ geoside
 glomerulus 1
 galloner
 garnisheement 1
-glorifier
+glorifier 1
 gonochoristic
 gervao
 gitalin
