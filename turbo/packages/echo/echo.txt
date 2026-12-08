@@ -14096,7 +14096,7 @@ episternum 1
 evils
 eliasite 2
 epimerised
-eclating
+eclating 1
 elfin
 exterminable
 exhaustless
