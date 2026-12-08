@@ -10224,7 +10224,7 @@ distaste
 doura 1
 dutch
 denitrator 1
-dryops
+dryops 1
 dositheans 1
 differentialize
 dermatologists
