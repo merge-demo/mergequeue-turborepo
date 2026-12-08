@@ -2735,7 +2735,7 @@ electrostenolytic
 enceint
 electees 1
 edentate
-envoi
+envoi 1
 eleemosynary
 etymology
 emetic 1
@@ -12210,7 +12210,7 @@ electrotechnics
 eyewaters
 eras 1
 epitrichium 1
-elachistaceae
+elachistaceae 1
 epigraph
 epilachna
 executioneering 1
