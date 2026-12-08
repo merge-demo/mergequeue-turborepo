@@ -9580,7 +9580,7 @@ branchiostegite
 baffing
 birthmark
 biographee
-banality
+banality 1
 besots
 birthnight
 birthplaces
