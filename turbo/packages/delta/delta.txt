@@ -14250,7 +14250,7 @@ dacryon 1
 dartingness 1
 dinocerata
 delubrubra
-drinkless
+drinkless 1
 die
 dormer
 ditalini
