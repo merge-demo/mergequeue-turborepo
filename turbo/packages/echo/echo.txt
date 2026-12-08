@@ -475,7 +475,7 @@ eucaryotic
 epiphylline 1
 enfettering 2
 enregistered
-extincting
+extincting 1
 edifiers
 expellers 1
 excavations
