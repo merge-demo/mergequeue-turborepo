@@ -4557,7 +4557,7 @@ demirilievo
 deflea 1
 demonastery
 donn
-dinic
+dinic 1
 demisang 1
 dulcite
 diselenid
