@@ -10986,7 +10986,7 @@ fink
 fumaroidal
 forerunning 3
 faipule 1
-foreadapt
+foreadapt 1
 forthright 1
 focaloid
 finland
