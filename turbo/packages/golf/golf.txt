@@ -7622,7 +7622,7 @@ grandeza
 goals 1
 germinancy
 gramarye
-gastropyloric
+gastropyloric 1
 guigne 1
 gaffes 1
 gaucy
