@@ -4756,7 +4756,7 @@ entomophytous
 establishments 1
 exploratory
 extracardial
-encloister 1
+encloister 2
 easternizing 2
 extend
 endosporously
