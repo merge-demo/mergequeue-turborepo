@@ -5078,7 +5078,7 @@ felicitated
 flareless 1
 fibromyectomy
 frother
-fuss
+fuss 1
 flirtational
 felter
 forvay
