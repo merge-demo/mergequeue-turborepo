@@ -5666,7 +5666,7 @@ berthed
 bacteroidal
 bronchostomy
 blurredness 2
-belate
+belate 1
 babbittess
 belating
 belauded
