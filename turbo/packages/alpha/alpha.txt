@@ -11743,7 +11743,7 @@ anaesthesis
 abeltree
 appearanced
 anaesthetically
-aruspex 1
+aruspex 2
 anaesthetization
 ayme
 agamy
