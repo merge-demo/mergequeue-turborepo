@@ -2059,7 +2059,7 @@ cruddle 1
 camouflaging
 combats
 chandlery
-collapsar
+collapsar 1
 camoufleur
 chests
 cosherer
