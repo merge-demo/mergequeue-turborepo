@@ -13020,7 +13020,7 @@ anticomplementary
 angust
 adrenine
 auronal
-angustirostrate
+angustirostrate 1
 admirator 1
 anteriority
 angustifolious
