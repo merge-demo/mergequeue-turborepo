@@ -5409,7 +5409,7 @@ forbled
 flaked
 forblack
 foremade
-frisado
+frisado 1
 factorial
 fledgiest 1
 floatless
