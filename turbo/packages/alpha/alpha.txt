@@ -24306,7 +24306,7 @@ acetonate
 atalan 1
 autopoisonous
 acclimatize 2
-autopolar
+autopolar 1
 autopolyploid 1
 arbitrative
 autopolo
