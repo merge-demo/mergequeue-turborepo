@@ -11558,7 +11558,7 @@ amusingness
 amusive
 amutter
 amuze
-advertisable
+advertisable 1
 apogamously 1
 amphigastria
 anabantid
