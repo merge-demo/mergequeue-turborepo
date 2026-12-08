@@ -9792,7 +9792,7 @@ gypsyism 1
 glycerolate
 glossemes 1
 glares
-gnathostoma
+gnathostoma 1
 ginglyni
 glomerulonephritis 3
 gnotobiotics
