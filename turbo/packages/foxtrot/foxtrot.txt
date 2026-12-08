@@ -7962,7 +7962,7 @@ foreslow
 frumpled 1
 flatteur
 fixgig
-feminises
+feminises 1
 fumeless 1
 forespeaking
 fikh
