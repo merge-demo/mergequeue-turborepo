@@ -17950,7 +17950,7 @@ durras
 dugento
 devouress
 dactylous 1
-dugongidae
+dugongidae 1
 diminutional
 deliriously
 dugongs
