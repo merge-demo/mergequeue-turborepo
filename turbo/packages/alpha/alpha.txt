@@ -11661,7 +11661,7 @@ androgametophore 1
 ailette
 atonal 1
 anaclastics
-asteriated
+asteriated 1
 andromede
 agitations
 araneina
@@ -13011,7 +13011,7 @@ athelings
 alkalisable 1
 angareeb
 apolitically
-apologist
+apologist 1
 afar
 angulous 1
 aporose
