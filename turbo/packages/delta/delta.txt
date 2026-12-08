@@ -17735,7 +17735,7 @@ debugs
 dungeon
 dubiousness
 deportees
-delegative 1
+delegative 2
 dubitable 1
 dichondra
 dubitably
