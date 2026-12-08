@@ -6928,7 +6928,7 @@ election
 empt 3
 enounces
 entozoologically
-entrain
+entrain 1
 enantiomorphy 1
 elicitate
 embrocado
