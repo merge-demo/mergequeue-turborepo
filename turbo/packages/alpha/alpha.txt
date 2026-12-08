@@ -12705,7 +12705,7 @@ arsenicize
 ameliorated
 angelate
 angeleen
-airsick
+airsick 1
 angelet
 angelfishes
 arreptitious
