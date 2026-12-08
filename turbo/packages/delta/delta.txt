@@ -1571,7 +1571,7 @@ determinatively 1
 dishwatery
 desitive
 disembody
-decipolar
+decipolar 1
 duplicia
 direfulness 1
 disenthralled 1
