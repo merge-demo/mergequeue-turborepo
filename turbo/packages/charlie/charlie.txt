@@ -13178,7 +13178,7 @@ caryota
 cyclic
 cyclical
 cyclizing
-cyclically
+cyclically 1
 cyke
 cyclicalness
 cyclide
