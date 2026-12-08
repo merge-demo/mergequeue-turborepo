@@ -11257,7 +11257,7 @@ deadeyes 2
 dimmable
 discarded
 dulceness
-dalliers
+dalliers 1
 difluoride
 discarding 2
 discardment 2
