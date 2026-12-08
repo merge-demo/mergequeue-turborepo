@@ -6477,7 +6477,7 @@ grasshopper 1
 gorinesses
 gymnocerata 3
 grazing
-gymnasia
+gymnasia 1
 groundage 1
 groundably
 gallivat
