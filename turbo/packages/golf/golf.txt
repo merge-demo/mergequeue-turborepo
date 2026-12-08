@@ -8308,7 +8308,7 @@ grailing
 gudes 2
 grandparental
 genonema
-glenoid
+glenoid 1
 graded
 gasket
 geophytic
