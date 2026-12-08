@@ -21964,7 +21964,7 @@ canteens
 coinsurable
 coexclusive
 clinohedrite
-configurating 1
+configurating 2
 configuration
 configurationally
 configurations

@@ -7745,7 +7745,7 @@ eugenol
 ecce
 epichilia
 ebullioscopy 1
-embosom
+embosom 1
 exchanger 1
 epidymides
 extrafine
