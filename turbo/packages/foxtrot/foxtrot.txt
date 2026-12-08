@@ -4406,7 +4406,7 @@ forfeit 1
 footpick
 fishily 1
 fatigues 1
-fling
+fling 1
 farinaceously
 fishiness 3
 fraxin
