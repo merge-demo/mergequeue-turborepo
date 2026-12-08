@@ -2208,7 +2208,7 @@ fogged 1
 feminal
 flawful
 fruiting
-fragrancy
+fragrancy 1
 feminility 1
 fluorinates 1
 foals 1
