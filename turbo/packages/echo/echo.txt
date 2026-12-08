@@ -9644,7 +9644,7 @@ especialness
 esperantido
 extrapatriarchal
 enclosing
-emissaries 1
+emissaries 2
 espy 1
 espial
 episyllogism 1
