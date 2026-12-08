@@ -2872,7 +2872,7 @@ fungiferous
 froglike 1
 farsightedly
 flows 2
-fouettes
+fouettes 1
 floorcloth
 find
 febricide
