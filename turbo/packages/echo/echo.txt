@@ -10359,7 +10359,7 @@ ethnopsychology
 enalite
 epistolary
 ethnozoology
-ethography
+ethography 1
 excepter
 entropion
 ethnogeographer 1
