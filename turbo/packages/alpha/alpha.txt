@@ -9324,7 +9324,7 @@ antitumor
 alopecia
 alopecias
 alopecoid
-antrectomy
+antrectomy 1
 alophas
 adventitious 1
 alorcinic
