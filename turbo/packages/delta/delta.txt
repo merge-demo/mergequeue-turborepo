@@ -12064,7 +12064,7 @@ disentombment
 disclaimers
 deplaceable
 disentrail
-disentrainment
+disentrainment 1
 disentrance
 depilatory 1
 defuzed
