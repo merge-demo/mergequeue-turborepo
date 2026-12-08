@@ -642,7 +642,7 @@ grottowork
 gallomaniac 1
 gonapophysis 1
 gonangial
-gabionage
+gabionage 1
 gemmaceous
 gerodontia 1
 gasometry 3
