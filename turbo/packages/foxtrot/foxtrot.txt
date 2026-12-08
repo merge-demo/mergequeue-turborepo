@@ -4756,7 +4756,7 @@ filipino 1
 faikes 1
 falsifiability
 flowe 1
-fashionize
+fashionize 1
 foreranks 1
 foulminded
 fellowshipped 1
