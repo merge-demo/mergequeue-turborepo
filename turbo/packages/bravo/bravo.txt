@@ -2450,7 +2450,7 @@ barefaced
 blanching
 bombacaceous
 baulk
-bonete
+bonete 1
 bradenhead 1
 byres
 brassic 1
