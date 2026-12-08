@@ -3904,7 +3904,7 @@ abecedary
 anticipated 1
 angoumian
 agaphite
-adjoinedly
+adjoinedly 1
 aryanize
 apprises
 adjoiner
