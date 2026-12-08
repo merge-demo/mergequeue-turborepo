@@ -3925,7 +3925,7 @@ disquixote
 delatinize
 delation
 dichocarpous
-delators
+delators 1
 delaware
 deleaded 1
 demonographies
