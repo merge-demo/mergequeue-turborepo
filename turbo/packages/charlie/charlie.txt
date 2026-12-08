@@ -13237,7 +13237,7 @@ compulsoriness 1
 coalternation
 cycloidean
 coalshed
-culmicolous
+culmicolous 1
 cycloidotrope
 capercailzie
 cesura
