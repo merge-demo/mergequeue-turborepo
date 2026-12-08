@@ -1621,7 +1621,7 @@ fallalery
 faniente
 forehood 1
 favouring
-footroom
+footroom 1
 floriage
 fraters 1
 flappier
