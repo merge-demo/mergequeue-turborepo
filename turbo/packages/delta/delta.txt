@@ -7956,7 +7956,7 @@ dithyrambically 2
 durenol
 dextrocularity
 daphnes
-dedicature
+dedicature 1
 disincorporation 1
 drowse 2
 diagnosticated
