@@ -4628,7 +4628,7 @@ belial 1
 biddelian
 beats
 bioscientist
-bedazement
+bedazement 1
 bigeminate
 blared
 bylina

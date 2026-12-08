@@ -12317,7 +12317,7 @@ anemotactic
 ancylus
 actinodrome
 ancyrean
-affectedly
+affectedly 1
 ancistrocladaceous
 ancistroid
 ancodont
