@@ -7390,7 +7390,7 @@ explosion
 ensculpture
 emeroids
 entasia
-enhalo
+enhalo 1
 edgings
 epentheses
 exotic
