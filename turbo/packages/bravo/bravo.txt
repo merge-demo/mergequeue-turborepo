@@ -9951,7 +9951,7 @@ bewhisper
 bassinets
 bonnocks 1
 biffin
-bitterer
+bitterer 1
 bradburya
 baygall
 babasco
