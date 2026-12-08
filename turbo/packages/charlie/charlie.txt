@@ -18184,7 +18184,7 @@ calumniousness
 cryochoric
 collectiveness 1
 coexerted
-cheeked
+cheeked 1
 coexerting 1
 condescends
 cinquefoiled
