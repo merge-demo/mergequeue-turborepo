@@ -14469,7 +14469,7 @@ defaulter 1
 duopolist
 denies
 deindividualize
-dindymene
+dindymene 1
 divertibility
 donk
 diverticle
