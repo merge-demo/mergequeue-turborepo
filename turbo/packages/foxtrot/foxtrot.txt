@@ -5510,7 +5510,7 @@ finnan
 fletchers
 fied 2
 furrower
-furnit
+furnit 1
 faked
 filionymic 3
 forbearingness 1
