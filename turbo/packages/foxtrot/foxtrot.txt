@@ -4266,7 +4266,7 @@ filiate 1
 fatiguability 1
 fulsomely
 ferdwit
-foreshortens 1
+foreshortens 2
 fendable 1
 flunkyism
 fastuous
