@@ -5884,7 +5884,7 @@ extrazodiacal
 exacerbescence 1
 epidendral
 exsiccate
-engrossedly
+engrossedly 1
 endocarditic
 eubacteriales
 essayers
