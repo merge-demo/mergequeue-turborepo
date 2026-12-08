@@ -22996,7 +22996,7 @@ atrophying 2
 axiopisty
 aloysius
 atrophoderma
-antacrid
+antacrid 1
 atropia
 armenian 1
 atropidae
