@@ -3739,7 +3739,7 @@ diarch 1
 dunno 1
 deific
 dhobey
-deification
+deification 1
 dressiness
 drepanididae
 describes
