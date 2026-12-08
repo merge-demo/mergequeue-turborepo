@@ -3323,7 +3323,7 @@ chelates
 caponata
 chloroacetic
 capone
-caponette
+caponette 1
 caponier
 caponiere
 cognominate
