@@ -1087,7 +1087,7 @@ brasswork
 burghermaster
 bailiwicks
 bolete 1
-babyhouse 1
+babyhouse 2
 blousier
 buzzards
 burghal
