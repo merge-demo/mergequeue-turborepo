@@ -5371,7 +5371,7 @@ galliwasp
 guniter 2
 glyphic
 gambist
-guran
+guran 1
 girlhood
 gus
 glossoepiglottidean
