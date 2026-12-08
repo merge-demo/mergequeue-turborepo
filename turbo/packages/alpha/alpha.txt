@@ -1818,7 +1818,7 @@ acephalus
 azotaemia
 atridean
 autostandardization
-adolesced
+adolesced 1
 acequia
 assignable 1
 aethered

@@ -8043,7 +8043,7 @@ gruffness 1
 gravels 1
 glenoidal 1
 granitiform
-geomancer
+geomancer 1
 gastrostomus 1
 geotonic
 gaslightness 1
