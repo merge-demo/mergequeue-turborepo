@@ -634,7 +634,7 @@ chinchiness
 caeremoniarius
 coynye 2
 callate
-coatimundi
+coatimundi 1
 caesardom
 caesarean
 caesareans
