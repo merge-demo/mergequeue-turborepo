@@ -4470,7 +4470,7 @@ gins 3
 glyptology 2
 gugal
 grame
-gyrose
+gyrose 1
 grindingly
 grandmothers 1
 guastalline 1
