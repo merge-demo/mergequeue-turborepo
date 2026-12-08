@@ -10689,7 +10689,7 @@ exolve
 electrotypic
 evenworthy 1
 ecossaise 2
-egosyntonic
+egosyntonic 1
 etiquet
 embarred
 excusable
