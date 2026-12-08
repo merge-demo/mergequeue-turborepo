@@ -11588,7 +11588,7 @@ evulsions 1
 ewery
 exciding
 empires
-ewes 1
+ewes 2
 eucalypt
 envenomous
 everywhereness
