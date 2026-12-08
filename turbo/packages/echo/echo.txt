@@ -14091,7 +14091,7 @@ extremeless 1
 etymography 2
 ethnologist 1
 esteem
-evolutionistically
+evolutionistically 1
 episternum 1
 evils
 eliasite 2
