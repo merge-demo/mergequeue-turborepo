@@ -12832,7 +12832,7 @@ abernethy
 angionoma
 aecidioform
 anglish 1
-angioparesis 1
+angioparesis 2
 ambassadorship
 awarder
 angiopathy

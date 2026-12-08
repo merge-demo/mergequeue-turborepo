@@ -3538,7 +3538,7 @@ blubberous 1
 bumbass
 bissext
 birdcall 1
-batched
+batched 1
 batcher
 bargemen 1
 bogging
