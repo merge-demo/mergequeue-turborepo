@@ -9979,7 +9979,7 @@ ginglymodian
 gunwale
 grills 2
 glazer
-gubernatrix
+gubernatrix 1
 geophysically 1
 gogglier
 glow
