@@ -6230,7 +6230,7 @@ gainable 1
 gobble 1
 gowpen 1
 gobbled
-gidjee 1
+gidjee 2
 gothicizer 1
 graecian
 gyroidal 1
