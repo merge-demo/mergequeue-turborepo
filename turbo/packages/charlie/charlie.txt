@@ -13670,7 +13670,7 @@ cinchonize
 cinchonized
 communiqu
 cinchophen
-cretinoid
+cretinoid 1
 cinchotine 1
 cullions
 cincinnal
