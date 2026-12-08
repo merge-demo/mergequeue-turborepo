@@ -6377,7 +6377,7 @@ derrises
 deruinate 1
 derust 1
 decameronic
-dispathy
+dispathy 1
 dervishism 1
 des
 dispensative
