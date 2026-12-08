@@ -9391,7 +9391,7 @@ fliers
 foodstuff
 foreteeth
 frary 1
-flouriness
+flouriness 1
 frolicly
 forecar 2
 forlore 1
