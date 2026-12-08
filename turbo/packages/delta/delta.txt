@@ -3434,7 +3434,7 @@ diclinic
 defoliate
 defoliations
 descending 1
-disjunct
+disjunct 1
 debilitant
 dichroscope 1
 decelerating
