@@ -6811,7 +6811,7 @@ airfoil
 airfoils
 airglows 1
 airgraphics
-anisometropia
+anisometropia 1
 androcyte
 airhead
 ascula
