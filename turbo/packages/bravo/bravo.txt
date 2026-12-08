@@ -206,7 +206,7 @@ bloodwood
 bees
 bushrope
 bestirred
-bemoanable
+bemoanable 1
 bloodmobile 1
 begary 1
 bioassays
