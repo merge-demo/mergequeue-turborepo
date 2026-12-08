@@ -5676,7 +5676,7 @@ federalizing
 foreknowable
 functionize
 forfeitures
-fungitoxicity
+fungitoxicity 1
 fubsiest
 frasse
 fracturableness
