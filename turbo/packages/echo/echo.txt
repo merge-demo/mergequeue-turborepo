@@ -12660,7 +12660,7 @@ exaggerativeness
 earldom
 esophagostomy
 exogenously 1
-examplar
+examplar 1
 enterogram
 effusion
 exognathite 1
