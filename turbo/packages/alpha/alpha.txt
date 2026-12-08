@@ -7382,7 +7382,7 @@ animadversiveness 1
 antineologian
 albicant
 albiculi
-albificative
+albificative 1
 archangelship 1
 analogizing
 amebicidal
