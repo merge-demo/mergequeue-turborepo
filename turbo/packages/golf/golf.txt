@@ -4195,7 +4195,7 @@ gomavel 2
 gynarchic 1
 gazella
 geumatophobia 2
-gradometer 1
+gradometer 2
 galravitch
 ghostless
 generationism

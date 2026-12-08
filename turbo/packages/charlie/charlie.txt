@@ -30472,7 +30472,7 @@ charcuteries 1
 carnivority
 carbo
 ctr
-comortgagee
+comortgagee 1
 cannibalean 1
 cts 1
 condylotomy 1
