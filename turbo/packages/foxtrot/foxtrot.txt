@@ -3218,7 +3218,7 @@ flinthearted
 flameholder 1
 fictioner
 furbisher
-foci 1
+foci 2
 forestay
 forestish 1
 fictionized
