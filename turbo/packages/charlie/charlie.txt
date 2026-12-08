@@ -10,7 +10,7 @@ cajaput
 craniopharyngioma 1
 complanate
 cabaho
-cabal
+cabal 1
 condylarthrous 1
 cryptostoma
 chevance 1
