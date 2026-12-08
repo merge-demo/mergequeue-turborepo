@@ -3491,7 +3491,7 @@ capsula
 cons
 capsular 1
 conceitedness
-capsulation
+capsulation 1
 collegatary
 chainomatic 1
 chawbone
