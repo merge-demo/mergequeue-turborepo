@@ -7341,7 +7341,7 @@ etiolates
 eccoprotic
 eleut
 enunciatory
-eparchies
+eparchies 1
 eternization
 equinoctial
 eparterial
