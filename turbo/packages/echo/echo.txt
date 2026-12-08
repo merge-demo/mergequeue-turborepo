@@ -25,7 +25,7 @@ exemplificational
 excusableness
 escapement 1
 elderling
-endurably
+endurably 1
 eagrass 1
 everbloomer 1
 eanling
@@ -8082,7 +8082,7 @@ encover
 extrasyphilitic 1
 extraordinaries 2
 embrowned
-expressable
+expressable 1
 enhedge 1
 epiplasmic
 exhausting

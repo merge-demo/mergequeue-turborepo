@@ -13525,7 +13525,7 @@ anniverse
 azobenzene 1
 annoy 2
 alister 1
-annoyance
+annoyance 1
 athenian
 attributal
 annoyances
