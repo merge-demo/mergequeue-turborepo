@@ -11271,7 +11271,7 @@ culicid
 chlorize
 cynocephalus
 chesterbed
-chlormethane
+chlormethane 1
 chrysidella
 chloroacetone
 childe
@@ -31500,7 +31500,7 @@ chirivita
 chogak
 couthiest
 curryfavour 1
-campstools
+campstools 1
 curriing
 currying
 curricla
