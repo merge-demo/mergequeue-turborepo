@@ -8529,7 +8529,7 @@ foraminule
 frogtongue
 futurities
 ferules 1
-fabricable
+fabricable 1
 footrope
 favourless
 foxhole 1
