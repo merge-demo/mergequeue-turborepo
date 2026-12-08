@@ -7832,7 +7832,7 @@ dil 1
 devour
 devourers
 discourseless
-dependently 1
+dependently 2
 doers
 daylighting
 danziger
