@@ -6529,7 +6529,7 @@ betelgeuse
 bepicture
 bugology
 bepiece
-bepile 1
+bepile 2
 bolshie
 boca
 bumbled
