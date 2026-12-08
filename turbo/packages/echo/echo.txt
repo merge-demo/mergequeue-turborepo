@@ -4201,7 +4201,7 @@ emprison
 euphausiid 2
 emulgent 1
 emprosthotonic
-effeteness 1
+effeteness 2
 emptied
 exhorter 1
 echolalic
