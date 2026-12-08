@@ -4784,7 +4784,7 @@ bienseance
 bedlar
 bazoo
 blackseed
-bord
+bord 1
 bedmate
 bogey 1
 bedouins
