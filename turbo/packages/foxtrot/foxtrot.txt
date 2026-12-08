@@ -10230,7 +10230,7 @@ flaming 1
 frogman
 fluoroscopically 1
 fasciodesis 1
-fertilizations
+fertilizations 1
 frat
 freakily
 flunkers
