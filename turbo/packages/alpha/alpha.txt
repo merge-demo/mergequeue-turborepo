@@ -13011,7 +13011,7 @@ athelings
 alkalisable 1
 angareeb
 apolitically
-apologist
+apologist 1
 afar
 angulous 1
 aporose
