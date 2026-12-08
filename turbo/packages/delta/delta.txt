@@ -11603,7 +11603,7 @@ discover 2
 dieselizing
 dreamlessness 1
 downweed
-defectionist
+defectionist 1
 discontinuities
 dicatalexis
 discontinuously
