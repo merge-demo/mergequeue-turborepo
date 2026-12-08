@@ -13049,7 +13049,7 @@ deplethoric
 dispassion 1
 dispended
 dunfish
-dissipative
+dissipative 1
 dopes
 dipeptide
 dekastere
