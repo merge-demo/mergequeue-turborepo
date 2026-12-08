@@ -7829,7 +7829,7 @@ biacuru 1
 biallyl
 breach 1
 bianca 2
-bellum
+bellum 1
 birchman 1
 biangulate
 baluchitheria
