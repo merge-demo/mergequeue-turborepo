@@ -5122,7 +5122,7 @@ furler 2
 fregit
 farmhousey
 fraile
-flashings 1
+flashings 2
 fulgently 1
 flashlight
 frizzly 1
