@@ -920,7 +920,7 @@ fenberry
 fanwise 1
 fadaise 1
 fleabug 2
-fallouts
+fallouts 1
 ferrate 2
 farad 1
 fathead
