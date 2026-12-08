@@ -6339,7 +6339,7 @@ flameless
 factionism 1
 fragrantness
 floreal
-funiliform 2
+funiliform 3
 firing 1
 finick
 fetichic 1
