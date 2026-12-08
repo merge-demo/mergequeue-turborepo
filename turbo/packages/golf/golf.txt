@@ -6619,7 +6619,7 @@ gonidangium 1
 graver 2
 gonepoiesis
 gingivectomy
-gash
+gash 1
 grandioso 1
 gopak 1
 genocides
