@@ -6816,7 +6816,7 @@ domesticative
 demitube
 desmopathology
 desmopexia
-deheathenize 1
+deheathenize 2
 dreamer 2
 dentary
 deorganize 1
