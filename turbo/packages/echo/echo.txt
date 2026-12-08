@@ -2830,7 +2830,7 @@ eleostearic
 endoubt
 enseat
 enleen 2
-electroluminescent
+electroluminescent 1
 explicans
 evenhanded 1
 enaluron
