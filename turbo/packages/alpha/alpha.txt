@@ -5236,7 +5236,7 @@ affidavy
 acosmic
 advertisements
 affied
-abjured
+abjured 1
 applaudingly
 affiliable
 addio
