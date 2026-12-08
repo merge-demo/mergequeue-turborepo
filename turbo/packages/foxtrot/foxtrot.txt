@@ -8597,7 +8597,7 @@ fringilloid 1
 forsakenness
 fermentarian
 forsythia
-flamberge
+flamberge 1
 freightless 1
 filterability
 fourposters 1
