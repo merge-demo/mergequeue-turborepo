@@ -2296,7 +2296,7 @@ fondness
 fellowess 1
 featherheaded
 fistulized
-febrility
+febrility 1
 fast
 fixities
 figgier
@@ -6638,7 +6638,7 @@ fogdom
 fogfruit 2
 fibrins 1
 fruiteress
-flatterable 1
+flatterable 2
 flintlock
 felloes 1
 flexura
