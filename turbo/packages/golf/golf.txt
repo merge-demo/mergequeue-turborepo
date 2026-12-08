@@ -642,7 +642,7 @@ grottowork
 gallomaniac 1
 gonapophysis 1
 gonangial
-gabionage
+gabionage 1
 gemmaceous
 gerodontia 1
 gasometry 3
@@ -4075,7 +4075,7 @@ galaxiidae 1
 geelbek 1
 gemological 1
 geggee
-gimmickery 2
+gimmickery 3
 gendering
 guiltful 1
 gymnasic
