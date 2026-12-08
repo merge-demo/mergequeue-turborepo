@@ -1457,7 +1457,7 @@ glamouring
 generated
 gasalier 1
 gaoler
-gowks
+gowks 1
 gamma
 gerousia 3
 gove 2
