@@ -10620,7 +10620,7 @@ furtive 1
 finickingness
 famular
 finched
-fructuate
+fructuate 1
 flucan
 forcipulate 1
 formalizing 1
