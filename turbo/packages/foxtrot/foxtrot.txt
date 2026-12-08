@@ -2661,7 +2661,7 @@ foremostly 1
 fertilizational
 funeral 1
 fallowed
-fume
+fume 1
 fantoccini 2
 foremelt
 feasing 1
