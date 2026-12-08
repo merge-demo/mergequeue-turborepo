@@ -5483,7 +5483,7 @@ fasts
 fullwords
 feliform 1
 fiant
-friseurs
+friseurs 1
 fossed 1
 fretwork 1
 forbarred 2
