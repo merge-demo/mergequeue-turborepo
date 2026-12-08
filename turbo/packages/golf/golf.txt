@@ -52,7 +52,7 @@ gablatores
 groats 1
 graperies
 gangue
-glaucolite 1
+glaucolite 2
 guemal 3
 geometrine
 gelatinousness 1
