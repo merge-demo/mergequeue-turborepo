@@ -7188,7 +7188,7 @@ grater
 gonial 3
 gratin
 gonopodium 1
-globosite
+globosite 1
 grippingness
 gymnocarpous
 gizzen 1
