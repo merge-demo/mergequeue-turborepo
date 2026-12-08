@@ -5192,7 +5192,7 @@ expanses
 euryalida
 ending 1
 endorser
-empathizing
+empathizing 1
 endolymphatic
 eructate
 ectobatic 1
