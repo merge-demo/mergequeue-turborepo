@@ -3132,7 +3132,7 @@ cape
 capeadores 1
 capelan
 chromid
-capelin
+capelin 1
 cornette 2
 capeline
 chondrocele
