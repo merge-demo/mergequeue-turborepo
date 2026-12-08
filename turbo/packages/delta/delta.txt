@@ -2310,7 +2310,7 @@ disloign
 deceptiveness
 dinichthyid
 deafnesses 1
-dextrotropic
+dextrotropic 1
 decerebrate
 drinkably
 dustup

@@ -23757,7 +23757,7 @@ atka
 actinocarpic
 asgmt
 accursing
-austausch
+austausch 1
 abdest 1
 axerophthol
 antisolar 1
