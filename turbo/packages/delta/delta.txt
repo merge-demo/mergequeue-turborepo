@@ -17470,7 +17470,7 @@ drowses
 drowsier 1
 dumous
 damnyankee
-disestimation
+disestimation 1
 dhundia 1
 discarder
 decuplet
