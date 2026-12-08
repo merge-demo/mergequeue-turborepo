@@ -22673,7 +22673,7 @@ archbuffoon
 ateuchi
 antagonistical
 atherosclerosis
-advancer
+advancer 1
 atherosclerotic 2
 acerbic
 absent
