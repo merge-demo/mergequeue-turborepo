@@ -12111,7 +12111,7 @@ ency
 efficacies
 excruciating
 enascent
-excruciator
+excruciator 1
 ennomic
 excubitoria
 enameling
