@@ -9381,7 +9381,7 @@ decrete
 durabilities
 decadic
 discontentive
-dissoluble
+dissoluble 1
 diffusate 1
 dipnoous 1
 deploring
