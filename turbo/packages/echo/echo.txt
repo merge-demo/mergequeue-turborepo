@@ -7686,7 +7686,7 @@ emptier
 extruder 1
 ellipticalness
 epidemically
-exalt
+exalt 1
 escurialize 2
 evidentiary
 erythrine
