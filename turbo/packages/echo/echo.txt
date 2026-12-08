@@ -4720,7 +4720,7 @@ epiglottidean
 electrowin
 erythrodegenerative
 exalbuminose
-encist 1
+encist 2
 electrokinetics 2
 exponentially 1
 encysting 1
