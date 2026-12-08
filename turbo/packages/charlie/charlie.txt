@@ -29772,7 +29772,7 @@ concessionaires
 coset 1
 causticize
 criminatory
-chatelainry 1
+chatelainry 2
 crooknosed
 chromatoid
 crooksided
