@@ -5510,7 +5510,7 @@ finnan
 fletchers
 fied 2
 furrower
-furnit
+furnit 1
 faked
 filionymic 3
 forbearingness 1
@@ -9035,7 +9035,7 @@ fibrinolytic
 farcied
 famed
 fords
-filterer 2
+filterer 3
 fleabanes
 fourberie
 frisure
