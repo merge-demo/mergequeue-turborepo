@@ -6261,7 +6261,7 @@ flumes 2
 fluminous
 freak
 floricultural
-flummer
+flummer 1
 flickerproof 2
 fistnote 3
 fusionism 1
