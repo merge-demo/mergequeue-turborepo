@@ -6442,7 +6442,7 @@ buccate
 benzene 1
 benzoylation
 benzoinated 2
-borize
+borize 1
 blas
 burely 1
 barfy
