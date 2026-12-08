@@ -9838,7 +9838,7 @@ foozlers
 foredestine 1
 fulminate
 fortyfive 1
-foxily
+foxily 1
 fibrosarcoma
 fermi 1
 flexanimous
