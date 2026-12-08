@@ -6345,7 +6345,7 @@ enserfed
 ekamanganese
 enshade
 englante
-enshawl
+enshawl 1
 espace
 ensheathe
 excitomotion
