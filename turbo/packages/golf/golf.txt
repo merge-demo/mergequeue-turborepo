@@ -5533,7 +5533,7 @@ gaysome 1
 gripless
 geochemist 1
 geophysical 2
-gefilte
+gefilte 1
 grandame 1
 gownlet
 glottogonist 1
