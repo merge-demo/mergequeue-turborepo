@@ -1685,7 +1685,7 @@ dignity
 disentrain
 declines
 dispond
-dendrodic 1
+dendrodic 2
 duckstone
 distringas 1
 dobl 1
