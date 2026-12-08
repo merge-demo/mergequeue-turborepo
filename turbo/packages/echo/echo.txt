@@ -9915,7 +9915,7 @@ ectrodactylous
 epideictical
 electromagnetics
 exude 1
-exoculated
+exoculated 1
 enskies
 extravertive
 effemination

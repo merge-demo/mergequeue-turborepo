@@ -1854,7 +1854,7 @@ frilly
 feastless 1
 febrific 1
 feloid 2
-febrile
+febrile 1
 forrue
 fibrinogenically 1
 fluidizer 1
