@@ -2416,7 +2416,7 @@ dietetist
 designs
 decyne 1
 drydenian
-diaeresis
+diaeresis 1
 decipherability 1
 dooryards
 dand

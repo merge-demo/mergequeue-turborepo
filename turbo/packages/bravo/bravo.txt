@@ -6938,7 +6938,7 @@ betrim 2
 bradyseismic
 bibliopolistic
 beshade
-beslaver
+beslaver 1
 blusterous
 balmony
 beshadowed
