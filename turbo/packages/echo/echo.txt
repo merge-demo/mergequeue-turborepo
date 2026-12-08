@@ -3399,7 +3399,7 @@ engrains 1
 egoist 1
 embargoes
 endocrinologist 2
-euryphage
+euryphage 1
 enc 1
 eavedropper 1
 embark 2
