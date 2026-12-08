@@ -8670,7 +8670,7 @@ diastalsis
 diglossia
 disgustedness
 dryads
-dialectology
+dialectology 1
 dipnoan
 devilfishes
 deraigned
