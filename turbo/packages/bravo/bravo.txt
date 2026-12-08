@@ -1330,7 +1330,7 @@ balantidic
 buckskin 1
 balaos 1
 bashless 1
-baroquely
+baroquely 1
 benzamino
 barbed
 balat
