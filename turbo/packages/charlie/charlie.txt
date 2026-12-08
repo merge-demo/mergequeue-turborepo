@@ -9936,7 +9936,7 @@ collaborations
 crystallophyllian
 civilisable 1
 conspurcate
-cambists
+cambists 1
 crescographic
 caseconv
 crocodilian

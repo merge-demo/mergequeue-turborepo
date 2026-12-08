@@ -8064,7 +8064,7 @@ descaled
 dhooties
 distinctively
 dhootis 1
-denaturant
+denaturant 1
 domesticated
 dysgenetic 2
 disendowment 1
