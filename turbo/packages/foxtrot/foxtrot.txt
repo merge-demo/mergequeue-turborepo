@@ -3669,7 +3669,7 @@ flaying 1
 furnacer
 financiered
 fanfaron 1
-freshener
+freshener 1
 fibrolipomatous
 finicking
 follying
