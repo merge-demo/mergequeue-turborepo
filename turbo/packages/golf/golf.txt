@@ -8541,7 +8541,7 @@ gravida
 gynecomasty 1
 garcons 1
 grosgrain
-ganoidal
+ganoidal 1
 gitana
 grandada
 grouped
@@ -10553,7 +10553,7 @@ guanays 1
 gunmaking 2
 gaun
 gerbo
-gesneraceae
+gesneraceae 1
 gallivanter
 grasset
 glassworker
