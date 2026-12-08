@@ -2242,7 +2242,7 @@ galactohemia
 gleit
 glossopathy
 grounders
-globetrotting
+globetrotting 1
 ghazies
 grisled 1
 genette 1
