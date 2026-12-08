@@ -5621,7 +5621,7 @@ excitable
 egalitarianism
 ensconcing
 extispicy 2
-echinoderes
+echinoderes 1
 elevational
 epitritic
 excesses
