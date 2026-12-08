@@ -5029,7 +5029,7 @@ equerry
 endings
 elapsing
 emplace
-enrolled
+enrolled 1
 econometer 2
 excels
 encaenia
