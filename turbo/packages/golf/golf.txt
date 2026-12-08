@@ -5198,7 +5198,7 @@ genial 3
 grenade
 goatish 1
 gelsemiums
-gusseting 1
+gusseting 2
 glenohumeral 1
 genomes 1
 grouted 1
@@ -6599,7 +6599,7 @@ gp
 gemutlichkeit
 grittiest 1
 gyrodyne 1
-gateman 1
+gateman 2
 gropes
 gambusias
 gondolas
