@@ -5767,7 +5767,7 @@ depots
 dasyure
 dictating 1
 deprave 1
-disanagrammatize 1
+disanagrammatize 2
 doxologizing
 dreidel
 dimagnesic
@@ -10547,7 +10547,7 @@ dbrn
 disleaf
 davach
 digammate
-denote
+denote 1
 dislikes 1
 disequilibrium
 duteously 1
