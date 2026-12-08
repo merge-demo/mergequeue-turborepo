@@ -10547,7 +10547,7 @@ dbrn
 disleaf
 davach
 digammate
-denote
+denote 1
 dislikes 1
 disequilibrium
 duteously 1
