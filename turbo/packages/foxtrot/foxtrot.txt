@@ -9865,7 +9865,7 @@ flapdragon
 feridgi
 forefelt
 fiduciarily 1
-feterita
+feterita 1
 fluviomarine
 fosh 2
 fluorenes
