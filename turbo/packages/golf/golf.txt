@@ -10553,7 +10553,7 @@ guanays 1
 gunmaking 2
 gaun
 gerbo
-gesneraceae
+gesneraceae 1
 gallivanter
 grasset
 glassworker
