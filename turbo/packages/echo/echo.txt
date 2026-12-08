@@ -6714,7 +6714,7 @@ ectosomal
 elogy
 extratarsal
 ectopistes
-elusions
+elusions 1
 esparcet 1
 exsuperate
 exophoria
