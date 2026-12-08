@@ -1865,7 +1865,7 @@ deliverables
 deboite
 defet
 docimasies
-douc
+douc 1
 decoy
 divestment
 daleswoman
