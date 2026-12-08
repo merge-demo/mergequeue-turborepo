@@ -11143,7 +11143,7 @@ feverbush
 fetometry
 fishtail 2
 fosters 1
-footmarks
+footmarks 1
 furuncular 1
 flaggery
 formylated 1
