@@ -25033,7 +25033,7 @@ awmous
 awned
 angelhood 1
 awner
-acquires
+acquires 1
 androgynary 1
 achilary
 akala
