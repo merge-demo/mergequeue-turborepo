@@ -578,7 +578,7 @@ dialers
 decolonized
 daunch 1
 damfool
-digenea
+digenea 1
 dodecaheddra
 dissolver 1
 diwata
