@@ -9833,7 +9833,7 @@ diluvium
 digests
 dextrality 2
 dimastigate
-deli 2
+deli 3
 divergences
 delitescence 1
 diosphenol
