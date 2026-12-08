@@ -8082,7 +8082,7 @@ encover
 extrasyphilitic 1
 extraordinaries 2
 embrowned
-expressable
+expressable 1
 enhedge 1
 epiplasmic
 exhausting
