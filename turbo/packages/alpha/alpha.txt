@@ -10570,7 +10570,7 @@ ascomycetous
 amidol
 aping 1
 atheling
-amidophenol
+amidophenol 1
 authorisation
 annelides
 agua
