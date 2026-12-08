@@ -144,7 +144,7 @@ dareall
 dadoes
 deiparous
 demounted 1
-dadoxylon
+dadoxylon 1
 desireful
 diestocks 1
 dressage 1
