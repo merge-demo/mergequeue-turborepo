@@ -23999,7 +23999,7 @@ allemands 1
 aspheric
 autocollimators
 autocombustion
-autoconduction
+autoconduction 1
 archive
 anantherate 2
 axmaster 2
