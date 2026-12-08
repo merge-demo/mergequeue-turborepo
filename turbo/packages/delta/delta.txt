@@ -17827,7 +17827,7 @@ dichloromethane 1
 dodecaphonically
 desalts
 ductilize
-dishwash
+dishwash 1
 disambiguated 1
 ductless
 dysgeogenous 1
