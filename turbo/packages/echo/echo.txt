@@ -1722,7 +1722,7 @@ epileptic
 evang 1
 eyeground 1
 epornitically
-encephaloid 2
+encephaloid 3
 enginery 2
 exasper
 exclaimers
