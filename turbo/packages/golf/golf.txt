@@ -8925,7 +8925,7 @@ groroilite 1
 gnosiology
 gothicity 1
 giggit
-gironny
+gironny 1
 gall
 getae
 gallicola
