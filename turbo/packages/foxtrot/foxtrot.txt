@@ -3036,7 +3036,7 @@ fuzing 1
 firker
 filtratable
 fairily
-fluorin
+fluorin 1
 floruit 2
 filmizing
 forehoof 1
