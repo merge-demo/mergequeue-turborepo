@@ -15882,7 +15882,7 @@ aliquot
 antiprelatist
 archils
 antipriest
-allowing
+allowing 1
 annelidian
 anno
 antipriesthood
