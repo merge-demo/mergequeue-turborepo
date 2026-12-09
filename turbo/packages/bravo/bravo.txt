@@ -7603,7 +7603,7 @@ bandolier
 bandwagons
 beloam
 begirding 1
-bewary
+bewary 1
 bewaste 1
 beweary 3
 besottedness
