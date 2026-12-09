@@ -23912,7 +23912,7 @@ authoritarian 1
 authoritarians
 awarn
 antisplasher
-archvestryman 1
+archvestryman 2
 authorizer
 agostadero
 authorless 1
