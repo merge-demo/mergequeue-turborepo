@@ -2559,7 +2559,7 @@ dermobranchia
 durable 1
 decartelized
 declutch
-dieretic
+dieretic 1
 divise 1
 duad
 discouragements
