@@ -2574,7 +2574,7 @@ decoctum
 drudgery 1
 decode 1
 dartars 1
-distributional
+distributional 1
 ducture
 deignous
 deoxygenation
