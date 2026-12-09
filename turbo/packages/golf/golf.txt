@@ -5482,7 +5482,7 @@ grassfinch 2
 griefs
 gauffers 1
 guttiferous 1
-germinally
+germinally 1
 gangplanks
 glycidol
 gorsier 2
