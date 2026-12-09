@@ -7355,7 +7355,7 @@ angledozer
 apometabolic
 adulates 1
 alberghi
-albergo
+albergo 1
 arctically
 albert
 albertin
@@ -7566,7 +7566,7 @@ androphorum 1
 antony
 alcalde
 anthropocentricity
-alcaldes
+alcaldes 1
 alcaldeship
 aristoi
 affectingly
