@@ -10883,7 +10883,7 @@ bowered
 blurb
 befriz
 bromate
-boxtree
+boxtree 1
 bawneen 1
 bhikku 1
 banished
