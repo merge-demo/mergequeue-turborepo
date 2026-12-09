@@ -12273,7 +12273,7 @@ decousu
 driblet
 denitration 2
 demigrate
-desynchronize
+desynchronize 1
 diphosphate
 diaconia
 delineates
