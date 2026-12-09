@@ -8670,7 +8670,7 @@ anomuran
 allegorizing
 aeolic
 allegresse
-allegrettos
+allegrettos 1
 apasttra
 adobes
 agaric
