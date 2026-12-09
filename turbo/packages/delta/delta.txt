@@ -7602,7 +7602,7 @@ degaussed
 diamant
 disbursements
 doctrinally
-diathermaneity
+diathermaneity 1
 disassembling 1
 desoxyribonuclease
 differentiations 1
