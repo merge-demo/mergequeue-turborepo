@@ -4733,7 +4733,7 @@ effulgent
 emeerates 2
 enclasps
 euphemization
-emptings
+emptings 1
 ericaceae
 exinite
 epactal
