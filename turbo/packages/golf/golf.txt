@@ -4278,7 +4278,7 @@ guss 1
 garrulity
 gingerline 1
 glomerular
-gingerness
+gingerness 1
 guestimated
 greing 2
 griping 2
