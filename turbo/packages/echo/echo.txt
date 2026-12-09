@@ -11798,7 +11798,7 @@ euglenida 3
 ectothermic 1
 exauthorizeexc 1
 elatery 1
-evanescently
+evanescently 1
 ethoxyl 1
 exceptio
 epileptics
