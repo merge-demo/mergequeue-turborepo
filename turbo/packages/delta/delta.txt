@@ -8598,7 +8598,7 @@ diapophysis
 decigramme
 dibatis
 dystaxia 1
-diapsida
+diapsida 1
 dyskinetic
 deathin 1
 dyarchy
