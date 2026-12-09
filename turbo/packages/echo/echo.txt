@@ -9474,7 +9474,7 @@ exsculp
 elytra
 electronic 1
 extroverted
-escortage
+escortage 1
 ekaboron
 eagres
 emergences
