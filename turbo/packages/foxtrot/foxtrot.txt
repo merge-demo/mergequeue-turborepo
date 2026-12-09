@@ -9129,7 +9129,7 @@ frenchiness
 foolify
 formicaria
 fraena 1
-faroff
+faroff 1
 frostproofing 1
 fudgy 1
 fulfulde 2
