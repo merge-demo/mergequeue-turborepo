@@ -5784,7 +5784,7 @@ bastonet
 beparody 1
 bedsheets
 bandaite 1
-barrator
+barrator 1
 bechance
 belittle
 bailees
