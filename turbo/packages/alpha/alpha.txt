@@ -6712,7 +6712,7 @@ atomisms
 araneous
 acardia 1
 aine
-antinegro
+antinegro 1
 aubrey
 ainee
 archking
@@ -10129,7 +10129,7 @@ acanthin
 architective
 ablatives 1
 antiphrasis 1
-anisette
+anisette 1
 autolaryngoscope
 antinationally
 archecclesiastic 1
