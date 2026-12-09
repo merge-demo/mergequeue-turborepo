@@ -5446,7 +5446,7 @@ empetraceae
 electuary 1
 exculpations
 eurithermophile
-emplastrum
+emplastrum 1
 er 3
 extraequilibrium
 etatist
