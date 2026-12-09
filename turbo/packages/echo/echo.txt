@@ -11427,7 +11427,7 @@ evetide
 extirpating
 encipherment
 elucidation
-emasculated
+emasculated 1
 ectonephridium 1
 exes 1
 erinnic 1
