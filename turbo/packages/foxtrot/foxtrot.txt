@@ -7546,7 +7546,7 @@ forejudger 2
 foredefeated
 frankheartedness 2
 flightworthy
-fatuity
+fatuity 1
 footslogs
 fabrikoid 1
 forestaller
