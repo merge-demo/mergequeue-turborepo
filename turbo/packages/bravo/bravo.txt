@@ -5708,7 +5708,7 @@ bairnlier
 belemnoid
 belayed 1
 bambinos
-bowssen
+bowssen 1
 blepharelcosis
 bold
 bijectively
