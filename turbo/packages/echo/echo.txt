@@ -7070,7 +7070,7 @@ electroanalytical
 ectropionization
 egotisms
 ectocinereal 1
-epapophysial
+epapophysial 1
 evejar 1
 estivage
 estuous
