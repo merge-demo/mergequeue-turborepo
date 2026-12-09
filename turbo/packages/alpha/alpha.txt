@@ -11680,7 +11680,7 @@ anabrotic
 anacoluthons
 alow
 archurger
-anacreontically
+anacreontically 1
 athens
 anacrogynae 1
 amba
@@ -21304,7 +21304,7 @@ alloquialism
 afterstudy 1
 aquocapsulitis
 asiderite
-asides
+asides 1
 assent 1
 acinacifolious
 acroscleriasis
