@@ -1610,7 +1610,7 @@ gramper 1
 glaucosuria
 gyrinid
 glassteel
-grimly
+grimly 1
 grimines
 glibness 2
 geratologous 1
