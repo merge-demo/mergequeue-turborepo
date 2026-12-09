@@ -10699,7 +10699,7 @@ fainting
 foxy
 felsophyre
 fivepenny
-fairstead
+fairstead 1
 fruitstalk 2
 fg 1
 frecked 1
