@@ -8103,7 +8103,7 @@ diacoelia
 desmolase
 dupping
 dept 1
-diabolise 1
+diabolise 2
 diabolising
 diabolist
 detrusive 1
