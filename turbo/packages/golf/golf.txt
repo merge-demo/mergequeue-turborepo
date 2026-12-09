@@ -1521,7 +1521,7 @@ guiro
 giftwrap
 gripers
 growed 2
-geez
+geez 1
 gilpy
 gravaminous 1
 galileo 1
