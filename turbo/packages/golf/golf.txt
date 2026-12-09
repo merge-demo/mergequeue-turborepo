@@ -8677,7 +8677,7 @@ gastraeal
 gnathonical 1
 gastrodisc
 growler 2
-guaranteing
+guaranteing 1
 gail
 gnostically
 golosh

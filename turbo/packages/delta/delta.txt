@@ -2813,7 +2813,7 @@ decubital
 dezincked
 duodenums
 daimons 1
-downstater
+downstater 1
 daur
 desiring
 decubiti
