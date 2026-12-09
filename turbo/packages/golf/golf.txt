@@ -963,7 +963,7 @@ gainsaid
 gospodar
 garrottes 1
 gnetum 1
-gnathonically
+gnathonically 1
 gashful
 gopher 3
 gammoners
