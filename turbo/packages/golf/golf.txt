@@ -9348,7 +9348,7 @@ glaymore 1
 gorgonize
 gelatinized 2
 gheraoed
-geneserin
+geneserin 1
 graciosity 3
 gradeless 1
 galtonia
