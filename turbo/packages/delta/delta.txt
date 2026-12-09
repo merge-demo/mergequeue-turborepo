@@ -15740,7 +15740,7 @@ distilling
 dorm
 donec
 downlie 2
-doggoneder
+doggoneder 1
 dormancies 1
 dormers
 dormette
