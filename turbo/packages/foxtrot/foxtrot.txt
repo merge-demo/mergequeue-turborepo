@@ -10638,7 +10638,7 @@ fractile 1
 ferity
 franc
 frontalis
-fondak
+fondak 1
 forswearing 1
 flumped
 forwaste
