@@ -15594,7 +15594,7 @@ barometer
 beavers
 bougar 1
 burbles 1
-brewsterite 1
+brewsterite 2
 barbacan 1
 brises 1
 brisker 1
