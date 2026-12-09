@@ -224,7 +224,7 @@ distrest
 dottore
 devourable
 demonstratively
-diastrophe
+diastrophe 1
 domba
 daggar
 dualities
