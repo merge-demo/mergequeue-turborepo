@@ -1344,7 +1344,7 @@ dauntingness
 discerners
 duelli
 definer
-dauphine 1
+dauphine 2
 dauphines
 drooping
 drawboard
