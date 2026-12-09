@@ -8675,7 +8675,7 @@ grammars
 gearing 1
 gastraeal
 gnathonical 1
-gastrodisc
+gastrodisc 1
 growler 2
 guaranteing 1
 gail
