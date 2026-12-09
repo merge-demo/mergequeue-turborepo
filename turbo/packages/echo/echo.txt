@@ -12495,7 +12495,7 @@ enrollees
 eximidus 1
 ense 1
 etiogenic
-eluviates
+eluviates 1
 exaggeration 1
 enteropneusta
 erythrophage
