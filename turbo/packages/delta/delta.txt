@@ -4583,7 +4583,7 @@ demiss
 dryopithecid
 demivolt
 disprobative
-demissory 1
+demissory 2
 demystify
 deus
 demystification 1
