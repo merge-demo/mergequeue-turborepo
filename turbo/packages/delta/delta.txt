@@ -6800,7 +6800,7 @@ danuri 1
 decennia 1
 desmography
 desmoids
-disproportionalness
+disproportionalness 1
 doatish
 draughted
 drawgear
