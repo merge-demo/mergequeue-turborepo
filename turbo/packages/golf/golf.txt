@@ -4257,7 +4257,7 @@ glazings
 grieves
 gippy 1
 grads 3
-gluttonous
+gluttonous 1
 garganeys
 gustativeness
 guiltsick 2
