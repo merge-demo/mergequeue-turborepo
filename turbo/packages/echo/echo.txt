@@ -11225,7 +11225,7 @@ emigre
 equinities
 enthronized 1
 earwort
-enchymatous
+enchymatous 1
 epidictical 1
 encrotchet
 exserts
@@ -13628,7 +13628,7 @@ englishwomen 1
 enharden
 expurgates
 empedoclean
-effossion
+effossion 1
 elinvar
 epsilon 1
 epiphytically
