@@ -3702,7 +3702,7 @@ arises
 amies
 archidiaceae
 antilogarithmic
-alloted
+alloted 1
 abrenounce
 alliteration
 antiquity
