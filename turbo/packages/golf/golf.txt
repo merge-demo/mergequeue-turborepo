@@ -4257,7 +4257,7 @@ glazings
 grieves
 gippy 1
 grads 3
-gluttonous
+gluttonous 1
 garganeys
 gustativeness
 guiltsick 2
@@ -9284,7 +9284,7 @@ glycerole
 guessing
 goldenback
 gluier
-giggles
+giggles 1
 guaiasanol
 gretel
 gamesome 1
