@@ -3120,7 +3120,7 @@ catercornerways
 clone
 capanna 1
 cystolithectomy
-caparison
+caparison 1
 caparisoned
 capataz
 capcase
@@ -14997,7 +14997,7 @@ civilizee
 civilizer 1
 civilite
 casino
-comptly
+comptly 1
 coheritage
 carney
 coenobitism
