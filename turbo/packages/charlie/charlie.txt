@@ -19077,7 +19077,7 @@ circumterraneous
 cristate 1
 chaptrel
 collinsite 1
-colliquable
+colliquable 1
 colliquate
 collyria
 collyrite 1

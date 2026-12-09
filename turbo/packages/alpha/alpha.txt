@@ -4142,7 +4142,7 @@ adnexopexy
 aortoiliac 1
 adnominal
 agrised
-adnominally
+adnominally 1
 arietate 1
 abduct
 aurochses
