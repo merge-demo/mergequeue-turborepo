@@ -1662,7 +1662,7 @@ eidograph
 eclogues
 eases
 eligent 1
-elboic
+elboic 1
 evectional 1
 extinguishes
 entoiled
