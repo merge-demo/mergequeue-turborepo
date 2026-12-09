@@ -18983,7 +18983,7 @@ architecturalist 1
 architecture
 anticize
 architypographer 2
-astringence
+astringence 1
 angiolith
 actinine
 ambagiousness
