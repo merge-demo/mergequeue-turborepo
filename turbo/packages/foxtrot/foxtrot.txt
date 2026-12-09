@@ -5960,7 +5960,7 @@ fulah
 flutebird 1
 fixures 1
 flashness
-floorcloths 1
+floorcloths 2
 fumid 1
 fledgeling 1
 folkways
