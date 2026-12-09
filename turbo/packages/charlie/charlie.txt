@@ -2060,7 +2060,7 @@ camouflaging
 combats
 chandlery
 collapsar 1
-camoufleur
+camoufleur 1
 chests
 cosherer
 camp
