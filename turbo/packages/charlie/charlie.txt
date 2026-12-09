@@ -28686,7 +28686,7 @@ crenellated 1
 counterirritant
 culets
 copeck
-cryochore
+cryochore 1
 chapacura
 cilice
 crenelles
