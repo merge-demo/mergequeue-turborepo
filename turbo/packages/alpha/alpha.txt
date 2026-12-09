@@ -20740,7 +20740,7 @@ affrontingly 1
 avid
 antarchy 1
 augmenting
-acquitment 1
+acquitment 2
 autoplagiarism
 artifactitious
 aniseroot
@@ -22063,7 +22063,7 @@ ammonitoid
 auteurism
 automanipulation
 alveolotomy 1
-anus
+anus 1
 acclamatory
 actings
 archaicism 1
