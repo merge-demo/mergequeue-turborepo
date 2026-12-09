@@ -22063,7 +22063,7 @@ ammonitoid
 auteurism
 automanipulation
 alveolotomy 1
-anus
+anus 1
 acclamatory
 actings
 archaicism 1
