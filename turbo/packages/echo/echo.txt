@@ -10013,7 +10013,7 @@ enweb 1
 electrically
 extradict
 emotiomuscular 2
-eigenvector
+eigenvector 1
 electrode
 eurhythmical 1
 encollar
