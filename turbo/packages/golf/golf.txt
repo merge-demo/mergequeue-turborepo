@@ -6620,7 +6620,7 @@ graver 2
 gonepoiesis
 gingivectomy
 gash 2
-grandioso 1
+grandioso 2
 gopak 1
 genocides
 gonfalcon
