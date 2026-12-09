@@ -5930,7 +5930,7 @@ bellwether 1
 bradmaker 1
 bellwort
 belock
-basimesostasis
+basimesostasis 1
 balayeuse
 belomancy
 belonephobia 1
