@@ -10734,7 +10734,7 @@ declared
 decarboxylize
 drainspout
 drools
-discomfiture
+discomfiture 1
 dipsomaniac 1
 dietotherapeutics
 dipsomaniacs 1
