@@ -23112,7 +23112,7 @@ conspiratress
 conspire
 curiality 1
 constablery 2
-carefulness
+carefulness 1
 cowgate 1
 chkalik
 clysmian
