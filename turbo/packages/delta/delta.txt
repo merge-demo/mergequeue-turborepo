@@ -2994,7 +2994,7 @@ dawsoniaceous 1
 debaucheries 1
 dolomitize 1
 decontrolling
-disrobe
+disrobe 1
 distinguishing 1
 decisionmake
 deerberry
