@@ -8204,7 +8204,7 @@ depigment
 deossify 1
 dados 1
 dipus
-disspreading
+disspreading 1
 diadochy
 dablet
 divers
