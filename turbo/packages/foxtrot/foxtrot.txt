@@ -9045,7 +9045,7 @@ forespeaker
 featy
 falsification
 flourisher 1
-follyer
+follyer 1
 firmance
 furbishable
 foxly
