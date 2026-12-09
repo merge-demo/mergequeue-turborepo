@@ -14997,7 +14997,7 @@ civilizee
 civilizer 1
 civilite
 casino
-comptly
+comptly 1
 coheritage
 carney
 coenobitism
