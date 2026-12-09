@@ -12621,7 +12621,7 @@ epistrophic
 erasmian
 eagless
 effray
-encirclement 1
+encirclement 2
 excoriate 1
 expostulates
 ecclesiasticalness 1
