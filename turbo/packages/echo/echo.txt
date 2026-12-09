@@ -11225,7 +11225,7 @@ emigre
 equinities
 enthronized 1
 earwort
-enchymatous
+enchymatous 1
 epidictical 1
 encrotchet
 exserts
@@ -13258,7 +13258,7 @@ endotoxoid
 evangelicism 2
 ectocuneiform
 epitheliomata
-elapids
+elapids 1
 eglantine
 entomotomy
 etches

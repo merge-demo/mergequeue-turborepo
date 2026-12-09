@@ -5616,7 +5616,7 @@ aneurine
 aftward
 afunctional
 autocystoplasty
-anticorrosion
+anticorrosion 1
 angioataxia
 afwillite
 afzelia 1
@@ -15233,7 +15233,7 @@ austere 1
 arborolatry
 apicilar
 adarticulation
-antifowl
+antifowl 1
 amyloleucite
 arthrolite
 adapa
