@@ -7489,7 +7489,7 @@ estrins
 estall
 eophytic 1
 endited 1
-eastmost
+eastmost 1
 electrosynthesis 1
 epibatholithic
 electrodepositor 1
