@@ -8254,7 +8254,7 @@ diagnosing
 duel 1
 denude 1
 deducting
-diagonalwise 1
+diagonalwise 2
 denudate
 demonization 1
 dunderpate
