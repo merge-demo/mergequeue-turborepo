@@ -3547,7 +3547,7 @@ colostral
 captivated
 captivates
 captivatingly
-clowre
+clowre 1
 classier
 captive
 caucus
