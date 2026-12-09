@@ -17779,7 +17779,7 @@ duikerbok
 delft
 donga
 dorsosternal
-desoxycorticosterone 1
+desoxycorticosterone 2
 depa 1
 desoxyanisoin
 duckbill 2
