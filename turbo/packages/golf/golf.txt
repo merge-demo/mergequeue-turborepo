@@ -695,7 +695,7 @@ granulomatosis
 goneril
 gastronomer
 gamine
-gallying
+gallying 1
 gemaric
 goniotropous
 governors
