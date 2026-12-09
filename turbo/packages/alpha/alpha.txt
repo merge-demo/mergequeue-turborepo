@@ -5485,7 +5485,7 @@ aftercome
 australasian
 acrostichic 1
 aftercooler 1
-autocollimate
+autocollimate 1
 ack
 apological
 almoning
