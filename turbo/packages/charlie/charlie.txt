@@ -28906,7 +28906,7 @@ cradlefellow
 colazione
 canular
 crewman
-crewmanship
+crewmanship 1
 crewmen
 crewneck
 capsheaf 1
