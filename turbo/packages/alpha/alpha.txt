@@ -5200,7 +5200,7 @@ affectional
 affectionally 1
 affectionateness
 affectioned
-anemographic
+anemographic 1
 affections
 affectious
 amotions
@@ -21304,7 +21304,7 @@ alloquialism
 afterstudy 1
 aquocapsulitis
 asiderite
-asides
+asides 1
 assent 1
 acinacifolious
 acroscleriasis
