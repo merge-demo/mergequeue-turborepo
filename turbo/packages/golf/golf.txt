@@ -5493,7 +5493,7 @@ ginkgoaceae 1
 guardlike
 grainering 1
 guarnerius
-gourd
+gourd 1
 glutition
 grindstone 1
 gaminish
