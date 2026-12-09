@@ -6609,7 +6609,7 @@ desertlessly
 dungaree
 deserts
 deserve
-dotingly
+dotingly 1
 depreciatoriness
 disembodiments
 dustrags
