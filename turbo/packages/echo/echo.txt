@@ -3263,7 +3263,7 @@ erasure
 euphonize
 ethopoeia 1
 ellwand 1
-eludes
+eludes 1
 ermitophobia
 empathizes
 empiriological 1
