@@ -6503,7 +6503,7 @@ dysnomy
 designator 1
 diota
 daedal
-descriptivism
+descriptivism 1
 doddies 1
 descrive
 descure 1
