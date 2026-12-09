@@ -16219,7 +16219,7 @@ densitometer
 delineating
 dowitchers
 determinedness
-demagogs
+demagogs 1
 deuteroprism
 decanters
 derange
