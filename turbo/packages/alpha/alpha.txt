@@ -10280,7 +10280,7 @@ alloying
 analcitite 1
 ameiuridae
 absorbition
-areae
+areae 1
 astringently
 ameiva 1
 ascidiae
