@@ -10028,7 +10028,7 @@ besauce 1
 baresma
 blattidae
 brevirostral
-bawdy
+bawdy 1
 ballottine
 blairmorite 1
 bivalents
