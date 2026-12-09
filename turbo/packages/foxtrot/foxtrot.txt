@@ -5828,7 +5828,7 @@ fowling
 factorially 1
 floatsmen
 fraternise
-fluff
+fluff 1
 flaxbush
 famelessness 1
 farthingale
