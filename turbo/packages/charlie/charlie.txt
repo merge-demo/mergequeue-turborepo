@@ -22042,7 +22042,7 @@ climatologists
 conflagrative
 cokey
 conflagratory
-curtseys
+curtseys 1
 conflate 1
 currycombing
 canellaceae
