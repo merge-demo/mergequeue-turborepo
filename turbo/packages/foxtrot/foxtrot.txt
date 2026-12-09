@@ -9247,7 +9247,7 @@ frowsiness 1
 frances 1
 figurants 1
 forcelet 1
-franchisees
+franchisees 1
 foulings
 fairkeeper
 fertil
