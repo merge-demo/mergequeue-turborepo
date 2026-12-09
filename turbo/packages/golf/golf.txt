@@ -5881,7 +5881,7 @@ glamourizer
 gluepot 1
 gemitorial
 globuliform
-gaylussacia
+gaylussacia 1
 grapline
 giveable
 gluishness
