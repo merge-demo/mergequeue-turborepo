@@ -10383,7 +10383,7 @@ eruct
 edmond
 embrase
 exhance
-earwigging 1
+earwigging 2
 epiphanize 1
 electropositive
 enfranchisable 1
