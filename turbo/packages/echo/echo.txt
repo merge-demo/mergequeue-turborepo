@@ -13628,7 +13628,7 @@ englishwomen 1
 enharden
 expurgates
 empedoclean
-effossion
+effossion 1
 elinvar
 epsilon 1
 epiphytically
