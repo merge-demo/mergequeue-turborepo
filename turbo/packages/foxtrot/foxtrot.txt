@@ -10285,7 +10285,7 @@ frolicking
 frillies 1
 flagitiousness 1
 faitour
-ferricyanhydric
+ferricyanhydric 1
 figuriste
 frolicsome 1
 fishful 2
