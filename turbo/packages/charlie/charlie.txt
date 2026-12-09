@@ -9449,7 +9449,7 @@ chebel
 chebog
 culation
 categorising
-chebulic
+chebulic 1
 convictions
 colorbearer
 canroy
@@ -24650,7 +24650,7 @@ copleased
 coplot
 comoquer
 centrutra
-cauqui
+cauqui 1
 coplotter
 chinoidine
 counterpaly

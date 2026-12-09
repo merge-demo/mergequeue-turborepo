@@ -13791,7 +13791,7 @@ disspirit
 disspread
 dammars
 disstate 1
-dissuaded
+dissuaded 1
 delayed
 dalteen 1
 debunk
@@ -16219,7 +16219,7 @@ densitometer
 delineating
 dowitchers
 determinedness
-demagogs
+demagogs 1
 deuteroprism
 decanters
 derange
