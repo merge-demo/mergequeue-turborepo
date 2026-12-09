@@ -9449,7 +9449,7 @@ chebel
 chebog
 culation
 categorising
-chebulic
+chebulic 1
 convictions
 colorbearer
 canroy
@@ -31253,7 +31253,7 @@ curaras
 casaba
 coenospecific
 curarines
-curaris
+curaris 1
 curarization
 chattily
 crocoites
