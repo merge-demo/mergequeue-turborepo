@@ -9242,7 +9242,7 @@ grapnels 1
 grockle
 goidel
 gemauve
-granitoid 1
+granitoid 2
 groenendael
 gecko
 gallstone 3
