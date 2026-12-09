@@ -2444,7 +2444,7 @@ declinature
 delays
 dixy 1
 decisively 1
-darkened
+darkened 1
 decitizenize
 decivilize
 dateline
