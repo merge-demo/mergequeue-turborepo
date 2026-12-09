@@ -11680,7 +11680,7 @@ anabrotic
 anacoluthons
 alow
 archurger
-anacreontically
+anacreontically 1
 athens
 anacrogynae 1
 amba
