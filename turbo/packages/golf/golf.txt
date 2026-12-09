@@ -6685,7 +6685,7 @@ gametangia 1
 gyrostats
 glomerate 1
 globulimeter
-geyseral
+geyseral 1
 gurdfish 2
 garneter 1
 gruine
