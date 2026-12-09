@@ -13348,7 +13348,7 @@ extortionately
 enlength
 embog
 engrasp 1
-enfonce
+enfonce 1
 excretive 2
 estating
 emotionalising
