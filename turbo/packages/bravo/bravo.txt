@@ -9909,7 +9909,7 @@ bityite
 betake
 botcher
 burnsian
-banderols
+banderols 1
 buccaneering
 blimp
 bimbos
