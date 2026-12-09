@@ -15761,7 +15761,7 @@ dropsy
 dornick 1
 dornicks 1
 datival
-dornock
+dornock 1
 desanded
 demolishes 1
 dumka
