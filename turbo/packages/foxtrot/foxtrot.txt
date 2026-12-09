@@ -903,7 +903,7 @@ fatheads 1
 featural
 flatheads 2
 fortake 2
-fishhook
+fishhook 1
 fistulatous 1
 fissipedial 1
 fantigue
