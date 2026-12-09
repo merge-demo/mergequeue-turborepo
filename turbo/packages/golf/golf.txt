@@ -3366,7 +3366,7 @@ gethsemanic
 greeks 2
 gerocomical
 gerodontic
-geobiont 1
+geobiont 2
 gothicist
 gerontic 1
 generale
