@@ -6386,7 +6386,7 @@ farset
 fluorimetric 1
 fluorobenzene
 fructifies 1
-frizing 1
+frizing 2
 foreship 1
 frivoled
 frogeye 1
