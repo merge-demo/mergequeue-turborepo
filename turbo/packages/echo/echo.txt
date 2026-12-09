@@ -11225,7 +11225,7 @@ emigre
 equinities
 enthronized 1
 earwort
-enchymatous
+enchymatous 1
 epidictical 1
 encrotchet
 exserts
