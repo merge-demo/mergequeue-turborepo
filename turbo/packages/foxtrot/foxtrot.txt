@@ -4048,7 +4048,7 @@ flagellist
 festoony
 flindersia 1
 freefd 2
-finitism
+finitism 1
 finitive 1
 felapton
 formants
