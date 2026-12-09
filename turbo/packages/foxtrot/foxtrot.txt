@@ -1687,7 +1687,7 @@ feverberry
 focalises
 federate
 fuddledness
-fumigates
+fumigates 1
 forebrace
 flacourtiaceous 1
 forgrow
