@@ -11318,7 +11318,7 @@ evea 1
 eunuch
 eugenics
 exactors
-eolienne
+eolienne 1
 eveless
 estrildine 2
 eth
