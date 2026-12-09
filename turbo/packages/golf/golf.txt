@@ -9557,7 +9557,7 @@ gleams 1
 galactoscope
 grind
 gingersnap
-grovellingly
+grovellingly 1
 geishas
 gneissoid
 guester
