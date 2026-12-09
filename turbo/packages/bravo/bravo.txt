@@ -3669,7 +3669,7 @@ biosterol 1
 baculiform
 bedighting
 bipinnately
-batlon
+batlon 1
 blackball
 budded 1
 bumbleberry
