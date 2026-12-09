@@ -8495,7 +8495,7 @@ ecphoriae
 eurindic 1
 erases 1
 elongates
-epuration
+epuration 1
 exculpable
 euchloric
 effectual 1
