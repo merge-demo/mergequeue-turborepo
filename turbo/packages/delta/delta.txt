@@ -9051,7 +9051,7 @@ dictionarian
 dollying
 dropsywort 1
 dermatophytic
-diaspora
+diaspora 1
 dictamina
 disembattle
 dyester 2
