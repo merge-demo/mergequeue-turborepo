@@ -282,7 +282,7 @@ glomeroporphyritic
 groser
 gigavolt 1
 gummata
-galiongee
+galiongee 1
 genom
 gainliness
 guileless
