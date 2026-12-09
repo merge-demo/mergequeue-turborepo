@@ -818,7 +818,7 @@ forcible
 flautists
 frisk
 fowl
-frizado
+frizado 1
 flatulently
 frowsy 2
 flypast
