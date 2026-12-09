@@ -3163,7 +3163,7 @@ federalese
 feazings 1
 flagrantness
 friezes
-fibulae
+fibulae 1
 floodcock 1
 fishman
 furanoses
