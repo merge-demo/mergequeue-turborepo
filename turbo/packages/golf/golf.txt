@@ -4166,7 +4166,7 @@ grovel 1
 gois 1
 gaetuli
 gyromagnetic
-galvanomagnetism
+galvanomagnetism 1
 gyron
 gynaecological
 gabbiness
