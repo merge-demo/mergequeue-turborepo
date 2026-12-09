@@ -1577,7 +1577,7 @@ enterokinetic
 eglamore
 eglandular 2
 electrosynthetically
-exorcization
+exorcization 1
 eglantines
 endocardia 1
 ethnogenist
