@@ -665,7 +665,7 @@ equivocacy
 eclipses 1
 ephemeridae 1
 efts
-eudaemonistic
+eudaemonistic 1
 ephraimitic
 epilogate 2
 embowment 1
