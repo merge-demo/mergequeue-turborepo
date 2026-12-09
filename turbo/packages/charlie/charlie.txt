@@ -23798,7 +23798,7 @@ contraste
 contraster
 cowdie
 conflated 1
-capillarities
+capillarities 1
 contrastive 1
 conciliarly
 contrastiveness
