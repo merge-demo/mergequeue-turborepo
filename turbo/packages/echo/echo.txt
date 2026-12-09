@@ -3591,7 +3591,7 @@ enchantery
 emanent
 edifier
 extracellularly
-excelsin
+excelsin 1
 emydes 1
 eventerate
 euclea
