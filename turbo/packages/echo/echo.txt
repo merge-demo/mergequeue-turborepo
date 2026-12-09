@@ -4291,7 +4291,7 @@ engs
 enhydra
 ethnobiological
 equiponderate
-excerpts
+excerpts 1
 effectible 1
 edifyingly
 en
