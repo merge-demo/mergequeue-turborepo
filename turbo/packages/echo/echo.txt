@@ -12746,7 +12746,7 @@ embryography
 exceeds
 exospheric
 exorbitation 1
-extensionless 1
+extensionless 2
 epithamia 1
 eloah
 epidemiologically 2
