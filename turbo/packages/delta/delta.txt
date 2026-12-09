@@ -9451,7 +9451,7 @@ deducibleness
 demiplate 2
 digenite
 digerent
-dereistically
+dereistically 1
 dowel
 dustiest
 detester
