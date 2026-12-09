@@ -28183,7 +28183,7 @@ cromfordite
 crankling 1
 crankpin
 cytolysin
-crankpins
+crankpins 1
 colipyuria
 calthrop
 churchman
