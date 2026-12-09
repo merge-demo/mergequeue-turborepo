@@ -19058,7 +19058,7 @@ archpall
 anana
 archphilosopher
 autocatharsis
-announcer
+announcer 1
 archpilferer
 adornment
 aneurismatic

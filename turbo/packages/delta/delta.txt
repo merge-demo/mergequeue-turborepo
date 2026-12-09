@@ -10743,7 +10743,7 @@ dipsopathy
 deutonephron
 devests
 daintiest
-dipstick
+dipstick 1
 diazotize
 divinization 2
 dipteraceae
