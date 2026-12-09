@@ -6290,7 +6290,7 @@ fourb
 fasciculately
 fighting
 flunkyish 1
-flunkyize 1
+flunkyize 2
 forefingers
 ferments 1
 fumigatorium
