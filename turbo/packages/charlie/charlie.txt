@@ -3547,7 +3547,7 @@ colostral
 captivated
 captivates
 captivatingly
-clowre
+clowre 1
 classier
 captive
 caucus
@@ -28180,7 +28180,7 @@ crankless
 contiguities
 crink
 cromfordite
-crankling
+crankling 1
 crankpin
 cytolysin
 crankpins
