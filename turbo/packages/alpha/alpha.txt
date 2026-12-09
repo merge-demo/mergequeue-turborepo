@@ -7873,7 +7873,7 @@ alectrion
 aerotow
 animoseness
 antinihilism
-anthotropism
+anthotropism 1
 accoutring
 alveola
 alecup
@@ -20740,7 +20740,7 @@ affrontingly 1
 avid
 antarchy 1
 augmenting
-acquitment 1
+acquitment 2
 autoplagiarism
 artifactitious
 aniseroot
