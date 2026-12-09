@@ -8211,7 +8211,7 @@ bewinter
 benzopinacone
 byrlaw
 blimpish
-beloeilite
+beloeilite 1
 ballonet
 beardie
 brontophobia
@@ -9452,7 +9452,7 @@ butterflying 1
 brimse
 basidial 1
 boastless
-basocyte 1
+basocyte 2
 buriti
 baronetship 1
 bullyrook 1
