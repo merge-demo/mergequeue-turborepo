@@ -12161,7 +12161,7 @@ despiciency
 demander 1
 depurates
 duply
-disambiguates
+disambiguates 1
 demideify
 dichocarpism
 dysphonic
