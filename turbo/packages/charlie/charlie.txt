@@ -4369,7 +4369,7 @@ carillons
 carinae
 carinal 1
 cavum
-carinas
+carinas 1
 chrysene 2
 carinate
 carinated
