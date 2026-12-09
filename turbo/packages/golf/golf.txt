@@ -8414,7 +8414,7 @@ gandul 2
 gyring
 glassiest
 grapestone
-gravelroot
+gravelroot 1
 gymnospore
 gallstones
 gentisic
