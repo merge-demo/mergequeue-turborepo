@@ -4263,7 +4263,7 @@ fibrosities
 fingerling
 freudism
 filiate 1
-fatiguability 1
+fatiguability 2
 fulsomely
 ferdwit
 foreshortens 2
