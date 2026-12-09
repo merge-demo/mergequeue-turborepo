@@ -6615,7 +6615,7 @@ cottiers
 cedilla
 cedillas
 ceding
-cosheath
+cosheath 1
 chromule
 cdr 1
 cedrat 1
