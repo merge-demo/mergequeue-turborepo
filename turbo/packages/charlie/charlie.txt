@@ -2226,7 +2226,7 @@ cabaan
 chromatic
 campusses
 campward
-chametz
+chametz 1
 cerebrotomy
 camshach
 counterproductiveness
