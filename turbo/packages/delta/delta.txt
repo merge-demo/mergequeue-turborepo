@@ -6382,7 +6382,7 @@ dervishism 1
 des
 dispensative
 desensitized
-drudgeries
+drudgeries 1
 downwards 1
 desaccharification
 dout
