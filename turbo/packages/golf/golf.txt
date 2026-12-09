@@ -771,7 +771,7 @@ galvanopuncture
 goutwort 1
 groupings 1
 gladsomer
-gassendist
+gassendist 1
 gawkily 1
 guahiban
 geometrically
