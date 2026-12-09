@@ -581,7 +581,7 @@ gladding
 gallicizer 1
 galliform 1
 gomphrena
-gridlock
+gridlock 1
 gorgeousness
 gabfest
 gorilloid
