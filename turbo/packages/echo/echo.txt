@@ -6845,7 +6845,7 @@ entomologize
 entrap
 entomologized 1
 enstatolite 1
-exaugurate
+exaugurate 1
 euryalidan 2
 engle 2
 extramarginal
