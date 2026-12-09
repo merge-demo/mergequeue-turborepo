@@ -12592,7 +12592,7 @@ euphon
 ethion
 entrance
 eastling 1
-excecation 1
+excecation 2
 eunuchry 2
 exempts
 exocoele 1
