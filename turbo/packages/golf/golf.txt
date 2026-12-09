@@ -10664,7 +10664,7 @@ grog 1
 granitization
 globally
 gelatinobromide
-gurl
+gurl 1
 geocentricism
 gambol
 grove
