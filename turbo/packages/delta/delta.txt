@@ -1841,7 +1841,7 @@ darapti 1
 drugmaker
 decriminalize
 defeudalize
-dorsalward 1
+dorsalward 2
 debilitates
 dermatoglyphics
 devirginator 1
