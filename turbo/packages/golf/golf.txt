@@ -3132,7 +3132,7 @@ gnast 1
 galumphing
 garial
 grangousier
-gammoned
+gammoned 1
 galena 3
 glims 1
 gestures
