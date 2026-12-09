@@ -395,7 +395,7 @@ equivocator
 ebonized
 enfolden 1
 epact
-eutrophic
+eutrophic 1
 epithalamy 1
 embayed
 excelsitude
