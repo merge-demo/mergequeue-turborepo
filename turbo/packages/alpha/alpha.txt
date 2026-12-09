@@ -17345,7 +17345,7 @@ animalcules
 antisepticised
 anaesthetic
 autothermy 1
-aposteme
+aposteme 1
 amidosulphonal
 aposteriori
 aerogun
