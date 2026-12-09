@@ -6033,7 +6033,7 @@ expromissor 1
 endosarcs
 expire
 epiglottises
-enkindles
+enkindles 1
 edginess
 epiphytotic
 entrepreneuses 1
