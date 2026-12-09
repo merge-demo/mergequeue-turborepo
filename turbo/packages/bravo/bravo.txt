@@ -3492,7 +3492,7 @@ bogard
 bathylite
 bovine 1
 basts
-banuyo
+banuyo 1
 basural
 bovarism 1
 baedeker 2
