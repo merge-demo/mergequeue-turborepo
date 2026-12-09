@@ -10349,7 +10349,7 @@ bladderwort
 blading 1
 blade
 beleaguerer
-bladewise
+bladewise 1
 bladygrass 1
 baluchithere
 bisme
