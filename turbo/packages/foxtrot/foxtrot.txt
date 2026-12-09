@@ -11023,7 +11023,7 @@ fortilage
 fordable
 foresignify
 feuillemorte
-funkia
+funkia 1
 floodlight
 fabliaux
 fusuma
