@@ -14828,7 +14828,7 @@ disadjust
 doctorially
 doctoring
 doctorize
-distinctness
+distinctness 1
 distributive 2
 diallage
 doctorless
