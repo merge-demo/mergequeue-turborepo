@@ -18101,7 +18101,7 @@ despisers
 dumby
 dumbing
 duplon
-deictically
+deictically 1
 defatting 2
 dumbstricken
 demisemiquaver 1
