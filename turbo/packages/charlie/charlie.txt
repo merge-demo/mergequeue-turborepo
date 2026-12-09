@@ -12999,7 +12999,7 @@ curies 1
 cyanophile
 cyanophoric
 colloquize
-chresard
+chresard 1
 chickahominy
 cyanoplastid
 cyanoplatinite
@@ -14997,7 +14997,7 @@ civilizee
 civilizer 1
 civilite
 casino
-comptly
+comptly 1
 coheritage
 carney
 coenobitism

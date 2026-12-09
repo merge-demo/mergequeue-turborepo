@@ -9327,7 +9327,7 @@ eruction
 emersions
 eruditical
 ectotoxin
-estop
+estop 1
 erudition 1
 encorbelment
 erinys
