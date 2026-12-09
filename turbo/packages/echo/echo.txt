@@ -7196,7 +7196,7 @@ erythropoietic 1
 electrotropic
 ephemeromorphic
 eupnoeas 2
-exudate
+exudate 1
 enthronize 1
 estradiot
 enzootics
