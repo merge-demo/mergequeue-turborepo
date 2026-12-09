@@ -2209,7 +2209,7 @@ graptolitoidea
 granitiferous 1
 granes
 guarantying
-guberniya
+guberniya 1
 ganophyllite
 glucolipide 1
 gossipiness 2

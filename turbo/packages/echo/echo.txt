@@ -8541,7 +8541,7 @@ encrinitical
 eastlin 1
 etherify
 existing 1
-enviable
+enviable 1
 epizoa 1
 entoglossal
 emblement 1
