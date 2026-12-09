@@ -6659,7 +6659,7 @@ enantiosis
 enchelycephali
 enterosepsis
 enterotome 1
-encharged
+encharged 1
 enright
 enterotoxemia
 enterotoxication
