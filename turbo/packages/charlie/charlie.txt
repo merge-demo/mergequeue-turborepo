@@ -16929,7 +16929,7 @@ clupanodonic
 clupea 1
 chartism
 clupeid
-cosignitary
+cosignitary 1
 clupeids
 creatureliness
 classis
