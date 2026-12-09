@@ -15445,7 +15445,7 @@ dominions
 delocalising 1
 drongo
 doorway 1
-dominique
+dominique 1
 despairingly 1
 dewanship 1
 deboners

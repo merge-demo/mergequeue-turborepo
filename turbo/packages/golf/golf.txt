@@ -1443,7 +1443,7 @@ gulfy
 grosgrained 2
 gainward
 germiparity
-garnishee
+garnishee 1
 glovemaker
 guidebookish
 geophagous
