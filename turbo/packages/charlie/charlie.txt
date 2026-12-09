@@ -3120,7 +3120,7 @@ catercornerways
 clone
 capanna 1
 cystolithectomy
-caparison
+caparison 1
 caparisoned
 capataz
 capcase
