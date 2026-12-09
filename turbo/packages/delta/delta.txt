@@ -8134,7 +8134,7 @@ dakotans
 doutous
 deciduae
 diastasimetry 1
-decasualize
+decasualize 1
 detribalize
 disruptively 1
 deferrization
