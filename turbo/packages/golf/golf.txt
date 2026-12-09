@@ -5442,7 +5442,7 @@ goulan
 glisten 3
 guttering
 gigeria 2
-glisteringly 1
+glisteringly 2
 gorblimy 1
 grubble
 gerridae
