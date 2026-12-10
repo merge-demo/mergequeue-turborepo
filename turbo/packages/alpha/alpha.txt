@@ -15276,7 +15276,7 @@ antigrammatical
 aminoacetanilide
 arcadings
 anisotropal 1
-arar
+arar 1
 acetimetry
 afterdinner
 alleviator
