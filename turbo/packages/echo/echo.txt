@@ -3088,7 +3088,7 @@ emp
 elliot
 educationable
 ergatocracy
-expropriates 2
+expropriates 3
 ellipsograph
 executiveness
 esemplastic
