@@ -2761,7 +2761,7 @@ dugal 1
 dop 2
 disharmonize
 decremeter
-dicyemida
+dicyemida 1
 demarches 1
 degass
 duodecahedral
