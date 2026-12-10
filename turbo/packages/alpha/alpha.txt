@@ -4447,7 +4447,7 @@ adure
 andia 1
 allergia
 australic 1
-antipuritan 1
+antipuritan 2
 adust
 adustion
 abatjour 1
