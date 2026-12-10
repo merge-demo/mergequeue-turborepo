@@ -17601,7 +17601,7 @@ burghbote
 brandished
 bristling
 burgherage 1
-beguine
+beguine 1
 bottomlessly
 burghers
 burgraves 1
