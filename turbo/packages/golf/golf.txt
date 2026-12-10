@@ -1098,7 +1098,7 @@ galactolipin
 goularo 2
 glossopharyngeal
 gamboge 1
-genitives
+genitives 1
 gymnodiniidae 1
 goriest
 guazzo
