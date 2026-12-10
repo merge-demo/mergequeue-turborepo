@@ -9345,7 +9345,7 @@ extortioner
 essoinee
 endear
 earable 1
-eruptivity
+eruptivity 1
 echinuliform
 esbatement
 ectomorphic
