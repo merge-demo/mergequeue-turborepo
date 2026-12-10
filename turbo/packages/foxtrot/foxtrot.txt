@@ -5644,7 +5644,7 @@ fawe
 fragility 2
 fibrine
 freckles 1
-funeration
+funeration 1
 forbearant
 finite 2
 flancards
