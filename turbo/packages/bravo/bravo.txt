@@ -8475,7 +8475,7 @@ bocage 1
 bonspell
 balolo 1
 bleareye
-bittium
+bittium 1
 bilaminar
 burblier
 bemusement
