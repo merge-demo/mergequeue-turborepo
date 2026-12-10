@@ -3561,7 +3561,7 @@ epithecial 1
 ethanamide 1
 eschewance
 extortionary 1
-eponyms
+eponyms 1
 epigonus
 entrefer
 embolize
