@@ -129,7 +129,7 @@ fossiled
 facsimiled 1
 footfeed 1
 falser
-fracturable
+fracturable 1
 frigidaria 2
 fifthly
 fellaheen
