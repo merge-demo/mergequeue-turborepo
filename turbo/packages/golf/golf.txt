@@ -382,7 +382,7 @@ goniometrical 1
 guyer
 galactosis
 grimsire
-galactotrophy 1
+galactotrophy 2
 grf 1
 gastrostaxis
 goodhumoredness
