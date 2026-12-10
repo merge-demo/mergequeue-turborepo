@@ -864,7 +864,7 @@ defix
 dubiosity
 devoicing
 decalcification 1
-dowered
+dowered 1
 deaerates
 disorchard
 dankishness
