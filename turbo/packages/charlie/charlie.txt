@@ -15917,7 +15917,7 @@ clergywoman
 clementine 1
 culverfoot
 clerical
-cretaceous
+cretaceous 1
 clericalists
 crumbum
 clericality
