@@ -13621,7 +13621,7 @@ atiptoe
 amebic
 annunciations
 asininity
-ansated
+ansated 1
 appendixes 1
 aglet
 anocathartic
