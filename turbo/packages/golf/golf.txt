@@ -6820,7 +6820,7 @@ glucoprotein
 geaster 1
 galeas
 genitival
-geed
+geed 1
 gaposises
 goniatitic 1
 gowd
