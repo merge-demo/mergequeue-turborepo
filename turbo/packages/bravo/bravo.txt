@@ -7943,7 +7943,7 @@ bibliopegy
 bulrushes
 bituminisation
 bibbons
-buphthalmos
+buphthalmos 1
 browser
 blanketry
 bibliophagous
