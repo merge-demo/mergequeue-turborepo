@@ -3221,7 +3221,7 @@ basiarachnoiditis
 bauld
 bronchiarctia
 basically 1
-befriends
+befriends 1
 basicerite
 basicity
 bedraggled
