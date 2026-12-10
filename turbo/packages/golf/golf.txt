@@ -7126,7 +7126,7 @@ geometrise 1
 glycuronid
 guans
 graphologist
-gaffs
+gaffs 1
 glycid
 gross
 genecor
