@@ -22328,7 +22328,7 @@ abraders
 appair
 agete
 apostolici
-antipoints
+antipoints 1
 ablest
 apoquinamine
 abietite
