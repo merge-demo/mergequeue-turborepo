@@ -4988,7 +4988,7 @@ avondbloem
 afoul
 anomalogonatae
 addressful 1
-aminophenol
+aminophenol 1
 aerophagia
 arecaidine
 alphonsism 1
@@ -11497,7 +11497,7 @@ abner
 antiblackism
 alephs
 ateeter
-adnexitis
+adnexitis 1
 adonic
 amygdalae 1
 amu
