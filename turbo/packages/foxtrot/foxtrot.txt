@@ -7849,7 +7849,7 @@ forerun
 fname 1
 forjesket 2
 factiousness
-franklinia
+franklinia 1
 frundel 1
 flacket
 frightenable
