@@ -8993,7 +8993,7 @@ factitiously 1
 farther 1
 fib
 frumentaceous
-flotsan
+flotsan 1
 flashbacks 1
 faineantism
 fix 1
