@@ -7100,7 +7100,7 @@ centners 1
 centones
 centonism
 capitals
-centonization
+centonization 1
 centos
 cerebropathy
 centra
