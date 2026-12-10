@@ -9569,7 +9569,7 @@ gobbed 2
 gossiphood 3
 gujrati
 geographism
-galley
+galley 1
 glandula
 grex
 graphite
