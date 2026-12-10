@@ -9551,7 +9551,7 @@ ergastoplasmic
 enchytraeidae
 emigree 3
 euchromatic
-encincture
+encincture 1
 eskimoized 1
 electrolysed
 enthalpy 1
