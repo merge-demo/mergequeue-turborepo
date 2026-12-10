@@ -10855,7 +10855,7 @@ encalendar
 examinationism
 euphemisation 2
 enarme
-euphemise
+euphemise 1
 escapee
 extrafocal
 elected
