@@ -5578,7 +5578,7 @@ ethologist
 enflaming 1
 epiklesis
 embryulcus 1
-enflower 1
+enflower 2
 essexite
 embrocating
 evaporate 1
