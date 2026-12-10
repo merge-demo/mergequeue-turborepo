@@ -8215,7 +8215,7 @@ ahush
 avengeress
 antarctalia
 alias
-aleutians
+aleutians 1
 assassins
 alibied
 ambiverts
