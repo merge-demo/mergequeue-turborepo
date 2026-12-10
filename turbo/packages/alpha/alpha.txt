@@ -20114,7 +20114,7 @@ aggur
 auteciousness 1
 arpeggios
 apiologies
-arpents
+arpents 1
 apocholic 1
 ascidia
 antihectic
