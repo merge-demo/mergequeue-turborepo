@@ -3860,7 +3860,7 @@ consultively
 courie
 carbonylene
 chalukyan 1
-carbonimeter 1
+carbonimeter 2
 carbonimide 1
 choultries
 contrastimulant
