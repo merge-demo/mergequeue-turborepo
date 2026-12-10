@@ -6468,7 +6468,7 @@ benzosulfimide
 barbaresque
 benzosulphimide
 barricaders
-botanises
+botanises 1
 bedlamer 1
 behoot 1
 byliner
