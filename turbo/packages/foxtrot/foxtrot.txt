@@ -2913,7 +2913,7 @@ freezed
 foxberries
 fac 1
 floroon
-fenestrato 1
+fenestrato 2
 furloughs
 fungological
 froths
