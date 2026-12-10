@@ -9659,7 +9659,7 @@ eustatic 1
 ensearcher
 espingole
 execrative
-equaling 1
+equaling 2
 editchar
 espino 2
 erythroplastid 1
