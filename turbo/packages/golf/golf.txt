@@ -726,7 +726,7 @@ galvanised
 gawn 1
 gladdest
 grissen 2
-gersdorffite
+gersdorffite 1
 gentianic
 gor
 gentlepeople
