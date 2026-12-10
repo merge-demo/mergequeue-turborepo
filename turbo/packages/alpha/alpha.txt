@@ -15509,7 +15509,7 @@ ardelia 1
 auxochromic
 audivise
 armchaired
-anthracnose 1
+anthracnose 2
 abstracted
 angelot
 actualized 1
