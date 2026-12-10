@@ -9773,7 +9773,7 @@ grutch 2
 galeche
 gumfield
 gitano
-glycidic
+glycidic 1
 grylle 2
 gonothecal
 gobstick
