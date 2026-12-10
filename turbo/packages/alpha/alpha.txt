@@ -9181,7 +9181,7 @@ ammelin
 aeginetic
 almandines
 aldime
-agalactous
+agalactous 1
 antiputrefaction 1
 averter
 accendible
