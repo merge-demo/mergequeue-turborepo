@@ -20275,7 +20275,7 @@ arrogant
 arrogated
 alaloi
 acanthodii
-adorns
+adorns 1
 amateurish 1
 afocal
 anthropomorphization
