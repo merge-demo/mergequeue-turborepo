@@ -478,7 +478,7 @@ akvavit
 antisocialistic
 anglians 1
 agriotes
-abyss
+abyss 1
 abyssopelagic
 actinide
 airstream 1
@@ -13505,7 +13505,7 @@ annihilationist
 annihilationistic
 arrobas
 airproofs
-aerophilatelist
+aerophilatelist 1
 annihilationistical 1
 apophony 1
 airiness
