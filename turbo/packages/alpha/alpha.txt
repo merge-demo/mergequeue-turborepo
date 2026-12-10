@@ -12049,7 +12049,7 @@ anarchies 1
 analyzation
 affrights
 adela 2
-astromancy 1
+astromancy 2
 anarchist
 anarchists
 anarcho
