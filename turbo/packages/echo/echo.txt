@@ -8145,7 +8145,7 @@ entosphere
 elaidinic
 episcopature
 eczemas
-emprosthotonus
+emprosthotonus 1
 extrafascicular
 extrapolated
 endobatholithic 1
