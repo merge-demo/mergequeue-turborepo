@@ -8497,7 +8497,7 @@ erases 1
 elongates
 epuration 1
 exculpable
-euchloric
+euchloric 1
 effectual 1
 englisher
 enwombs
