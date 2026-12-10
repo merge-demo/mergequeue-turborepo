@@ -7106,7 +7106,7 @@ ectosphenotic
 edicts
 engaud 1
 enemy
-exported
+exported 1
 entices 1
 epiplexis
 extrabranchial
