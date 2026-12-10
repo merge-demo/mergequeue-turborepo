@@ -6404,7 +6404,7 @@ finds
 feltman
 foremilk
 fanflower
-footbaths 3
+footbaths 4
 feneration
 forweary 1
 flummery
@@ -7724,7 +7724,7 @@ franciscanism
 favillous
 flabelliform
 forsaker
-foremasts 1
+foremasts 2
 foremean
 fasciately 1
 fenouillette
