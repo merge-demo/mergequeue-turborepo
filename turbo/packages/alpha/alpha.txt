@@ -16970,7 +16970,7 @@ amulet 1
 aplitic 1
 angering
 aplodontiidae
-aplomb
+aplomb 1
 amygdaliferous
 astond
 agglutinating
