@@ -12388,7 +12388,7 @@ eryon
 etalage
 essencing
 electrolyze
-earn
+earn 1
 estriol 1
 encephalology
 ephemerida 1
