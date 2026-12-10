@@ -14421,7 +14421,7 @@ dolicholus 1
 divaricator
 doubtable
 divebomb
-divellent
+divellent 1
 downstage
 dorsoapical
 dispireme
