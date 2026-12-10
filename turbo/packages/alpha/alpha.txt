@@ -14401,7 +14401,7 @@ acolyte
 anthotaxis
 andries
 analgetic
-aranga
+aranga 1
 allocations
 assortatively 1
 anisocycle 1
