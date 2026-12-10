@@ -1120,7 +1120,7 @@ gallants
 gwyniad 1
 granet
 giddier
-grotesco
+grotesco 1
 grope
 galatic 2
 gastrointestinal 2
