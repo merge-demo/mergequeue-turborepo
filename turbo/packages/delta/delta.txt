@@ -3133,7 +3133,7 @@ diffusimeter
 draughtily
 defecting 1
 dezincified 1
-distaff
+distaff 1
 doltishness
 depolarizes
 dimitting
