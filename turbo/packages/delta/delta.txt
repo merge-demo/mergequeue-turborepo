@@ -17985,7 +17985,7 @@ dulcamara 1
 dhal
 diverticulum 2
 dispersedly
-dulce
+dulce 1
 disquietedly 2
 desulphurising 2
 dulcetly
