@@ -1794,7 +1794,7 @@ earplugs
 excrement
 embrutes
 ecphova 1
-epigonism
+epigonism 1
 enfranch
 eyespots 1
 excandescency 3
