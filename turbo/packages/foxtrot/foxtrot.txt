@@ -1229,7 +1229,7 @@ frigidity
 fenders 2
 flexural
 flinched
-furious 1
+furious 2
 fatuities
 feodatory 1
 freieslebenite
