@@ -12482,7 +12482,7 @@ ethicality 1
 exilement 2
 escalading
 exility 1
-evened
+evened 1
 exanthem
 educatory
 enneadic
