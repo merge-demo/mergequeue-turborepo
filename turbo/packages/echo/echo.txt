@@ -11097,7 +11097,7 @@ exigent
 euterpean
 enactments 2
 eutexia 1
-exquisitively
+exquisitively 1
 enwreathing 1
 eiderdown
 erotetic
