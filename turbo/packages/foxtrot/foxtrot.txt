@@ -4561,7 +4561,7 @@ faithfulness
 flattest
 frictionize
 frutices
-flisk
+flisk 1
 flaunted
 fossilized
 fool 2

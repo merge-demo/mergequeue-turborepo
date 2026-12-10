@@ -16322,7 +16322,7 @@ dainteth 1
 deplored
 dedolency
 derelinquendi
-diarchy
+diarchy 1
 drubs
 duratives
 dorothy 1
