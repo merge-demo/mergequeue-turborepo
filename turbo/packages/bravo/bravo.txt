@@ -11544,7 +11544,7 @@ blufter
 bluggy 1
 bispore 2
 bethwack 2
-bombload
+bombload 1
 blumes
 benighting 1
 blunderbuss 1
