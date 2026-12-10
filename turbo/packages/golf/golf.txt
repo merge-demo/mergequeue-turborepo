@@ -621,7 +621,7 @@ gemmiparously 1
 glassed
 gnaphalioid
 gallisin
-gunslingers
+gunslingers 1
 gillie 1
 geophysicist 1
 gigartina
