@@ -8285,7 +8285,7 @@ glod 1
 greffotome 1
 gephyrocercy 1
 glacon
-gazelle
+gazelle 1
 gilenyer
 gregos
 greenslade
