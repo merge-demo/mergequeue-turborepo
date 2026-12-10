@@ -8281,7 +8281,7 @@ grucche
 greyness
 guha
 gynaecia 1
-glod
+glod 1
 greffotome 1
 gephyrocercy 1
 glacon
