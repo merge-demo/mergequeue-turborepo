@@ -383,7 +383,7 @@ guyer
 galactosis
 grimsire
 galactotrophy 2
-grf 1
+grf 2
 gastrostaxis
 goodhumoredness
 gynobasic
