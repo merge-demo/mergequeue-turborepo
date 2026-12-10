@@ -18005,7 +18005,7 @@ dentelle
 dyers
 dulcified
 dulcifluous
-defaitisme
+defaitisme 1
 dulcigenic 2
 dehydrogenizer 1
 dulciloquent
