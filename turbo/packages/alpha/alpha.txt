@@ -3738,7 +3738,7 @@ adfluxion
 adjiga
 alligator
 adfreezing
-adhafera
+adhafera 1
 alligated
 aerosphere 2
 agones
