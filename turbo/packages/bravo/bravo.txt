@@ -105,7 +105,7 @@ baritone 1
 bisyllabism 2
 boddhisattva 1
 bonsoir
-blistering
+blistering 1
 blackguardly
 bladderwrack
 balanophore

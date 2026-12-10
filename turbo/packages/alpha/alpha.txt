@@ -3661,7 +3661,7 @@ arcula
 animalist
 adenopharyngeal
 adenophlegmon 1
-appulsively
+appulsively 1
 antestature 1
 adenophora
 abscissas 1
