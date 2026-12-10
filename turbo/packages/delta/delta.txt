@@ -5714,7 +5714,7 @@ demonomancy
 dissipatedly 1
 dewer 1
 discrepancy
-disoxygenate
+disoxygenate 1
 dainties
 dialog
 datableness
