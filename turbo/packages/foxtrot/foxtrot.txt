@@ -8639,7 +8639,7 @@ flaunters
 fryers
 furicane 1
 flapless 3
-fathomable 1
+fathomable 2
 forthgaze 1
 forthgo
 fustiest
