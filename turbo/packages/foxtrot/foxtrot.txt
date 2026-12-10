@@ -2562,7 +2562,7 @@ fluidification
 firefanging
 finding
 finlike 1
-faddishness 1
+faddishness 2
 feinting
 fumes 2
 forechase 1
