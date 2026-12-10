@@ -8725,7 +8725,7 @@ employee
 equitative 1
 electrican
 experimentator
-entone
+entone 1
 eluted
 erythroclasis
 euphemisms

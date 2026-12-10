@@ -11021,7 +11021,7 @@ frankability 1
 fasciculi
 fortilage
 fordable
-foresignify
+foresignify 1
 feuillemorte
 funkia 1
 floodlight
