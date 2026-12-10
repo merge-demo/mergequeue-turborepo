@@ -8623,7 +8623,7 @@ grizzliness 1
 groynes
 gapeseed
 greatness 2
-greave
+greave 1
 gapers
 gavelet
 gisel
