@@ -7222,7 +7222,7 @@ deteriorating 1
 deterioration
 deuce 2
 data
-dear
+dear 1
 dicyan 1
 diamondlike 1
 dreamily
