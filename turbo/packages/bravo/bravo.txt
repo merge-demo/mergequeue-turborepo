@@ -5006,7 +5006,7 @@ baculere
 bucconidae
 beylik 1
 bemoaning 1
-beerhouse
+beerhouse 1
 beerhouses
 breech
 breastband
