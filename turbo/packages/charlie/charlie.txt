@@ -8391,7 +8391,7 @@ cradock
 conscientiously
 chamfron 1
 chamian
-chamisal
+chamisal 1
 chamise
 chamises
 chamiso
