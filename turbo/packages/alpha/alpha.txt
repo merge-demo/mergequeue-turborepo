@@ -10093,7 +10093,7 @@ ambivalence
 aiger
 ambiversion
 ambivert
-arrect 1
+arrect 2
 amble 1
 apanteles
 anthropomorphitical

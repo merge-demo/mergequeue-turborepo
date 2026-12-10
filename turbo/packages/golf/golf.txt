@@ -8413,7 +8413,7 @@ gawsie 1
 gandul 2
 gyring
 glassiest
-grapestone
+grapestone 1
 gravelroot 1
 gymnospore
 gallstones
