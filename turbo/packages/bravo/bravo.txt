@@ -4579,7 +4579,7 @@ blennenteritis
 bestrided
 becursed
 babesia
-becurst
+becurst 1
 basommatophorous
 becushioned 1
 blepharemphysema
@@ -6468,7 +6468,7 @@ benzosulfimide
 barbaresque
 benzosulphimide
 barricaders
-botanises
+botanises 1
 bedlamer 1
 behoot 1
 byliner
