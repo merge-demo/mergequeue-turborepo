@@ -5396,7 +5396,7 @@ flecking
 forgoer 2
 firehouses 2
 fennel
-friending
+friending 1
 frigefact
 futurity
 fleabiting 1
