@@ -5193,7 +5193,7 @@ gamecraft
 garten
 gentilic
 gammer
-gawkier
+gawkier 1
 genial 3
 grenade
 goatish 1
