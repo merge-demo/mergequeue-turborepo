@@ -6454,7 +6454,7 @@ grutches
 goaltenders
 georgiadesite
 growly
-glaciologist
+glaciologist 1
 germinatively 2
 gonapophysial
 gabert
