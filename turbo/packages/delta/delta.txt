@@ -14723,7 +14723,7 @@ dhurrie 1
 dobby
 doby
 distender
-disposableness 1
+disposableness 2
 doblon
 dissymmettric
 dobos 1
