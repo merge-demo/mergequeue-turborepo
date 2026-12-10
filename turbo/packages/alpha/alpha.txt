@@ -9103,7 +9103,7 @@ alcahest
 alloxan
 absterged 1
 astrolater
-alloxans
+alloxans 1
 arsenicalism
 alloxantin
 alloxuraemia

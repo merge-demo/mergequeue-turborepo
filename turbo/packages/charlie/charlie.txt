@@ -10800,7 +10800,7 @@ coped 2
 confusers
 ceorls
 chinoleine
-chinoline
+chinoline 1
 clowring 2
 chinologist 1
 chinone
