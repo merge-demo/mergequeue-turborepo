@@ -14253,7 +14253,7 @@ ancipitous 3
 assortive
 afflatuses
 acerathere
-asepticize
+asepticize 1
 argilliferous
 acephal
 aptitudinal
