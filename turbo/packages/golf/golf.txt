@@ -2477,7 +2477,7 @@ gnathidium
 girt
 gillflirt 1
 grief
-geodynamic
+geodynamic 1
 glandules 1
 goading 1
 grewia
