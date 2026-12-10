@@ -2529,7 +2529,7 @@ filamentule 1
 freet
 freebee
 freeboot
-fem
+fem 1
 functionalistic 2
 foresightful
 falerno
