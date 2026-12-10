@@ -1500,7 +1500,7 @@ faucre 1
 fishmeal
 fairgoer
 fila
-flutings
+flutings 1
 fetcher
 furibund 1
 furanose
