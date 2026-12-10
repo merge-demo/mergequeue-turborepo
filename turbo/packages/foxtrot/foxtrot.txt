@@ -10011,7 +10011,7 @@ fegary 2
 flexitime
 finicky 1
 fowlpox
-fopped
+fopped 1
 flenching
 frillily 1
 falderal 1

@@ -13880,7 +13880,7 @@ euphenic
 excoriation
 emandibulate
 extraparental 1
-encyst 1
+encyst 2
 endgame
 extraneity
 ethiop 1
