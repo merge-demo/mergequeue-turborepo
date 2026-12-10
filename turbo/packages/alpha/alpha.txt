@@ -8708,7 +8708,7 @@ alternationist
 allelomorphic
 allelotropy
 allelotropic
-attendantly
+attendantly 1
 allelotropism
 alleluia
 applesauce 1
@@ -16109,7 +16109,7 @@ aerospace
 acerb
 abets
 arbitraries
-autolyzing
+autolyzing 1
 acrididae
 argumentatious 1
 annealing
