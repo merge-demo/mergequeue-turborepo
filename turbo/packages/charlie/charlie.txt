@@ -1896,7 +1896,7 @@ confectory 1
 cambodian
 calotte
 camboge
-cliffed
+cliffed 1
 contraposing
 camboose
 cambouis
