@@ -6326,7 +6326,7 @@ euchred
 ensphered
 eyespot 1
 enseal 1
-embryotegae
+embryotegae 1
 estancias
 esophoric
 extrovertish
