@@ -2896,7 +2896,7 @@ glazes 1
 grapy
 gaincope 1
 gomphoses
-gastrorrhagia 1
+gastrorrhagia 2
 gruesomeness
 gayety 1
 gadders
@@ -4524,7 +4524,7 @@ gilim
 gobbledygook 1
 graphometry
 glim
-galloper
+galloper 1
 goobers
 germane 1
 gagger
