@@ -3236,7 +3236,7 @@ fortieths 1
 foochowese
 ftnerr
 freehearted
-fluorinate
+fluorinate 1
 fittit 2
 foreknowledge
 freestanding
