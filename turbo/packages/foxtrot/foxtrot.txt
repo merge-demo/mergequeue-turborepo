@@ -5888,7 +5888,7 @@ frangent
 formlessness
 flockwise
 ferruginate
-fusibility
+fusibility 1
 flocs 1
 facilely
 folliculosis 1
@@ -8639,7 +8639,7 @@ flaunters
 fryers
 furicane 1
 flapless 3
-fathomable 1
+fathomable 2
 forthgaze 1
 forthgo
 fustiest
