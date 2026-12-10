@@ -7607,7 +7607,7 @@ gyal
 glossoepiglottic
 gunkholing 1
 gleamiest 1
-ghoster
+ghoster 1
 gears 2
 glancingly
 guenons 1
