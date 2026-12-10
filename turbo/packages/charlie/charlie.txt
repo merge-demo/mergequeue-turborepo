@@ -6697,7 +6697,7 @@ chevrons
 comiakin
 celebratedly
 celebrater
-celebrates
+celebrates 1
 celebrationis 1
 convallamarin
 cardiocirrhosis
