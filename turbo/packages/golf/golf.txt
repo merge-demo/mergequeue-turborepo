@@ -6933,7 +6933,7 @@ gwantus 2
 goofah
 gip
 guaiac 2
-greystone
+greystone 1
 gebanga
 gauntries
 gushiest
