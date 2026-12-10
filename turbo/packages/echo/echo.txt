@@ -12136,7 +12136,7 @@ elegiac
 ensorcerize
 erpetologist
 eg
-eyelike
+eyelike 1
 epural
 excursionist
 excurvated 1
