@@ -6240,7 +6240,7 @@ erecter 1
 endplate
 excipule
 epistapedial
-eelcatcher
+eelcatcher 1
 elimination 1
 evasively
 electrofishing
