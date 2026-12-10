@@ -12159,7 +12159,7 @@ excusably 1
 enswathing
 emblazes
 ethaldehyde
-electric
+electric 1
 exostome 1
 embrittlement 1
 embergoose 1
