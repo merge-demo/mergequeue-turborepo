@@ -21487,7 +21487,7 @@ anthrol 1
 attrib 1
 associationist
 abdicating
-asperly
+asperly 1
 acupuncturation 1
 appendicostomy
 amphiprostyle
