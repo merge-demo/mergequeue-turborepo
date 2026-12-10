@@ -2485,7 +2485,7 @@ fordo
 furnishness
 fencibles
 feck
-flavic
+flavic 1
 fluophosphate 1
 freightage
 fawningness
