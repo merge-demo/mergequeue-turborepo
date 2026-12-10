@@ -9853,7 +9853,7 @@ goodliest
 growth 1
 gastrochaena
 ghrush 1
-gladdens 1
+gladdens 2
 gerygone
 gadget 2
 garble 1
