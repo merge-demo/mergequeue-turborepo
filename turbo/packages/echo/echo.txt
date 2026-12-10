@@ -5828,7 +5828,7 @@ etherizing
 efficace
 electrovalency 1
 exfoliation
-erlkings
+erlkings 1
 epicele 1
 extrinsic 1
 eluants
