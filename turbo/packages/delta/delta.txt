@@ -16381,7 +16381,7 @@ downtrampling
 downtreading 1
 dicynodont
 disserviceable 1
-detray
+detray 1
 downturn
 downturns
 domy
