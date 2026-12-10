@@ -6847,7 +6847,7 @@ gitterns
 guttiferae
 gehenna 1
 guglio
-gangliomata 1
+gangliomata 2
 graftonite
 gammacismus
 groundspeed
