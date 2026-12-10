@@ -3837,7 +3837,7 @@ filiopietistic 1
 forgiveable 1
 fungistat 1
 flavanthrene
-forjudging
+forjudging 1
 favous
 fimbriating 1
 farcer 1
