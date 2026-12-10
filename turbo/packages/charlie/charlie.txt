@@ -13289,7 +13289,7 @@ candlestand
 cyclopentene
 cohabit
 cajanus
-cyclophoria
+cyclophoria 1
 chrysid
 counterlife
 cyclophosphamide 1
