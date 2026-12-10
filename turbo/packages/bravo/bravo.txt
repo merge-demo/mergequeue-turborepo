@@ -2725,7 +2725,7 @@ betweenbrain 1
 beelzebub
 barneys
 bourr
-beefiness
+beefiness 1
 britannian
 barnyard
 beastings
