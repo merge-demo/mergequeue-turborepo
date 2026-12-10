@@ -7557,7 +7557,7 @@ foredoomer
 fgn
 fructuarius 2
 funiculus 1
-fanciers
+fanciers 1
 flintworker
 frizzes
 foreshadow 1
