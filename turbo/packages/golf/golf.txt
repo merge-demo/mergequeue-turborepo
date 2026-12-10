@@ -2512,7 +2512,7 @@ giggled 1
 groundlessness
 gymnasium
 genderless
-goshdarn 2
+goshdarn 3
 gremiale 2
 gamogeny
 graven
