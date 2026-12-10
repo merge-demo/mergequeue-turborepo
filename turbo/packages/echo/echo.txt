@@ -7802,7 +7802,7 @@ ectodynamomorphic
 extenuation
 echolalia
 exodermis
-edmund 1
+edmund 2
 empirical
 equimodal
 endopoditic
