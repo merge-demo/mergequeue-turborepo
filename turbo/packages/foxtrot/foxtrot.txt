@@ -8538,7 +8538,7 @@ forest
 feigner
 fossilize
 fornicatrix
-fieldman
+fieldman 1
 frameshift
 fullfil
 fissionable 1
