@@ -18442,7 +18442,7 @@ diagometer
 disulphuret 1
 disodic
 dirdum
-desacralize
+desacralize 1
 downsman
 dints
 demerge 1
