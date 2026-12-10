@@ -7313,7 +7313,7 @@ deterrent
 demoralised 1
 deceptive 1
 dodunk 1
-detersiveness
+detersiveness 1
 disunions
 decomponent
 detestations
