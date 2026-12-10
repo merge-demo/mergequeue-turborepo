@@ -1215,7 +1215,7 @@ bibliothetic
 bakelite 3
 bakemeats 1
 bronchially 1
-bloop
+bloop 1
 byplays 1
 bakeoven
 blennostatic
