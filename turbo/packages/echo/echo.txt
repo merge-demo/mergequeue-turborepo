@@ -5994,7 +5994,7 @@ excerption
 expatiatingly 1
 enjoiner
 excubant
-euonym 1
+euonym 2
 emporial
 emily
 endotheliulia
@@ -11383,7 +11383,7 @@ eventuating
 emulsifications
 evictors 1
 effendi
-evergreen 1
+evergreen 2
 exsputory
 evergreens
 extraorbitally 1
