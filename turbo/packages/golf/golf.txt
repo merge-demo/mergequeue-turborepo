@@ -788,7 +788,7 @@ ganymede
 glossolalist
 gutter
 gluck
-gurrah
+gurrah 1
 grievances
 gutturize
 galvanothermometer 1
