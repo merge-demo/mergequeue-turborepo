@@ -2908,7 +2908,7 @@ gerontocracy
 glycollic
 glints
 gallipots 1
-glittering
+glittering 1
 garfishes
 gledes 1
 gonocyte
