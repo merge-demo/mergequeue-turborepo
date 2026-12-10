@@ -9586,7 +9586,7 @@ gowns
 gutteral 1
 gr
 glaucophanization
-gallize
+gallize 1
 goniodorididae
 glassite 1
 gagroot 1
