@@ -3071,7 +3071,7 @@ bliest
 burlesks
 breathy
 bilabial
-balsaming
+balsaming 1
 brigantine
 baruch
 bitten
