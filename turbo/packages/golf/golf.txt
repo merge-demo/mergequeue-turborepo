@@ -8647,7 +8647,7 @@ gritty 2
 gres
 gymnosoph
 garlands
-galerum 1
+galerum 2
 gawkishly 1
 gree
 glean 1
