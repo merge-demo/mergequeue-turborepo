@@ -15157,7 +15157,7 @@ buccinae
 baronduki 1
 beqwete
 boar 2
-bogier
+bogier 1
 baw
 baldicoot
 bronchotyphoid
