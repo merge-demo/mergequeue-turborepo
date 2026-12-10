@@ -10377,7 +10377,7 @@ emperorship 2
 epiphysial
 ethologists
 euphonical
-expediently
+expediently 1
 edulcorator 2
 eruct
 edmond
