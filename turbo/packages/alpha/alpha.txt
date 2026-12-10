@@ -18365,7 +18365,7 @@ amphiploid
 antrotome
 albuginaceae
 agromyzidae
-adcraft
+adcraft 1
 anosognosia
 araire
 amphigory 1
