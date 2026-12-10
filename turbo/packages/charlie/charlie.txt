@@ -151,7 +151,7 @@ changeabout
 cablese
 cablet
 calculability 1
-cabling
+cabling 1
 contentiousness
 campmaster
 canakins
@@ -2480,7 +2480,7 @@ cabalists
 candid
 canadianization
 copperish
-conject
+conject 1
 candidacy
 candidacies
 collinal

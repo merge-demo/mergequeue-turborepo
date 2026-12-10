@@ -3561,7 +3561,7 @@ epithecial 1
 ethanamide 1
 eschewance
 extortionary 1
-eponyms
+eponyms 1
 epigonus
 entrefer
 embolize
@@ -9551,7 +9551,7 @@ ergastoplasmic
 enchytraeidae
 emigree 3
 euchromatic
-encincture
+encincture 1
 eskimoized 1
 electrolysed
 enthalpy 1
