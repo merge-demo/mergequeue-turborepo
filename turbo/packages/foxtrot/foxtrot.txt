@@ -11239,7 +11239,7 @@ funiculars
 funiform 1
 fount 1
 fustians 2
-flashcubes
+flashcubes 1
 fabricative
 flexuosities 1
 ferned
