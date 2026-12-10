@@ -2839,7 +2839,7 @@ conservatrix
 cadesse
 canonicals 1
 condiddled
-countercharge 1
+countercharge 2
 canonisation
 cadaverine
 canonised
