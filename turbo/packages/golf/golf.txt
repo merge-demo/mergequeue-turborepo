@@ -9567,7 +9567,7 @@ gogmagog
 gravelike
 gobbed 2
 gossiphood 3
-gujrati
+gujrati 1
 geographism
 galley 1
 glandula
