@@ -14816,7 +14816,7 @@ decidua
 docs 1
 doctor 1
 dumontite
-doctored
+doctored 1
 deservingly
 doctorfishes 1
 decomponible
