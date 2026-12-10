@@ -5987,7 +5987,7 @@ geminative 3
 guard 1
 gingerly
 goodwilly 1
-geranium
+geranium 1
 gamier
 gelatinously
 griffinesque
