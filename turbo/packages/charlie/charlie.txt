@@ -29855,7 +29855,7 @@ cerianthid
 compatience 1
 columellar
 cowslipped 1
-candys
+candys 1
 callow 1
 chronogrammatist
 crossbeam
