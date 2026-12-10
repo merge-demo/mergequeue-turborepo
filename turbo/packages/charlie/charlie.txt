@@ -2480,7 +2480,7 @@ cabalists
 candid
 canadianization
 copperish
-conject
+conject 1
 candidacy
 candidacies
 collinal
