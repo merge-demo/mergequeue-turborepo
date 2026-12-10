@@ -17293,7 +17293,7 @@ aport
 albumimeter
 aportlast 1
 aposaturnium
-aposia
+aposia 1
 aposiopesis
 aposiopetic
 americanize
