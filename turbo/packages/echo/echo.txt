@@ -11171,7 +11171,7 @@ etuis
 elver
 extatic
 evanescible
-evanescing 1
+evanescing 2
 eonism
 exorbitancy
 expilation
