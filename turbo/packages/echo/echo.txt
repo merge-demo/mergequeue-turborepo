@@ -4121,7 +4121,7 @@ epitonic 1
 electrorefine 1
 emplecton
 employability
-evenly
+evenly 1
 electrovalence
 employe
 etamin
