@@ -6767,7 +6767,7 @@ ghazi
 gonococci 1
 glossopharyngeus 1
 gratuitous
-granogabbro
+granogabbro 1
 gregarinida
 gonococcocci
 gonopore
