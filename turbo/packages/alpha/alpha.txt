@@ -17304,7 +17304,7 @@ anglicization 1
 ayins
 apositia
 antisensuality
-acidimetric
+acidimetric 1
 afterdate
 amli
 antisiphonal
