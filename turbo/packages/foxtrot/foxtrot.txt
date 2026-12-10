@@ -5888,7 +5888,7 @@ frangent
 formlessness
 flockwise
 ferruginate
-fusibility
+fusibility 1
 flocs 1
 facilely
 folliculosis 1
