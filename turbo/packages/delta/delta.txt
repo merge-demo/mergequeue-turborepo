@@ -15157,7 +15157,7 @@ doing
 discopodous
 dotish 1
 doitkin
-dojigger
+dojigger 1
 deprogramming
 debituminization
 doketic
