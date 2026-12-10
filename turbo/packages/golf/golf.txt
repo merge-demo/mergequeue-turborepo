@@ -8590,7 +8590,7 @@ glomus 1
 gimbaling
 guider
 glyceridic
-grauwacke
+grauwacke 1
 greeds
 glutaminase
 gerrymanderer
