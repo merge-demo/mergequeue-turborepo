@@ -3019,7 +3019,7 @@ eudora
 extraclaustral 1
 elysiidae
 elisor 1
-elissa
+elissa 1
 expeditor
 eyereach
 ebenezer
