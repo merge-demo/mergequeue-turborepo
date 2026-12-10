@@ -4524,7 +4524,7 @@ gilim
 gobbledygook 1
 graphometry
 glim
-galloper
+galloper 1
 goobers
 germane 1
 gagger
