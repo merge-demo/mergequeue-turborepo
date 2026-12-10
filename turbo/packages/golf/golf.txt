@@ -1748,7 +1748,7 @@ grivation
 glacify 1
 geodesic
 guaiacolize
-geoffrey
+geoffrey 1
 groupoids
 gastropneumonic
 governmentish
