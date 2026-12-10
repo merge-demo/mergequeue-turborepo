@@ -3780,7 +3780,7 @@ flawiest 2
 ferroconcretor
 fraterniser
 flyflap 1
-freon
+freon 1
 ferritization 1
 frizzliest 1
 fistulate
