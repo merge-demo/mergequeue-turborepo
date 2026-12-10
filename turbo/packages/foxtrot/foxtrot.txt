@@ -814,7 +814,7 @@ floosy
 fustanelle
 familiarizes 2
 fantasticalness 1
-forcible
+forcible 1
 flautists
 frisk
 fowl
