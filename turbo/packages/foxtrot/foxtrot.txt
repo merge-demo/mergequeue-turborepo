@@ -3422,7 +3422,7 @@ foreside
 fieriness
 fummle 1
 fierte
-fifed 1
+fifed 2
 flerried
 frontals
 feminising
