@@ -6417,7 +6417,7 @@ agrostemma 1
 acrogamy
 agrostography 1
 algesthesis
-agrostologic
+agrostologic 1
 antiresonance
 amorado 2
 attempering
