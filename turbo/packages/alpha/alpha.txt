@@ -4196,7 +4196,7 @@ agin
 adopting
 adopted 1
 anthrax
-astronomic
+astronomic 1
 atloaxoid
 appliqueing
 arthrodire
