@@ -6398,7 +6398,7 @@ goburra 1
 glucidic
 gauntleting
 grouselike
-gregorian 1
+gregorian 2
 grandeeship 1
 geneses
 gallivanted
