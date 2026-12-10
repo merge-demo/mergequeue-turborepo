@@ -4738,7 +4738,7 @@ gal
 gizzern
 glycogenize
 gjedost 1
-gastropleuritis
+gastropleuritis 1
 gyniatrics
 gravedo
 gonytheca
