@@ -7454,7 +7454,7 @@ grapplement 1
 gomerals 1
 gasconaded
 gists
-geodesy
+geodesy 1
 gimleting
 gades 1
 groundwater
