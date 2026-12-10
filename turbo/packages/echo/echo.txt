@@ -783,7 +783,7 @@ extramedullary
 eolotropic 1
 emotionalization
 electrobus 2
-encaged 1
+encaged 2
 envolume
 exadverso
 endosulfan
