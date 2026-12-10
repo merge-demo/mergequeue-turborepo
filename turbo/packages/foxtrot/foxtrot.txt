@@ -4701,7 +4701,7 @@ fictation
 frumentarious 2
 flabbergast 1
 forkfuls
-fougue
+fougue 1
 feathermonger 1
 fratchety
 fijian 2
@@ -11021,7 +11021,7 @@ frankability 1
 fasciculi
 fortilage
 fordable
-foresignify
+foresignify 1
 feuillemorte
 funkia 1
 floodlight
