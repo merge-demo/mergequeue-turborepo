@@ -11739,7 +11739,7 @@ anaerobium
 avanti 1
 anaphylactic
 angulating 1
-anaesthesis
+anaesthesis 1
 abeltree
 appearanced
 anaesthetically
