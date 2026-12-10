@@ -9838,7 +9838,7 @@ barleymow
 bloviated
 beja
 bistriate
-bombardment
+bombardment 1
 beddable 2
 breeze
 brachypleural
