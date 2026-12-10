@@ -8529,7 +8529,7 @@ elain 1
 esoterically 1
 eupnea 1
 exsufflicate
-esophagotome
+esophagotome 1
 equatable
 epiphanised 1
 eudaemons
