@@ -3099,7 +3099,7 @@ groaned
 geophilid 1
 galvanoscopic 1
 granula
-gymnasisia
+gymnasisia 1
 gelatinity
 grassie
 gumdrops
