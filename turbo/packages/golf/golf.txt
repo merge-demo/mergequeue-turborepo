@@ -5302,7 +5302,7 @@ granulite 1
 gunplays
 glazework
 gutting 1
-guanajuatite
+guanajuatite 1
 geckoid
 gruelings
 gingal 2
