@@ -4814,7 +4814,7 @@ gladiatorial
 gagelike 2
 gatherer 1
 growlingly 1
-gunnysack
+gunnysack 1
 gunnen
 gaff
 gallybagger 1
