@@ -478,7 +478,7 @@ akvavit
 antisocialistic
 anglians 1
 agriotes
-abyss
+abyss 1
 abyssopelagic
 actinide
 airstream 1
