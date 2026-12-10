@@ -11030,7 +11030,7 @@ fusuma
 farmery 2
 forcipate
 fatalists
-falafel
+falafel 1
 fumets
 fumiest
 fluoroscope
