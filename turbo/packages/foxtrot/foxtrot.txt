@@ -6229,7 +6229,7 @@ fashioner
 fluxer
 forewisdom
 fingerwork
-frisian
+frisian 1
 fluidist 1
 ferroconcrete
 firers 1
