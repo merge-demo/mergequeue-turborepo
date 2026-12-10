@@ -13006,7 +13006,7 @@ appearance
 adulterator
 astrer
 aquilinity
-assimilable 2
+assimilable 3
 athelings
 alkalisable 1
 angareeb
