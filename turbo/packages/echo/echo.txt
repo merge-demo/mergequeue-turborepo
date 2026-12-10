@@ -3264,7 +3264,7 @@ euphonize
 ethopoeia 1
 ellwand 1
 eludes 1
-ermitophobia
+ermitophobia 1
 empathizes
 empiriological 1
 eyehooks
