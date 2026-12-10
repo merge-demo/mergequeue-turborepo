@@ -1402,7 +1402,7 @@ antibacteriolytic
 acceptress 1
 accepts
 attractants
-apellous
+apellous 1
 aproned
 accessary 1
 accessaries
