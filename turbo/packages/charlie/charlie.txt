@@ -12010,7 +12010,7 @@ chorographically
 coronene
 choroidoretinitis
 choroids
-chorology 1
+chorology 2
 cylloses
 coheres
 choromanic
