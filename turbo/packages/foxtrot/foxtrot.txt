@@ -10612,7 +10612,7 @@ finement
 fulgent
 fuddler
 foiling
-foilsman
+foilsman 1
 filaceous
 fringillaceous 1
 fusht 1
