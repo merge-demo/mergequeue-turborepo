@@ -2564,7 +2564,7 @@ finding
 finlike 1
 faddishness 1
 feinting
-fumes 1
+fumes 2
 forechase 1
 fogramity
 flongs
