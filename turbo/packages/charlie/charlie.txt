@@ -29157,7 +29157,7 @@ cranioscopist
 cotillons
 cryoconite 1
 cryogeny 1
-chevise
+chevise 1
 callidity 1
 cradleside
 cryogenics
