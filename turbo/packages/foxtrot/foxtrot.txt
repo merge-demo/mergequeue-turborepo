@@ -9338,7 +9338,7 @@ fardh
 frayne 1
 functionary
 fettled
-fastenings
+fastenings 1
 frisbee 1
 fowk 1
 frails
