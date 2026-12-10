@@ -4342,7 +4342,7 @@ forgetter
 forewomen 1
 foresleeve
 finagle
-feebler 1
+feebler 2
 filthless 1
 foraramina 1
 fylfots 1
