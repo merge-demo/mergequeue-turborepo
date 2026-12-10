@@ -29964,7 +29964,7 @@ cambricleaf
 catapan
 crisle
 crosswiseness
-cajoler
+cajoler 1
 crotal
 crotalic
 coextend
