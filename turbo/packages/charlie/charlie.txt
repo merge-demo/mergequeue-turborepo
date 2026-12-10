@@ -25821,7 +25821,7 @@ corrosivity
 colophonate
 corrugant 1
 corrugate
-corrugated
+corrugated 1
 cataphoric
 corrugator
 cadelle
