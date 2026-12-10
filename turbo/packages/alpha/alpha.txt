@@ -19275,7 +19275,7 @@ arecoline
 ared
 airbuses
 arefact
-areg
+areg 1
 armchair
 arena 1
 annam
