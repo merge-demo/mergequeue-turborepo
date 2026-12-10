@@ -6006,7 +6006,7 @@ anemophilous 2
 anachronistic
 anticommunistic
 archt
-actinomycetal
+actinomycetal 1
 aggroupment
 aghan
 aghas
