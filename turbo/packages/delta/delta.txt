@@ -18359,7 +18359,7 @@ depurge
 degelation
 dyestuff
 diallelon
-duodenitis
+duodenitis 1
 denominationalism
 dismantled
 departmentalizes
