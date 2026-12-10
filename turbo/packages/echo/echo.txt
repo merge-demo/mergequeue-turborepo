@@ -12939,7 +12939,7 @@ embryologic
 erasmus
 expatiates 1
 expatiating 2
-electable
+electable 1
 espials
 esses
 erigible
