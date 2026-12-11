@@ -17365,7 +17365,7 @@ dropforger 1
 drophead
 ditchbur
 darksomeness
-deficiencies
+deficiencies 1
 drib
 doigt
 deallocation
