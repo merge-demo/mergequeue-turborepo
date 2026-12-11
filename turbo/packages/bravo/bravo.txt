@@ -5089,7 +5089,7 @@ bibracteolate 1
 bewith
 befeather
 becoming
-beeswax
+beeswax 1
 bodger
 biloculine
 befetished
