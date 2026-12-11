@@ -3046,7 +3046,7 @@ danes
 dentiscalp
 designated 1
 degradand 1
-delightfully
+delightfully 1
 disagrees
 defaces
 disennoble 1
