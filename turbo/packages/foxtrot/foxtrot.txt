@@ -618,7 +618,7 @@ frighter
 fragaria
 flocculous
 fragrances
-fawnskin
+fawnskin 1
 fleshes 1
 forehand 2
 farrantly
