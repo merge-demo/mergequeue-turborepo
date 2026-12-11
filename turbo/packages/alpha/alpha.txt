@@ -15290,7 +15290,7 @@ antigravity
 antigrowth
 affectible 1
 anatomizes
-aminosis
+aminosis 1
 antihalation
 alcantarines 1
 aglycone

@@ -6565,7 +6565,7 @@ good
 gurglets
 galipidine
 glossological 2
-gentleship
+gentleship 1
 glossary 1
 gangsterism 1
 gelly
