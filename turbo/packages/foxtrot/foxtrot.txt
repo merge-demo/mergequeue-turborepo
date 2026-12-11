@@ -7283,7 +7283,7 @@ foram 1
 fronds
 fearnaught
 frampold
-favour 1
+favour 2
 febricant
 fulcrum
 feathered 2
