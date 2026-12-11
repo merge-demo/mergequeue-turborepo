@@ -10457,7 +10457,7 @@ dipneust
 dismortgaged
 dimyarian 2
 dispost 1
-deprivative
+deprivative 1
 diphthongation 2
 dilutedness
 dendrodra
