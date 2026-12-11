@@ -682,7 +682,7 @@ dampness
 dextrosuria
 digestory
 deans
-despairs 1
+despairs 2
 dampproofing 1
 doumaist 1
 distend
