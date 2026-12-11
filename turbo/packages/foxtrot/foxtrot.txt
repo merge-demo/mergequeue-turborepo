@@ -598,7 +598,7 @@ floorless 1
 fellon
 foreknows
 forpet
-fossilisation 1
+fossilisation 2
 forints 1
 feasted
 fourchette 1
