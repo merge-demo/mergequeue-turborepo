@@ -526,7 +526,7 @@ abjurers 1
 abkari
 amerism
 ashtrays
-abl
+abl 1
 asperities
 ablated
 ablates
@@ -21989,7 +21989,7 @@ assuade
 astrologer
 alectoropodous
 anthropic 1
-antiphagocytic
+antiphagocytic 1
 anglification
 attestator
 arterin 2
