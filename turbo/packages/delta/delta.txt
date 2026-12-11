@@ -11365,7 +11365,7 @@ disciplinarians
 deponing
 deemster
 disquieten 1
-dollie
+dollie 1
 disobey
 disciplinarily 1
 distrouser
