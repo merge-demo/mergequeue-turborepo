@@ -2220,7 +2220,7 @@ freshmanhood
 fikie
 fiscus
 firebombs 1
-fuliguline
+fuliguline 1
 freezing 1
 flatcars
 ferrara 2
