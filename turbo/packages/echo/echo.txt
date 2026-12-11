@@ -5646,7 +5646,7 @@ enforth
 estrangle
 eigenvalue 1
 epithi 1
-exhibitorial
+exhibitorial 1
 eschewing
 exquisitism
 enframed 1
