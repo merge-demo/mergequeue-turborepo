@@ -4540,7 +4540,7 @@ galionji
 gleemen 1
 galopade
 generater
-gallovidian
+gallovidian 1
 gambs 2
 gravegarth 1
 glossoid
