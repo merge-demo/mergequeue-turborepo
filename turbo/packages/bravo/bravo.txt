@@ -14563,7 +14563,7 @@ branchiopoda
 branner
 baktun
 bonding
-belugite
+belugite 1
 bedumbed 1
 branchiostoma
 biosociology
