@@ -12705,7 +12705,7 @@ electromyographical 1
 exodontics 1
 estrogenically
 etoffe
-exonian
+exonian 1
 exonerator 1
 eudiometer 1
 elmer

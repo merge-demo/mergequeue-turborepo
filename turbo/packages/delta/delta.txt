@@ -4021,7 +4021,7 @@ disobeyed
 delieret
 degrain 1
 despicably 1
-divaricate
+divaricate 1
 dealerships
 domestication
 delightfulness
