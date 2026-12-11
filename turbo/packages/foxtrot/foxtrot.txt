@@ -10872,7 +10872,7 @@ frisky 2
 flagitiously 2
 forwore
 fabledom
-fulgidity
+fulgidity 1
 fantasizing
 footholds 1
 fallings
