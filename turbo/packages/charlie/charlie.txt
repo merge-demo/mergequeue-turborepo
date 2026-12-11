@@ -15005,7 +15005,7 @@ civilness
 crowing
 civism
 civisms
-chloralizing
+chloralizing 1
 civitan
 coxalgic
 capillose
@@ -18695,7 +18695,7 @@ crystallology
 cokuloris
 colaborer
 collectively
-colacobioses
+colacobioses 1
 currishly 1
 cubbyyew
 colacobiosis

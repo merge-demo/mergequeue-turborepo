@@ -1872,7 +1872,7 @@ befogging 2
 barkinji 1
 bandfile
 bandh 1
-burdon
+burdon 1
 babroot
 brownism
 blobbiness
