@@ -6714,7 +6714,7 @@ fleece
 feering
 foresworn 1
 foiter
-frayed
+frayed 1
 fried 1
 fronded
 fissate
