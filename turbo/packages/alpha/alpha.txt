@@ -15243,7 +15243,7 @@ antifriction
 antifrost
 amblotic
 antifungal 1
-ataentsic 1
+ataentsic 2
 albertinian
 androcratic 1
 antigalactagogue
