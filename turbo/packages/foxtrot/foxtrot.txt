@@ -7790,7 +7790,7 @@ fleamy
 fashionableness
 felonwood 1
 fowlerite
-fritterers
+fritterers 1
 foreordinate 1
 floridian
 forespent
