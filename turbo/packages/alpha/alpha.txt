@@ -10503,7 +10503,7 @@ achimenes
 acanthoma
 aponogetonaceous
 apportionments
-amianthus
+amianthus 1
 arcform 1
 amyatonic
 amic
