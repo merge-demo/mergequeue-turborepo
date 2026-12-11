@@ -10710,7 +10710,7 @@ enarthrodia
 ecologic
 euhyostylic
 eukairite 1
-enfavor
+enfavor 1
 eaver 1
 enwraps
 exedra 2
