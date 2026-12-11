@@ -12680,7 +12680,7 @@ aporrhaidae 1
 antistrumous
 accouchements
 antistat
-adrenalone
+adrenalone 1
 antipragmatical
 attainable
 azoxyanisole 1
