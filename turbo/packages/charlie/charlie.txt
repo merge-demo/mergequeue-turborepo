@@ -17248,7 +17248,7 @@ coalpit
 cryptograph 1
 coalsacks 1
 cachucha
-cinematical
+cinematical 1
 cantil
 coalternate
 coaltitude
