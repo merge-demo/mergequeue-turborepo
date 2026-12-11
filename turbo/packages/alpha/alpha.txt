@@ -14984,7 +14984,7 @@ animose 2
 anisidino 1
 alsatia
 autotherapy
-anapophyses
+anapophyses 1
 anterior
 arilli
 arrests
