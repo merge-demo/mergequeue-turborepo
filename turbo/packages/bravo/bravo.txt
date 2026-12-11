@@ -9830,7 +9830,7 @@ blemish
 biophysicochemical
 bystreet
 bistres
-boeotarch 1
+boeotarch 2
 brights
 borg
 bewitching
