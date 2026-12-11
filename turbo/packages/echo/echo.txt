@@ -5908,7 +5908,7 @@ enharbour
 electrometallurgy
 exocytosis
 endsweep 1
-eurytopicity
+eurytopicity 1
 exoenzymic 1
 embuskin
 exclave 1
