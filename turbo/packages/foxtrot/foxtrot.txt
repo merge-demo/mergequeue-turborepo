@@ -2631,7 +2631,7 @@ fundable
 forcipulata
 farmyardy
 fraternality
-fabric
+fabric 1
 fluocerite 2
 frumpling
 fluviatic
