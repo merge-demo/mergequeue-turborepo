@@ -2527,7 +2527,7 @@ declassification 1
 derringer
 declassifies
 diplophonic
-disequality
+disequality 1
 dematerialize
 discus
 dorsocephalic
