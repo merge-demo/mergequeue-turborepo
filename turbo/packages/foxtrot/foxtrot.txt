@@ -3620,7 +3620,7 @@ footmaker 1
 frisbees
 feest
 flook
-farmable
+farmable 1
 fridstool 1
 frictionlessly 1
 forefeeling
