@@ -26246,7 +26246,7 @@ contemn 1
 citydom
 colorlessly
 cahnite
-costage
+costage 1
 costally
 costanoan
 costar
