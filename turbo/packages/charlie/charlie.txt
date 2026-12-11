@@ -10973,7 +10973,7 @@ canvaslike 1
 chiropodistry
 callan
 chiropodists
-cfh
+cfh 1
 chiropodous
 chiropompholyx 1
 contraposita
