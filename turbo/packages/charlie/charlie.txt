@@ -27045,7 +27045,7 @@ counterprinciple
 counterprocess
 counterproductive
 counterproductively
-counterprogramming
+counterprogramming 1
 counterproject
 cyclitis
 cetylene
