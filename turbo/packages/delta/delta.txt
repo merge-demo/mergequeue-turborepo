@@ -5807,7 +5807,7 @@ deponents 1
 despots 1
 drago
 dystocias 2
-depreciation
+depreciation 1
 deoxygenization
 dryopians
 deforceor
