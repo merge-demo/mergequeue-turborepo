@@ -18544,7 +18544,7 @@ arboricoline
 arboricolous
 arboriculture
 ateknia
-arte
+arte 1
 annul
 aporobranchia 1
 arborists
