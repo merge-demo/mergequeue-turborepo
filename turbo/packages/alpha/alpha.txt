@@ -11623,7 +11623,7 @@ alefnull 1
 abvolts 1
 albinoism 1
 anacephalize
-amanitin
+amanitin 1
 antineutrons
 aiery
 anacharis
