@@ -8359,7 +8359,7 @@ expeding
 eastlins
 epicontinental
 erosive
-endogenetic
+endogenetic 1
 electrobiology 1
 ecch
 eosin 1
