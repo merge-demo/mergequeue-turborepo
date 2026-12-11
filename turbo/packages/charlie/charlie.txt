@@ -11151,7 +11151,7 @@ charrette
 chlamydobacteriales 1
 clamours
 chlamydosaurus
-chlamydozoan
+chlamydozoan 1
 chlamyphore 1
 carroting
 chlamyphorus
