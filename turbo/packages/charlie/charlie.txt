@@ -3659,7 +3659,7 @@ coillen 1
 caramelise
 caramelize
 caramelized
-clangoring
+clangoring 1
 counterpointe
 caramels 2
 commendam
