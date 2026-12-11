@@ -8929,7 +8929,7 @@ cataphasia
 chargeful
 chargehouse
 chargeless
-charger
+charger 1
 charges 2
 charybdian 1
 crankman
