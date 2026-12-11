@@ -909,7 +909,7 @@ echinoids 1
 extropical
 encapsulating 1
 electrifiers
-escalation
+escalation 1
 electrotonic 1
 emplaces
 exculpatory
