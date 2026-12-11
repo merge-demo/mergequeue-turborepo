@@ -9313,7 +9313,7 @@ devitrifying
 diffame
 dietted
 detracts 2
-diffarreation
+diffarreation 1
 doited 1
 dressers
 differenced
