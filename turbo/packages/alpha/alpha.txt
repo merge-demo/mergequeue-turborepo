@@ -8042,7 +8042,7 @@ asteraceae
 aeger
 allorhythmia 1
 alectrionidae
-alexis
+alexis 1
 admirations
 alexius
 atramentary
