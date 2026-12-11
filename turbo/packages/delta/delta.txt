@@ -16282,7 +16282,7 @@ downier
 dorsoventrality
 downiest
 dictator
-downiness
+downiness 1
 downingia
 digestif 1
 diabrosis
