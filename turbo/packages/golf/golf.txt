@@ -7978,7 +7978,7 @@ gossiping 2
 gables
 grandmotherly 1
 groutnoll
-glistens
+glistens 1
 gymnastical
 gomarist
 gunnies
