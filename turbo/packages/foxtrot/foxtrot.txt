@@ -9010,7 +9010,7 @@ fribbleism
 fractionation
 familiariser 1
 forenent 2
-folding 2
+folding 3
 friesish
 funnellike
 fenter
