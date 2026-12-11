@@ -13314,7 +13314,7 @@ balantidiasis
 bivaulted
 botanically 1
 botanics 1
-bridechamber
+bridechamber 1
 botanies
 botanist
 botanize 3
