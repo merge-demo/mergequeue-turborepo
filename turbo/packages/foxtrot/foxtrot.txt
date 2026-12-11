@@ -1942,7 +1942,7 @@ formulization
 fishlet 1
 flagellantism
 fearbabe
-fowlery
+fowlery 1
 foreplays
 fatherhood
 flattered 1
