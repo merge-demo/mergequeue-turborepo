@@ -971,7 +971,7 @@ boastfulness 1
 bagwigged
 bagwyn 1
 bustier
-bagwork
+bagwork 1
 baker
 brumby
 bahadur
