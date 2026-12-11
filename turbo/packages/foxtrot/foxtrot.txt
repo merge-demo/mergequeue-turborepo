@@ -9579,7 +9579,7 @@ foodlessness 1
 flytime
 forte
 firemaster
-forlet
+forlet 1
 firetop 1
 feeders
 fortalice 2
