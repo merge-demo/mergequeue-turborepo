@@ -826,7 +826,7 @@ encrust 2
 ectypography
 epitheton
 epop
-exulate 1
+exulate 2
 errants
 ectiris 1
 etamines 2
