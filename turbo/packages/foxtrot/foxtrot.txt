@@ -6042,7 +6042,7 @@ fetterbush
 faba 2
 filmgoing 1
 feringhee
-ferrivorous
+ferrivorous 1
 funker
 fizzling
 frecken 1
