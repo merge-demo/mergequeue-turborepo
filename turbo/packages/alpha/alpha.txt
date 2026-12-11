@@ -18722,7 +18722,7 @@ applaud
 astrologically 1
 archbuilder
 antiopelmous
-archchronicler
+archchronicler 1
 avowant
 asteroxylaceae
 amnia 1
