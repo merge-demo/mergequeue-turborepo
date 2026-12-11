@@ -5094,7 +5094,7 @@ bodger
 biloculine
 befetished
 balefire 1
-biocatalyst
+biocatalyst 1
 basenet
 broiderer
 befile
