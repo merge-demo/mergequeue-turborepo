@@ -10147,7 +10147,7 @@ chevron
 chiropatagium
 charioteer
 cronied
-chevronwise
+chevronwise 1
 chevrotain
 chevvy
 capsa
