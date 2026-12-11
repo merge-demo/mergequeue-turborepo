@@ -5942,7 +5942,7 @@ floodlit
 fibromembrane 3
 floods
 foisons
-fortifiable
+fortifiable 1
 fantaisie 1
 fisk 1
 filleter
