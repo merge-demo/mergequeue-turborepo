@@ -6473,7 +6473,7 @@ bedlamer 1
 behoot 1
 byliner
 benzothiazine
-benzothiazoline
+benzothiazoline 1
 bitripartite
 bregmata 1
 benzothiodiazole
