@@ -5284,7 +5284,7 @@ glycopeptide
 galivant
 gynecomastism
 grandevity
-globuliferous
+globuliferous 1
 gravamens 1
 gombeenism 2
 goofer 1
