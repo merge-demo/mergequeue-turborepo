@@ -24864,7 +24864,7 @@ arthroplasty
 anguishously
 autobiographically
 antejuramentum
-archplutocrat
+archplutocrat 1
 avow
 avowably
 adenographer
