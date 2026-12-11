@@ -5336,7 +5336,7 @@ generall
 glutinant
 glucosid
 glycaemic
-grimmer
+grimmer 1
 gremmy
 glucosaemia
 glimmering 1
