@@ -4340,7 +4340,7 @@ duplexity
 dizening
 drawk
 divort
-discouragingness
+discouragingness 1
 demeanor 1
 doit
 disallowableness
