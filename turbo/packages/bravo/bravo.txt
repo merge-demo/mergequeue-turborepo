@@ -12448,7 +12448,7 @@ bureaux
 banisterine
 bond
 bipinnatifid
-bless
+bless 1
 bondar
 bockerel
 bastardly
