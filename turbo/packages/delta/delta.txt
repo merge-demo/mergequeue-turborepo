@@ -9065,7 +9065,7 @@ drinkability
 dailiness 1
 devow
 disimprove
-drubbed
+drubbed 1
 devance 1
 discernable
 devotedly
