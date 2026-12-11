@@ -8367,7 +8367,7 @@ equivocating
 etherealism
 enhaloes 1
 euphuist
-everylike
+everylike 1
 epitomizes
 exhalable
 electrohydraulically
