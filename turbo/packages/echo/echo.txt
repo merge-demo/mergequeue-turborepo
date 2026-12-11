@@ -706,7 +706,7 @@ ecology 2
 eromania
 encephalolith
 employing
-enspell
+enspell 1
 equidistant 1
 eidently 1
 enode

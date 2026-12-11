@@ -7318,7 +7318,7 @@ broddle
 blanked 1
 buckshees 1
 barkevikite
-betakes 1
+betakes 2
 betaking 1
 beneventana
 bacalao
