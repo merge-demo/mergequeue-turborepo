@@ -1994,7 +1994,7 @@ feedstock
 floccosely 1
 firespout
 forerake
-folic
+folic 1
 fitched
 fortunel
 floative
