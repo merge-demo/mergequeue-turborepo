@@ -10434,7 +10434,7 @@ equalities 1
 endothelium
 etiolated
 etiology
-europeanism
+europeanism 1
 etiologist
 entocoelic
 emetology
