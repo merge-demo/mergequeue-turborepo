@@ -10048,7 +10048,7 @@ energetical
 epitaphial 1
 esculetin
 evolutions
-expecting
+expecting 1
 emergent
 encastered
 egrets
