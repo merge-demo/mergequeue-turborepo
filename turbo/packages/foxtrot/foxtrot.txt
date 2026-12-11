@@ -3030,7 +3030,7 @@ fishier
 fibreless 2
 flatcar
 foregone
-fractionalization 1
+fractionalization 2
 fibril
 fuzing 1
 firker
