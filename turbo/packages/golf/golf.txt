@@ -4246,7 +4246,7 @@ goboes 1
 glabellum
 gynandrian
 gynecophorous
-gelidness
+gelidness 1
 gorgonia
 guinfo
 germicide 1
