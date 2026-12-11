@@ -4602,7 +4602,7 @@ gyronny
 gamophyllous
 guamuchil
 gravitational 1
-gyrophoraceous
+gyrophoraceous 1
 glance 1
 gringophobia
 ghafir 1
