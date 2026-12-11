@@ -3470,7 +3470,7 @@ fatigation 1
 formboard 1
 foraminifer
 favillae 1
-fumaroid
+fumaroid 1
 fibbed 1
 figshell
 franked 1
