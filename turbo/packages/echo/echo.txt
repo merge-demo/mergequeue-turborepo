@@ -12180,7 +12180,7 @@ empory 2
 exeat 1
 electropotential
 epigraphs 1
-exec
+exec 1
 epiphonemas
 eudemonist
 exacervation 2
