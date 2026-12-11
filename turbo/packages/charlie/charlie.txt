@@ -31494,7 +31494,7 @@ crosshaul
 curricula
 curricularize
 cardiomyoliposis
-chid
+chid 1
 currier 1
 chirivita
 chogak
