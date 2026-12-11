@@ -2050,7 +2050,7 @@ echoencephalography
 encouragingly
 elaic
 enteroplegia 1
-elaioplast
+elaioplast 1
 elamite
 elamitish
 episcope 1
