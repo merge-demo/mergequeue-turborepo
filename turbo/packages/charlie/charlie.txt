@@ -26984,7 +26984,7 @@ counteropening
 counteropponent
 culotte
 carbethoxyl
-counteropposite
+counteropposite 1
 copen
 counterorder
 cranium
