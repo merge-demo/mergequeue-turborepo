@@ -4436,7 +4436,7 @@ deemphasizes
 dulnesses
 deception
 divulse
-demicircular
+demicircular 1
 divulsor
 drowningly 1
 defence
