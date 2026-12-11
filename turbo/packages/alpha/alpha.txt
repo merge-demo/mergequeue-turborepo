@@ -8850,7 +8850,7 @@ atturn
 adelina
 anglophobes
 autoimmunization
-asthmatics
+asthmatics 1
 accentors
 amyosthenia 1
 amender
