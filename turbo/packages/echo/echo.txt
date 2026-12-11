@@ -11156,7 +11156,7 @@ evaluated
 ecumenicist
 ethereal
 encroach
-evolvement
+evolvement 1
 enterers 1
 evalue 1
 epigraphist 1
