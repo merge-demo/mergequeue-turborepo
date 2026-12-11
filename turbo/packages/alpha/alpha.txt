@@ -18733,7 +18733,7 @@ archcritic
 amblyopia
 argonautic
 appmt
-archcrown
+archcrown 1
 arointed 1
 arthrosterigma
 archd

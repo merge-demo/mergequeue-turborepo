@@ -1669,7 +1669,7 @@ gros
 gastroenteritis
 gunrunning
 girting 1
-gallantry
+gallantry 1
 gester 1
 gluts 1
 geitjie
