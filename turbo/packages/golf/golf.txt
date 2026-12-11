@@ -1922,7 +1922,7 @@ globulet
 gunboat
 gaudless
 ganglia 1
-gulped
+gulped 1
 gastromycosis
 gurgle
 garnetwork 1
