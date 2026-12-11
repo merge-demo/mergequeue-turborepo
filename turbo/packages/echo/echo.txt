@@ -13005,7 +13005,7 @@ evanescenrly
 equivale
 estoppage
 ebons
-edictally
+edictally 1
 expectorative
 ephebos
 exterior
