@@ -7027,7 +7027,7 @@ grayly 1
 gliocyte 1
 gutturopalatal
 gelidity 1
-genetous
+genetous 1
 ganglioneure 1
 ganisters 2
 goosegog 1
