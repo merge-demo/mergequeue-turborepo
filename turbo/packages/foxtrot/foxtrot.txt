@@ -7543,7 +7543,7 @@ factual
 fleshquake 1
 ferrules 1
 forejudger 2
-foredefeated
+foredefeated 1
 frankheartedness 2
 flightworthy
 fatuity 1
