@@ -4771,7 +4771,7 @@ enclosures
 erethic
 eguttulate
 enterotomy
-epiopticon
+epiopticon 1
 excusatory 1
 encode
 epistolic
