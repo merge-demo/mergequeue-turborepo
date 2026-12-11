@@ -1821,7 +1821,7 @@ autostandardization
 adolesced 1
 acequia
 assignable 1
-aethered
+aethered 1
 aceraceous
 acerae
 arcual
