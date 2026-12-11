@@ -11875,7 +11875,7 @@ alypin
 analyzes
 analkalinity
 anallagmatic 1
-anallantoidean
+anallantoidean 1
 acclimature
 amitoses
 antipedobaptist
