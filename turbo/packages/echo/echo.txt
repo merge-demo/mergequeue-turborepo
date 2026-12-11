@@ -8290,7 +8290,7 @@ epithalline
 einstein
 earthwards
 electropuncturation
-ekronite
+ekronite 1
 ecumenicality 1
 electrolyzability 1
 embryonated
