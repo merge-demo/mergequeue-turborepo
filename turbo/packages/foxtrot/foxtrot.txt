@@ -5601,7 +5601,7 @@ fraik 1
 foret
 fleysome
 funicular
-flummydiddle
+flummydiddle 1
 faddiest 1
 florescent
 flightier
@@ -11476,7 +11476,7 @@ ferri
 foliolose
 figurational
 fevergum
-frowst 1
+frowst 2
 fastgoing
 feminacies
 fairleader

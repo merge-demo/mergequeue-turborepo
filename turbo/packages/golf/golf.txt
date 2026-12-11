@@ -4751,7 +4751,7 @@ gangliar 1
 gratillity 1
 gobiiform
 glucogenic
-glassware
+glassware 1
 gravidly
 gainfulness 1
 glaciered 1
