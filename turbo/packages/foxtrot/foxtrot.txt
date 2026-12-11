@@ -2838,7 +2838,7 @@ fortuned 1
 fettered 2
 frowstiness 1
 foozle
-flouter
+flouter 1
 flatlets
 forestair 2
 fibrillose 1
