@@ -26242,7 +26242,7 @@ cossic
 cossidae
 cossie
 cossnent
-contemn
+contemn 1
 citydom
 colorlessly
 cahnite
