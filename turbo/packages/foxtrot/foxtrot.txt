@@ -7293,7 +7293,7 @@ flickered
 forechamber
 foraminiferal
 fidgetingly
-foible
+foible 1
 felting 2
 frenchless
 friendliest 1
