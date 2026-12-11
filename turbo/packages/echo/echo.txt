@@ -5599,7 +5599,7 @@ enfoldings
 enfolds
 eneuch
 emigated 1
-epicist 1
+epicist 2
 episiostenosis 1
 entyloma
 ethylation
