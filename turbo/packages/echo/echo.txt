@@ -5417,7 +5417,7 @@ ectene
 endpoints
 endrudge
 extrabulbar 1
-eyewort
+eyewort 1
 ecderonic 1
 endseal
 endshake
