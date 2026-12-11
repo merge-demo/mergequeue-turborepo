@@ -7582,7 +7582,7 @@ grus 1
 grabhook
 grabouche
 gripsack
-gigolo
+gigolo 1
 garpike 1
 gathic
 gubernacula
