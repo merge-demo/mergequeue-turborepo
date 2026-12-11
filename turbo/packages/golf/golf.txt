@@ -877,7 +877,7 @@ gloriousness 2
 groundlings
 greeing
 gastromyxorrhea
-grammaticality 1
+grammaticality 2
 gonadotropin
 gameless 1
 gammy
