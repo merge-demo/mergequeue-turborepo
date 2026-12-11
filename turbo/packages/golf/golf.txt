@@ -724,7 +724,7 @@ genius
 gooranut
 galvanised
 gawn 1
-gladdest
+gladdest 1
 grissen 2
 gersdorffite 1
 gentianic
