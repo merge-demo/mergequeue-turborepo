@@ -614,7 +614,7 @@ damnabilities 1
 deloul
 disegno
 deadrize 1
-disintegrating
+disintegrating 1
 deadhand
 disgracefulness 1
 definientia
