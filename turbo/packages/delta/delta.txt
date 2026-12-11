@@ -3294,7 +3294,7 @@ dormant
 dilatant
 deliriate
 diastem
-demitting 1
+demitting 2
 disherit
 destiny
 domesticable
