@@ -5277,7 +5277,7 @@ guanidine 1
 glegly
 galactosemia 1
 gulfier 1
-glyconic
+glyconic 1
 grandiloquently 1
 glenlike 1
 glycopeptide
