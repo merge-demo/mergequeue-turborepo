@@ -16527,7 +16527,7 @@ astronautic
 apaesthetize
 articulatory
 anophthalmus 1
-apagogic
+apagogic 1
 avenses 2
 arumlike
 apagogically
