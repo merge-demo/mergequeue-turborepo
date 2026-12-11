@@ -3220,7 +3220,7 @@ essayistical 1
 elt 1
 elaters
 engendure
-eluating
+eluating 1
 enambush
 expendability
 esotery 1
