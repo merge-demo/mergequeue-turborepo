@@ -17825,7 +17825,7 @@ becompass 2
 belord
 brocade
 brachistocephalous
-berengarian
+berengarian 1
 backbit 1
 boddle
 bunkerman 1
