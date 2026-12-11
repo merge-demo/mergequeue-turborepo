@@ -1967,7 +1967,7 @@ grated
 grasser
 gulonic 1
 gaunch
-gangers
+gangers 1
 gruelly 1
 gypsite
 genealogically
