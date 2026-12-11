@@ -4642,7 +4642,7 @@ daybreak
 datiscaceous
 demivirgin
 demivol
-disbend 1
+disbend 2
 deutencephalic
 dendrolene
 datatypes
