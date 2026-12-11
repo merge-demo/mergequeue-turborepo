@@ -10035,7 +10035,7 @@ frizzer 2
 feminacy
 fringetail 1
 fimbles
-frogskin
+frogskin 1
 fortune
 fibrocystoma 1
 fleetly
