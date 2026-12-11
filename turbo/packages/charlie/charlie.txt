@@ -787,7 +787,7 @@ corniche 1
 chunking 1
 capstan
 cristae 2
-completories
+completories 1
 cahincic
 cahita
 continency 3
