@@ -17679,7 +17679,7 @@ brodyaga
 balancement 1
 bevomits
 birgus 1
-blackfin
+blackfin 1
 blueings
 bonuses 2
 boomlets 1
