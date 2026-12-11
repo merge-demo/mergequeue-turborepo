@@ -8420,7 +8420,7 @@ entemple 1
 eradiates
 encephalomere 1
 epizootology 1
-estensible
+estensible 1
 enwrought 1
 epocha
 epollicate 2
