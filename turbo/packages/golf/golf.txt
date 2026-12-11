@@ -9211,7 +9211,7 @@ griths
 gritted
 gutturality
 gimpiest 1
-gel 1
+gel 2
 grivna 1
 geosynchronous
 galeres
