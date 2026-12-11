@@ -5245,7 +5245,7 @@ falangist
 faveoli
 fitful 1
 fierceness
-faugh
+faugh 1
 flavorsome
 falda
 frivoling
