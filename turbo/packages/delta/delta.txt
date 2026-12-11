@@ -5798,7 +5798,7 @@ desensitization 1
 diaphanoscopy 1
 deota
 degradingness
-dregless
+dregless 1
 dirk
 depreciable
 dysspermatism 1
