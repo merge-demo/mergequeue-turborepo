@@ -7354,7 +7354,7 @@ epeeist
 ethnology 1
 embue
 exstipulate 1
-ephedra
+ephedra 1
 epeiric 1
 exciseman 1
 ecclesiastically
