@@ -662,7 +662,7 @@ caestuses
 caesura
 cybernated
 caesurae
-caesuric 1
+caesuric 2
 caf 1
 cinefilm
 cafardise
