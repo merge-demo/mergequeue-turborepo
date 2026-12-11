@@ -6835,7 +6835,7 @@ gregarina
 gumwoods 1
 gelatinoid
 graticulate
-glis 1
+glis 2
 gannet
 glibly 1
 goodenia
