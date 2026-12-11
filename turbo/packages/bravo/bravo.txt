@@ -4724,7 +4724,7 @@ bordage
 bulnbuln 1
 buckstay
 blastoid
-benedictively
+benedictively 1
 boxiness 1
 bemisting
 bicrons

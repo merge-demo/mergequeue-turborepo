@@ -29688,7 +29688,7 @@ croisade
 croise
 croisee
 coetanean
-croises
+croises 1
 croisette
 cambiform 1
 croissant
