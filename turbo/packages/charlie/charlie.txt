@@ -12216,7 +12216,7 @@ chrysoprase
 chrysoprasus
 chasmic
 counteradvice
-chrysops
+chrysops 1
 chrysopsis 1
 chelidonine
 crispy
