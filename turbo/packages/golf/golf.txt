@@ -8020,7 +8020,7 @@ glycosides
 guildry 1
 geometry
 gongorism
-gan
+gan 1
 galempung 1
 galleries 1
 gravicembali
