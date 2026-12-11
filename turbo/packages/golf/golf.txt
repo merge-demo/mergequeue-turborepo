@@ -9341,7 +9341,7 @@ germanhood
 germigenous 2
 grannyknot
 garnishry 2
-gloved 1
+gloved 2
 galenobismutite
 gobelin
 glaymore 1
