@@ -6877,7 +6877,7 @@ dodded
 despatching
 determinist
 despecialization 1
-disembarrassed
+disembarrassed 1
 dispute 2
 domineer 1
 despecificate 1
