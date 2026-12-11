@@ -2597,7 +2597,7 @@ decolletage 1
 discontinues
 desalter
 decoloring
-disavowed
+disavowed 1
 doedicurus
 deforce
 dispose
