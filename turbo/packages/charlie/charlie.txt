@@ -15754,7 +15754,7 @@ colonized
 clearable 1
 clearance
 clearances
-commensurately
+commensurately 1
 clearedness
 clearheadedly 1
 cardcases
