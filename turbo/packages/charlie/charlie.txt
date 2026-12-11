@@ -30070,7 +30070,7 @@ centuriate 1
 crowbar
 curlings 1
 columbo
-chilomata
+chilomata 1
 carnivores
 conidium
 crowdedly
