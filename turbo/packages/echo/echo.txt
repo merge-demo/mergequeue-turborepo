@@ -9240,7 +9240,7 @@ extirpate
 evocators
 ethnolinguistic
 epizzoa
-ectotropic
+ectotropic 1
 eloquential
 educationalist 2
 extrapleural
