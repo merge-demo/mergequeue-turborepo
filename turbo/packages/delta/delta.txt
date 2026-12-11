@@ -10158,7 +10158,7 @@ dehonestate 1
 demirevetment
 disallowing
 distillation 1
-dinging
+dinging 1
 dingleberry
 dreidl
 denuclearize
