@@ -1712,7 +1712,7 @@ electrolyses
 earpieces 1
 echolocate
 enterosyphilis 1
-embolon
+embolon 1
 epidosite
 exomorphism
 employ
