@@ -14574,7 +14574,7 @@ duplicately
 disposing
 debussed
 domine
-detents
+detents 1
 divisive
 divisively
 diners
