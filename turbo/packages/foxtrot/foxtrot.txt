@@ -2634,7 +2634,7 @@ fraternality
 fabric 1
 fluocerite 2
 frumpling
-fluviatic
+fluviatic 1
 feedings
 fainaigue
 froufrou
