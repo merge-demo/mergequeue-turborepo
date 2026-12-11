@@ -17682,7 +17682,7 @@ birgus 1
 blackfin 1
 blueings
 bonuses 2
-boomlets 1
+boomlets 2
 burleycue
 burlesquer
 boviculture
