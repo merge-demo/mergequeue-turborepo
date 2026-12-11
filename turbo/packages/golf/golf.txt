@@ -5132,7 +5132,7 @@ gunroom 1
 gangliglions
 gumboots
 gracility
-geognosist 1
+geognosist 2
 gleamily
 gabble 1
 gharial 1
