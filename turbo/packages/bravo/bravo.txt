@@ -6291,7 +6291,7 @@ bookism
 brinehouse
 bissextus
 battalions
-biuret
+biuret 1
 bairam 1
 bosporus
 blastogenesis
