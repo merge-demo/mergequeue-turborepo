@@ -7664,7 +7664,7 @@ bewizard
 bombycina 1
 blandished 2
 bimolecular
-baric
+baric 1
 beechy
 beeyard
 bollandist
