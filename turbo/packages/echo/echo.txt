@@ -46,7 +46,7 @@ earflap 1
 expender
 enzyms 1
 excites
-exciton
+exciton 1
 exulcerative
 electroretinograph
 excursion
@@ -3230,7 +3230,7 @@ enchondromatous
 elude
 equant
 educive
-extreme
+extreme 1
 extroversively 1
 eludible 3
 enswathes 1
