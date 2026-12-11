@@ -15295,7 +15295,7 @@ discovery
 dolomite
 dose
 dolomitic
-descriptives
+descriptives 1
 dorididae
 dumpty
 diabolical 1
