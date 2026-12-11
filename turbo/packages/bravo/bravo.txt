@@ -12097,7 +12097,7 @@ brunellia
 brit
 bradycauma 1
 bulbilla 1
-boites
+boites 1
 baltetei 1
 balladier 1
 bojo

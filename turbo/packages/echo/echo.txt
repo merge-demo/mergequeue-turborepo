@@ -12981,7 +12981,7 @@ explode
 etherous
 evanition 1
 epicentrums
-equanimously
+equanimously 1
 equiparation
 expecter 1
 expectingly
