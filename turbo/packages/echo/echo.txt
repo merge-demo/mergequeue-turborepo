@@ -1306,7 +1306,7 @@ exumbrellar
 effect
 endocardiac
 exopeptidase 1
-ecclesiae 2
+ecclesiae 3
 effective 1
 euryphagous
 epimachinae
