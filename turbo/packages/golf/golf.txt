@@ -3227,7 +3227,7 @@ graffage 1
 gazement 2
 gormandizer 2
 gothics
-gynecologists
+gynecologists 1
 gringos
 gerasene 1
 gesturer
