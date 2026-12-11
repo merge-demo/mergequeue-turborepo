@@ -8052,7 +8052,7 @@ fumer 1
 flusterated
 frippet 1
 forejudged
-forenews 1
+forenews 2
 foyboat
 friars
 firedogs
