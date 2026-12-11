@@ -10238,7 +10238,7 @@ graminivore
 glycogenase
 generating
 guimbard
-gorsehatch
+gorsehatch 1
 gershom 1
 gomontia
 geechee
