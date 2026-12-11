@@ -2544,7 +2544,7 @@ distelfink
 dynasty 1
 denominating 1
 declinatory
-disentwined
+disentwined 1
 declining
 directrices
 declivent
