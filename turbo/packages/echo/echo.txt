@@ -2404,7 +2404,7 @@ events
 entrail 1
 ecraseur 1
 electrodialyze
-essayical
+essayical 1
 epistle
 eumenidean
 empiristic
