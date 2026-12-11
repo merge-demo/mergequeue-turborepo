@@ -10169,7 +10169,7 @@ genres
 guidepost
 geostrategist
 gurneyite 1
-gerusia
+gerusia 1
 gastropathy
 giglots
 granulated 1
