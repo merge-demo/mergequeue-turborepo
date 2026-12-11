@@ -10383,7 +10383,7 @@ gynaecology 1
 glycyls
 gutta
 gullies
-gems
+gems 1
 groans
 girandola 1
 goujon
