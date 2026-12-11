@@ -10558,7 +10558,7 @@ faiths
 forehanded 1
 falltime
 forcipiform
-frowze 1
+frowze 2
 franking
 fluky
 flatus
