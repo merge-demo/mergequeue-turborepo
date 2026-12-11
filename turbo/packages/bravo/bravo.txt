@@ -3691,7 +3691,7 @@ batrachian
 bifrontal 2
 bailiffwick
 booboo
-balloonfishes
+balloonfishes 1
 bergut
 batsman 1
 barrelsful
