@@ -5597,7 +5597,7 @@ fourgons 1
 flight
 frusla 1
 fortitude 1
-fraik
+fraik 1
 foret
 fleysome
 funicular
