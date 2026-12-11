@@ -2138,7 +2138,7 @@ consarcinate
 camphane
 camphanone
 camphenes
-camphine
+camphine 1
 cufflinks
 conturbation
 channelizing
