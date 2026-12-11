@@ -3481,7 +3481,7 @@ ebionism
 eversporting 1
 evocable 1
 expiative 2
-eleutherosepalous
+eleutherosepalous 1
 ennuis
 expediters
 expuition 1
