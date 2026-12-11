@@ -27394,7 +27394,7 @@ catastatic 1
 courting
 courtly 1
 courtlier 1
-chow
+chow 1
 chaptered
 courtliest
 croppie 1
