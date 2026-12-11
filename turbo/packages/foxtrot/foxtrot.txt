@@ -7692,7 +7692,7 @@ flyeater
 foreknew
 farcically 2
 florian
-freeish
+freeish 1
 falconlike
 furs
 forsaken
