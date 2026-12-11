@@ -8511,7 +8511,7 @@ gulpier
 graverobbing
 ghettoization
 gravers 1
-gigsmen 1
+gigsmen 2
 girliness
 grallatory 2
 gravette 1
@@ -9331,7 +9331,7 @@ goutiness
 glonoin 1
 gambia 2
 gustative 1
-gladiators 1
+gladiators 2
 glided 1
 geisotherm 2
 garotes
