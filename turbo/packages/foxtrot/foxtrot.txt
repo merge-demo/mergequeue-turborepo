@@ -10115,7 +10115,7 @@ fluviometer 1
 fiberizing
 fairer
 flyover
-flintifying
+flintifying 1
 forefatherly 2
 franion
 foretopman
