@@ -425,7 +425,7 @@ fibroligamentous
 fauchards 2
 fur
 frockmaker 1
-fairship
+fairship 1
 feal 1
 flitting
 fogmen
