@@ -254,7 +254,7 @@ gustily 1
 graffiti
 gabbles
 germanomaniac
-griots
+griots 1
 golpe
 gaspereau
 gaiter
