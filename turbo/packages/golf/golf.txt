@@ -9633,7 +9633,7 @@ generals
 genital 1
 grudging
 gutturals
-gonosphere 2
+gonosphere 3
 geraniols 2
 gazpacho
 garmenting 1
