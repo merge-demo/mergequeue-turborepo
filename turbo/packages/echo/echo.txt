@@ -11123,7 +11123,7 @@ encomy
 evacuant
 episome
 electrolysation 1
-extipulate 1
+extipulate 2
 executing
 evacuants
 exophagous 1
