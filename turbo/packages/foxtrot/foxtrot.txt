@@ -1959,7 +1959,7 @@ feeblemindedly
 floccing
 falcata 1
 femaleness
-flowerlike
+flowerlike 1
 festshrifts
 forbite 1
 formalistically
