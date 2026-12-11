@@ -15295,7 +15295,7 @@ clangouring
 cakewalks 1
 campings
 clangours
-clangs 1
+clangs 2
 conquests
 critter 2
 calluses
