@@ -4200,7 +4200,7 @@ emprises
 emprison
 euphausiid 2
 emulgent 1
-emprosthotonic
+emprosthotonic 1
 effeteness 2
 emptied
 exhorter 1
