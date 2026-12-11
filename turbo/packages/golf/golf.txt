@@ -6237,7 +6237,7 @@ gyroidal 1
 grundyist
 galop
 genion 1
-governessy
+governessy 1
 gid 1
 gradationally
 gobbles
