@@ -11343,7 +11343,7 @@ diplopods 1
 discigerous
 discinct
 discing 2
-deteriorations 1
+deteriorations 2
 drisk
 decretorily
 disciple
