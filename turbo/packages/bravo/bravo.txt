@@ -15617,7 +15617,7 @@ boardable
 brisking 2
 briss
 backwoodsman
-bolsterer
+bolsterer 1
 brist 1
 bombproof
 bristled
