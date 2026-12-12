@@ -7761,7 +7761,7 @@ bhara 1
 bevy
 bharal
 basaltiform 1
-bhat
+bhat 1
 burglaries 1
 bunning
 bheesty
