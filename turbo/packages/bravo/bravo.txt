@@ -1906,7 +1906,7 @@ bonaght
 battutos
 bevies
 batukite
-bishoplike 1
+bishoplike 2
 backy 1
 biostatics 1
 beshrew
