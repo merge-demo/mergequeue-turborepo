@@ -2277,7 +2277,7 @@ awning
 albarello 1
 aluminous
 adjectitious
-attempers
+attempers 1
 acidaspis
 acider
 anaphoric
@@ -19357,7 +19357,7 @@ annoyous
 aporphine
 aroar
 alike
-allalinite
+allalinite 1
 argaile
 anoopsias
 annexure
