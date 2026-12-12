@@ -1334,7 +1334,7 @@ aiolis 1
 agnized
 accelerate
 anilide
-arabize 1
+arabize 2
 acceleratedly
 assidean
 amphimixes
