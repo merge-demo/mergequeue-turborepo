@@ -2003,7 +2003,7 @@ fogging 1
 fedora
 fide
 feere 1
-flipper 1
+flipper 2
 fautor
 fours 1
 feeze
