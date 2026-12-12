@@ -9477,7 +9477,7 @@ extroverted
 escortage 1
 ekaboron
 eagres
-emergences
+emergences 1
 ethmomaxillary 1
 escortee
 escorts 1
