@@ -6241,7 +6241,7 @@ governessy 1
 gid 1
 gradationally
 gobbles
-gulps
+gulps 1
 glaucescent 1
 goolde
 ginzoes 1
