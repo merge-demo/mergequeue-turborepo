@@ -7312,7 +7312,7 @@ galega
 gossamers 1
 galloglass 2
 geochronometric
-geratology
+geratology 1
 glareole
 ghee 1
 gobstopper
