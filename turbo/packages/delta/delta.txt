@@ -1271,7 +1271,7 @@ deplane
 desmids
 dossil
 dermoptera
-deti
+deti 1
 dealkylation
 distressfully
 dandyism
