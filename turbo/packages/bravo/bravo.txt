@@ -13057,7 +13057,7 @@ bordering
 balangay
 bolster
 blousing
-barat
+barat 1
 bescurf
 borders 1
 bagpipe
