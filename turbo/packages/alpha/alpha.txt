@@ -23152,7 +23152,7 @@ antifundamentalism 2
 altared
 attenuable
 automanipulative
-attenuator
+attenuator 1
 antitheistic
 aliethmoidal
 attenuators
