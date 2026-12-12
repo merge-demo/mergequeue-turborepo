@@ -3089,7 +3089,7 @@ generally
 glucokinin
 glochis
 globigerine
-gleanable
+gleanable 1
 gali
 gubat
 gibbol
