@@ -6852,7 +6852,7 @@ deadliest
 drollist 1
 discomposes
 desoxalic
-dichromasy
+dichromasy 1
 decanter
 dialled
 despair
