@@ -571,7 +571,7 @@ eccentrical
 estrado
 ecstatical
 epigynum
-excision
+excision 1
 esophagoscopy 1
 eurypelma
 eurythermic 2
