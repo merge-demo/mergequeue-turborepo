@@ -3235,7 +3235,7 @@ gigantism
 gametophytic
 goodhearted 1
 grainedness
-genuses
+genuses 1
 goldminer
 graywacke
 gruellers 1
