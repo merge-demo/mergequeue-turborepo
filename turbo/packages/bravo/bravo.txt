@@ -8365,7 +8365,7 @@ bruja 1
 baccharoid
 barbarous
 boastingly
-brahmani 1
+brahmani 2
 biliate
 biggy
 biggie
