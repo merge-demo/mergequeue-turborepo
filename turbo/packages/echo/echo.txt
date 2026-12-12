@@ -2823,7 +2823,7 @@ epiclesis
 eleoptene
 embden 1
 endomastoiditis
-erratuta 1
+erratuta 2
 exostracize
 elan
 eleostearic
