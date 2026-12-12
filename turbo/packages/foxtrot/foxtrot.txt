@@ -8218,7 +8218,7 @@ fossulate 1
 foresweat
 fabraea 1
 fesse
-forgeable
+forgeable 1
 forwaked 1
 fillingness
 ferrite
