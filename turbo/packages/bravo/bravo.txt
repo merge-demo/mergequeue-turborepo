@@ -2790,7 +2790,7 @@ boatloading
 bookit
 been
 baroneting 1
-byously
+byously 1
 baronetize 1
 ballistocardiographic
 bufo 1
