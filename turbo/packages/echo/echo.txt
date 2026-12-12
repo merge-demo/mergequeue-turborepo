@@ -9385,7 +9385,7 @@ epoptic 1
 erythrolitmin 1
 eventail
 embosoms
-embolies 1
+embolies 2
 eucleid 1
 ebdomade 1
 extensionalism
