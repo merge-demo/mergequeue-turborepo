@@ -940,7 +940,7 @@ furfural
 fardo
 ferneries 1
 foundry 1
-ft
+ft 1
 foragers
 fed
 fasola
