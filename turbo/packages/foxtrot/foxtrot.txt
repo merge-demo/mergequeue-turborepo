@@ -9578,7 +9578,7 @@ featherbone
 foodlessness 1
 flytime
 forte
-firemaster
+firemaster 1
 forlet 1
 firetop 1
 feeders
