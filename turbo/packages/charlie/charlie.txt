@@ -5984,7 +5984,7 @@ cathole 1
 critics 1
 centraliser 1
 collatress
-contratempo
+contratempo 1
 champs
 catholic
 courtesans
