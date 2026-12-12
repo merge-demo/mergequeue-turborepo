@@ -8793,7 +8793,7 @@ autoagglutinating
 arctoid
 alligatorfish 1
 alligatorfishes
-arbinose
+arbinose 1
 allying
 abecedarius
 astatine
