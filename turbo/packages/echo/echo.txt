@@ -5788,7 +5788,7 @@ empressements
 epigraphy
 expressions
 englobed
-enneahedral
+enneahedral 1
 envelopment 1
 extirp
 englut 1
