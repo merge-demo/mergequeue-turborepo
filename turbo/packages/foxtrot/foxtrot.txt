@@ -8616,7 +8616,7 @@ fellatory
 flaunt
 fillebeg 1
 fumistery
-foretastes
+foretastes 1
 filicoids
 flanched 1
 folkboat 1
