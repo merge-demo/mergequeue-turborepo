@@ -11728,7 +11728,7 @@ coniomycetes
 chondrocoracoid
 consonantalizing
 chondrocostal
-chondrocranial
+chondrocranial 1
 circuitous 1
 chondrodystrophy
 coolweed
