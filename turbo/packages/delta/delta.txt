@@ -7640,7 +7640,7 @@ drawers
 diffusional
 develops 1
 dispermic
-devels
+devels 1
 devenustate
 disjeune
 devexity
