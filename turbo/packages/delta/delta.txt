@@ -1281,7 +1281,7 @@ disband
 demigardebras 1
 dentition
 dysodyle
-dardanarius
+dardanarius 1
 disturbed
 daturism
 delusive
