@@ -19355,7 +19355,7 @@ condemnably
 cere
 crossarms
 compunctiously
-coloraturas
+coloraturas 1
 craals
 carnivoracity
 colorature
