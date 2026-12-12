@@ -8923,7 +8923,7 @@ essive
 epiphanies
 errhine 1
 eudaemonist
-exoskeletal
+exoskeletal 1
 eteoclus
 endosmotically 1
 epicanthi
