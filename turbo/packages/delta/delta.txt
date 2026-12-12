@@ -150,7 +150,7 @@ diestocks 1
 dressage 1
 delicates
 doweral 1
-dirtier
+dirtier 1
 dedicatorily
 daedaleous
 didromies
