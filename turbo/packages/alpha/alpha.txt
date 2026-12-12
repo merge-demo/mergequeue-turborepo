@@ -14619,7 +14619,7 @@ antiadministration 1
 audiogram 2
 animalities
 appet 1
-androsphinges
+androsphinges 1
 arrestment 1
 antiaggressionist 1
 antienergistic
