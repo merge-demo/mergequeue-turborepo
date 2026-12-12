@@ -16325,7 +16325,7 @@ boussingaultia
 brucellosis
 barely 1
 biolytic
-brucia 1
+brucia 2
 brucin
 brucine
 brucines
