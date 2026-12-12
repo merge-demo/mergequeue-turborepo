@@ -12180,7 +12180,7 @@ dramatism
 diomedea 2
 disbandment
 directional
-dormie
+dormie 1
 dodoisms
 disfranchises
 drosophilae
