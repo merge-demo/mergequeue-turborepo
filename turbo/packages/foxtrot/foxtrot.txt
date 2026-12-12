@@ -3579,7 +3579,7 @@ fairbanks 1
 fourniture 1
 flashover
 fardels
-flank
+flank 1
 filers 1
 fructification 2
 felinity
