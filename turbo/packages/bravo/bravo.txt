@@ -1848,7 +1848,7 @@ bialystoker
 bandaged
 bandaging 1
 berylloid
-bowlin 1
+bowlin 2
 bushranging
 bandala
 bandanaed 1
