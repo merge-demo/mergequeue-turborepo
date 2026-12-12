@@ -1362,7 +1362,7 @@ gesturers
 grafting
 gemmel 1
 geostrategic
-gelogenic
+gelogenic 1
 green
 garments
 gerodermia
