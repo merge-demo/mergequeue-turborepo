@@ -5938,7 +5938,7 @@ grossulariaceous
 gluemaker
 glutinative
 granuloadipose
-gingelies
+gingelies 1
 giftedness 1
 guaba 1
 gamori
