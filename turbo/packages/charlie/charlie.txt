@@ -26270,7 +26270,7 @@ coxopodite
 clutters
 costellate 1
 costermonger
-costicartilage
+costicartilage 1
 costicartilaginous 1
 caciqueship 1
 crusader
