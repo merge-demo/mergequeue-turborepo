@@ -3488,7 +3488,7 @@ finnic
 fluctuated
 fended 1
 fustanella 1
-federary
+federary 1
 figurable
 floorboards
 foreplot
