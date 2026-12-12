@@ -4324,7 +4324,7 @@ glottochronology
 gondi
 gardened
 gerund
-galvanoscope
+galvanoscope 1
 ginhouse
 gooselike 2
 gelidiaceae 3
