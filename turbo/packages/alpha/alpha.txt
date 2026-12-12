@@ -1445,7 +1445,7 @@ acclaimer
 afterwrist
 acclamator
 arrowheaded
-allelism
+allelism 1
 acclimatable
 acclimatement
 attires 1
