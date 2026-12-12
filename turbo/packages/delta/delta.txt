@@ -11414,7 +11414,7 @@ diallages
 deedeed
 drungar
 devaluations
-deadeye
+deadeye 1
 driftpin
 direness
 duodenogram
@@ -16510,7 +16510,7 @@ discloister 1
 draegermen
 dothideales
 dadder
-dynamogenic
+dynamogenic 1
 dolichocephalism
 dulciana
 diadrom 1
