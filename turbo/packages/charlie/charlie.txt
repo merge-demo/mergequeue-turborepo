@@ -24444,7 +24444,7 @@ circumdenudation
 coopered 1
 cooperia
 cooperies
-coopering
+coopering 1
 checksummed
 caroli
 core 1
