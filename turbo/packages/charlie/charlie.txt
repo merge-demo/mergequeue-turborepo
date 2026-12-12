@@ -8390,7 +8390,7 @@ carilloneur
 cradock
 conscientiously
 chamfron 1
-chamian
+chamian 1
 chamisal 1
 chamise
 chamises
