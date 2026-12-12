@@ -10642,7 +10642,7 @@ fondak 1
 forswearing 1
 flumped
 forwaste
-fleeting
+fleeting 1
 farrandly
 frugalness 2
 freck 1
