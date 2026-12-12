@@ -2419,7 +2419,7 @@ fortnightly
 festivals
 fermail
 fobbed 1
-festivities
+festivities 1
 fatigate
 freemasons
 fractur
