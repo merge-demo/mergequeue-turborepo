@@ -14811,7 +14811,7 @@ anthropomorphosis
 akiyenik
 applauder
 antichrist
-antichristianism
+antichristianism 1
 aforetime
 anglicisms
 ascomycetes
