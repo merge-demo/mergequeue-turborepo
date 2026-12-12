@@ -4381,7 +4381,7 @@ anilidoxime 1
 adularias
 arterialise
 aubretia
-adulate
+adulate 1
 alezan 1
 arbitrationist
 adulating
