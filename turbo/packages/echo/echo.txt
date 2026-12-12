@@ -3911,7 +3911,7 @@ edentulous 1
 extraregular
 eels
 effodient
-exede
+exede 1
 examinability
 epiglottis
 endexine
