@@ -4583,7 +4583,7 @@ enam
 effigies
 ectochondral 1
 ectomesoblast
-expede
+expede 1
 enfettered
 enchequer
 exhauster
