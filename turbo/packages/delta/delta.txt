@@ -15921,7 +15921,7 @@ dewaxes
 daydream 1
 dotages
 doubleword
-darned
+darned 1
 duddle
 disesteemed
 drawlingly
