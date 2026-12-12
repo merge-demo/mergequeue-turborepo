@@ -17247,7 +17247,7 @@ demulsifier 1
 digynian
 dacryolith
 dressmake
-dureresque
+dureresque 1
 drizzly
 drizzlier
 drizzliest
