@@ -9653,7 +9653,7 @@ bisectrices
 busybodyness
 bullheadedness
 bottleflower
-banalize
+banalize 1
 bosky
 baboot
 bromes
