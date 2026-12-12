@@ -12768,7 +12768,7 @@ evictee 2
 exorcism
 elacolite 1
 expurgator
-exorcistic
+exorcistic 1
 eidetically
 exam
 eyesights
