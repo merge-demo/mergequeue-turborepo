@@ -26505,7 +26505,7 @@ conductory
 chuckstone 1
 coopt
 cottager
-cottagers
+cottagers 1
 cottars
 cahuy
 cottas
