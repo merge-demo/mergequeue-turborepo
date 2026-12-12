@@ -13066,7 +13066,7 @@ devaster
 diathermance
 duckish
 disintegrator
-disesteeming
+disesteeming 1
 dispatches 2
 drillings
 dimethylsulfoxide
