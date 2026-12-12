@@ -5131,7 +5131,7 @@ endocrinic
 existentialistic
 emergencies
 entogenous
-enteroptotic
+enteroptotic 1
 extrudability
 exilic
 exorcizing
