@@ -3563,7 +3563,7 @@ dihalogen 1
 donnish 1
 degerminate
 doated
-degerminator
+degerminator 1
 domesticized
 distentions
 degerms 1
