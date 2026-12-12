@@ -4850,7 +4850,7 @@ demonstrations
 doctrinary 2
 derotreme 1
 deflexionize
-decrescence
+decrescence 1
 daktylon
 duskily
 demophilism
