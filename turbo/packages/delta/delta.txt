@@ -2543,7 +2543,7 @@ dimmed
 distelfink
 dynasty 1
 denominating 1
-declinatory
+declinatory 1
 disentwined 1
 declining
 directrices
@@ -13268,7 +13268,7 @@ disharmonical
 decentralisation
 dispositions
 drowner
-dispositively
+dispositively 1
 diuretics
 deediest
 drant
