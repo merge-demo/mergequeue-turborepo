@@ -8767,7 +8767,7 @@ bulldoggish
 blackly
 birky
 bullethead
-betoss
+betoss 1
 brachycephalies
 bottomry
 backlashed

@@ -3544,7 +3544,7 @@ gambolled 2
 glare 1
 goniaster 1
 gnomelike
-gregarinaria
+gregarinaria 1
 gavial
 geopositive
 guidon 1
