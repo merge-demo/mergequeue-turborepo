@@ -31306,7 +31306,7 @@ concordly
 cenospecies
 curcumin
 conscionably
-curd
+curd 1
 considerately
 commemorize 1
 circumoral
