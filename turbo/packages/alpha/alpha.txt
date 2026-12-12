@@ -5408,7 +5408,7 @@ anemoclastic
 allod 1
 attainers
 aculeus
-agenesic
+agenesic 1
 aforetimes
 adenoblast
 afortiori
