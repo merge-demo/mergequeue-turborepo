@@ -11695,7 +11695,7 @@ elands
 essayism
 exscutellate
 epinard
-enclasped
+enclasped 1
 epicrises
 endmatcher
 examen
