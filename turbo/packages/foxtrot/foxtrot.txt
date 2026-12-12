@@ -6704,7 +6704,7 @@ food
 foliageous
 fineer 1
 farmost
-furthersome
+furthersome 1
 fibrochondroma
 fleury 1
 fingerspin
