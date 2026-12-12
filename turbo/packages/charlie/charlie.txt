@@ -18574,7 +18574,7 @@ coimplore
 coyn
 cosmometry
 coinable 2
-coinage
+coinage 1
 coinages
 coincide
 corpulently
