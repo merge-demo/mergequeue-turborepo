@@ -11926,7 +11926,7 @@ ecole
 exocolitis 1
 espousals
 endamebas
-enchondroma
+enchondroma 1
 exchanges
 eristical
 electrotherapist
