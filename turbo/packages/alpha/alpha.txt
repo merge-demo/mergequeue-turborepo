@@ -23660,7 +23660,7 @@ atbash
 actinally
 auriculocranial
 apios
-amphisile
+amphisile 1
 auriculoparietal
 auriculotemporal 1
 auriferous
