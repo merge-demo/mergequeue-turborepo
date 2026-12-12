@@ -3144,7 +3144,7 @@ euryte
 eloigns 1
 eloin
 escheat
-eloine 1
+eloine 2
 engrossing 2
 eloiner
 essentiate
