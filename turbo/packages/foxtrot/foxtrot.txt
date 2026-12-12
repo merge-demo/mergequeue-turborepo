@@ -9422,7 +9422,7 @@ fulcrate
 flayers 2
 furculum
 fastwalk
-febricitant 1
+febricitant 2
 fidele 1
 fraternities
 fumarates 1
