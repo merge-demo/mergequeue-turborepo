@@ -10696,7 +10696,7 @@ depersonalizing
 densely
 dentes
 dippings
-diaphanous
+diaphanous 1
 draff
 dipppier
 doubtingly

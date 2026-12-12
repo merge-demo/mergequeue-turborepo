@@ -1172,7 +1172,7 @@ evanished
 earlaps
 eident
 enwisen
-educatable 1
+educatable 2
 educatedness 1
 electrolyzable
 eudiometric
