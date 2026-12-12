@@ -684,7 +684,7 @@ engaging 1
 excursionism 2
 enumerative 3
 ebriated
-esteros
+esteros 1
 epithelial
 ecol
 enteromere
