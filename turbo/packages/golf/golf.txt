@@ -10587,7 +10587,7 @@ goatstone
 gonidium 1
 gunners
 gouvernantes
-gunning
+gunning 1
 gonzalo 1
 gigmanity
 gigging 1
