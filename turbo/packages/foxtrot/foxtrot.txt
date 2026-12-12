@@ -940,7 +940,7 @@ furfural
 fardo
 ferneries 1
 foundry 1
-ft
+ft 1
 foragers
 fed
 fasola
@@ -9422,7 +9422,7 @@ fulcrate
 flayers 2
 furculum
 fastwalk
-febricitant 1
+febricitant 2
 fidele 1
 fraternities
 fumarates 1
