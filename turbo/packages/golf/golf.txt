@@ -1917,7 +1917,7 @@ glochids
 glommox
 gastrozooid 1
 glaikit
-glutting
+glutting 1
 globulet
 gunboat
 gaudless
