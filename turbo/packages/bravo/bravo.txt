@@ -6811,7 +6811,7 @@ buhls
 barytosulphate
 bookery
 bisects
-bersagliere
+bersagliere 1
 brittles
 bin 1
 boeotia 2
