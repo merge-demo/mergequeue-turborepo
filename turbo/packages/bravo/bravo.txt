@@ -11460,7 +11460,7 @@ bekko
 bestrut
 boxthorn
 bagplant
-bluejacket 1
+bluejacket 2
 bluejacks
 blueline
 blatter
