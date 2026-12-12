@@ -7510,7 +7510,7 @@ epiboulangerite 1
 efficacity 1
 entelechial
 extractant
-extinguised
+extinguised 1
 echiuroid 1
 endungeon
 eaceworm
