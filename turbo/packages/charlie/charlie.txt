@@ -18223,7 +18223,7 @@ chartings 1
 coffeegrower
 cantinas
 carbonari
-coffeegrowing
+coffeegrowing 1
 cladothrix 1
 cuss
 chemicovital
