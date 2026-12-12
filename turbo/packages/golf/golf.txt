@@ -7129,7 +7129,7 @@ graphologist
 gaffs 1
 glycid
 gross
-genecor
+genecor 1
 gorgeret 1
 gangrenescent
 gorgia
