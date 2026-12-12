@@ -14039,7 +14039,7 @@ extrasterile
 extrastomachal
 ethmolith 1
 esterase
-endopterygotous
+endopterygotous 1
 extrait
 electroergometer
 embiotocoid
