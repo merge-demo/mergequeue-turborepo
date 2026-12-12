@@ -4642,7 +4642,7 @@ elasticizes 3
 epimerase
 epimerising
 eusuchian 1
-eddies
+eddies 1
 excretionary
 enrapting 2
 eustachian
