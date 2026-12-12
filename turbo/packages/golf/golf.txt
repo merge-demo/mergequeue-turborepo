@@ -10584,7 +10584,7 @@ glassine
 gowany
 gushed 1
 goatstone
-gonidium
+gonidium 1
 gunners
 gouvernantes
 gunning
