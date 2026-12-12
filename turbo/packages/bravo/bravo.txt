@@ -1645,7 +1645,7 @@ balloted 1
 ballotist
 ballots
 ballottement
-backlotter
+backlotter 1
 bailiffship 1
 byronic
 baronage
