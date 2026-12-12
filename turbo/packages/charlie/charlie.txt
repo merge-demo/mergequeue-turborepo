@@ -22717,7 +22717,7 @@ conoscenti
 conjecture
 columnizes
 conoscopic
-conplane 1
+conplane 2
 centuriation 1
 counterevidence
 cryosphere 1
