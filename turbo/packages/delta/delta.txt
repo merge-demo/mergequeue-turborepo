@@ -5109,7 +5109,7 @@ dartoic 1
 debone
 daemon
 decephalization 1
-deathly
+deathly 1
 diaheliotropic
 detruncating
 devoid
