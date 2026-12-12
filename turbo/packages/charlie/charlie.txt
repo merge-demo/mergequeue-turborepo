@@ -17966,7 +17966,7 @@ concept
 coeligenous 1
 coelin
 cantharellus
-coelioscopy
+coelioscopy 1
 cooperativeness
 coccygeal
 crossest
@@ -18223,7 +18223,7 @@ chartings 1
 coffeegrower
 cantinas
 carbonari
-coffeegrowing
+coffeegrowing 1
 cladothrix 1
 cuss
 chemicovital
