@@ -11173,7 +11173,7 @@ extatic
 evanescible
 evanescing 2
 eonism
-exorbitancy
+exorbitancy 1
 expilation
 exostracism
 endover
