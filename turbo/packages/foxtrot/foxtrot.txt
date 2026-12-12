@@ -4053,7 +4053,7 @@ finitive 1
 felapton
 formants
 foppishness
-finitude
+finitude 1
 flushable
 fluking 1
 frijoles 1
