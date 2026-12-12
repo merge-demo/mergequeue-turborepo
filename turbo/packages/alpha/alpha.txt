@@ -23825,7 +23825,7 @@ autaesthesy
 adjudicature
 atlantoaxial
 amidols
-abnormalize
+abnormalize 1
 autarch
 antherozoidal 1
 ataraxy 2
