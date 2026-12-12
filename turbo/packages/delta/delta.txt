@@ -5538,7 +5538,7 @@ depersonalising
 desponded
 diplomatology 1
 depersonalized
-deflated
+deflated 1
 discouraging
 demicylinder
 deathwatches
