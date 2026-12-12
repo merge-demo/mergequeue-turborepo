@@ -6968,7 +6968,7 @@ fluorspar
 fatagaga
 flop 1
 fondlingly 1
-farewelled
+farewelled 1
 fraenulum
 foozled 3
 foreaccustom
