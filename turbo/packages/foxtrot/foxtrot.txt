@@ -8649,7 +8649,7 @@ fraternal
 furlong 1
 fissility
 frankhearted
-favoress 1
+favoress 2
 flattens
 feteless
 fame
