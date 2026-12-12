@@ -6691,7 +6691,7 @@ featherpated
 formosan 1
 fanny
 fuchsinophil 1
-featherbed 1
+featherbed 2
 fluorescent
 forspeaking
 flamming
