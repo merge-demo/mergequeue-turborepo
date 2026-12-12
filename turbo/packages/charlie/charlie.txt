@@ -4804,7 +4804,7 @@ connotive
 chem
 cressida
 conjuror
-contrariantly
+contrariantly 1
 coffea
 carr 1
 cymulose
