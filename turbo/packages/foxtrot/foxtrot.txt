@@ -10930,7 +10930,7 @@ fiscalizing
 fullonian 2
 forweep
 ferrying 3
-froust
+froust 1
 fidgeters
 filtration
 flavorful
