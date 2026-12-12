@@ -6841,7 +6841,7 @@ glibly 1
 goodenia
 gestated 1
 goldcrest 1
-gatling 1
+gatling 2
 guyed 1
 gitterns
 guttiferae
