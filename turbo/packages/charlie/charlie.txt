@@ -15197,7 +15197,7 @@ coniroster
 clam
 cabriolet
 circumnavigatory
-clamantly 1
+clamantly 2
 clamaroo
 ceraunophone
 cywydd
