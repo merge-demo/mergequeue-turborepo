@@ -1881,7 +1881,7 @@ frohlich
 fecundator
 foodless
 fuligula
-foretaster
+foretaster 1
 fallow
 fewer 1
 flintier
