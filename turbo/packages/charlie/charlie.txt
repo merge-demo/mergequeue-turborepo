@@ -11223,7 +11223,7 @@ crisps
 chlorhexidine 1
 coemperor
 chlorhydric
-constriction
+constriction 1
 chloriamb
 chloriambus 1
 chlorid
