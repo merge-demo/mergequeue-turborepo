@@ -2243,7 +2243,7 @@ gleit
 glossopathy
 grounders
 globetrotting 1
-ghazies
+ghazies 1
 grisled 1
 genette 1
 gekkonid

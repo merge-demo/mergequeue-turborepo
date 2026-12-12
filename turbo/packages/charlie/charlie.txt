@@ -9926,7 +9926,7 @@ chemotrophic
 chemotropically
 cheoplastic
 chempaduk 1
-chemurgical
+chemurgical 1
 chemurgically
 cavitied 1
 chen
