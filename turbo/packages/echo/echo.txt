@@ -8354,7 +8354,7 @@ epityphlitis
 erythrosinophile 2
 effrenate 1
 evolutional
-estranged
+estranged 1
 expeding
 eastlins
 epicontinental
