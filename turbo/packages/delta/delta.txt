@@ -11924,7 +11924,7 @@ duskish
 dietetical
 draftee 1
 dephosphorization
-disembarking
+disembarking 1
 dishware 1
 denominationally
 disbloom
