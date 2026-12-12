@@ -6241,7 +6241,7 @@ governessy 1
 gid 1
 gradationally
 gobbles
-gulps
+gulps 1
 glaucescent 1
 goolde
 ginzoes 1
@@ -8301,7 +8301,7 @@ glaciated
 ghostwritten
 geomagnetics
 gentes 2
-greeneries 1
+greeneries 2
 gladness
 gelation 1
 grailing
