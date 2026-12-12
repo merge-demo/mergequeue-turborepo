@@ -12004,7 +12004,7 @@ eassel
 etherion
 espeire
 electrostrictive 2
-embolus
+embolus 1
 equilibrize 1
 electioneerer
 enthusiasts 1

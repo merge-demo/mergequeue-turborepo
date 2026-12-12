@@ -5444,7 +5444,7 @@ guttering
 gigeria 2
 glisteringly 2
 gorblimy 1
-grubble
+grubble 1
 gerridae
 goldish 1
 gloomingly
