@@ -2269,7 +2269,7 @@ arsenicate
 areographer
 acichloride
 aciculae
-amended
+amended 1
 antipapalist
 agronomics 1
 aciculum
@@ -6059,7 +6059,7 @@ agism
 aposaturn
 affiances 1
 aretalogy
-agists
+agists 1
 agit 2
 afore
 avicolous
