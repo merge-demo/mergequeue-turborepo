@@ -6954,7 +6954,7 @@ fondle
 foreface
 frayings
 funnelling
-fondled
+fondled 1
 fondles
 fainter
 formalazine 1
