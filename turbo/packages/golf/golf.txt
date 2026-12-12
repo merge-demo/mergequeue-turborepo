@@ -10055,7 +10055,7 @@ guerison 1
 guerites 1
 gage
 graveolency
-gemot
+gemot 1
 gravedigger 1
 gelofer
 gaelicization
