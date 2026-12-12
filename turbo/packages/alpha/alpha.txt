@@ -325,7 +325,7 @@ aionial 1
 anacara
 acidifiers
 antiminsia
-abed
+abed 1
 acclimatizes
 anguis
 avar
