@@ -16492,7 +16492,7 @@ clogwyn
 clogwood
 calvinian
 chloralization
-cloyingly
+cloyingly 1
 cysteinic
 complexions
 centralized
