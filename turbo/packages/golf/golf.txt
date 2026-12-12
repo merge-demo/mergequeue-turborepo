@@ -8409,7 +8409,7 @@ grad
 gladiolas 1
 gales
 grocerdom
-gawsie 1
+gawsie 2
 gandul 2
 gyring
 glassiest
