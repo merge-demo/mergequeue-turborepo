@@ -7129,7 +7129,7 @@ graphologist
 gaffs 1
 glycid
 gross
-genecor
+genecor 1
 gorgeret 1
 gangrenescent
 gorgia
@@ -10088,7 +10088,7 @@ guesser
 grainland
 gonads 1
 gypsies
-grub 1
+grub 2
 guyot
 galahs 1
 gastropods 1
