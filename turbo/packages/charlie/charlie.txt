@@ -25867,7 +25867,7 @@ connarus
 corsages
 crowberry
 corsairs
-chalcid
+chalcid 1
 corsak
 crippled 1
 corse
