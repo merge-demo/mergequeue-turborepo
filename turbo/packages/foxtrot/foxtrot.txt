@@ -3483,7 +3483,7 @@ fuzil 1
 floorhead
 formuliser 1
 forjaskit
-forpined 2
+forpined 3
 finnic
 fluctuated
 fended 1
@@ -9833,7 +9833,7 @@ friskle
 foreappointment
 fricace 2
 fricandeaux
-fuliginously 1
+fuliginously 2
 foozlers
 foredestine 1
 fulminate
