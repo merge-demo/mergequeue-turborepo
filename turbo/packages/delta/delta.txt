@@ -18565,7 +18565,7 @@ dyslexic
 defortify 1
 decentration
 dush
-dusked
+dusked 1
 ditchdigger
 dusky
 dessil

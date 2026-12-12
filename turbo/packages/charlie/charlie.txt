@@ -27663,7 +27663,7 @@ cowhiding
 cabinetworking 1
 cowhorn
 chillers
-camiscia
+camiscia 1
 copartnery
 confitent 1
 cowhouse
