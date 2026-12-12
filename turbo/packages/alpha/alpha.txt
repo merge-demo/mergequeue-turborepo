@@ -2963,7 +2963,7 @@ antijam
 acting
 appalment
 amplexifoliate 1
-automatize
+automatize 1
 appendages
 ashless
 actinias 1
