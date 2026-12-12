@@ -9717,7 +9717,7 @@ brandyman
 breadth
 basipterygium
 bisymmetrical
-borate 1
+borate 2
 bisync
 boolies
 bisischiatic
