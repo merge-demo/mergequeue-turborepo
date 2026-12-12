@@ -2770,7 +2770,7 @@ furdel
 forbearer
 ftncmd
 fadeout
-foxtailed
+foxtailed 1
 fotch 1
 filao
 fubby
