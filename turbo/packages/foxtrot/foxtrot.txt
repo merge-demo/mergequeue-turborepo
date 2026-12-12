@@ -3501,7 +3501,7 @@ fictionalizes 2
 fisetin 1
 farness 1
 fermentology 1
-fraternity
+fraternity 1
 fleches
 falcones
 fastigiate
