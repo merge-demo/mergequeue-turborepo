@@ -9489,7 +9489,7 @@ flavonol
 furcilia
 flitches
 farcinoma 1
-fricatrice
+fricatrice 1
 flawn
 fatiguingly
 forested
