@@ -18536,7 +18536,7 @@ disrates
 durians
 differ
 duricrust 1
-duridine
+duridine 1
 durity
 dekalitre
 durmast 1
