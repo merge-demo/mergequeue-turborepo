@@ -198,7 +198,7 @@ furcate 1
 frasier
 factrix 1
 footmanship 1
-factorials
+factorials 1
 fanons
 fatiscence 1
 forborne
