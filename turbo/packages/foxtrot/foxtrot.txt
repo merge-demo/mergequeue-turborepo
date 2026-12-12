@@ -2419,7 +2419,7 @@ fortnightly
 festivals
 fermail
 fobbed 1
-festivities
+festivities 1
 fatigate
 freemasons
 fractur
@@ -7411,7 +7411,7 @@ forcipressure
 foy 1
 fossick 1
 feminine
-frumpier
+frumpier 1
 filipendulous 1
 finger 1
 funditores 2

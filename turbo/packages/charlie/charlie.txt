@@ -8629,7 +8629,7 @@ chanterelle
 chondroseptum
 chanters
 cutters 1
-chantership
+chantership 1
 chanteur
 chanteuse
 cisrhenane
