@@ -10415,7 +10415,7 @@ blanc
 beneath
 baltimorite
 bergomask 1
-bumbler
+bumbler 1
 ballist
 brays
 blanched
