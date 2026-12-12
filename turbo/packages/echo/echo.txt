@@ -7583,7 +7583,7 @@ esogastritis 1
 excurvate
 euglena
 eikonology 1
-enamelware
+enamelware 1
 enfeoffs 1
 essling
 effoliate
