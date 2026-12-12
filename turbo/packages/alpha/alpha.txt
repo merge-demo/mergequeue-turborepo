@@ -1892,7 +1892,7 @@ acetars
 acetation
 axillas
 ashplants
-apostolicity
+apostolicity 1
 acetenyl
 actinostomal
 acethydrazide
