@@ -13655,7 +13655,7 @@ erma
 ecyphellate
 elongating
 extenuates
-empicture
+empicture 1
 eerier 2
 eliminates
 enfurrow
