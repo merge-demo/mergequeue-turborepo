@@ -12493,7 +12493,7 @@ bondsmen
 bonify 1
 bruscha 1
 bdls
-boltings
+boltings 1
 burnewin
 betaines
 brawniness
