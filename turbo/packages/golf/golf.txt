@@ -3235,7 +3235,7 @@ gigantism
 gametophytic
 goodhearted 1
 grainedness
-genuses
+genuses 1
 goldminer
 graywacke
 gruellers 1
@@ -9485,7 +9485,7 @@ gaes 1
 gyving
 gyroscope
 groupwise
-garvey 1
+garvey 2
 glenn 1
 generalizer
 gloving
