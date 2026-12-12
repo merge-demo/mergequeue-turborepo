@@ -8891,7 +8891,7 @@ footsoreness
 fourre 2
 friedelite
 fraternizing 2
-fourble
+fourble 1
 frigiddaria
 folktales
 fermental

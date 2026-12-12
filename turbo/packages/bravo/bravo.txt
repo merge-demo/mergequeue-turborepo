@@ -238,7 +238,7 @@ bastinadoed
 bactrites
 bedeck
 beneception
-betrothed
+betrothed 1
 bootlaces 2
 bathyanesthesia
 bachelordom
