@@ -2025,7 +2025,7 @@ encurl 2
 exophasia 1
 emersion
 etherish 1
-ethiopic
+ethiopic 1
 examinational
 elaenia
 elaeocarpaceae
