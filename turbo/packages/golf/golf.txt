@@ -1362,7 +1362,7 @@ gesturers
 grafting
 gemmel 1
 geostrategic
-gelogenic
+gelogenic 1
 green
 garments
 gerodermia
@@ -10088,7 +10088,7 @@ guesser
 grainland
 gonads 1
 gypsies
-grub 1
+grub 2
 guyot
 galahs 1
 gastropods 1
