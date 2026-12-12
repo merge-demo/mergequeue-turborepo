@@ -101,7 +101,7 @@ auditories 1
 abarticulation
 agyieus
 abase 1
-antedate
+antedate 1
 asap
 anabolism
 abasedly
@@ -3099,7 +3099,7 @@ athyroidism
 atones
 anaboly
 atmosteon
-arhythmic
+arhythmic 1
 alphonso 1
 agrionia
 antifeudal
