@@ -4040,7 +4040,7 @@ diphysitism
 delimes
 duskiness
 decreaseless
-delimitated
+delimitated 1
 delubrum 1
 disanswerable
 deuteromyosinose

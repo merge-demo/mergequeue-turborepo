@@ -3483,7 +3483,7 @@ fuzil 1
 floorhead
 formuliser 1
 forjaskit
-forpined 2
+forpined 3
 finnic
 fluctuated
 fended 1
@@ -5758,7 +5758,7 @@ fause
 fribble
 family
 fevertwig 2
-flambee
+flambee 1
 farfugium 1
 facemaker
 fv
