@@ -2851,7 +2851,7 @@ fetterlock 2
 foretype
 flatfish
 forewing
-foxship
+foxship 1
 fw
 frisettes
 fantasize
