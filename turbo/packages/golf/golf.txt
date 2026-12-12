@@ -7076,7 +7076,7 @@ granger 1
 gambrels
 gopherberry 1
 guernsey
-gopherberries
+gopherberries 1
 garbologist
 goatherd 2
 glaucously
