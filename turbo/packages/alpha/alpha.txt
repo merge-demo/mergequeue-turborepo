@@ -2228,7 +2228,7 @@ achromatophile 1
 achromatophilia
 atmospherology
 achromatopia
-achromatopsy
+achromatopsy 1
 apologizes
 achromatopsia
 alnicoes
