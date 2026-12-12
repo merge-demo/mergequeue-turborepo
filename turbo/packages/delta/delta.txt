@@ -9852,7 +9852,7 @@ dimer 1
 decadency
 deludable
 deboner 1
-decolonising
+decolonising 1
 daturic 1
 deuteronomist 2
 dimeride 1
