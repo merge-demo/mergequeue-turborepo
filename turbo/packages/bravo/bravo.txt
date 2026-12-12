@@ -18021,7 +18021,7 @@ brutification 1
 barbotte
 babbitt
 busk
-barlock
+barlock 1
 bromise
 busket
 baseness 1
