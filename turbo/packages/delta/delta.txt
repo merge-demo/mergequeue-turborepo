@@ -4010,7 +4010,7 @@ delicense
 dynamometamorphosed 1
 deliciouses
 deliciousness 2
-debouches 1
+debouches 2
 delict 1
 deaquation
 deliquescence
