@@ -9685,7 +9685,7 @@ elms 1
 ectoblast
 enshielded 1
 espouser 1
-espouses
+espouses 1
 espousing
 exdelicto 1
 esprit
