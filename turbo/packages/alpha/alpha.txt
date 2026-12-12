@@ -101,7 +101,7 @@ auditories 1
 abarticulation
 agyieus
 abase 1
-antedate
+antedate 1
 asap
 anabolism
 abasedly
