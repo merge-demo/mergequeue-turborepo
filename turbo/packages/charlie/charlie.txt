@@ -20526,7 +20526,7 @@ condors
 compatible
 clouts
 cyclode
-compatibleness
+compatibleness 1
 chlorider
 compatriotic
 chilicote
