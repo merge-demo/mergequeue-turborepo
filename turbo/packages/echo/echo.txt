@@ -4124,7 +4124,7 @@ employability
 evenly 1
 electrovalence
 employe
-etamin
+etamin 1
 emperor 1
 epigene
 empestic
