@@ -2520,7 +2520,7 @@ bedark 1
 brachyoura
 barge
 bergere
-bult
+bult 1
 bargelike 1
 beet
 bargellos
