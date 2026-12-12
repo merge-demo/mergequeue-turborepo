@@ -2340,7 +2340,7 @@ bartholomite
 blameably 1
 baobab
 breloque
-bathyscape 1
+bathyscape 2
 barbicel
 bemitred 2
 bougies 1
