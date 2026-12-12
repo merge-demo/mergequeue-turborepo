@@ -15709,7 +15709,7 @@ bauxitite 1
 bluster 1
 botulismus
 bowman
-burr
+burr 1
 bedog 2
 beholder
 braggiest 1
