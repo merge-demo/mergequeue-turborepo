@@ -6717,7 +6717,7 @@ ectopistes
 elusions 1
 esparcet 1
 exsuperate
-exophoria
+exophoria 1
 exhilarate
 enthral 1
 eschewers 1
