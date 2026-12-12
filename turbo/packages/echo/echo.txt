@@ -11380,7 +11380,7 @@ eventualize 1
 eventually
 expansional
 eventuating
-emulsifications
+emulsifications 1
 evictors 1
 effendi
 evergreen 2
