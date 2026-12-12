@@ -16312,7 +16312,7 @@ antitruster
 antituberculosis
 artophoria 1
 alternacy
-antituberculotic
+antituberculotic 1
 anticholagogue
 antitumoral
 affray 1
