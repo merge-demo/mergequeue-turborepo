@@ -1596,7 +1596,7 @@ doorjambs 1
 dummered
 dawe 1
 dunkirker
-deafmuteness
+deafmuteness 1
 disembrace
 digression
 deafness
