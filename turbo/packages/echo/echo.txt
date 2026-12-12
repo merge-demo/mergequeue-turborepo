@@ -9648,7 +9648,7 @@ emissaries 2
 espy 1
 espial
 episyllogism 1
-ensiferi 2
+ensiferi 3
 electrocoagulation
 escrows
 espinal
