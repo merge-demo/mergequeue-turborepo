@@ -11911,7 +11911,7 @@ expurgation 1
 ephidrosis
 excerebration
 extraphysical
-enlightenedness
+enlightenedness 1
 endemiology
 eudaemonistically
 excursory
