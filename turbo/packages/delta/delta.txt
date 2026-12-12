@@ -15683,7 +15683,7 @@ doric
 dopped
 droving
 detractiveness
-disaffect
+disaffect 1
 dopper 1
 disespouse
 deflorescence 1
