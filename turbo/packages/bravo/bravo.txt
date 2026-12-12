@@ -16554,7 +16554,7 @@ basils
 bruteness
 befilleted
 brutify
-basic
+basic 1
 bargeese 1
 barbarianize
 brownish 1
