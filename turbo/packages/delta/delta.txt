@@ -2099,7 +2099,7 @@ decancellate
 dominator 1
 decancellated 2
 disciplinarian
-debaser 1
+debaser 2
 decipher
 decandria
 didst
