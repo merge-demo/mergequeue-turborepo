@@ -1294,7 +1294,7 @@ acate
 acategorical 1
 amiray
 adolescing
-acrocomia
+acrocomia 1
 adephagia
 argentinize
 autodrainage

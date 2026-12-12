@@ -925,7 +925,7 @@ endorsements
 electrophoretic
 ectropion
 ectropium
-eluvia 1
+eluvia 2
 erogenesis
 effatum
 ectrosyndactyly
