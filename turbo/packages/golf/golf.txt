@@ -6139,7 +6139,7 @@ greenhead
 goliaths
 grayout 1
 gambodic 1
-gallotannate
+gallotannate 1
 grooves 1
 greenkeeping
 graphoanalytical
