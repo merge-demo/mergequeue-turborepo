@@ -2025,7 +2025,7 @@ apocope
 achalasia
 anolis
 apperceptively
-adstringe
+adstringe 1
 achape
 acharya
 apatheia
