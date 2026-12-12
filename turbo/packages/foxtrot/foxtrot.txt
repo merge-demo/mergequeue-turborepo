@@ -10656,7 +10656,7 @@ freezingly 1
 friandise
 faultiest
 fail 1
-fruitbearing
+fruitbearing 1
 familiarization
 forzato
 foremark
