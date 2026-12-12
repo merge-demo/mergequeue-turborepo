@@ -497,7 +497,7 @@ actinosoma
 aweless 1
 arquebuses
 auriculoventricular
-abjectly
+abjectly 1
 aquavalent
 atlantean
 abjudged
