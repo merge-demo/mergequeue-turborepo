@@ -12710,7 +12710,7 @@ blowholes
 bettered 1
 bear
 bungarus
-beautifier
+beautifier 1
 boroughmongering 1
 benchless 1
 baldachini
