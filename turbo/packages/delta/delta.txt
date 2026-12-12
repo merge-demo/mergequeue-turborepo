@@ -1044,7 +1044,7 @@ darndest 1
 darnels
 destandardize
 doublehandedness 1
-diplohedral
+diplohedral 1
 dishes
 diacodium 1
 deas
