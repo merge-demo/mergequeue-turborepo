@@ -8175,7 +8175,7 @@ besieging
 bloodhound 1
 bidiagonal 1
 bidimensional
-binucleate 1
+binucleate 2
 barble
 befouls 1
 biremes 1
