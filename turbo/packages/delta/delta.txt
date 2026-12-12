@@ -14277,7 +14277,7 @@ descamisados 1
 diter 1
 diluter
 ditertiary
-disyokes
+disyokes 1
 dreadnoughts 1
 dooms 1
 dithecal
