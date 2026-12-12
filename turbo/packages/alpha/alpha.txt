@@ -19783,7 +19783,7 @@ achroanthes 1
 abrogated
 ambystoma
 armadas
-assecure 1
+assecure 2
 agrologies
 armadilla
 actiniae 1

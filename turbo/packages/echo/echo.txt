@@ -6790,7 +6790,7 @@ escribing
 eutrophies 1
 exostema 1
 elaphine
-enrooted
+enrooted 1
 euaster
 eelware
 entoil 1
