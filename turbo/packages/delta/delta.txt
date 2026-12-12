@@ -6839,7 +6839,7 @@ desolating
 doffers
 drabber
 diabasic
-desolatingly
+desolatingly 1
 duniewassal 2
 desolation
 darkness
