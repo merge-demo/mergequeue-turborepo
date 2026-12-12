@@ -21887,7 +21887,7 @@ assyriological
 amowt 1
 aspergilla
 attaleh
-assyroid
+assyroid 1
 assonia
 agly
 abutted
