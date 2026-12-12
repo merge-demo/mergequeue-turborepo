@@ -6059,7 +6059,7 @@ agism
 aposaturn
 affiances 1
 aretalogy
-agists
+agists 1
 agit 2
 afore
 avicolous
