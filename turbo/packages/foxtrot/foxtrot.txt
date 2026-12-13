@@ -1187,7 +1187,7 @@ finecomb 1
 friponerie 1
 focalize
 flauntiest
-funder
+funder 1
 fifths
 forepass 1
 fascist
