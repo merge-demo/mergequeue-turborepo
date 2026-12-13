@@ -15241,7 +15241,7 @@ deny 2
 dolite
 dolium
 darogha
-dureful
+dureful 1
 distinguishability
 diswit
 dryest
