@@ -13279,7 +13279,7 @@ dispossed
 distrusted
 demogenic
 daidly
-domines
+domines 1
 deleerit 1
 dolichohieric
 deutomerite
