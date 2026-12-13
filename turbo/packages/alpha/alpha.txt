@@ -18220,7 +18220,7 @@ ankylos
 amour
 adventurement 1
 ampelis 1
-aphanomyces
+aphanomyces 1
 aquifer
 avanturine
 amelu
