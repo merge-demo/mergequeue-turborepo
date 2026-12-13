@@ -3160,7 +3160,7 @@ geosphere
 guerilla 1
 geochronologist
 guardiancy 2
-germina
+germina 1
 ge 2
 gynophore 1
 geotechnic 2
