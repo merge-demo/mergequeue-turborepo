@@ -10718,7 +10718,7 @@ gairfish
 gassers 1
 gaddi
 gustard
-guergal
+guergal 1
 glistering
 gaplessness
 gustatorial
