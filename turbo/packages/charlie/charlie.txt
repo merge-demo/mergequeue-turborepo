@@ -5602,7 +5602,7 @@ conquinamine 1
 catalogize
 coleplant
 constabulary
-cataloguing 1
+cataloguing 2
 clankety 1
 cataloguist
 catalonian
