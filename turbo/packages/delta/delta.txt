@@ -883,7 +883,7 @@ dori
 dermotherm
 daguerrean 1
 dripproof
-dullish
+dullish 1
 dieting
 demency
 disincrustant
