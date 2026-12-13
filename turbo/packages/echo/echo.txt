@@ -10114,7 +10114,7 @@ epiboly
 etherealization 1
 extrusible
 electrochemistry
-endorses
+endorses 1
 ethereally
 entwined
 emprosthotonos
