@@ -6074,7 +6074,7 @@ evertebrate
 excruciate
 escutcheon 1
 encounters 1
-epilator
+epilator 1
 enlightenedly 1
 enlistments
 elastomeric 1
@@ -13586,7 +13586,7 @@ extumescence
 ectadenia 1
 egeria 2
 emulation
-esoteric 1
+esoteric 2
 exsufflate
 exsufflation
 epithymetical 2
