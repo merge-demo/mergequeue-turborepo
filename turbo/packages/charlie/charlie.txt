@@ -8402,7 +8402,7 @@ chammy
 citellus
 contemperature 1
 crookeder
-checkerboarded
+checkerboarded 1
 confiscator
 choribi
 cuttable 1
