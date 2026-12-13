@@ -6757,7 +6757,7 @@ girded 3
 gentlemanism
 goodwill
 gibel
-gravilea
+gravilea 1
 glycosyls 1
 gonochorismal 1
 geryonia 1
@@ -7610,7 +7610,7 @@ gleamiest 1
 ghoster 1
 gears 2
 glancingly
-guenons 1
+guenons 2
 geologist 1
 guardianless 2
 gradated
