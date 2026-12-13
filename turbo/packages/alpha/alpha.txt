@@ -17904,7 +17904,7 @@ appressed
 autogamous
 achilleas 1
 auletic
-anakrousis
+anakrousis 1
 appressoria
 appressorial
 anticold

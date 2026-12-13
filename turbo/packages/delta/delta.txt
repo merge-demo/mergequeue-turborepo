@@ -3529,7 +3529,7 @@ deganglionate
 dystome
 degasify
 duco
-doubletree 1
+doubletree 2
 decussately
 dermatocoptes 1
 drywall
@@ -11708,7 +11708,7 @@ discoverture
 deplume 1
 discradle
 delfts
-dockhands
+dockhands 1
 detectable
 dantonesque
 discussions 1
