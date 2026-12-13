@@ -9165,7 +9165,7 @@ delobranchiata 1
 dyeability
 denazification
 demilance
-devilman
+devilman 1
 ditriglyph
 dieb
 dusterman
