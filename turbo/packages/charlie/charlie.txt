@@ -29389,7 +29389,7 @@ chorographic
 cryptozoic
 cryptozoite 1
 cryptozonate
-cryophoric 1
+cryophoric 2
 corbeille 1
 crazedness
 crypturi
