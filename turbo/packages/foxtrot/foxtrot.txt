@@ -7810,7 +7810,7 @@ fractionisation
 fungify
 favorite 1
 fligged
-focusing
+focusing 1
 fatiguable
 fellen
 findings
