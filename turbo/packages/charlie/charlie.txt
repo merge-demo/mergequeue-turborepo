@@ -12317,7 +12317,7 @@ chromamamin
 chilodon
 corelate
 corticopeduncular
-chromaphore
+chromaphore 1
 chromas
 coffeeweed 1
 cenote
