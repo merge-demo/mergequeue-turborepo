@@ -5786,7 +5786,7 @@ excl
 englobe 1
 empressements
 epigraphy
-expressions
+expressions 1
 englobed
 enneahedral 1
 envelopment 1
