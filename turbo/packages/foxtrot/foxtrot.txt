@@ -8373,7 +8373,7 @@ fm
 filcher 1
 foamed 1
 futhark
-frivol
+frivol 1
 fluoroscopes
 fullerboard 1
 felloe 1
