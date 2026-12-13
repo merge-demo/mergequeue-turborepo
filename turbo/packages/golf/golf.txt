@@ -1783,7 +1783,7 @@ goutiest 2
 gibbsite 1
 gonadial 1
 genealogizer
-gastroscopist
+gastroscopist 1
 galactin
 gavelled
 gasterosteid 1
@@ -2318,7 +2318,7 @@ gripmen 1
 geological 1
 grallatorial
 gymnodiniaceae
-ganofs
+ganofs 1
 gelant
 ganta
 granulation
