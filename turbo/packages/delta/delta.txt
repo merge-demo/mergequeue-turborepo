@@ -3151,7 +3151,7 @@ determinant
 deracine
 drivelled 1
 distilment 1
-detainingly
+detainingly 1
 deinotherium
 defectors
 dandiest
