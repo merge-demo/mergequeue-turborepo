@@ -1368,7 +1368,7 @@ denierage
 diatomin 2
 doyennes
 derry
-deworm
+deworm 1
 dave
 disna
 disableness
