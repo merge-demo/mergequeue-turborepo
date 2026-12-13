@@ -8489,7 +8489,7 @@ flailing
 firehall
 forespecified
 falsie
-flatwise
+flatwise 1
 foramen 1
 forinsec
 fream
