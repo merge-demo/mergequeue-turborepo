@@ -5883,7 +5883,7 @@ ewest
 extrazodiacal
 exacerbescence 1
 epidendral
-exsiccate
+exsiccate 1
 engrossedly 1
 endocarditic
 eubacteriales
