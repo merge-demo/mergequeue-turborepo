@@ -6916,7 +6916,7 @@ actionability
 adibasi
 arienzo
 ablepharia
-argyranthemous
+argyranthemous 1
 antivitalistic 1
 alkalified
 afflatus
