@@ -8612,7 +8612,7 @@ frigidness
 frictionproof
 faintest
 footing
-fellatory
+fellatory 1
 flaunt
 fillebeg 1
 fumistery
