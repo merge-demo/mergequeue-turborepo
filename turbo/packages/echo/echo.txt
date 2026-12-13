@@ -9497,7 +9497,7 @@ electrolithotrity
 eczematoid
 entach 1
 epithetician
-escout
+escout 1
 enstore
 es
 equipondious 1
