@@ -4385,7 +4385,7 @@ embryons 1
 evacuates
 enations
 euripos
-extradialectal
+extradialectal 1
 enbrave 1
 eggheadedness
 erelong
