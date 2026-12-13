@@ -9175,7 +9175,7 @@ glairing
 gunebo
 geoscience
 gibberosity 1
-grippleness 1
+grippleness 2
 grazier
 gryllotalpa
 griqualander
