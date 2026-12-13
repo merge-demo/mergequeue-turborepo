@@ -1536,7 +1536,7 @@ finagling
 fleecing
 foamers
 franklinite
-fattenable 1
+fattenable 2
 fauntleroy 2
 filmdoms 2
 freely
