@@ -6546,7 +6546,7 @@ doubtsome
 desegregated
 desegregates
 destroyed
-dilettant
+dilettant 1
 denumerative
 drawarm
 dipentene
