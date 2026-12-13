@@ -1942,7 +1942,7 @@ castalia
 camembert
 conglobated
 coachwoman
-curdling
+curdling 1
 colletic 1
 camenes 1
 coveters
