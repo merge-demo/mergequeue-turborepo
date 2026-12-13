@@ -10564,7 +10564,7 @@ decorticate 1
 despotist
 degradability
 diplogenesis
-deseam
+deseam 1
 dirges
 doxographical
 dolorimeter
