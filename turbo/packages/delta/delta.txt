@@ -733,7 +733,7 @@ dodging 1
 dander
 dandy
 dandiacally
-decaffeinates
+decaffeinates 1
 dandydom
 dacryosolenitis
 dealcoholization
