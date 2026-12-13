@@ -8940,7 +8940,7 @@ fourrier
 flagellates
 foelike
 foursquareness
-faustian
+faustian 1
 fourteener
 february
 frangibleness 1
