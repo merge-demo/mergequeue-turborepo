@@ -14350,7 +14350,7 @@ decrial
 defervescent
 dittying
 denizen
-dandified
+dandified 1
 deuteranomaly
 disadvantages 1
 ditto
