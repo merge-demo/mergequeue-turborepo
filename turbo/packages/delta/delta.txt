@@ -4507,7 +4507,7 @@ dupes
 demimonde
 dumpishly 1
 demineralization 1
-dovetail
+dovetail 1
 demineralized
 demonstrators
 dumontia
@@ -8019,7 +8019,7 @@ dumbhead 1
 dorsointestinal
 dhamnoo
 derivability
-distinctional
+distinctional 1
 dragaded
 dhangar
 dibutyl 1
