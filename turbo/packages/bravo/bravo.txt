@@ -6039,7 +6039,7 @@ brewis
 bilabials
 bribeability 1
 bruises 2
-bitterbark
+bitterbark 1
 bemean 1
 biphenyls
 bemete
