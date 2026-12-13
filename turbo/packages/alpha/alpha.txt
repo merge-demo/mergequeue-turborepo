@@ -1955,7 +1955,7 @@ acetins
 acardite
 almeries
 archigony
-adangle
+adangle 1
 acetize 1
 apprehendingly
 assertions 1
