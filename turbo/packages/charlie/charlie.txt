@@ -1822,7 +1822,7 @@ costocentral
 ciceronize
 coala
 crassula
-camaca
+camaca 1
 corol
 collochromate 1
 circularizing
