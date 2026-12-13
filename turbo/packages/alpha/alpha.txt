@@ -6063,7 +6063,7 @@ agists 1
 agit 2
 afore
 avicolous
-agitability
+agitability 1
 archilowe
 accouters
 alphecca
