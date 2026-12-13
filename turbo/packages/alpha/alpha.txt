@@ -14924,7 +14924,7 @@ anticlockwise
 asphaltum
 anticlogging 1
 anticoagulant
-autocoprophagous 1
+autocoprophagous 2
 anticoagulation
 anticoagulative
 acariasis 2
