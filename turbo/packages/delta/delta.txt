@@ -13731,7 +13731,7 @@ disturbation 1
 discoids 2
 defends
 doorplate 1
-divalent
+divalent 1
 dejecta
 demulsion
 delit
