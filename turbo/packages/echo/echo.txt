@@ -13456,7 +13456,7 @@ epirogenetic 1
 expropriate 2
 egalitarian
 elem
-evaluable 1
+evaluable 2
 epitomization
 enzymolysis
 extrusile
