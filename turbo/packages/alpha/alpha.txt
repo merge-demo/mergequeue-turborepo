@@ -10622,7 +10622,7 @@ aglyphodonta
 amygdalate
 assisted
 anagrammatizing
-ambulatoriums
+ambulatoriums 1
 alcuinian
 archduchy
 aequian
