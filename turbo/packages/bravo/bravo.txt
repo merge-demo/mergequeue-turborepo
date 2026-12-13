@@ -1971,7 +1971,7 @@ baahling 1
 beeway
 beworms
 bandwidth
-bandworm
+bandworm 1
 blunderers
 boogiewoogie
 baylet
