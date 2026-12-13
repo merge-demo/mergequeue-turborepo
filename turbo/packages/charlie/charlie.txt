@@ -12625,7 +12625,7 @@ candlepin
 chubby 1
 cayuco
 chubbier
-colorless
+colorless 1
 chessom
 condores
 cteninidia
