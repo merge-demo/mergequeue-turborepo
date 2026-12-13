@@ -8589,7 +8589,7 @@ goldanged
 glomus 1
 gimbaling
 guider
-glyceridic
+glyceridic 1
 grauwacke 1
 greeds
 glutaminase
