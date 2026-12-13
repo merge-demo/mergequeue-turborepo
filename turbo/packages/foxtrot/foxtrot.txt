@@ -11173,7 +11173,7 @@ fiddly
 force 1
 frowy 1
 fungia 1
-fades
+fades 1
 fungicide
 fremdness 3
 folly
