@@ -3413,7 +3413,7 @@ diacetylmorphine
 damozels
 defoamer
 dryer
-despotisms
+despotisms 1
 dishlike
 duodecimally 1
 diplococcocci 1
