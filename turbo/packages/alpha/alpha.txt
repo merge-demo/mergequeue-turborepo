@@ -574,7 +574,7 @@ airscrew 1
 acusector
 actinulae
 apioidal
-ashantee
+ashantee 1
 ashlers
 adpromissor
 aerobioscope
