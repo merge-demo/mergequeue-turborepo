@@ -6930,7 +6930,7 @@ gablewindowed 2
 galvanoplastical
 goof 1
 gwantus 2
-goofah
+goofah 1
 gip
 guaiac 2
 greystone 1
