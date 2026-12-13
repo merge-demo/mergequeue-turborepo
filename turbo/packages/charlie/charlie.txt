@@ -24361,7 +24361,7 @@ cookshop
 cookshops
 chiliasms
 cards
-cookstove
+cookstove 1
 colligible
 coreveler
 circumflex
