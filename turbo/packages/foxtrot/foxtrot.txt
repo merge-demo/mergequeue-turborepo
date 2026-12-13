@@ -5082,7 +5082,7 @@ fuss 1
 flirtational
 felter
 forvay
-funorin
+funorin 1
 fiendliest
 foursquarely
 forelay
