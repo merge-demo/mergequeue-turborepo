@@ -13513,7 +13513,7 @@ botulinus
 bottu
 beggaring
 billable 1
-boggles
+boggles 1
 botulism
 bags
 bigamistic
