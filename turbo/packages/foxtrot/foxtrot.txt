@@ -5604,7 +5604,7 @@ funicular
 flummydiddle 1
 faddiest 1
 florescent
-flightier
+flightier 1
 faming
 facund
 foetor
