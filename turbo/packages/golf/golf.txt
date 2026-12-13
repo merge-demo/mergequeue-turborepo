@@ -6648,7 +6648,7 @@ gymnoglossa
 gawk
 genuflected 2
 goniatites
-guttler 1
+guttler 2
 grint
 growable 1
 gromatic 3
