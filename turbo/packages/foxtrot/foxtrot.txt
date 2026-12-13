@@ -11471,7 +11471,7 @@ fissury 1
 ferntickle
 furrure
 foreglimpse
-fin 1
+fin 2
 ferri
 foliolose
 figurational
