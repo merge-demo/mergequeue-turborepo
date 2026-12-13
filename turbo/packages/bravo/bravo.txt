@@ -2040,7 +2040,7 @@ blithering 2
 betty
 bucksaws
 beamage 1
-bronzer
+bronzer 1
 baptanodon
 benefitted 1
 banjorine

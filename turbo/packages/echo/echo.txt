@@ -2664,7 +2664,7 @@ embiidina
 electrostriction 1
 ejurate
 epitomizing
-emong
+emong 1
 electrometrical 1
 electrosurgery
 enventual
