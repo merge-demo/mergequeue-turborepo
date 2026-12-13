@@ -6707,7 +6707,7 @@ farmost
 furthersome 1
 fibrochondroma
 fleury 1
-fingerspin
+fingerspin 1
 feedwater
 franciscan
 fleece
