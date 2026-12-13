@@ -2649,7 +2649,7 @@ crankdisk
 cangia 1
 constitutively
 cangler
-coverlids
+coverlids 1
 chonolith
 cangues 1
 cooptation
