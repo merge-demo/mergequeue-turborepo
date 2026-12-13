@@ -16541,7 +16541,7 @@ abioses
 antitrochanter
 allochetia 1
 apalit
-apanaged
+apanaged 1
 alouatta
 apandry 1
 autolithographic 1
