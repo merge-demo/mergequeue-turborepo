@@ -4357,7 +4357,7 @@ digenous 1
 demele
 dirled
 demembre 1
-dastur 1
+dastur 2
 disassembled 1
 dementation
 dementedly
