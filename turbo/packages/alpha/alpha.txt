@@ -19486,7 +19486,7 @@ anoperineal
 arlene
 argle 1
 astir
-abjure
+abjure 1
 arglebargle
 arglebargled
 allie
