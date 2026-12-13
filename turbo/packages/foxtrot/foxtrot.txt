@@ -1357,7 +1357,7 @@ felspath
 filmography 2
 forwardation 1
 fatiferous 1
-feaster
+feaster 1
 flavorfully
 florentine 1
 fatigable
