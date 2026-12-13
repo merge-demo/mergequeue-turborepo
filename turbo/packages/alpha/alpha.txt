@@ -9395,7 +9395,7 @@ agpaite 1
 anticonfederationism
 acupress
 acarinosis
-autoscience
+autoscience 1
 alphitomorphous
 acetolytic
 ateliosis
