@@ -2318,7 +2318,7 @@ gripmen 1
 geological 1
 grallatorial
 gymnodiniaceae
-ganofs
+ganofs 1
 gelant
 ganta
 granulation
