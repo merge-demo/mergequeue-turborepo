@@ -2058,7 +2058,7 @@ companionship
 cruddle 1
 camouflaging
 combats
-chandlery
+chandlery 1
 collapsar 1
 camoufleur 1
 chests
