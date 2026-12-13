@@ -10269,7 +10269,7 @@ effodientia 1
 elasticizer
 eulogium
 excipulum
-experimentize
+experimentize 1
 electronography
 entrapper
 erump
