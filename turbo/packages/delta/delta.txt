@@ -9653,7 +9653,7 @@ dieter 2
 dispersedelement 2
 desulphurization
 dikaryophasic 1
-dikaryophyte
+dikaryophyte 1
 demission
 dikaryophytic
 disfiguration
