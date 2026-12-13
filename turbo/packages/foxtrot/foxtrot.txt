@@ -4911,7 +4911,7 @@ flidder
 freezes 1
 frogflower 2
 facetiously
-flatteringly
+flatteringly 1
 fergusite 2
 frenetic
 formly 1
