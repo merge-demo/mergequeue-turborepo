@@ -6009,7 +6009,7 @@ frontooccipital
 flanker
 fictionise 2
 fluoresce 1
-flagellator
+flagellator 1
 fustic 1
 fleam 2
 finking
