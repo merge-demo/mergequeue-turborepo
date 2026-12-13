@@ -6987,7 +6987,7 @@ gladioli 2
 gentil
 gumshoes
 gastronomes 1
-gowds
+gowds 1
 glazier
 glamorizes
 griffes 1
