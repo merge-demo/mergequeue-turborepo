@@ -6274,7 +6274,7 @@ fringed 1
 facadal 2
 floreted
 flunkey 3
-frilal
+frilal 1
 filamentose
 fumatories
 fissipeda
