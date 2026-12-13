@@ -504,7 +504,7 @@ corregidores
 cellobiose
 casaques
 crapple
-coascend
+coascend 1
 cadenzas
 cees
 corymbous
