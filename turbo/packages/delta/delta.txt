@@ -7800,7 +7800,7 @@ diplospondylic 1
 desmarestia 1
 devolving
 dramatisable 2
-devon
+devon 1
 diuretical
 devons
 desirability
