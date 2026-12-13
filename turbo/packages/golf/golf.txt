@@ -6597,7 +6597,7 @@ gastornis
 gossans
 gp
 gemutlichkeit
-grittiest 1
+grittiest 2
 gyrodyne 2
 gateman 2
 gropes
