@@ -15743,7 +15743,7 @@ downlie 2
 doggoneder 1
 dormancies 1
 dormers
-dormette
+dormette 1
 desolator
 dormeuse
 dormice
