@@ -5325,7 +5325,7 @@ aluminosity 1
 authorizations 1
 allmouth
 aspheterism
-avadavats
+avadavats 1
 albedograph 1
 afforce
 atheisticalness
