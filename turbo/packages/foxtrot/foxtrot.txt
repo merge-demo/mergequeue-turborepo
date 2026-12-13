@@ -8671,7 +8671,7 @@ fibroids 1
 favellidium
 fortifiers 2
 firebrat
-frows
+frows 1
 flaxwench
 faunology
 fosset
