@@ -7681,7 +7681,7 @@ cerographical
 ceroline
 cerolite
 ciliolate 1
-chidden
+chidden 1
 cadbit
 cassumuniar
 checkout 1
