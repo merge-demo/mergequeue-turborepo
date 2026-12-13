@@ -5205,7 +5205,7 @@ affections
 affectious
 amotions
 affective 1
-advocacies
+advocacies 1
 affectivity
 anomalonomy
 affector
