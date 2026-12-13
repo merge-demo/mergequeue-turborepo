@@ -16468,7 +16468,7 @@ dollhouse
 darken
 degradations
 detinuit 1
-doubtance
+doubtance 1
 dirhinous
 disjointness
 dishonourable
