@@ -3265,7 +3265,7 @@ fogo 1
 ferrites
 fluidrams
 ferrimagnetically
-feudovassalism
+feudovassalism 1
 facelift 1
 forefeet 2
 fungilliform
