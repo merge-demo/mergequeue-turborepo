@@ -12867,7 +12867,7 @@ cowslip 1
 churlishness
 churn
 canvased
-cowbarn
+cowbarn 1
 conducted
 churnful
 cresphontes 1
