@@ -7714,7 +7714,7 @@ ephapse
 everyness
 erythraea
 epirogeny
-eyedrop
+eyedrop 1
 equalable 2
 epidermic 1
 epidermical
