@@ -11531,7 +11531,7 @@ encia
 executry 1
 euphoric
 ess
-extypal
+extypal 1
 extraburghal
 elenchus
 encodement 1
