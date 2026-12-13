@@ -5479,7 +5479,7 @@ feculae 2
 floey 1
 fenderless 2
 friezy 1
-fasts
+fasts 1
 fullwords
 feliform 1
 fiant
