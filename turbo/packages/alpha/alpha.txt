@@ -1764,7 +1764,7 @@ arabis 1
 anemia
 apochromatic
 acedy
-acedias 1
+acedias 2
 abbreviature
 agalloch
 astigmia
