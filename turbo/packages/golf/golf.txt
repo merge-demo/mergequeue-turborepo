@@ -1783,7 +1783,7 @@ goutiest 2
 gibbsite 1
 gonadial 1
 genealogizer
-gastroscopist
+gastroscopist 1
 galactin
 gavelled
 gasterosteid 1
