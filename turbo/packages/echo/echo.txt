@@ -758,7 +758,7 @@ echinocaris
 evangelism
 extorsive 1
 enabling
-embryoctony
+embryoctony 1
 engrapple
 equilibrist
 ecoute
