@@ -2055,7 +2055,7 @@ felahin
 fissipes
 fendillation
 favissae
-fusulas
+fusulas 1
 fieldfare 1
 frory
 forensically
