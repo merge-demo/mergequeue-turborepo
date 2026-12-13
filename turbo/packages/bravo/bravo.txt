@@ -10704,7 +10704,7 @@ bandspreading
 boardinghouse
 bernese 1
 bollies
-bishopscap
+bishopscap 1
 bleaky 1
 buist
 bleakness

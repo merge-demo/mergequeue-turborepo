@@ -23266,7 +23266,7 @@ consubstantially 1
 charrs
 counteractor
 coplotted
-corncockle
+corncockle 1
 cavaliere 1
 cockadoodledoo
 consubstantiate 2
