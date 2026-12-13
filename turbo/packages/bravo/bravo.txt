@@ -774,7 +774,7 @@ badges
 badging 1
 buddhism
 banksman
-begabled
+begabled 1
 bifrost
 badiaga
 bannerman
