@@ -7395,7 +7395,7 @@ chairmaned
 cerago 1
 ceramal
 ceramals
-chacun
+chacun 1
 choliambic 1
 caback 1
 cerambycid
