@@ -10171,7 +10171,7 @@ depopularize
 dismortgage
 dining 1
 discoplacental 1
-denty
+denty 1
 dulcely 1
 dinitrate
 dopplerite
