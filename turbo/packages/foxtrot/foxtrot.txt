@@ -63,7 +63,7 @@ facebow
 fenchone
 fairleads
 faceharden 1
-flagships 1
+flagships 2
 flecken
 facellite 1
 felonious
