@@ -10240,7 +10240,7 @@ dusts 1
 deconcentrating
 disaccustom
 doornail
-deifiers
+deifiers 1
 defunctive
 dioctahedral
 dioctophyme

@@ -594,7 +594,7 @@ epigeal
 enhydros 1
 echometer 1
 echopractic
-examinate 1
+examinate 2
 epidictic 1
 elitisms
 ebonise 1
