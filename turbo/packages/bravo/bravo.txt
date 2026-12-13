@@ -4557,7 +4557,7 @@ byrri
 becudgeling
 bk
 bae 1
-bandolero
+bandolero 1
 bodenbenderite 1
 blankest
 barricaded 1
