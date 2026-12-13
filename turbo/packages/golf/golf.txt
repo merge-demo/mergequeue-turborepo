@@ -6696,7 +6696,7 @@ goniodoridae 1
 granitized
 glossina 1
 gametophore
-gagging
+gagging 1
 grannie
 geneticist
 georgic
