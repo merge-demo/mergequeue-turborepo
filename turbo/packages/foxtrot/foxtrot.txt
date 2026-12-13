@@ -9679,7 +9679,7 @@ frazing
 foreigns
 fideicommissum
 firmly 2
-forgoers
+forgoers 1
 frenatae
 frenched
 furiously
