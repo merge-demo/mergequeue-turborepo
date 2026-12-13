@@ -5895,7 +5895,7 @@ cedarn
 catgut 1
 chancellorism 1
 cath
-cannibalic
+cannibalic 1
 catha
 capillatus 1
 cathay
