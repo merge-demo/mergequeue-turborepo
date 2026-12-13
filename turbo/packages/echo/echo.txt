@@ -6074,7 +6074,7 @@ evertebrate
 excruciate
 escutcheon 1
 encounters 1
-epilator
+epilator 1
 enlightenedly 1
 enlistments
 elastomeric 1
