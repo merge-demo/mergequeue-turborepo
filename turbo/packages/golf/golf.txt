@@ -10103,7 +10103,7 @@ gasoscope
 goalage 1
 glottid
 gazetteer
-gonystylus 1
+gonystylus 2
 goldenfleece
 gnomic
 galactoid
