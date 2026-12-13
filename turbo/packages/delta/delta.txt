@@ -2838,7 +2838,7 @@ dangle
 diaskeuasis
 disjointedness
 doveling
-disgenius
+disgenius 1
 deepest
 dictyopteris
 decumbent
