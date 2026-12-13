@@ -7562,7 +7562,7 @@ extemporal 1
 epichondrosis
 epichordal 2
 etiologically
-erosely
+erosely 1
 enmarbling
 electrodiplomatic 1
 enterocoelous
