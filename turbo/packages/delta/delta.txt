@@ -7967,7 +7967,7 @@ distensive
 dextrolactic
 despotes 2
 diphenylthiourea 1
-dorosternal
+dorosternal 1
 dextrolimonene 1
 dichlorobenzene
 dimethylaniline
@@ -14350,7 +14350,7 @@ decrial
 defervescent
 dittying
 denizen
-dandified
+dandified 1
 deuteranomaly
 disadvantages 1
 ditto
