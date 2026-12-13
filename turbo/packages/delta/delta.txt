@@ -398,7 +398,7 @@ decoder
 diarhemia
 doggedly
 daintified
-darkens
+darkens 1
 daintifying
 deoppilation
 desiccating 1

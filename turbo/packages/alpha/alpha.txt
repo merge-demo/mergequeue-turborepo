@@ -14158,7 +14158,7 @@ agglutinogenic
 assonanced
 anarthrous 1
 antiabrin
-achlamydate
+achlamydate 1
 assonantly
 acinetarian
 aphtha
