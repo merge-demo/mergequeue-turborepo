@@ -7610,7 +7610,7 @@ gleamiest 1
 ghoster 1
 gears 2
 glancingly
-guenons 1
+guenons 2
 geologist 1
 guardianless 2
 gradated

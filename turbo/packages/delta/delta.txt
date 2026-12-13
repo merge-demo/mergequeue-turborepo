@@ -1247,7 +1247,7 @@ devotement 1
 dating
 disaffirmative
 dendrogaea
-dothienenteritis
+dothienenteritis 1
 devitalizing
 demeritoriously
 diseconomy 2
