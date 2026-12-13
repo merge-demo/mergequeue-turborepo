@@ -7390,7 +7390,7 @@ gregariniform
 gepeoo 1
 grantsmen
 goosefoot
-galvanometers
+galvanometers 1
 gnatproof
 geylies
 gotra 1
