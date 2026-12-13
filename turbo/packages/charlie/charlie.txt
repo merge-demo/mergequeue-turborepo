@@ -1343,7 +1343,7 @@ calices
 calyces
 cathartin
 calycifloral
-cascabels
+cascabels 1
 calyciflorate
 contranatural
 calycinal
@@ -10729,7 +10729,7 @@ chinchillas
 chinchillette
 caligo
 contracivil
-chinchona
+chinchona 1
 chincof
 ciliium
 chauffeurs 1
