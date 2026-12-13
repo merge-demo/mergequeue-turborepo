@@ -2848,7 +2848,7 @@ forepreparation
 fetwa 1
 ferlies 1
 fetterlock 2
-foretype
+foretype 1
 flatfish
 forewing
 foxship 1
