@@ -979,7 +979,7 @@ atlantomastoid
 abstemiousness 2
 abstentionism
 addis
-anaptyctical
+anaptyctical 1
 abstentionist
 alliaceous
 arsenohemol 2
