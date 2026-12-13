@@ -7818,7 +7818,7 @@ anglicism
 akebi
 aldrovanda 1
 achromaturia
-adequative
+adequative 1
 alchemically
 acrylyl
 aortosclerosis
