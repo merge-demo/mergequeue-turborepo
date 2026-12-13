@@ -957,7 +957,7 @@ groundplot
 gammock
 grouched
 grieced 1
-gillnetted 1
+gillnetted 2
 galactically
 gainsaid
 gospodar
