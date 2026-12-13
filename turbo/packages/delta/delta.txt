@@ -11886,7 +11886,7 @@ distinguished
 dalliance
 dedifferentiated
 dropsical
-defrosters
+defrosters 1
 dramm
 danism
 decalescence 1

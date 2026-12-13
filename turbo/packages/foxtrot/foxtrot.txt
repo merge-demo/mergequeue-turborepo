@@ -600,7 +600,7 @@ foreknows
 forpet
 fossilisation 2
 forints 1
-feasted
+feasted 1
 fourchette 1
 franklinism 1
 featherdom 1
