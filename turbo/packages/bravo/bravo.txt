@@ -1724,7 +1724,7 @@ blur 1
 bravehearted
 biasing
 baloney
-bryan
+bryan 1
 bridgepot
 ballyhoos
 buskers
