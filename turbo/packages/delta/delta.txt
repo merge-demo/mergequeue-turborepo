@@ -8542,7 +8542,7 @@ discommodious 1
 dermographia
 diaphysis
 dracontiasis
-druggists
+druggists 1
 diaphone 1
 discontiguous
 diaphones
