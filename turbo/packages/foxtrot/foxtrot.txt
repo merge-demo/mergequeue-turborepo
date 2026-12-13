@@ -6594,7 +6594,7 @@ fantaseid
 fortifys
 flacianism
 foder
-forkwise
+forkwise 1
 frilliest
 frontes 1
 formaldehydesulphoxylate
