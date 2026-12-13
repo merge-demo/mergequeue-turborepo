@@ -758,7 +758,7 @@ echinocaris
 evangelism
 extorsive 1
 enabling
-embryoctony
+embryoctony 1
 engrapple
 equilibrist
 ecoute
@@ -6277,7 +6277,7 @@ estaminets
 exspoliation
 electroengrave
 exauthorize
-embolectomies
+embolectomies 1
 enrober
 enrive
 extrametaphysical
