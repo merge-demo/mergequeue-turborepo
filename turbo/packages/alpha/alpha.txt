@@ -6851,7 +6851,7 @@ ava
 airmark
 attention
 astomatous
-aphorises
+aphorises 1
 apanages
 antiagglutinative
 albacora
