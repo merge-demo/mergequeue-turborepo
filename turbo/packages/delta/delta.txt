@@ -2333,7 +2333,7 @@ decerebrating 2
 daikon
 doctorfish
 dechloridation
-dechloridize
+dechloridize 1
 dendrites 1
 dechlorinate
 dillweed 1
