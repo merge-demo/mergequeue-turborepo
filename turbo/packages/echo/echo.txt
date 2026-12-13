@@ -10674,7 +10674,7 @@ enveloper
 extirpatory
 electrotelegraphy
 evolve 1
-eva 1
+eva 2
 euglenaceae
 extrasyllabic 1
 ensigning
