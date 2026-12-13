@@ -4562,7 +4562,7 @@ epistaxis
 enchancement
 empeoplement
 enchanted
-eschara
+eschara 1
 empiry 1
 eunuchise
 euthycomic 1
