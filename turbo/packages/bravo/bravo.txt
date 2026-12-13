@@ -5624,7 +5624,7 @@ bemedalled
 burys 1
 bibasic
 boordly
-behoovingly
+behoovingly 1
 basinasal
 boulanger
 bela
