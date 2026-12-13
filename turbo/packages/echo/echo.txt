@@ -5750,7 +5750,7 @@ extemporised 1
 endofaradism
 enolases 1
 ethicize
-enteroanastomosis 1
+enteroanastomosis 2
 engiscope
 enigmatization
 engystomatidae
