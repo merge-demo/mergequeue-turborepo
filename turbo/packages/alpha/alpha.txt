@@ -8625,7 +8625,7 @@ allegers
 anthophyllite
 antiatheistical
 alleges
-abbreviately
+abbreviately 1
 alleghenian
 aspiringness
 aegean 1
@@ -23362,7 +23362,7 @@ aghanee 1
 asyla 1
 audibles
 antiaristocracies
-alkoran
+alkoran 1
 alulet
 ametabolous 1
 aigrets
