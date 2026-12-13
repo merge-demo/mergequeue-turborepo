@@ -10388,7 +10388,7 @@ epiphanize 1
 electropositive
 enfranchisable 1
 exodromic 1
-exchanged
+exchanged 1
 ethoxide
 ethoxyethane
 enchiriridia
