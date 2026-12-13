@@ -17095,7 +17095,7 @@ batoidei 2
 barcarole
 buttery
 bulldoggedness
-bowly
+bowly 1
 beadswoman
 bellrags
 bulldozed 1
