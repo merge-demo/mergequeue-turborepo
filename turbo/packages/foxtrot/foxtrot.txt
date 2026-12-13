@@ -11317,7 +11317,7 @@ fusspot
 firearm 1
 fulmicotton 1
 fatwa
-firedog 1
+firedog 2
 feverfew
 firesides
 fraternize 1
