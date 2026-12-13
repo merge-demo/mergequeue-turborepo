@@ -12293,7 +12293,7 @@ beslimed 1
 boltlike
 blindling
 beaupers
-boltmaker
+boltmaker 1
 bunga 2
 blee
 bombaster
