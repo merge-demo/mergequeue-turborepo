@@ -7727,7 +7727,7 @@ emmetropia 1
 ean 1
 eftsoon
 endrins 2
-exterritorially
+exterritorially 1
 emergents
 erysipelatoid
 endosomes 2
