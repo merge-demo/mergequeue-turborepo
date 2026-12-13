@@ -11505,7 +11505,7 @@ beltmen
 bluetongue 4
 bedmates
 bluetop
-berths
+berths 1
 berascaled
 burgware
 bravos
