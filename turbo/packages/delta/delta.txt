@@ -295,7 +295,7 @@ dayanim
 daybeacon
 detrudes
 dealbate
-daybed 1
+daybed 2
 devchar
 disembowelment
 demarcature
