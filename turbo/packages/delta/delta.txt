@@ -3087,7 +3087,7 @@ demihuman 1
 defamy 1
 desmoneme
 delicious
-dihydrite
+dihydrite 1
 diazid 2
 distoclusion
 disability 1
