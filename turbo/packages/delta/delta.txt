@@ -5791,7 +5791,7 @@ deprecative 1
 deprecator 1
 dysbarism
 datism
-deprecatory
+deprecatory 1
 deoxidised
 dragonet
 desensitization 1
