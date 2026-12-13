@@ -5313,7 +5313,7 @@ glycolipid 1
 gliddery
 gloaters
 gigge
-gemmary
+gemmary 1
 gumbotils
 gritrock
 guiltless
