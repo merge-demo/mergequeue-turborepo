@@ -6034,7 +6034,7 @@ fungiform
 fenceful
 freebooted
 fraternate
-flocculating 1
+flocculating 2
 frayn
 floridity 2
 floriscope 1
