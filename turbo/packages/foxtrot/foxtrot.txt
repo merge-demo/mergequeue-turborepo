@@ -371,7 +371,7 @@ facsim 1
 federarie
 fluids 1
 flowerily
-fattiness
+fattiness 1
 flusterer 1
 faints 1
 folksiest
