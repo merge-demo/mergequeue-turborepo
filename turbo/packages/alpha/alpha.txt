@@ -16724,7 +16724,7 @@ aluniferous 1
 ametaboly 1
 anthophagy 1
 aciculums
-aphemia
+aphemia 1
 attal
 athenaeum
 aphemic
