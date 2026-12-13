@@ -2553,7 +2553,7 @@ ganch
 generalities
 grig 1
 grubbies
-gladsomely 3
+gladsomely 4
 gain
 guilder
 gynecium 1
