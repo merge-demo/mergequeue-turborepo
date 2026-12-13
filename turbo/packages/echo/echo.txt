@@ -2677,7 +2677,7 @@ earhead
 emborder
 electrotechnician 1
 enthelminthic
-epistena
+epistena 1
 elementality 1
 exports
 euphrasies
