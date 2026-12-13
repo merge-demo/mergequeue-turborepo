@@ -2889,7 +2889,7 @@ biform 1
 bashawism
 buddage
 brushed 2
-barrage
+barrage 1
 barnmen 2
 banger
 brushland 1
