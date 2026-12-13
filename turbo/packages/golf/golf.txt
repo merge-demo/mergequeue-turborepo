@@ -1604,7 +1604,7 @@ gasbag 1
 gingili
 gametogenesis
 giblet
-gastralgia
+gastralgia 1
 gastreas
 gramper 1
 glaucosuria
