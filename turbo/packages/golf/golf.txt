@@ -7181,7 +7181,7 @@ gape 3
 gorgosaurus
 galenism
 gorillalike
-gamesters
+gamesters 1
 grimliness 1
 gloze 1
 grater
