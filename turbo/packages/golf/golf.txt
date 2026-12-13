@@ -9162,7 +9162,7 @@ goffered 2
 giggling
 gryde 1
 greenyard
-gripping
+gripping 1
 gelandesprung 2
 goshawful
 grayfish
