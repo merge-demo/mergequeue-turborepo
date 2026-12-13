@@ -2267,7 +2267,7 @@ electricize
 electriferous
 elongated
 equally 1
-extemporization
+extemporization 1
 eudiometry 1
 enchantments
 exormia
