@@ -8162,7 +8162,7 @@ dedentition
 dacitic
 dicotylous
 damocles
-disposer 1
+disposer 2
 decalcified
 disbind 1
 deywoman 1
