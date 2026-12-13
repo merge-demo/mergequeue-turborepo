@@ -14502,7 +14502,7 @@ adnoun 1
 anobing
 allylate
 anthropographic
-ascenseur
+ascenseur 1
 anthropol
 anthropolatry
 antigraphy 1
