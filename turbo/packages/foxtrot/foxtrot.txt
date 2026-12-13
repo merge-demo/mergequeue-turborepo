@@ -2576,7 +2576,7 @@ fattier
 ferrogoslarite
 forcet 1
 foud
-fossicked
+fossicked 1
 footrests 1
 finicalness
 financist
