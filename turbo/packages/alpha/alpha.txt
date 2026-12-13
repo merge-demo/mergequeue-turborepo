@@ -18059,7 +18059,7 @@ adminicle 1
 adular 1
 amphigenetic
 aim
-arthrosynovitis
+arthrosynovitis 1
 anteoperculum
 amazona
 aproterodont
