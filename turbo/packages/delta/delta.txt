@@ -4303,7 +4303,7 @@ dispersonalize 1
 demarcates
 defenestrated
 demandant
-demarcation
+demarcation 1
 demarcatordemarcators 1
 demarchy
 dextroduction
