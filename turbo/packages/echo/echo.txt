@@ -4861,7 +4861,7 @@ eudemony
 electroed 1
 exportable
 episcopolatry
-encrinic
+encrinic 1
 encrinidae
 encrinital 1
 elegance

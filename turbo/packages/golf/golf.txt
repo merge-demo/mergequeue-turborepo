@@ -9051,7 +9051,7 @@ glires 1
 gilberts
 gladiatorism
 goatherds
-glads
+glads 1
 gappy
 grugous 1
 galactidrosis
