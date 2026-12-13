@@ -7564,7 +7564,7 @@ gangism
 grassweed
 gledge
 gloomful 1
-gaumy
+gaumy 1
 grille
 glycosaemia
 gambians 1
