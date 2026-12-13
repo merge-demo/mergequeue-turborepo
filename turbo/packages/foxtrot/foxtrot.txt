@@ -6453,7 +6453,7 @@ fotui
 filches 1
 fluted
 featherbedded 1
-faintish
+faintish 1
 frenzied
 floozy
 filmlands
