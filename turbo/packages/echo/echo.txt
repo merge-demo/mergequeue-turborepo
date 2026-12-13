@@ -7471,7 +7471,7 @@ excusal 2
 ebenaceae 1
 enif
 exorbitantly
-ephippia
+ephippia 1
 enfortune
 earthmover
 esterify
