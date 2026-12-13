@@ -5064,7 +5064,7 @@ excipula 1
 euthenasia
 echoes 2
 eldorado
-empathizing
+empathizing 1
 epitheliotoxin 1
 eleutheria
 etudes 1
