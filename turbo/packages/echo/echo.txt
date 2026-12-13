@@ -13172,7 +13172,7 @@ earclip 1
 epigynous
 enhancive
 edema 1
-endognathal 1
+endognathal 2
 edriophthalmic
 egualmente
 eurhodol
