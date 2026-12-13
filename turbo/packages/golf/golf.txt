@@ -1093,7 +1093,7 @@ glares
 guarding
 graphicness 1
 gowdy
-gestes 1
+gestes 2
 galactolipin
 goularo 2
 glossopharyngeal
