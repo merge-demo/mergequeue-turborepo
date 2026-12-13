@@ -9005,7 +9005,7 @@ feruling
 frasco 1
 foxbane
 foxberry 3
-falcular
+falcular 1
 fribbleism
 fractionation
 familiariser 1
