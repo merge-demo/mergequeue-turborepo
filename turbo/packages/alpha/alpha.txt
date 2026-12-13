@@ -17261,7 +17261,7 @@ anesthesis
 alsbachite 2
 aspersory
 apophthegmatical
-autositic
+autositic 1
 angostura
 antineuralgic
 aaronic
