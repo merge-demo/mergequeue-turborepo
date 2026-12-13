@@ -8317,7 +8317,7 @@ feely
 forkedness 1
 folderol
 frumpish
-fewsome 1
+fewsome 2
 forbidden
 fulminates 1
 forkier

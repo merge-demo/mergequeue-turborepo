@@ -5155,7 +5155,7 @@ grottesco 1
 geometricism
 guiler
 gripsacks
-guttae
+guttae 1
 groundsheet 1
 gale 1
 gleamless 1
