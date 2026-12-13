@@ -3035,7 +3035,7 @@ doublethought
 disinvolvement
 dowdiest
 defacement
-disgustfully
+disgustfully 1
 deadliness 1
 downbent 1
 damselflies
