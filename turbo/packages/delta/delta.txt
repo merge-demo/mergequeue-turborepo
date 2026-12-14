@@ -12186,7 +12186,7 @@ disfranchises
 drosophilae
 depel
 deride
-discoursiveness 1
+discoursiveness 2
 deliquesce 1
 dwarfish 1
 dovecots
