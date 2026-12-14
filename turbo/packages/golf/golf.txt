@@ -2551,7 +2551,7 @@ gastrula 1
 gobangs
 ganch
 generalities
-grig 1
+grig 2
 grubbies
 gladsomely 4
 gain
