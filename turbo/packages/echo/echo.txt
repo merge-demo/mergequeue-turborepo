@@ -3692,7 +3692,7 @@ everywheres
 evangelistically
 entrancer
 eternised
-exergues
+exergues 1
 embryological
 endocoeliac 2
 embosking

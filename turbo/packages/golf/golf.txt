@@ -7259,7 +7259,7 @@ geochronic
 glowbird
 genesiology 1
 gallophobe
-gerated
+gerated 1
 gastraeadae
 gooky
 glossopode
