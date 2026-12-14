@@ -11889,7 +11889,7 @@ biotaxy
 bromic
 barming 2
 bodrage
-bodiliness
+bodiliness 1
 baalite
 bortzes 1
 battleplane
