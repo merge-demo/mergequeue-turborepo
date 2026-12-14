@@ -3799,7 +3799,7 @@ foreflap 2
 filterableness 1
 fractable 1
 facette 1
-fairyism
+fairyism 1
 fluoridisation 1
 flebotomy
 forthfare 1

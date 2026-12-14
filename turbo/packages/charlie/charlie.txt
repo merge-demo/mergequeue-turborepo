@@ -22024,7 +22024,7 @@ chookies
 count 1
 confiscates
 confiscation
-confiscations
+confiscations 1
 confiscators
 churnable
 chromocytometer
