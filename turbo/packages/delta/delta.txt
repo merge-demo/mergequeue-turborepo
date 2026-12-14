@@ -5828,7 +5828,7 @@ deprehend
 disprofit
 damsel 2
 diploptera
-dyscrasy
+dyscrasy 1
 depressed
 disaccustomed
 dispender
