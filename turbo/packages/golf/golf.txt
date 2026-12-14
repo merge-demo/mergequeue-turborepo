@@ -2551,7 +2551,7 @@ gastrula 1
 gobangs
 ganch
 generalities
-grig 1
+grig 2
 grubbies
 gladsomely 4
 gain
@@ -3563,7 +3563,7 @@ gargil 2
 gaelicize 1
 galany
 guttiform
-gananciales
+gananciales 1
 gantries
 glack
 gawkiness
