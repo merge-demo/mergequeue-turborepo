@@ -561,7 +561,7 @@ eucharitidae 1
 effeminating
 emotively
 episiorrhaphy
-echinulated
+echinulated 1
 endogastrically 1
 echis
 enthean 1
