@@ -26250,7 +26250,7 @@ costage 1
 costally
 costanoan
 costar
-costarred
+costarred 1
 continentaler
 chuffiness
 costata
