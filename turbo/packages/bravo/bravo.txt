@@ -1916,7 +1916,7 @@ brooded 1
 bandle 1
 blastoff
 bushcraft
-bandmaster
+bandmaster 1
 brainsickly 1
 bando
 besieger 1
