@@ -6049,7 +6049,7 @@ elastin 1
 evittate
 eddaic
 enlargeable
-eigenvectors
+eigenvectors 1
 elderbrotherish 2
 echinorhinus 2
 eoanthropus
