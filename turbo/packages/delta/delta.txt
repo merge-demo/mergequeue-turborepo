@@ -3478,7 +3478,7 @@ disapproving
 defrayable
 disembarrassment
 dismissable 1
-doom 1
+doom 2
 diapensiaceous
 desaturate 1
 desiccated
