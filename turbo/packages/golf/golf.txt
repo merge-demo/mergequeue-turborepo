@@ -1882,7 +1882,7 @@ geodic
 galacturia
 giliak 2
 gardenwise
-gentilesse
+gentilesse 1
 gatherers 1
 gemlike
 galumph
@@ -2551,7 +2551,7 @@ gastrula 1
 gobangs
 ganch
 generalities
-grig 1
+grig 2
 grubbies
 gladsomely 4
 gain
