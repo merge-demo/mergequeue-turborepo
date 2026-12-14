@@ -10505,7 +10505,7 @@ aponogetonaceous
 apportionments
 amianthus 1
 arcform 1
-amyatonic
+amyatonic 1
 amic
 amicability
 appredicate
