@@ -795,7 +795,7 @@ alabandine
 abroach
 airdock 1
 abrogate 1
-allergies
+allergies 1
 archilithic
 abrogating 1
 avocado
