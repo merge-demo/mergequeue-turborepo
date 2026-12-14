@@ -1086,7 +1086,7 @@ denudations
 darvon 1
 demotist
 drillers
-douce
+douce 1
 diphtherial
 defaisance
 denudates
