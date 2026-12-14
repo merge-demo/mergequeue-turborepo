@@ -8630,7 +8630,7 @@ gisel
 greaved 1
 grossulaceous
 gigartinales
-gummic
+gummic 1
 gonocalycine 1
 grammaticize
 gabi 1
