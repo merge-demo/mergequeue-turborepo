@@ -622,7 +622,7 @@ disinhumed
 determinantal
 dextrorotatory
 dimorphisms
-duvetyn
+duvetyn 1
 decantate
 damnably 1
 dryadic
@@ -2919,7 +2919,7 @@ dedolation
 deseret
 destinal 1
 dotingness 1
-diegesis 1
+diegesis 2
 diplasiasmus 1
 deduces
 droil
