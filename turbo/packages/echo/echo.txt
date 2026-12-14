@@ -11510,7 +11510,7 @@ entoblast
 esophagus
 evincive
 excavationist
-echnida
+echnida 1
 evite 3
 estrone
 easinesses
