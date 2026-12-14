@@ -4084,7 +4084,7 @@ grapsidae
 grundy
 geochronology
 gnawing 3
-gringo
+gringo 1
 gnars
 gymnasts
 gramicidin
