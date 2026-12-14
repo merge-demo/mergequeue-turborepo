@@ -4014,7 +4014,7 @@ glossator 1
 gimberjawed
 globigerina
 giaours 2
-greeny 1
+greeny 2
 gilttail
 gravelliness 1
 gibbosity
