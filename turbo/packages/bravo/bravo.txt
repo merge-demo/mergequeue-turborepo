@@ -12321,7 +12321,7 @@ bisulphite 1
 bombarding
 benzyl 1
 bumblebomb 2
-bombardman
+bombardman 1
 burrfishes
 bootee 1
 bungfull
@@ -17987,7 +17987,7 @@ breakups
 borderland
 bemba 1
 bobachee 1
-bromometric 1
+bromometric 2
 barkeeper 1
 blobbiest
 bothriolepis
