@@ -1990,7 +1990,7 @@ dentello
 dimble
 defaecate
 dysphasia
-dictation
+dictation 1
 dacryocele 1
 decadrachma
 decadrachmae
