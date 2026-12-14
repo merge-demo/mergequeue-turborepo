@@ -6378,7 +6378,7 @@ flaggier 1
 foliates
 fireflower
 flibbertigibbet
-freshish 1
+freshish 2
 farmed 1
 facsimileing
 foppish 1
