@@ -219,7 +219,7 @@ firelock
 filibranch
 fermenting
 facultatively 1
-fixtures
+fixtures 1
 faculties 1
 faunistically
 fringy
