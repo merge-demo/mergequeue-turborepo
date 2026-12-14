@@ -3112,7 +3112,7 @@ downs
 diluviate
 dissimulated
 dryness
-defeats
+defeats 1
 deathroot
 defeature
 debted
