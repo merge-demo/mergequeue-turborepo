@@ -10765,7 +10765,7 @@ gimbals
 gallium
 glamourie
 geranyl 1
-glycyl
+glycyl 1
 gutt
 gerenuk
 genialness 1
