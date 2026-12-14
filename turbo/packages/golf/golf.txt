@@ -10623,7 +10623,7 @@ grossification
 grank 1
 gunstocker
 ganga
-glendale 1
+glendale 2
 geronto 2
 girns
 glimmerous 1
