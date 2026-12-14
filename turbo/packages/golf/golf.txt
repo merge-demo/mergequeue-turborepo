@@ -1245,7 +1245,7 @@ gemmuliferous
 generalizations 1
 groups
 goodship 1
-galligaskin 2
+galligaskin 3
 groff 1
 granivorous
 gonorrhea
