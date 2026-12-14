@@ -1774,7 +1774,7 @@ fashioning
 fusels 1
 fusobacterium
 fireworms 1
-fedn 1
+fedn 2
 featherfew
 fluoridates
 fn
