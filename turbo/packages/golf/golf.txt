@@ -4674,7 +4674,7 @@ gnawn 1
 gitim 1
 gormandising
 groveled
-gecks
+gecks 1
 garshuni 1
 goniale 1
 gitonin 1
