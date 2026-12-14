@@ -24476,7 +24476,7 @@ coosuc
 coot
 cootch 1
 corticin
-cheeseburger
+cheeseburger 1
 cootfoot
 charlestons
 crotyl
