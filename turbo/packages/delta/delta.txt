@@ -4722,7 +4722,7 @@ denigrations 1
 dichotomically 1
 damosels 1
 demographically
-diptera
+diptera 1
 divertissement
 despondently
 distrained 1
