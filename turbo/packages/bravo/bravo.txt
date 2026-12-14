@@ -15630,7 +15630,7 @@ born
 bushlet 1
 bromacetanilide
 barenecked
-brigander
+brigander 1
 beingless 2
 borer
 babyhoods
