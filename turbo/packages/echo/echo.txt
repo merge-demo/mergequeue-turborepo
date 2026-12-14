@@ -2292,7 +2292,7 @@ entheal
 endosteum 1
 eval
 escalatory 1
-epidemiologist
+epidemiologist 1
 exterminations
 eobionts
 ensepulchre
