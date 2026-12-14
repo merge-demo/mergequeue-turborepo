@@ -10884,7 +10884,7 @@ decerebrize
 diruption
 dereference
 deployed
-disable
+disable 1
 delusions
 denazify
 disabled 1
