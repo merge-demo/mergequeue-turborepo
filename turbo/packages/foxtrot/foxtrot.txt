@@ -7926,7 +7926,7 @@ fluorometry
 filicidal 1
 fenerate
 fozier 1
-foreshot
+foreshot 1
 ficelle 1
 fumatoriums
 fibrinogenous
