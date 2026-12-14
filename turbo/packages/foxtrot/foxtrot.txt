@@ -5938,7 +5938,7 @@ fivepins 1
 futileness
 fallibility 2
 fortunite
-floodlit
+floodlit 1
 fibromembrane 3
 floods
 foisons
