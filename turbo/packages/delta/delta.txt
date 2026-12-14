@@ -5486,7 +5486,7 @@ depatriate
 dispergation
 doornails
 deposer
-depauperize
+depauperize 1
 dorsal
 dyscrase
 depeinct
@@ -11444,7 +11444,7 @@ demythologising 1
 deigned
 discography
 digredience
-dekaliter 1
+dekaliter 2
 dishier
 diplodia
 dicarboxylic 2
