@@ -873,7 +873,7 @@ benzenoid 1
 blatherer
 biniodide
 bromodeoxyuridine 1
-burnishers
+burnishers 1
 billikin
 bacillar
 bezique

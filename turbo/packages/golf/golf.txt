@@ -1398,7 +1398,7 @@ gasified
 gausterer
 gearshift
 gcd
-gangplow
+gangplow 1
 grandam
 gastrovascular 1
 gaddishness 1
