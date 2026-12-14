@@ -5895,7 +5895,7 @@ folliculosis 1
 frostbites 1
 flogs 1
 fermis
-foeticidal 1
+foeticidal 2
 fluviovolcanic 2
 flybane 2
 foveola 1
