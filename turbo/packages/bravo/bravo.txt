@@ -10050,7 +10050,7 @@ bulkin
 bizarrerie
 bield 1
 broody 3
-barbell 2
+barbell 3
 bn
 baroscopical
 bargainor 1
