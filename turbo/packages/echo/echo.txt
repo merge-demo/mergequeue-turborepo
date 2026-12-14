@@ -4891,7 +4891,7 @@ englishly
 ensured
 entablements
 excisions 1
-ef
+ef 1
 encumbrance
 english
 erythroneocytosis
