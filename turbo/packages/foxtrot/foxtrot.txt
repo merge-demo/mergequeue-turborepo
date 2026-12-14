@@ -7075,7 +7075,7 @@ flaker
 fiddleback
 fusel
 foreallege
-fregatae
+fregatae 1
 footage
 fibrillae
 fuscous

@@ -5145,7 +5145,7 @@ gnosticizer 1
 gunated
 graftage 1
 galore
-gemara 1
+gemara 2
 gerbils
 gentianose
 gieseckite 1
