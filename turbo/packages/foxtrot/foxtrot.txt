@@ -7572,7 +7572,7 @@ fees
 flavoriness
 funipendulous 1
 formant
-ferganite
+ferganite 1
 frightenedness 1
 forefeelingly
 frogging
