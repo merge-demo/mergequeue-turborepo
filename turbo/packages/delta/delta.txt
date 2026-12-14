@@ -2135,7 +2135,7 @@ decalcomanias
 decapodal
 dawn
 draggletailedly 1
-del
+del 1
 ditheistic 1
 dehydration 1
 drowsing
