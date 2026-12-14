@@ -852,7 +852,7 @@ drizzling
 deteriorator
 duralumin
 duotone
-decrudescence
+decrudescence 1
 dank
 delightful
 damenization 1
@@ -8889,7 +8889,7 @@ debordment 1
 disunion
 dichasium
 deordination
-dinginess
+dinginess 1
 deimos
 deash 1
 diminutiveness
