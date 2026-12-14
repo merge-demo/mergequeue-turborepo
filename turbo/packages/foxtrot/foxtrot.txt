@@ -1717,7 +1717,7 @@ frangible
 ferrament 1
 fleeching
 fingertip
-foreordaining
+foreordaining 1
 forehandsel
 fearsomeness 2
 foreshape
