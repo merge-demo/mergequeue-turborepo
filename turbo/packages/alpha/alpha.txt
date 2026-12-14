@@ -21625,7 +21625,7 @@ applicability
 aspredo
 antirickets
 agilities
-akasha
+akasha 1
 asprout 1
 antihierarchist
 antu
