@@ -4174,7 +4174,7 @@ gobbing 1
 gynaeconitis
 geysers
 gaillard
-gynandria
+gynandria 1
 gladiators
 glairiness 2
 grovelling
