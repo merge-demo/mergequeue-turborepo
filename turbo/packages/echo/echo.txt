@@ -11179,7 +11179,7 @@ exostracism
 endover
 electrotonicity
 experimentalist 1
-epibolies
+epibolies 1
 evangeliaries
 endocycle
 enkindling
