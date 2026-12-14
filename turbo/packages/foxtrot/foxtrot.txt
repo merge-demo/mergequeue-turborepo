@@ -6197,7 +6197,7 @@ folden
 fractionating 1
 fluffiness
 flexography
-flugel
+flugel 1
 foreleg 1
 flatlet
 frankincense
