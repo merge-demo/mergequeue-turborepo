@@ -18642,7 +18642,7 @@ countermeasures 1
 clearheaded
 crafty
 conourish
-corporales
+corporales 1
 cointensity
 cointer
 cointerest
@@ -31555,7 +31555,7 @@ cycliae
 curt
 curtailed 1
 curtailedly
-curtailing
+curtailing 1
 calcimines
 cursores
 cubistic
