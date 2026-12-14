@@ -3563,7 +3563,7 @@ gargil 2
 gaelicize 1
 galany
 guttiform
-gananciales
+gananciales 1
 gantries
 glack
 gawkiness
