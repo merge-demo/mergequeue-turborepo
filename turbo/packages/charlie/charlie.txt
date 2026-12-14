@@ -18287,7 +18287,7 @@ cecidium
 chamaeleontidae
 caesaropapism
 cofounds
-cofreighter
+cofreighter 1
 cretification
 cestode 2
 cogencies
