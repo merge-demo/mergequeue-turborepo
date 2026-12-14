@@ -21645,7 +21645,7 @@ acetometrically
 anisomerous
 afterpotential
 assayed
-aphonous
+aphonous 1
 amorist 1
 assayers
 aphorists
