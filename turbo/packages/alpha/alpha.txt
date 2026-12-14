@@ -14838,7 +14838,7 @@ astrognosy
 autospray
 abstinent
 apenteric 2
-antimachinery
+antimachinery 1
 anticyclic
 arrondi
 alife
