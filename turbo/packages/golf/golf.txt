@@ -6676,7 +6676,7 @@ glycolyl
 geer 1
 gride
 graphitic 1
-gigs
+gigs 1
 gastronephritis
 gonidic
 genes 1
