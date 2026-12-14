@@ -26261,7 +26261,7 @@ cedron
 confectionery
 coindication 2
 costectomy
-costectomies
+costectomies 1
 costed
 coinmaker
 condylopod
