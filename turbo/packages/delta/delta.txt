@@ -3126,7 +3126,7 @@ dipsas
 defecator
 daneflower
 defect
-divot
+divot 1
 degusting
 divots 1
 diffusimeter
