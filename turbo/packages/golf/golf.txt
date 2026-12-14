@@ -8816,7 +8816,7 @@ greyed 1
 grosser 1
 gainlier 1
 galleyworm
-graphostatical
+graphostatical 1
 graphostatic 1
 gabbard 1
 gastness
