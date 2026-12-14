@@ -17302,7 +17302,7 @@ bummie
 bursal
 bumming
 basilweed 2
-bummler
+bummler 1
 barberite 1
 bereareft
 burrowed 1
