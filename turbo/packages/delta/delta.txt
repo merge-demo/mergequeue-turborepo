@@ -2801,7 +2801,7 @@ dielectrically 1
 demonic 3
 decriminalization
 disequalization
-decastellate
+decastellate 1
 draggle
 desidious
 decrypt
