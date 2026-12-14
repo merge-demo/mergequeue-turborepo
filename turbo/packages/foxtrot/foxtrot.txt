@@ -8986,7 +8986,7 @@ fowlings
 fluvious
 fountained
 flashguns 1
-flies
+flies 1
 fundiform
 familiar
 factitiously 1
