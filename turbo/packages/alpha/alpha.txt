@@ -3326,7 +3326,7 @@ achromatise
 aphototactic
 archiprelatical
 apardon
-arrestors
+arrestors 1
 abiogenous
 aerology
 adays 2

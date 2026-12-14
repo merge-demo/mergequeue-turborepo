@@ -5695,7 +5695,7 @@ gallopade
 glossohyal
 gaultherase 1
 gobos
-glossolalia
+glossolalia 1
 glossolysis
 goldweed
 grecizes 1
