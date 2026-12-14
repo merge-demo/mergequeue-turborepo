@@ -2085,7 +2085,7 @@ fainty
 fesapo 1
 fowent
 filletlike
-fear
+fear 1
 firmers 1
 flavian 1
 forerehearsed
