@@ -13654,7 +13654,7 @@ empeo
 erma
 ecyphellate
 elongating
-extenuates
+extenuates 1
 empicture 1
 eerier 2
 eliminates
