@@ -4821,7 +4821,7 @@ gallybagger 1
 geopolar 1
 guttersnipe 2
 guessed 1
-gorgonizing
+gorgonizing 1
 gladiatrix 2
 goyim
 gladier
