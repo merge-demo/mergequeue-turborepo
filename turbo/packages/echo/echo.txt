@@ -4552,7 +4552,7 @@ earthmove 1
 erica
 enrol
 epidiorthosis 1
-escuela
+escuela 1
 enodation
 euphemized
 epiphytal
