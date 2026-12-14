@@ -17518,7 +17518,7 @@ biograph
 bitrochanteric 2
 burdenless
 bakuninism
-blasty
+blasty 1
 bacteriocyte
 bacterization
 bookrest 1
