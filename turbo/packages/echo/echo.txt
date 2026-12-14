@@ -7114,7 +7114,7 @@ employees
 electrophysiologically 1
 epithesis
 energic
-envious
+envious 1
 expressivity
 expelling 2
 esophagismus
