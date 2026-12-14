@@ -24597,7 +24597,7 @@ admixture
 aumaga 1
 ammobium
 ambergrease
-actinophryan
+actinophryan 1
 avalanche 1
 agre 1
 apotheosize 1
