@@ -2242,7 +2242,7 @@ camuning
 cholecystolithotripsy 1
 camus
 camused 1
-camuses 1
+camuses 2
 cornemuse
 curricled
 coodle
