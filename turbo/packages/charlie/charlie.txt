@@ -24706,7 +24706,7 @@ copperware
 copperwing
 cladodes
 colletarium
-coppices
+coppices 1
 carriageable
 crepehanger
 coppin
