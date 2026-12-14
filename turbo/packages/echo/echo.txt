@@ -12375,7 +12375,7 @@ elderbrotherhood 1
 exhaust
 erythrulose
 exhausted 1
-essenize 1
+essenize 2
 energiatye
 emendates
 exquisiteness
