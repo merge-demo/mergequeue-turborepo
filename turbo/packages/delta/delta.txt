@@ -4415,7 +4415,7 @@ demiangel
 diazotization
 demibeast
 didym 1
-demibelt
+demibelt 1
 deuterate
 dinornithes
 dislink

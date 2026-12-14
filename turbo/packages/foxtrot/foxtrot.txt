@@ -89,7 +89,7 @@ facilitations
 fluxionally 1
 frangi 2
 fusibleness
-fibrinous
+fibrinous 1
 frilling
 friendly 1
 futharc
