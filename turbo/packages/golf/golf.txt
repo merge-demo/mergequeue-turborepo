@@ -10813,7 +10813,7 @@ greenhide 1
 guttus 1
 gibbus
 gaggle
-galactophthysis
+galactophthysis 1
 gyokuro
 glimmers
 gargol
