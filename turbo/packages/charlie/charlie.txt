@@ -8992,7 +8992,7 @@ cookings 1
 cryptanalyst
 charlatanic
 charlatanistic
-charlatans
+charlatans 1
 charleys
 compaa
 collocutor
