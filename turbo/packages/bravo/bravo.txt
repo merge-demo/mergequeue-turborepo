@@ -14680,7 +14680,7 @@ brasil 1
 bloodthirstily 2
 backbites
 blackishness 2
-blastosphere
+blastosphere 1
 bigmouth
 betusked 2
 brasiletto
