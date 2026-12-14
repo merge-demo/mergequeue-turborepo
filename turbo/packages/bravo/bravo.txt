@@ -17295,7 +17295,7 @@ benzinduline 1
 bursitos 1
 bunts
 boniest
-bauxite
+bauxite 1
 bantams
 bummel 1
 bummie
