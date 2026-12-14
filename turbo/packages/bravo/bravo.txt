@@ -9621,7 +9621,7 @@ budgets
 babool
 bothridium
 barque
-burucha 1
+burucha 2
 bogue
 bluejack
 battlements

@@ -7651,7 +7651,7 @@ drumbled 1
 deunam
 debell
 dovened 1
-deviance
+deviance 1
 dimples
 deviancy
 dogcatcher
