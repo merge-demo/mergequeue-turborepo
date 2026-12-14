@@ -4606,7 +4606,7 @@ equitably
 epilimnion
 echevin 1
 exeunt
-elucubrate
+elucubrate 1
 excellent
 exarchs
 egotists
