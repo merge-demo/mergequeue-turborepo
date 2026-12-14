@@ -17303,7 +17303,7 @@ bursal
 bumming
 basilweed 2
 bummler
-barberite
+barberite 1
 bereareft
 burrowed 1
 blobber

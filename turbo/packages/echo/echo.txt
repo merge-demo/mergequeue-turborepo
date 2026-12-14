@@ -727,7 +727,7 @@ emulsible 1
 exogyra
 eben 1
 elegiambus
-economism
+economism 1
 economized 1
 elucidated
 esthesises
