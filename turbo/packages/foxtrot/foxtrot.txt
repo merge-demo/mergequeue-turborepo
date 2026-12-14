@@ -2849,7 +2849,7 @@ fetwa 1
 ferlies 1
 fetterlock 2
 foretype 1
-flatfish
+flatfish 1
 forewing
 foxship 1
 fw
