@@ -7633,7 +7633,7 @@ gunsmithery
 gorgonlike 1
 girders
 ghostwriting
-gool 1
+gool 2
 gnathometer 1
 guachamaca 1
 garancin 1
