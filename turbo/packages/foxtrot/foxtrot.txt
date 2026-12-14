@@ -6393,7 +6393,7 @@ frogeye 1
 fluoaluminate 1
 femorocaudal 2
 fainted
-flatcap
+flatcap 1
 fairs 2
 farfel 1
 fistulariidae 1
