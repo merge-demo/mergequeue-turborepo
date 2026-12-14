@@ -24556,7 +24556,7 @@ copenhagen
 copepoda
 chromolithograph
 cleistothecopsis
-cyzicene
+cyzicene 1
 coplaintiff 1
 coper
 copernican
