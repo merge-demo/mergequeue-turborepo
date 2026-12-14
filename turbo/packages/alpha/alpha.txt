@@ -9366,7 +9366,7 @@ alphabetised
 abecedarians
 alphabetiser 1
 amanda 1
-alphabetized
+alphabetized 1
 alphabetizer
 auditioned
 adamancies 1
@@ -23395,7 +23395,7 @@ audiometrically
 antitwilight
 annonaceous
 audiophile
-audiophiles
+audiophiles 1
 abbandono
 allowancing
 athyroid

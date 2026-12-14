@@ -3164,7 +3164,7 @@ beallach 1
 blamingly
 boccis
 bodyshirt 2
-balatong
+balatong 1
 bifurcates
 basihyal
 biuniquely
@@ -15805,7 +15805,7 @@ broguer
 biotin
 brogueries
 beneficence
-becaps
+becaps 1
 bedecks
 beauing
 bitterroot 2
