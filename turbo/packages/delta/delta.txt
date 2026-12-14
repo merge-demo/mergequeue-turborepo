@@ -14554,7 +14554,7 @@ diatomean
 dichter 1
 dismembrated
 depicters 1
-detribalization
+detribalization 1
 divisa
 dimethylketol
 directrixes
