@@ -10227,7 +10227,7 @@ gweduck
 gobbet 1
 gunless 1
 guillotinist
-geryonid 1
+geryonid 2
 gematria
 gonophorous
 gastroptosis 1
