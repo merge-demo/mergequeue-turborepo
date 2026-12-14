@@ -2758,7 +2758,7 @@ epidemiography 1
 excuderunt
 elegized
 elegizes
-eleidin
+eleidin 1
 encrusts 1
 extrusions 2
 exhilaratory
