@@ -12253,7 +12253,7 @@ execrated 1
 elegists
 extemporizer
 exegetics
-exing
+exing 1
 elastase 1
 ecphorias
 ensheaths
