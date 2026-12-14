@@ -2407,7 +2407,7 @@ gushier
 gemmer
 gumphion
 gaiterless
-guianese
+guianese 1
 groomed
 gooseboy 1
 gruesomer 2
