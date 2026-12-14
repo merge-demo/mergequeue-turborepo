@@ -13052,7 +13052,7 @@ blancard
 biennials
 besteading
 blackberry
-bucking
+bucking 1
 bordering
 balangay
 bolster
