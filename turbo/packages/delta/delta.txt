@@ -14729,7 +14729,7 @@ dissymmettric
 dobos 1
 drumlier
 deplumed
-dactyloscopic
+dactyloscopic 1
 detained
 decahedral 1
 doctorbird
