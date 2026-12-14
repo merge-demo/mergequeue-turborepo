@@ -2300,7 +2300,7 @@ evangelicalness
 electrizable 1
 electrization 1
 expressionist 1
-enterohepatitis
+enterohepatitis 1
 excavated
 epicotyl
 escalate
