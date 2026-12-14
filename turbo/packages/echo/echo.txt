@@ -2719,7 +2719,7 @@ entosphenoid 1
 enolase
 earwigged 1
 eightyfold
-esquamulose
+esquamulose 1
 evaporated
 electrolytical
 electrovalent
