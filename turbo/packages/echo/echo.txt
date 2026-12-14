@@ -7061,7 +7061,7 @@ euphemous 1
 eer
 ebonising
 eleemosynar
-enunciated
+enunciated 1
 embowelled
 escalloniaceous
 endamask 3
