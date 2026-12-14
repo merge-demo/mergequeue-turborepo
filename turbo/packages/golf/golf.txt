@@ -3561,7 +3561,7 @@ gynostegigia
 gnathobdellae
 gargil 2
 gaelicize 1
-galany
+galany 1
 guttiform
 gananciales 1
 gantries
