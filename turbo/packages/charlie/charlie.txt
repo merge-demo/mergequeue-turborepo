@@ -10179,7 +10179,7 @@ coussinet
 chia
 chyack
 chianti 1
-chiao
+chiao 1
 capsicum 1
 chiapanec
 chiapanecan
