@@ -2334,7 +2334,7 @@ footstalk
 fer 1
 firecoat 2
 featherstitching
-ferae
+ferae 1
 fatal
 fairyship 1
 fronton
