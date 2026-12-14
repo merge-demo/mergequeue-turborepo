@@ -9446,7 +9446,7 @@ grayishness
 gaseously
 griffonne
 gabled 1
-glandulosity
+glandulosity 1
 grammar
 genitalial 1
 gazes
