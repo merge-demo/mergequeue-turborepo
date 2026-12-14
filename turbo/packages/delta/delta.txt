@@ -12615,7 +12615,7 @@ dephase
 disinvagination
 dighter
 deltidia 1
-deepfroze
+deepfroze 1
 directs 1
 dargsman
 daynet 1
