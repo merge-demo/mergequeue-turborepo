@@ -11053,7 +11053,7 @@ fontainea 1
 frontolysis 1
 fancies
 flanerie 1
-friendliness
+friendliness 1
 fermented 1
 fumuli 1
 fungated
