@@ -9527,7 +9527,7 @@ extrasolar 1
 exempt
 envois
 enneateric 1
-esebrias
+esebrias 1
 ellops
 enantiotropy
 esemplasy 1
