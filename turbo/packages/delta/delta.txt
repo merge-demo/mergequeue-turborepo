@@ -4282,7 +4282,7 @@ demal
 diode 1
 dysacousia 1
 demanded
-dissyllabized 1
+dissyllabized 2
 dilos
 dewlap
 descrier
