@@ -19827,7 +19827,7 @@ avanters
 ansa
 armenic 1
 agapetidae
-axinomancy
+axinomancy 1
 armenoid
 assaulted
 apodemata
