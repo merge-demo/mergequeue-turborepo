@@ -7841,7 +7841,7 @@ alecithal 1
 angler
 aleconner
 aburst
-americomania
+americomania 1
 antimonopolist
 archimandrite
 agrope
