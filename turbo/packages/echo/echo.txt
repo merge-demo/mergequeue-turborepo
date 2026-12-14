@@ -561,7 +561,7 @@ eucharitidae 1
 effeminating
 emotively
 episiorrhaphy
-echinulated
+echinulated 1
 endogastrically 1
 echis
 enthean 1
@@ -7824,7 +7824,7 @@ epithelium
 enterocoel
 exarchate 1
 ejaculator 1
-eddish
+eddish 1
 ethmoids 1
 epigoni 1
 espressivo 1
