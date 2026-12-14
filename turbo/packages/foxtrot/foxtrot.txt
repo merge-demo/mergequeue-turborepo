@@ -10462,7 +10462,7 @@ fluxional
 frontspieces
 fwd
 fisted
-feeblish
+feeblish 1
 frontstall
 forstall 2
 frizes 1
