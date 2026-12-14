@@ -31555,7 +31555,7 @@ cycliae
 curt
 curtailed 1
 curtailedly
-curtailing
+curtailing 1
 calcimines
 cursores
 cubistic
