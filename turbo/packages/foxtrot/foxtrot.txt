@@ -2940,7 +2940,7 @@ fers
 foliar
 fiberize 2
 fewest 1
-fluke
+fluke 1
 fissiparity 1
 fading 2
 fewterer
