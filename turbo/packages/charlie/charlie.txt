@@ -20835,7 +20835,7 @@ compared
 componendo
 component 2
 componented 2
-confronters
+confronters 1
 componential
 challoth
 components
