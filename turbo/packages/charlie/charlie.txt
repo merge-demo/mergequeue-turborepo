@@ -18191,7 +18191,7 @@ cinquefoiled
 coexerts
 coexistence 1
 coexisting
-coexpand
+coexpand 1
 coexpanded
 coexperiencer
 catchment
