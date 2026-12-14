@@ -6765,7 +6765,7 @@ epithumetic 1
 epinephelus
 entireness
 ethologic
-endocrinology
+endocrinology 1
 evading
 entiris
 extinguishing
