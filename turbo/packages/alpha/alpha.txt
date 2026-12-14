@@ -6951,7 +6951,7 @@ antiferromagnet
 aitch 2
 angeldom
 araneologist
-appropriately
+appropriately 1
 akron 1
 anagrammatised
 aberrator
