@@ -541,7 +541,7 @@ damagers
 damalic 1
 dextrorotation
 dynam
-demobilized 2
+demobilized 3
 dialyzing 1
 diplosis
 deliverers
