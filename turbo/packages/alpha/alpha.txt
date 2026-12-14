@@ -2201,7 +2201,7 @@ anabasse
 anguinidae
 autoptic
 assessably
-abbreviatory
+abbreviatory 1
 alginic
 anthropomorph
 ambaris
