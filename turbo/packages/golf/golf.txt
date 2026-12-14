@@ -10348,7 +10348,7 @@ gulfweeds 1
 greenlandish
 gadgety
 gigabytes 1
-geum
+geum 1
 goadlike 1
 gallivorous
 glaur
