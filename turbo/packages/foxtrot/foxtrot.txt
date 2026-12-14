@@ -7446,7 +7446,7 @@ flatuses 2
 fourbagger
 fluellin 2
 fillip
-fogou
+fogou 1
 forgivably
 freenesses 1
 foreassurance 2
