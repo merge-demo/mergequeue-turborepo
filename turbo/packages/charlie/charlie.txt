@@ -27346,7 +27346,7 @@ charging
 couronne 1
 coleseed
 crustaceal 1
-course
+course 1
 codirectorship
 cosmology 1
 coursey
