@@ -390,7 +390,7 @@ gynobasic
 gelded 1
 galangin 1
 grond 1
-golundauze 1
+golundauze 2
 gavot 1
 glunched
 gaoled
