@@ -5967,7 +5967,7 @@ cathy
 cathine
 cathinine
 cathion
-confessionaries
+confessionaries 1
 cathodal 1
 cathode 1
 cathodes
