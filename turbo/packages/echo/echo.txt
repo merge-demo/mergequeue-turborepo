@@ -4847,7 +4847,7 @@ embusy
 escapable
 exorciser
 encoder
-episcopable
+episcopable 1
 embryogenetic 1
 enshrining
 engraven 1
@@ -6925,7 +6925,7 @@ eleganter 1
 extrapolations
 endarteria
 election
-empt 3
+empt 4
 enounces
 entozoologically
 entrain 1
