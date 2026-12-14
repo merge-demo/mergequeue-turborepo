@@ -3164,7 +3164,7 @@ beallach 1
 blamingly
 boccis
 bodyshirt 2
-balatong
+balatong 1
 bifurcates
 basihyal
 biuniquely
