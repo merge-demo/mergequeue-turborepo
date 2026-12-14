@@ -10665,7 +10665,7 @@ frankness
 fiddlededee 1
 fruitfuller
 frogstool
-facecloth
+facecloth 1
 filtrability 1
 filberts
 facultate
