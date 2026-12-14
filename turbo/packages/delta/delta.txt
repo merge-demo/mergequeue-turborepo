@@ -5124,7 +5124,7 @@ dis
 dellenite 2
 demicoronal
 determination
-deathtraps
+deathtraps 1
 dryopes
 distortedness
 decursion

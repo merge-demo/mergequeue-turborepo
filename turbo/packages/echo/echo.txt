@@ -561,7 +561,7 @@ eucharitidae 1
 effeminating
 emotively
 episiorrhaphy
-echinulated
+echinulated 1
 endogastrically 1
 echis
 enthean 1
@@ -11179,7 +11179,7 @@ exostracism
 endover
 electrotonicity
 experimentalist 1
-epibolies
+epibolies 1
 evangeliaries
 endocycle
 enkindling
