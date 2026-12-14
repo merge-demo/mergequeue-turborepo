@@ -15120,7 +15120,7 @@ compactions
 contangos 1
 claibornian
 construal
-covisit
+covisit 1
 commanderies
 claye 1
 clayey
