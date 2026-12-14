@@ -15342,7 +15342,7 @@ antikathode
 abatements
 angioparalysis
 adulterate
-abwatt
+abwatt 1
 antiking
 aposematic
 araneology
