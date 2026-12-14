@@ -12686,7 +12686,7 @@ effrontery
 excrementary 1
 entame
 exonerate
-exonerating
+exonerating 1
 ephemerous
 encephalotomies
 episcopicide
