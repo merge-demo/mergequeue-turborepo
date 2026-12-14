@@ -20421,7 +20421,7 @@ compadres
 circumscriptly
 compage
 compagnies 1
-coprophagan
+coprophagan 1
 cresols 1
 condonative
 concamerate
