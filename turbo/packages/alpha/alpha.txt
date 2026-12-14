@@ -9059,7 +9059,7 @@ aden
 autarkically 1
 actinoids
 allotriomorphic 3
-acrimony
+acrimony 1
 aefauld
 anserin
 astilbe

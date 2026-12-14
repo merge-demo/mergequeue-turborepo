@@ -14524,7 +14524,7 @@ divident
 dromograph
 dividivis
 diaphanometer
-drugge
+drugge 1
 disports
 didn 1
 dronte
