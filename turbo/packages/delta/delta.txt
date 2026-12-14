@@ -10892,7 +10892,7 @@ doorplates 1
 defrayer 1
 deterges
 divulgement 1
-dioeciodimorphous
+dioeciodimorphous 1
 dentelated
 doohinkus
 devalorize

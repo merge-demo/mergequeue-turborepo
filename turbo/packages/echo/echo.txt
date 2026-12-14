@@ -13328,7 +13328,7 @@ embus 1
 exponentiates
 eskar 1
 emilia
-exponention
+exponention 1
 elephantopus 1
 enduement
 exponible
