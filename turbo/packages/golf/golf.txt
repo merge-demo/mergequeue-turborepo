@@ -938,7 +938,7 @@ gerardia 2
 glycaemia
 grumousness
 gawkishness
-gatewise
+gatewise 1
 gymnophobia 1
 guelphism 1
 greedy
