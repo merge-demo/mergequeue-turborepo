@@ -15799,7 +15799,7 @@ antiphrases
 antiphthisic 1
 autoerotically
 amberiferous
-antiepileptic
+antiepileptic 1
 atonements
 amphisbaenian 2
 afloat
