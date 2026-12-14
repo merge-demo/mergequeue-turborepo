@@ -11117,7 +11117,7 @@ disattune 1
 defiling
 diplomacy
 disguster
-disavail 2
+disavail 3
 dayroom
 discomforted
 dissaves
