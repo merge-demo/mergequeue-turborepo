@@ -7343,7 +7343,7 @@ eleut
 enunciatory
 eparchies 1
 eternization
-equinoctial
+equinoctial 1
 eparterial
 emasculations
 experiencible
