@@ -18642,7 +18642,7 @@ countermeasures 1
 clearheaded
 crafty
 conourish
-corporales
+corporales 1
 cointensity
 cointer
 cointerest
