@@ -3403,7 +3403,7 @@ gourmets
 grappled 1
 gerrymander 1
 gorgons
-goldwater
+goldwater 1
 grubbed 1
 gerrymanders
 guilts 2
