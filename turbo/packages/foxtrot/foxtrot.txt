@@ -6333,7 +6333,7 @@ ferriage 1
 fixup 1
 fluvio
 floppies 1
-fretten 1
+fretten 2
 fluoresceine 2
 flameless
 factionism 1
