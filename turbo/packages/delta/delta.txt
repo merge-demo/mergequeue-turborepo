@@ -1011,7 +1011,7 @@ disruptions
 deformeter 1
 dumbed
 daffling 1
-dypnone
+dypnone 1
 dolorimetric
 darkies
 drupel
