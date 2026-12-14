@@ -1017,7 +1017,7 @@ glissette
 gordunite 1
 givers
 gangava
-groundward 1
+groundward 2
 gynobase 3
 greekess
 gilse 2
@@ -6102,7 +6102,7 @@ glavered
 gardy 1
 grumpish 1
 gnapweed
-gallification 1
+gallification 2
 gowiddie 1
 goblinry
 generalizing
