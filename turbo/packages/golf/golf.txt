@@ -6210,7 +6210,7 @@ gregorianizer 2
 gob
 ghole
 gadslid 1
-gobber
+gobber 1
 gazettes
 goateed
 guttural
@@ -10796,7 +10796,7 @@ gewgawy
 granolite
 gibberella
 gabbroitic
-guttlers 2
+guttlers 3
 gainly
 goblinism
 gonenesses
