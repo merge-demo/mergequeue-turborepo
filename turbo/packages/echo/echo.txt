@@ -5766,7 +5766,7 @@ expose
 embossments
 esophagomalacia
 emaciation 1
-expective
+expective 1
 eddying
 eelpouts
 endozoic 1
