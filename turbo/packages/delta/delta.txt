@@ -3842,7 +3842,7 @@ deixis
 decreases
 diduce
 desilicated
-deja 1
+deja 2
 dejection
 devested
 derivation 2
