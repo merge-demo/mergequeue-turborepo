@@ -1003,7 +1003,7 @@ glycogenesis
 goldhammer
 ganderess 3
 genethlialogy
-gamester
+gamester 1
 geanticline 1
 garnel 1
 gubernia
