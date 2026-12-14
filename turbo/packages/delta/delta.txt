@@ -8966,7 +8966,7 @@ discriminators
 diolefin 1
 disobeyers 2
 dicyclies
-designed
+designed 1
 dovekies
 dentalized
 dognaping
