@@ -376,7 +376,7 @@ cacomagician 1
 cacomelia
 cacomistle
 cacomixle
-canoeing 1
+canoeing 2
 cacomorphia
 ceramography 1
 cacomorphosis
