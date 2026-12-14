@@ -8372,7 +8372,7 @@ chambranle 1
 counterattractively
 chamecephaly
 chamecephalic 1
-chamecephalous
+chamecephalous 1
 chamecephalus
 cannibals
 chameleon
@@ -25783,7 +25783,7 @@ corroboratorily
 collectional
 creem
 carhouse
-corrode
+corrode 1
 corrie
 copremic
 corroders
