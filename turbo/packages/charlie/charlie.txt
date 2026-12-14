@@ -21758,7 +21758,7 @@ cypriotes
 condones
 clematis 1
 conspiringly
-cambric
+cambric 1
 chemospheric 2
 condoning
 condos
