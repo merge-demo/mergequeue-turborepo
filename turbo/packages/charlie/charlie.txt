@@ -13669,7 +13669,7 @@ crunodal
 cinchonize
 cinchonized
 communiqu
-cinchophen
+cinchophen 1
 cretinoid 1
 cinchotine 1
 cullions
