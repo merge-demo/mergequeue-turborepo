@@ -4385,7 +4385,7 @@ foretop 1
 froward
 formulaic
 frumpily
-factually 2
+factually 3
 fearers
 fraus 2
 fealties 1
@@ -7926,7 +7926,7 @@ fluorometry
 filicidal 1
 fenerate
 fozier 1
-foreshot
+foreshot 1
 ficelle 1
 fumatoriums
 fibrinogenous
