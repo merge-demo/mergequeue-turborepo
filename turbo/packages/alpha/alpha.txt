@@ -17178,7 +17178,7 @@ applause
 apologue 1
 apologues
 apolousis
-astacidae
+astacidae 1
 apolune
 aralie 1
 anthracoxen 1
