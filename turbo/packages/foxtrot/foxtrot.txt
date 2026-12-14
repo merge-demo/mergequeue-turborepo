@@ -8442,7 +8442,7 @@ father
 flong
 flunkeyite 1
 fuzztail
-formularizing
+formularizing 1
 frontierman
 fumado
 frow
