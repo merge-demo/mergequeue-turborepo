@@ -30239,7 +30239,7 @@ cruets
 cruised 1
 controllers
 cruises
-cruising
+cruising 1
 cruive 1
 cruller 1
 coelodont

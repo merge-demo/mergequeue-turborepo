@@ -2807,7 +2807,7 @@ elenchize
 electrodispersive 2
 ecthlipsis
 eath 2
-electrocutes
+electrocutes 1
 effeminately
 etymol 1
 epipubic 1
