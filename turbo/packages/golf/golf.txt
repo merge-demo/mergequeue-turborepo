@@ -3225,7 +3225,7 @@ getatability
 gally 2
 graffage 1
 gazement 2
-gormandizer 2
+gormandizer 3
 gothics
 gynecologists 1
 gringos
