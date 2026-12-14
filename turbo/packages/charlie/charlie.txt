@@ -8494,7 +8494,7 @@ chanceless 1
 cestoda
 caroluses
 chancelloress
-cid
+cid 1
 copybook
 chancellors
 califates
