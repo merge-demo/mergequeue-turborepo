@@ -5482,7 +5482,7 @@ friezy 1
 fasts 1
 fullwords
 feliform 1
-fiant
+fiant 1
 friseurs 1
 fossed 1
 fretwork 1
