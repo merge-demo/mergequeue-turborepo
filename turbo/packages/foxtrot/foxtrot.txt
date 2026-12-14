@@ -1424,7 +1424,7 @@ frequentage
 fraenum
 fatsos
 fossils 1
-fightwite
+fightwite 1
 femorofibular
 formulators
 freinage
@@ -2896,7 +2896,7 @@ fumier
 flagonless 1
 flyboy
 fingian
-farinha
+farinha 1
 furazane 3
 foreswearing
 frustums
