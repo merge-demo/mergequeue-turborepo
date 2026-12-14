@@ -4392,7 +4392,7 @@ goyazite 3
 gadsman 1
 glucuronide 1
 gobby 1
-giobertite
+giobertite 1
 garnishing 1
 grainsickness
 gosplan
