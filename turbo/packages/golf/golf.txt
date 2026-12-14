@@ -7970,7 +7970,7 @@ gipper
 gabbroic
 geologized
 grudgment
-gasterosteoid 1
+gasterosteoid 2
 guanosine 1
 granada
 glazy
