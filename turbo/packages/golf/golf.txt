@@ -4479,7 +4479,7 @@ gemuti 1
 greenlets
 gypster
 grandniece 1
-gamb 1
+gamb 2
 grapey
 gomutis 3
 gambrel
