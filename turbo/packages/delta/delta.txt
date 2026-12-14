@@ -9620,7 +9620,7 @@ dihydroxyacetone 1
 depolishing 1
 defaceable 1
 dihydroxysuccinic
-dulse
+dulse 1
 digitise
 dalasis
 decretals
