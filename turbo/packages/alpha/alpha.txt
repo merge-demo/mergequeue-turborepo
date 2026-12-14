@@ -6956,7 +6956,7 @@ akron 1
 anagrammatised
 aberrator
 apologia 1
-adores
+adores 1
 aith
 aithochroi 1
 acceleratingly
@@ -22844,7 +22844,7 @@ assessorship
 avilaria 1
 adjurers
 atoke
-assemblages 2
+assemblages 3
 alphenic 1
 anyhow 1
 assonate 1

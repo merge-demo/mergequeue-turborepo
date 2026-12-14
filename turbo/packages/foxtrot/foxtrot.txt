@@ -1774,7 +1774,7 @@ fashioning
 fusels 1
 fusobacterium
 fireworms 1
-fedn 1
+fedn 2
 featherfew
 fluoridates
 fn
@@ -2215,7 +2215,7 @@ foals 1
 feminineness
 frivolity
 fcy 1
-feudee 1
+feudee 2
 freshmanhood
 fikie
 fiscus
