@@ -313,7 +313,7 @@ frenchize 2
 fostell
 finagles
 fibrillated
-flusker
+flusker 1
 futureness
 fagaceae
 falanaka
