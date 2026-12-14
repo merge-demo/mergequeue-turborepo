@@ -6703,7 +6703,7 @@ drylot 1
 dillyman
 downshifts
 decil
-dogy
+dogy 1
 decontaminative
 desucration
 desilicify 2
