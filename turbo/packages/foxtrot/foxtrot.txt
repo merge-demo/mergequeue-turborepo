@@ -2557,7 +2557,7 @@ fiduciaries
 freesilverism 1
 fanti 1
 fimbriatum
-flappy
+flappy 1
 fluidification
 firefanging
 finding
