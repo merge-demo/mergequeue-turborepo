@@ -622,7 +622,7 @@ disinhumed
 determinantal
 dextrorotatory
 dimorphisms
-duvetyn
+duvetyn 1
 decantate
 damnably 1
 dryadic
@@ -6960,7 +6960,7 @@ despoilments
 dilapidating
 diabolepsy
 diatesseron
-dendrocolaptidae
+dendrocolaptidae 1
 diversiflorous
 decadence
 deterrents
