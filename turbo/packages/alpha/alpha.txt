@@ -23932,7 +23932,7 @@ autoanalytic
 anseriformes 1
 actinophonic
 acetylsalicylate
-aeolotropic
+aeolotropic 1
 autoasphyxiation 1
 algicides
 antidotally
