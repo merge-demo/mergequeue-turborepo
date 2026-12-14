@@ -12825,7 +12825,7 @@ dyemaking
 daubs 1
 devolutive
 deliquiesce
-demiparadise
+demiparadise 1
 dismals
 dithalous
 disman 1
