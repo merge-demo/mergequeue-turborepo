@@ -8395,7 +8395,7 @@ elatcha
 equerries 1
 eardrum 1
 erodible
-endodermic 1
+endodermic 2
 enchains 1
 enstamp 1
 extents
