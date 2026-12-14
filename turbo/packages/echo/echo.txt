@@ -5629,7 +5629,7 @@ evelyn
 exiguities
 enforces
 endent 2
-endocentric
+endocentric 1
 edenic
 encouraging 1
 epilogation
