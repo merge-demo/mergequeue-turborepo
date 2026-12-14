@@ -4808,7 +4808,7 @@ antipapism
 aconites 1
 aerobiologist
 acrotrophoneurosis 1
-awakener
+awakener 1
 autocross
 aerobiosis
 addleheaded 1
