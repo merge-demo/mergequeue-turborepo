@@ -9749,7 +9749,7 @@ forgiveless
 faerie 1
 foresettled
 flyspeck
-flummoxed
+flummoxed 1
 fastiia
 fascists 1
 fencers
