@@ -15722,7 +15722,7 @@ blowzy
 bands
 bonbonniere
 barbering
-battarism
+battarism 1
 brunonia
 broadlooms
 bourrides
