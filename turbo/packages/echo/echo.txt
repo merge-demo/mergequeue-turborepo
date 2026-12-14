@@ -10956,7 +10956,7 @@ excluder 1
 eoan
 emydea
 estufa
-eupsychics 1
+eupsychics 2
 eurafric 1
 eurasianism
 eremites 1
