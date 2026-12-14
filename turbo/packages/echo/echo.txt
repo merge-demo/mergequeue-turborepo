@@ -4929,7 +4929,7 @@ exencephalic 1
 ectocoelic
 eyelight
 emporetic 3
-emulsifiers
+emulsifiers 1
 earnestful
 eyries 1
 ephemerally

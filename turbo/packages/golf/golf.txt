@@ -5237,7 +5237,7 @@ granitical 1
 graveling
 gamelan
 gharry
-gromil 1
+gromil 2
 glycerite
 gymnadeniopsis
 glyceroxide 1
