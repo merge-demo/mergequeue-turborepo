@@ -1311,7 +1311,7 @@ effective 1
 euryphagous
 epimachinae
 entomologists
-extrapolating
+extrapolating 1
 episynaloephe
 effectors
 encapsulate
@@ -4403,7 +4403,7 @@ environmentally
 enfacing
 exarticulation 1
 ensigncies 1
-eubacteria
+eubacteria 1
 ecumenist 2
 elaeis 1
 ebriously
