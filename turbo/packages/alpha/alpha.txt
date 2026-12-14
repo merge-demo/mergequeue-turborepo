@@ -16491,7 +16491,7 @@ astrally
 anteroposterior 1
 asaddle
 aorist
-advertises
+advertises 1
 arecaceous
 athyridae 1
 alodially
