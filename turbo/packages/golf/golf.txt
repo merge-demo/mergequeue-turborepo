@@ -2914,7 +2914,7 @@ gledes 1
 gonocyte
 gallinulelike
 greenside 1
-gombos
+gombos 1
 gabelled
 gee
 gelose
