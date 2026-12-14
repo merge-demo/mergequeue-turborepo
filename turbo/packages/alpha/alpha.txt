@@ -9672,7 +9672,7 @@ archer 1
 asserted
 aluminizes 1
 anticardium 2
-archantiquary
+archantiquary 1
 adobe
 aition
 aluminose
