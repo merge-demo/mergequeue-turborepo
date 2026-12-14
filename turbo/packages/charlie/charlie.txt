@@ -11325,7 +11325,7 @@ chloroid
 curably 1
 coradicate
 chloroma
-cooptative
+cooptative 1
 chaneled
 chloromata
 chloromelanite
