@@ -10600,7 +10600,7 @@ egoizer 1
 eucrite
 enthusiasticalness
 ergatandry
-electroendosmose
+electroendosmose 1
 electrotherapies
 endorse 1
 enuretic
