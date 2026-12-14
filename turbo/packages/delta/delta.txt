@@ -387,7 +387,7 @@ deek 1
 daedalea
 divineness
 dehydrogenization
-dainchas
+dainchas 1
 dihalid
 delegating
 dainteous
@@ -9685,7 +9685,7 @@ dilatate
 dicalcic
 decremented
 discutient 1
-dilatative
+dilatative 1
 dodecahedron
 distillations
 durometer
