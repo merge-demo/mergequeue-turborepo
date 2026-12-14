@@ -3719,7 +3719,7 @@ fosse
 fribblish
 foujdary 1
 fourierian
-flavorousness
+flavorousness 1
 fluoroscopists 1
 fake
 fulcral
