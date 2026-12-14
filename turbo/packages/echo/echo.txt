@@ -4847,7 +4847,7 @@ embusy
 escapable
 exorciser
 encoder
-episcopable
+episcopable 1
 embryogenetic 1
 enshrining
 engraven 1
