@@ -9572,7 +9572,7 @@ chee 1
 cheecha
 ciceronism
 cheechaco
-circumscribes
+circumscribes 1
 cobalamin
 corrodent
 coutumier
