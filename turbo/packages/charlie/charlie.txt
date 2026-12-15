@@ -7813,7 +7813,7 @@ cervuline
 cervus
 cesare
 cesarevitch 1
-caramelizing
+caramelizing 1
 cesarians
 cruisers 1
 calcinable
