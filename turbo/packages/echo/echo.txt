@@ -1718,7 +1718,7 @@ exomorphism
 employ
 epistilbite 2
 ejective
-epileptic
+epileptic 1
 evang 2
 eyeground 1
 epornitically
