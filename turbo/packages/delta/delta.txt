@@ -17078,7 +17078,7 @@ dosers
 disthroning
 diphthongous
 divisory
-diaconus
+diaconus 1
 dismally
 diclinies
 diaplexus
