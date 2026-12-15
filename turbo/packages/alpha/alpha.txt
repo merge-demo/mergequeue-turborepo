@@ -12260,7 +12260,7 @@ arteriectasia
 adstipulated
 affectuous
 allbone 1
-afacing
+afacing 1
 andrewsite
 anchimonomineral 1
 aetiogenic
