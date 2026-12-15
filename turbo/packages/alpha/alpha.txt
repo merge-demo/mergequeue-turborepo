@@ -3701,7 +3701,7 @@ argoan
 arises
 amies
 archidiaceae
-antilogarithmic
+antilogarithmic 1
 alloted 1
 abrenounce
 alliteration
