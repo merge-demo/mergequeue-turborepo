@@ -4395,7 +4395,7 @@ eruptively
 electromechanical
 experiential
 encadre 1
-ender
+ender 1
 emphasised 1
 electrobioscopy 1
 endoparasite 1
