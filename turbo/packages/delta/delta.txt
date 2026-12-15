@@ -6137,7 +6137,7 @@ disconnects
 degrading 1
 describably
 demising
-daredevil
+daredevil 1
 ditted 1
 decemvir 1
 deadwort
