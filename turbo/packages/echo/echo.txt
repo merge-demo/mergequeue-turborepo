@@ -5911,7 +5911,7 @@ endsweep 1
 eurytopicity 1
 exoenzymic 1
 embuskin
-exclave 1
+exclave 2
 esophagogastrostomy
 eftest 1
 ethmonasal
