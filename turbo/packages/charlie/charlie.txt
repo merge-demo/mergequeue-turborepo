@@ -26812,7 +26812,7 @@ cottiest 1
 counterembattled
 counterenergy
 counterengagement
-corporator 1
+corporator 2
 cambiogenetic 1
 counterengine
 counterenthusiasm
