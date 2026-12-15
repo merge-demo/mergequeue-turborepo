@@ -9420,7 +9420,7 @@ disobeyal
 digamies
 divekeeper
 disfranchise
-displume
+displume 1
 deglut 2
 destructively 1
 digamma
