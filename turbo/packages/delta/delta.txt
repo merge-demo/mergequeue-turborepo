@@ -15401,7 +15401,7 @@ dissemblance
 decempedate
 dynamize 2
 dedications 1
-dominae
+dominae 1
 decarburization
 dittany
 disserviceably
