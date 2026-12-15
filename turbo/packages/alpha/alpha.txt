@@ -8868,7 +8868,7 @@ acadia 2
 asyntrophy
 anglicist
 archaeol
-anomatheca
+anomatheca 1
 allocatur 1
 acanthocephalan
 astound
