@@ -1931,7 +1931,7 @@ furling 1
 fileable
 friable
 fangot
-froze
+froze 1
 forebearing
 floccule 1
 fonly 1
