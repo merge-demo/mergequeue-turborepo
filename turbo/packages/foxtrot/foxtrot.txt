@@ -2871,7 +2871,7 @@ fettucini
 fungiferous 1
 froglike 1
 farsightedly
-flows 2
+flows 3
 fouettes 1
 floorcloth
 find
