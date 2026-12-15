@@ -4810,7 +4810,7 @@ executory
 excipient 1
 encomiumia 3
 encompassment 2
-excusation
+excusation 1
 episiotomy
 echard 2
 embosks
