@@ -8404,7 +8404,7 @@ contemperature 1
 crookeder
 checkerboarded 1
 confiscator
-choribi
+choribi 1
 cuttable 1
 chamoisite
 chamoline
