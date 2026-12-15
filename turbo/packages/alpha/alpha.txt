@@ -6887,7 +6887,7 @@ archdolt
 arrivederci
 androscoggin
 aggrieving
-anatinacea 2
+anatinacea 3
 attestive
 asphyctous 1
 addie 1
@@ -8413,7 +8413,7 @@ alphabeting
 ayllu
 asternia 1
 algenib
-anthropophagic
+anthropophagic 1
 acuerdo 1
 achromatiaceae
 amoebaean
