@@ -3810,7 +3810,7 @@ baysmelt
 beswitch
 bioenvironmental
 betatrons
-batwomen
+batwomen 1
 brevipennate
 betel
 buildups 1
@@ -5177,7 +5177,7 @@ before
 biotic 1
 brecht
 boomorah
-blende 1
+blende 2
 beggarer 1
 buccinatory 3
 bagpod
