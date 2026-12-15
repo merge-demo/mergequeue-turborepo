@@ -11690,7 +11690,7 @@ diovular
 dichromic
 discreditableness 1
 discoursing
-decomplex
+decomplex 1
 decoagulate
 distritbute
 dehumidification
