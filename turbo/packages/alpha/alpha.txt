@@ -1163,7 +1163,7 @@ apheliotropic
 acalyptratae 1
 anonymities
 acamar
-allocrotonic
+allocrotonic 1
 allethrin
 ammoniacal 1
 azimuths
