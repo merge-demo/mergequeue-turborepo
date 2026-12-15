@@ -6242,7 +6242,7 @@ caulicle
 castrated 1
 caulicolous
 customed
-controversed
+controversed 1
 caulinar
 caulinary 1
 ceroplast
