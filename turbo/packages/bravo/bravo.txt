@@ -10505,7 +10505,7 @@ barrelhead
 brimborium
 bedeafens
 boatlike
-blarneys 1
+blarneys 2
 bullbird
 bridgetree
 blarny
