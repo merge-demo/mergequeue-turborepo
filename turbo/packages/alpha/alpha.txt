@@ -11207,7 +11207,7 @@ analgesis
 alpinely
 adsorb 1
 amphiboles
-affliction
+affliction 1
 axometric
 agynous 1
 aerologists
