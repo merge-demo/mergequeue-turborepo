@@ -17591,7 +17591,7 @@ drunker
 denaturising
 dubitant
 dexterical
-decastylar
+decastylar 1
 dichoree
 dimerous 1
 dacus
