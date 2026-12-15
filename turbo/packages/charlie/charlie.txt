@@ -14221,7 +14221,7 @@ circumlocutory 1
 circumlunar
 clodder
 calcographic
-cassoni
+cassoni 1
 circummundane
 circummure
 circummuring
