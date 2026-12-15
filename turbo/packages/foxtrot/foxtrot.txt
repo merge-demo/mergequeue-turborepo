@@ -5682,7 +5682,7 @@ frasse
 fracturableness
 flipperling 1
 flawlessly 1
-flyproof
+flyproof 1
 flush
 flavins 1
 flirt
