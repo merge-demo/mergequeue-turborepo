@@ -15384,7 +15384,7 @@ claqueur
 conducement
 clarain
 clare
-corrodible 1
+corrodible 2
 clarence
 civilizational
 clarences 1
