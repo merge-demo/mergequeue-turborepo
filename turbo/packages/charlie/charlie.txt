@@ -12844,7 +12844,7 @@ cutling
 chummily
 chilliwack
 curried
-churchwardenism
+churchwardenism 1
 columbines
 churchwardenize 1
 cal
