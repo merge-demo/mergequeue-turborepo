@@ -8201,7 +8201,7 @@ graphitize
 gastrotubotomy 1
 glacioaqueous
 gweduc
-goldbug
+goldbug 1
 gutturalising 1
 gnosticism
 gos
