@@ -5979,7 +5979,7 @@ autotomous 1
 arrogancy
 aggressin 1
 adarbitrium
-altered
+altered 1
 anchylotic
 acystia 2
 arthredema

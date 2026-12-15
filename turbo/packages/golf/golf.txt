@@ -2823,7 +2823,7 @@ gutnish
 gingelly
 gilgulim
 gifture
-geolinguistics
+geolinguistics 1
 garewaite
 glycerize
 grandpap
