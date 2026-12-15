@@ -12264,7 +12264,7 @@ bogway
 balms
 billet 1
 bolshevist
-biopoesis
+biopoesis 1
 bolshevize 1
 bilboas
 bolshevized 1
