@@ -1403,7 +1403,7 @@ bryogenin
 baldmoneys
 babyhood
 bellwaver
-baldpatedness 1
+baldpatedness 2
 bulter
 balds 1
 baculums
@@ -9952,7 +9952,7 @@ bassinets
 bonnocks 1
 biffin
 bitterer 1
-bradburya
+bradburya 1
 baygall
 babasco
 berkeleyism
