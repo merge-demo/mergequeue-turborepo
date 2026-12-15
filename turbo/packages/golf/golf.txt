@@ -588,7 +588,7 @@ gorilloid
 garron
 greaseball
 gallinaceae
-gallinacean
+gallinacean 1
 galesaurus 1
 guillotinism 1
 giftware 1
