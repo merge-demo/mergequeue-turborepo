@@ -4349,7 +4349,7 @@ fylfots 1
 froppish
 footcloths
 fencer
-foreconceive
+foreconceive 1
 forb
 furosemide
 focuser
