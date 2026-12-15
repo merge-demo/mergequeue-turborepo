@@ -2355,7 +2355,7 @@ futchell 1
 fanhouse 1
 feres
 floatstone
-flytings
+flytings 1
 fegs
 frolicky 1
 favoritism
