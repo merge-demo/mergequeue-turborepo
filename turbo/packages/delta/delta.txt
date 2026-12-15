@@ -564,7 +564,7 @@ diethylmalonylurea
 disenthralment 1
 deludes
 damasking
-damassin
+damassin 1
 deiformity
 demulce
 diiodotyrosine
