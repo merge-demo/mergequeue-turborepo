@@ -6776,7 +6776,7 @@ gerontologist
 gt
 gonof 3
 gudesire
-gonophs
+gonophs 1
 galloflavine
 gallowsness 1
 gladiolus
