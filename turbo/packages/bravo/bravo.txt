@@ -8229,7 +8229,7 @@ benefice
 bienvenue
 bayaderes
 bespurred 1
-bier 2
+bier 3
 broid
 briolet 1
 baleens
