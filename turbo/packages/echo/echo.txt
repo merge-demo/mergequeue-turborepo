@@ -14196,7 +14196,7 @@ esthetics
 epulation 1
 equidistance
 exuscitate 2
-estrif
+estrif 1
 enlists
 effecters 1
 enjoyments
