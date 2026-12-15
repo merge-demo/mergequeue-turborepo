@@ -24892,7 +24892,7 @@ coralist
 coralita
 coralla 1
 clavodeltoid
-corallian
+corallian 1
 corallidae
 corallidomous
 coralliform
