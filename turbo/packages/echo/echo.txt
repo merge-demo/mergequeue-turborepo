@@ -5296,7 +5296,7 @@ extemporize 1
 epicoracoidal
 eustachium
 enravishes
-earthliest
+earthliest 1
 externes 1
 erectors
 ernest
