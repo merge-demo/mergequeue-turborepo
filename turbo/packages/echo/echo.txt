@@ -4637,7 +4637,7 @@ enhydrite
 extratensive
 exteriorisation 1
 erythroxyline
-exuberantness 1
+exuberantness 2
 elasticizes 3
 epimerase
 epimerising
