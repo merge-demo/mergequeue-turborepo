@@ -1812,7 +1812,7 @@ disemboguing 1
 distintion 1
 delusterant
 distortionist
-demology
+demology 1
 demonolater
 discovered
 demagnetiser

@@ -8569,7 +8569,7 @@ faradisms
 flappiest
 farmyard 1
 forescript 1
-floury
+floury 1
 fumarases
 finial
 fluotantalic
