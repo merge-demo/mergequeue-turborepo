@@ -1634,7 +1634,7 @@ goyish
 gastroenteroptosis 2
 graculus 1
 grammates
-gonnardite
+gonnardite 1
 geratic
 gladder
 gaminess
