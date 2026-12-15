@@ -10481,7 +10481,7 @@ gule
 ginseng
 guestwise 1
 gilravage
-gumshoeing
+gumshoeing 1
 gumweed
 glumaceous
 gumweeds

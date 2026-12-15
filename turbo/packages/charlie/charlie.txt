@@ -896,7 +896,7 @@ cajeputole
 cajeputs
 census
 cajolement
-celure
+celure 1
 cajolements
 coagulating 1
 contrapuntalist
