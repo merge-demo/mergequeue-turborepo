@@ -9722,7 +9722,7 @@ european 3
 essart
 esse
 evangelizing
-elementarism
+elementarism 1
 embryol
 escopette 1
 external 1
