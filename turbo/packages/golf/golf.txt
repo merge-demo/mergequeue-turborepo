@@ -1662,7 +1662,7 @@ gastroduodenostomy
 gastritis 1
 gottfried 1
 gamed
-gommier
+gommier 1
 garlanded
 gibson 2
 gros
@@ -7074,7 +7074,7 @@ gestates 1
 gasterotrichan
 granger 1
 gambrels
-gopherberry 1
+gopherberry 2
 guernsey
 gopherberries 1
 garbologist
