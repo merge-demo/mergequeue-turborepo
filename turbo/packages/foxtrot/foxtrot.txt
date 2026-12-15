@@ -595,7 +595,7 @@ foretasted
 forerunners
 fivefold
 floorless 1
-fellon
+fellon 1
 foreknows
 forpet
 fossilisation 2
