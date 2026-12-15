@@ -18615,7 +18615,7 @@ catjang
 coinheritor
 costiform 1
 cytozymase
-coining
+coining 1
 curialism
 cumulophyric 1
 climatotherapeutics
