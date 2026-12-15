@@ -2913,7 +2913,7 @@ ameristic 1
 alice
 assaultive
 autotuberculin 2
-acrostic
+acrostic 1
 accidentiality
 anacromyodian 2
 advisive 1
