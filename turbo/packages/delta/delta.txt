@@ -17999,7 +17999,7 @@ dulcification 1
 dropforging
 dislodgeable
 dizen
-disseminator
+disseminator 1
 deporture
 dentelle
 dyers
