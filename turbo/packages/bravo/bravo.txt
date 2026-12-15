@@ -13522,7 +13522,7 @@ beseek
 boondoggle
 boneyards 1
 boiserie 1
-botulisms 1
+botulisms 2
 brief
 brodequin
 bijouterie 1
