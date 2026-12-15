@@ -3955,7 +3955,7 @@ focalise
 forfends
 fingerer 1
 flaunch
-fingerers 1
+fingerers 2
 feed 2
 fono 2
 fixature 2
