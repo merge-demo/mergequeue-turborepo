@@ -11389,7 +11389,7 @@ evergreens
 extraorbitally 1
 everydayness
 everyhow
-evicted
+evicted 1
 ectethmoidal
 everyman
 everywhen
