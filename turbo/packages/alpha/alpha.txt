@@ -16711,7 +16711,7 @@ auburn
 annunciated
 atees
 arrestee
-aphasiacs
+aphasiacs 1
 aphasics
 affrayer 1
 ambience 1
