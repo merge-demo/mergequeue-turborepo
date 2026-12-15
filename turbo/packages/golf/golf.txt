@@ -8342,7 +8342,7 @@ glycoluric
 grandstander 1
 glides
 glutael
-gladsomeness
+gladsomeness 1
 ganoid
 granites 1
 genro 1
