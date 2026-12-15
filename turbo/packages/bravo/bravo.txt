@@ -7889,7 +7889,7 @@ bewreath
 bealtine 1
 bibiri 1
 brad
-bordures
+bordures 1
 boondoggles
 boobery
 barefisted
