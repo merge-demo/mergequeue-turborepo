@@ -24496,7 +24496,7 @@ anticlericalist
 antimoniated
 autoxidation
 autoxidizability
-autoxidizable 1
+autoxidizable 2
 autoxidize 1
 accloy
 antepenultimate
