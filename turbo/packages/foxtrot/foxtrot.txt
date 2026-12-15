@@ -7745,7 +7745,7 @@ florentines
 feudalized
 fettucine
 foremother
-feaze
+feaze 1
 frithbot
 flyblew 1
 flickery 1
