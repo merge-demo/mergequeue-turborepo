@@ -11384,7 +11384,7 @@ emulsifications 1
 evictors 1
 effendi
 evergreen 2
-exsputory
+exsputory 1
 evergreens
 extraorbitally 1
 everydayness
