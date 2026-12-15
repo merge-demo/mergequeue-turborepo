@@ -7526,7 +7526,7 @@ albuminoid
 abstract
 aurifying
 albuminometer
-acrostolium
+acrostolium 1
 alepot
 alloplasm
 alodiaries
@@ -8413,7 +8413,7 @@ alphabeting
 ayllu
 asternia 1
 algenib
-anthropophagic
+anthropophagic 1
 acuerdo 1
 achromatiaceae
 amoebaean
