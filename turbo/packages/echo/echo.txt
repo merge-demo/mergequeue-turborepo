@@ -3363,7 +3363,7 @@ eats
 embain
 egglike
 embays 1
-euergetes
+euergetes 1
 evangelistic
 ethylenediamine 1
 extranormal 2
