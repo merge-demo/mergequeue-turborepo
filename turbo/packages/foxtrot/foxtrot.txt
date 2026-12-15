@@ -9041,7 +9041,7 @@ fourberie
 frisure
 fenlander
 frankist
-forespeaker
+forespeaker 1
 featy
 falsification
 flourisher 1
