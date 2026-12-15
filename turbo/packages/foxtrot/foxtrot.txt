@@ -10256,7 +10256,7 @@ franchisee 1
 fluxmeter
 frust 1
 fgrid
-fjarding
+fjarding 1
 firiness 2
 fishweed 1
 fennecs
