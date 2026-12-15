@@ -6900,7 +6900,7 @@ abound
 airscrews
 airsheds 1
 afterwisdom
-antiptosis
+antiptosis 1
 antinationalists
 airohydrogen
 antisepticized
