@@ -10931,7 +10931,7 @@ editorializer
 equability
 eggnogs
 eggbeater
-epipelagic
+epipelagic 1
 ends
 ecbolic 1
 eupnoea 1
