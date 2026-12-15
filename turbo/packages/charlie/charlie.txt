@@ -5144,7 +5144,7 @@ casernes
 costumery 1
 caserns
 cases
-caseum
+caseum 1
 cordis 1
 caseworks
 caseworm
