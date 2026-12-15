@@ -8049,7 +8049,7 @@ fellies
 fissuriform
 foxfires
 fumer 1
-flusterated
+flusterated 1
 frippet 1
 forejudged
 forenews 2
