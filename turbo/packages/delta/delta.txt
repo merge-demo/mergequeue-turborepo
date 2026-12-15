@@ -10257,7 +10257,7 @@ dioeciopolygamous
 disclout
 duodenal
 dustpans 1
-demonograph
+demonograph 1
 dioicousness
 diolefins
 diomate
