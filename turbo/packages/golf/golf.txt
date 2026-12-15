@@ -10746,7 +10746,7 @@ globulin 1
 gd 1
 gorsebird
 grovelers
-gouge 1
+gouge 2
 gerodontics
 germinator 1
 grandisonian 1
