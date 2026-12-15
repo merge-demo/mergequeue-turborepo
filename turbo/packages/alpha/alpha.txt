@@ -25355,7 +25355,7 @@ azotemia
 arbiter
 azotemias
 acinaceous
-azotemic
+azotemic 1
 amphitheatered 1
 azotenesis
 aggrievedness
