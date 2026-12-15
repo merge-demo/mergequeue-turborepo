@@ -2248,7 +2248,7 @@ exhume
 elks
 encyclopedian
 encell 1
-epauletted
+epauletted 1
 electragy
 electress 1
 excessive 1
