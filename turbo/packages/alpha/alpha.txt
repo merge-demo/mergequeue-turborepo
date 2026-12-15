@@ -13604,7 +13604,7 @@ annuloid
 autoaddress 1
 abura
 akaakai
-apostasis 1
+apostasis 2
 ambuscading 1
 annulosa
 antings
