@@ -2673,7 +2673,7 @@ basilinna
 bescour
 befriend 1
 backstretches
-bogyisms
+bogyisms 1
 barbitals
 blousons
 barlafummil 1
