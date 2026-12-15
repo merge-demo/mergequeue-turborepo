@@ -1607,7 +1607,7 @@ forsee
 favosely 1
 ferroaluminum
 formidability 1
-favosites
+favosites 1
 fixings
 finer
 florae
