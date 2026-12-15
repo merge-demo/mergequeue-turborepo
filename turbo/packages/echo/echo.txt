@@ -10389,7 +10389,7 @@ electropositive
 enfranchisable 1
 exodromic 1
 exchanged 1
-ethoxide
+ethoxide 1
 ethoxyethane
 enchiriridia
 earthshaking
