@@ -907,7 +907,7 @@ gametocyst
 gametocyte
 gametogenic 1
 grabby 1
-gooseflesh
+gooseflesh 1
 gueparde
 geognost
 grassfire 1
