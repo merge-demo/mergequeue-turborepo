@@ -24517,7 +24517,7 @@ acceleration
 aoristic
 ascaron
 ame
-auxetic
+auxetic 1
 adoptability
 aghorapanthi 1
 anywhereness 1
