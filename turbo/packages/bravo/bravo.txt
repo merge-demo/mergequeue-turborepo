@@ -17232,7 +17232,7 @@ bromindigo 1
 bullwhipping
 bullwort
 bulrush
-boonies 1
+boonies 2
 berrylike 1
 bolograph
 bumbailiffship
