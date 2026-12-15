@@ -14520,7 +14520,7 @@ decolonised
 dewfalls 1
 dividends
 dechemicalize
-divident
+divident 1
 dromograph
 dividivis
 diaphanometer
@@ -17078,7 +17078,7 @@ dosers
 disthroning
 diphthongous
 divisory
-diaconus
+diaconus 1
 dismally
 diclinies
 diaplexus
