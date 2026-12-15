@@ -6396,7 +6396,7 @@ blinks
 benzenediazonium
 bosominess
 bananalander
-burgher 1
+burgher 2
 bemocking
 billsticking 3
 blowspray
