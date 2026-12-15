@@ -843,7 +843,7 @@ enchair
 elong
 ethology 1
 ectodermosis
-ennuyante 1
+ennuyante 2
 erastianize
 erumpent
 estanciero 1
