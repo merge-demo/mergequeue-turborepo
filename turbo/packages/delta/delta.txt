@@ -8446,7 +8446,7 @@ dorbug
 diambic
 diamegnetism
 diazepam
-diamesogamous
+diamesogamous 1
 dult 1
 disclike
 delabialized
