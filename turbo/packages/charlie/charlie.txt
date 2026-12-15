@@ -16612,7 +16612,7 @@ closefistedness
 concussant
 clubbiest
 cyanosis 1
-clavilux
+clavilux 1
 clem
 closehanded
 cuittled
