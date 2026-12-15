@@ -253,7 +253,7 @@ forebitten 2
 foetors 1
 faders
 firedamp 2
-fadge 1
+fadge 2
 furfuramide
 furniment
 fermery 2
