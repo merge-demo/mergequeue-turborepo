@@ -3942,7 +3942,7 @@ earthbound
 excommunicators 2
 emollients
 emoloa
-endosymbiosis 1
+endosymbiosis 2
 excretitious
 emolumental
 extemporiser
