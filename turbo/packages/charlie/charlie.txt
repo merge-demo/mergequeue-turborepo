@@ -7982,7 +7982,7 @@ csects 1
 chaconnes 2
 caudatolenticular
 countermovement
-cytozoa 1
+cytozoa 2
 codirectional
 chacte
 chad
@@ -18939,7 +18939,7 @@ canzone
 cohobating
 corved
 carthorse
-cham
+cham 1
 collates 1
 collation
 collations
