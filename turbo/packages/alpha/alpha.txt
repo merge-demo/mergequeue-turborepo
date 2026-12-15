@@ -1828,7 +1828,7 @@ arcual
 angling
 acerate
 acerated
-acceptancies
+acceptancies 1
 aciculas
 antistater
 anteresurrection
