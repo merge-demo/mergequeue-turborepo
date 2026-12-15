@@ -8955,7 +8955,7 @@ apospory
 anematizing 1
 aerobiologic
 allomorphism
-allomorphite
+allomorphite 1
 allonym
 alongst
 allonymous
