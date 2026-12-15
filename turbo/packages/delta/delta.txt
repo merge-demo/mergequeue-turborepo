@@ -1260,7 +1260,7 @@ drosograph
 datisi
 dative 1
 dorking 1
-datively
+datively 1
 dreamlore
 danthonia 1
 dusted 1
