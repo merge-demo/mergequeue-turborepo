@@ -4350,7 +4350,7 @@ antickt
 aterian
 atelectasis
 adsmithing 2
-adelocerous
+adelocerous 1
 aikuchi
 autotriploid
 adsorbability 1
