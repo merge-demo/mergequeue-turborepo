@@ -13018,7 +13018,7 @@ expatiated
 efflate
 expedience
 engrossment 1
-exotropism
+exotropism 1
 elopement
 epopee
 endochondral
