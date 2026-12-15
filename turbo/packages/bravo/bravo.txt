@@ -13737,7 +13737,7 @@ bousoukia 1
 brunswick
 boustrophedon 1
 bloomer 1
-bircher 1
+bircher 2
 banqueted
 barytocalcite 1
 braccio
