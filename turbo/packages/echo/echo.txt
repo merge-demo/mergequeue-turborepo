@@ -8689,7 +8689,7 @@ epulotic
 equiprobably 1
 eldfather
 equiproportional 1
-ebulliently
+ebulliently 1
 equiproportionality 1
 egocentrism
 eluate
