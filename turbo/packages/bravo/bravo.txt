@@ -5074,7 +5074,7 @@ bostal
 besnivel
 brawest
 brachiofaciolingual 1
-beltcourse 1
+beltcourse 2
 bigotedly 1
 befalling
 benzomorpholine
@@ -15229,7 +15229,7 @@ brushman
 blockheadedness 1
 bryce
 brick
-battened
+battened 1
 brickbat
 buttonholed
 blackstrap 1
