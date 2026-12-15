@@ -2322,7 +2322,7 @@ escoted
 epicenity 2
 epically 1
 effulge
-epistroma
+epistroma 1
 encloses
 electrocardiogram
 enclear
