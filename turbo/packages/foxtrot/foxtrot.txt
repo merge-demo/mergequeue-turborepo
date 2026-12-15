@@ -2673,7 +2673,7 @@ faunistic
 feruled 2
 floodboard
 fissipedate
-frogeater
+frogeater 1
 filaze
 fawner 1
 foretellable
