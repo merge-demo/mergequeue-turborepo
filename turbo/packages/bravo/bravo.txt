@@ -5074,7 +5074,7 @@ bostal
 besnivel
 brawest
 brachiofaciolingual 1
-beltcourse 1
+beltcourse 2
 bigotedly 1
 befalling
 benzomorpholine
