@@ -1412,7 +1412,7 @@ endoral
 epithalamia 1
 etherified
 essenced
-effusive
+effusive 1
 ebrious 2
 enormousness 1
 entodermal
