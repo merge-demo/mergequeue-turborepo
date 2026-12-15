@@ -9410,7 +9410,7 @@ diffusions
 diffusive
 diffusors
 diabolus
-diner
+diner 1
 destructors 1
 diether
 disenroll
