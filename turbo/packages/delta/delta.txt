@@ -2195,7 +2195,7 @@ deliliria
 divvying
 deacidify
 decreative 1
-dendrophile
+dendrophile 1
 dissipativity
 decasualise
 disgavel
@@ -15412,7 +15412,7 @@ deforestation 1
 detoxify
 djebel
 disanoint
-dolichoprosopic
+dolichoprosopic 1
 dimity
 daisycutter 1
 diapophysial
