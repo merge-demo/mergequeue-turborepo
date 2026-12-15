@@ -4104,7 +4104,7 @@ dob 1
 delitescent
 deliverer
 disincorporate
-deliveress
+deliveress 1
 dentirostrate 1
 dunkers
 damner
