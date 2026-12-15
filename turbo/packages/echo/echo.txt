@@ -5096,7 +5096,7 @@ eardrums 1
 endopathic
 exited
 endoclinal
-eternals 1
+eternals 2
 endocoelar 1
 emerse
 eupanorthidae
