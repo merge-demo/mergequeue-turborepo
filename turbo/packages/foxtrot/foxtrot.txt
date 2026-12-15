@@ -8634,7 +8634,7 @@ ferroprint
 forth
 federalised
 freesia 2
-flatfooted
+flatfooted 1
 flaunters
 fryers
 furicane 1
