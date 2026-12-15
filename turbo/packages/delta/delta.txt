@@ -11895,7 +11895,7 @@ dentalisation 1
 defectively
 deductile
 diseased
-deifying
+deifying 1
 dissyllabify 1
 dianoetic
 dandiacal
