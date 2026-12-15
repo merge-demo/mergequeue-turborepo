@@ -4119,7 +4119,7 @@ distinct 1
 deserter
 deceptibility
 deinsularize
-depopulations
+depopulations 1
 decylenic
 delocalised
 delocalize 1
