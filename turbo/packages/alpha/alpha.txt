@@ -4463,7 +4463,7 @@ advaita 1
 advance
 antiphoner 1
 azurine
-advancedness
+advancedness 1
 anagenetic
 adunc
 archimperial
