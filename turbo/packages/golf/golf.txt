@@ -4615,7 +4615,7 @@ getmjlkost 1
 guttery 1
 gloy
 gaatch
-girshes
+girshes 1
 gipsyish
 gastrohelcosis
 geomorphologic 1
