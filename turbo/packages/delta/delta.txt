@@ -3512,7 +3512,7 @@ disenchanter
 divinify
 dipleura
 dregginess 1
-defunctionalize
+defunctionalize 1
 defusion
 deformalize
 dingles
