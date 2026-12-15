@@ -5645,7 +5645,7 @@ fragility 2
 fibrine
 freckles 1
 funeration 1
-forbearant
+forbearant 1
 finite 2
 flancards
 friended
