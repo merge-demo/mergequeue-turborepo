@@ -9003,7 +9003,7 @@ enterokinesia
 enormious
 erythemas
 earing 3
-eunuchized
+eunuchized 1
 etiolize
 equiponderous
 ebcasc
