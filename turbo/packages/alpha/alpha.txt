@@ -5942,7 +5942,7 @@ atelorachidia
 anhaematopoiesis
 aerogeology 1
 amphithecial
-adit
+adit 1
 amazonstone 2
 apostacies
 aneurism
