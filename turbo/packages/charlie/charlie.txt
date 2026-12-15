@@ -25424,7 +25424,7 @@ cornishman
 cornless
 cornmeal
 ceramicist 1
-contumaciousness
+contumaciousness 1
 cornmeals
 cornmuse 1
 corno
