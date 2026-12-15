@@ -6747,7 +6747,7 @@ gelsemin
 garbleable
 gesticulate
 gradate 1
-glutathione
+glutathione 1
 goniunia 1
 groceteria 1
 goitrogen
