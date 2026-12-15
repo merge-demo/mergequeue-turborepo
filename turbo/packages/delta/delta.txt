@@ -12567,7 +12567,7 @@ disinhume
 djagatay
 dorsoventral 1
 dvandva 1
-disinsure
+disinsure 1
 dotonidae
 diamonding
 daffed
