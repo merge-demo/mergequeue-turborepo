@@ -2892,7 +2892,7 @@ fortressing
 footmark
 frizzen 1
 factoring
-fumier
+fumier 1
 flagonless 1
 flyboy
 fingian
