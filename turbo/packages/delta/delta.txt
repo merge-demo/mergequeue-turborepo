@@ -12964,7 +12964,7 @@ drang 1
 distannic 1
 disorderer 1
 dormantly
-daughterkin
+daughterkin 1
 deacetylate
 disacceptance
 dactylitis
