@@ -1431,7 +1431,7 @@ electromassage 1
 enchanters
 effluviviums
 efflux
-expressionlessly
+expressionlessly 1
 endoenteritis
 extensive
 erythroclastic
