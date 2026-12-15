@@ -6700,7 +6700,7 @@ epithecal
 evaginable 1
 emunge
 entertake
-exstimulate
+exstimulate 1
 exhumed
 engraphia
 eloining
