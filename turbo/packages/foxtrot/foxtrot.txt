@@ -11420,7 +11420,7 @@ flushboard 1
 fractionary
 furniture 1
 flummoxing 1
-frustrable
+frustrable 1
 footlicking 2
 furl
 furodiazole 1
