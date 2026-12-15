@@ -10798,7 +10798,7 @@ baramika 1
 bangiaceous 3
 birdbrained
 baldberry
-beggarism
+beggarism 1
 blennophobia
 blennoptysis
 bosseyed
