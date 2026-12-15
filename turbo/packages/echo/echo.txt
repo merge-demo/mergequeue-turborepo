@@ -14016,7 +14016,7 @@ endogen 2
 extraregularly 1
 expirers
 exiling
-exsertile 1
+exsertile 2
 eogaea
 elderbrotherly 1
 extrasocial
