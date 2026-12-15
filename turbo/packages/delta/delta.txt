@@ -7579,7 +7579,7 @@ dequeuing
 dactylonomy
 devadasi
 deval 1
-devaloka
+devaloka 1
 drenched
 declinable
 devaluates
