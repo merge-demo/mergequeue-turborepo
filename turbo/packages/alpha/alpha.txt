@@ -16001,7 +16001,7 @@ antireducer
 amygdaloncus
 acetones
 authoritative 1
-autotrophically
+autotrophically 1
 antireflexive 2
 antireligion
 alkalising
