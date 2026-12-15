@@ -4797,7 +4797,7 @@ equilibrator
 entypies 1
 enduro
 easterner 2
-eccoproticophoric
+eccoproticophoric 1
 escape
 estrogenicity 1
 embrangle
