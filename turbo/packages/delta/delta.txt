@@ -1794,7 +1794,7 @@ discede
 dwelled
 debarkment
 doohickeys 1
-debarrance
+debarrance 1
 duryl 2
 debarring
 drummock 1

@@ -6526,7 +6526,7 @@ bronchopneumonic
 bephrase
 brachiopodist
 betelgeuse
-bepicture
+bepicture 1
 bugology
 bepiece
 bepile 2
