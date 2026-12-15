@@ -19103,7 +19103,7 @@ cauked 1
 cartomancy
 collocating 1
 chkfile 1
-carambola
+carambola 1
 calfskins 2
 carrow 1
 collocation
