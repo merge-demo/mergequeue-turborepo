@@ -704,7 +704,7 @@ ferlie
 fanweed
 fanatico
 forzandos
-fobs
+fobs 1
 familism 2
 firebolted 1
 farmstead
