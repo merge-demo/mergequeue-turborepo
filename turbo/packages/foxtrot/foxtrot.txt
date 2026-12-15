@@ -10252,7 +10252,7 @@ fadedness
 fibrillations 2
 flakers
 frond
-franchisee
+franchisee 1
 fluxmeter
 frust 1
 fgrid
