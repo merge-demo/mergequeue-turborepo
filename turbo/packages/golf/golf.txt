@@ -10420,7 +10420,7 @@ gadgetries 1
 gnateater
 gillbird
 giller
-geepound
+geepound 1
 graphiology 1
 gum
 gluiness
