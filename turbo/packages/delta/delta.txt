@@ -2195,7 +2195,7 @@ deliliria
 divvying
 deacidify
 decreative 1
-dendrophile
+dendrophile 1
 dissipativity
 decasualise
 disgavel
