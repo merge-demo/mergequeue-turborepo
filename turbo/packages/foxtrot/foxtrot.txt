@@ -10728,7 +10728,7 @@ fandangos
 fleckered 1
 faradays
 fartlek 1
-fortran
+fortran 1
 forelaid
 fil
 fingerwise 1
