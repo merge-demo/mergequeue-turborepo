@@ -3602,7 +3602,7 @@ carabineros
 claik
 carabines
 carabinier
-carabiniere
+carabiniere 1
 carabinieri
 cotrespasser
 chumped 1
