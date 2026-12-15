@@ -1844,7 +1844,7 @@ gadabout
 goloshes
 greencloth 2
 geographize
-gossypium
+gossypium 1
 gatemaker
 gladfully 1
 glyconics
@@ -4153,7 +4153,7 @@ gossy 1
 gymnotus
 gutling 1
 geomagnetic
-gimped
+gimped 1
 gimpier
 guarache
 guidable 1
