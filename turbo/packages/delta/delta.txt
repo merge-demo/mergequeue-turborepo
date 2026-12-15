@@ -11775,7 +11775,7 @@ demirep 1
 diplococcoid
 dollarleaf
 delabialize 1
-dosserets
+dosserets 1
 deinodon
 discriminating
 dacryuria
