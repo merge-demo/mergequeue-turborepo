@@ -15308,7 +15308,7 @@ dochter
 delusional
 dialler
 diffuse
-diasporas
+diasporas 1
 dolphin 1
 dirling
 diospyros 1
