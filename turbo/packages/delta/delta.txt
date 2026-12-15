@@ -14714,7 +14714,7 @@ discarnation
 difflation
 diaristic 1
 discommission
-deanery
+deanery 1
 dibrach
 dodos
 despumate
