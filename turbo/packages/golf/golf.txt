@@ -1495,7 +1495,7 @@ guittonian
 gonopores 1
 garners 2
 garotted
-goutish
+goutish 1
 gaolage
 greediest 1
 groose
