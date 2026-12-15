@@ -17146,7 +17146,7 @@ defacements 1
 dematerialise
 divvers
 drunkenness
-dero
+dero 1
 decuries
 decine
 dipygi 1
