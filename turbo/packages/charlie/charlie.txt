@@ -24038,7 +24038,7 @@ conventioner
 chainplate 1
 conventionize
 copperworks
-conidiophore 1
+conidiophore 2
 conventions
 coralwort
 convents
