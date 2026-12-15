@@ -902,7 +902,7 @@ brith 1
 baggagemaster 1
 bedamning 1
 baggager 1
-benzidin 1
+benzidin 2
 benzalcohol 1
 beffroy
 baggala
