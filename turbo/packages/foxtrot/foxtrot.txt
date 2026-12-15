@@ -10508,7 +10508,7 @@ fanzine
 finises 1
 fervencies
 floggable 1
-felsosphaerite 1
+felsosphaerite 2
 frostroot 1
 floe
 freshment
