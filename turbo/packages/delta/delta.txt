@@ -1090,7 +1090,7 @@ douce 1
 diphtherial
 defaisance
 denudates
-dermopathic
+dermopathic 1
 dentalium
 darwinists 1
 duarch 1
