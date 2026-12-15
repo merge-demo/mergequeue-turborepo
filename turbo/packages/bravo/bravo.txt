@@ -3353,7 +3353,7 @@ barbut
 basitemporal
 beguilers
 balao
-basitting
+basitting 1
 basiventral 1
 beudantite
 basked
