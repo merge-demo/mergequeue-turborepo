@@ -5883,7 +5883,7 @@ bitterbump 1
 boxcar
 bullsnake
 berseem
-bittock 1
+bittock 2
 bribeworthy
 baigneuse 1
 bengaline
