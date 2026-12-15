@@ -2915,7 +2915,7 @@ gonocyte
 gallinulelike
 greenside 1
 gombos 1
-gabelled
+gabelled 1
 gee
 gelose
 gaylussite
