@@ -2367,7 +2367,7 @@ dayakker
 deciduity 1
 daver
 discommendable 1
-deciduously
+deciduously 1
 dessertspoonful
 dimercuric
 decyl
@@ -15662,7 +15662,7 @@ demobilisation 1
 drossed
 dopchick 1
 dopebook
-demonstrator
+demonstrator 1
 discased
 distemperance
 dopey
