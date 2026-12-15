@@ -3495,7 +3495,7 @@ gaingiving
 gatewayman
 girlfully
 gullied
-gaunter
+gaunter 1
 gracile 1
 gawish
 gapo
