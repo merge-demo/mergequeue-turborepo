@@ -4867,7 +4867,7 @@ glaire
 glosses
 gigger 1
 gradual
-growliness
+growliness 1
 glaired
 gangway 1
 guvacoline 1
