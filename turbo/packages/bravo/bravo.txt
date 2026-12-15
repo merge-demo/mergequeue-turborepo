@@ -12422,7 +12422,7 @@ bassariscus 2
 buckram
 befingering
 blindless
-bordar
+bordar 1
 bonbonnieres 1
 bibliophilist
 bridecake
