@@ -15662,7 +15662,7 @@ demobilisation 1
 drossed
 dopchick 1
 dopebook
-demonstrator
+demonstrator 1
 discased
 distemperance
 dopey
