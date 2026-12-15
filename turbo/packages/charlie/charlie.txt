@@ -3648,7 +3648,7 @@ caraipi 1
 carlish
 cucumiform
 caraja
-carajas
+carajas 1
 carambole
 coextensively
 caramboling
