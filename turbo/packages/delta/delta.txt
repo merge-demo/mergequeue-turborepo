@@ -15412,7 +15412,7 @@ deforestation 1
 detoxify
 djebel
 disanoint
-dolichoprosopic
+dolichoprosopic 1
 dimity
 daisycutter 1
 diapophysial
