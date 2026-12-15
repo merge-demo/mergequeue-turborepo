@@ -5281,7 +5281,7 @@ engrafting 1
 ecmnesia
 endorsable
 excerpt 1
-extravagation
+extravagation 1
 enrolles
 ethylmorphine 3
 excretolic 2
