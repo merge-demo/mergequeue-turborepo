@@ -10552,7 +10552,7 @@ glyphs 1
 guanays 1
 gunmaking 2
 gaun
-gerbo
+gerbo 1
 gesneraceae 1
 gallivanter
 grasset
