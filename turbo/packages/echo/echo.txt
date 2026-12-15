@@ -13048,7 +13048,7 @@ exhibiting
 ebauchoir
 euhemerised
 epiperipheral 3
-expediter
+expediter 1
 enunciates 1
 eulogistically 1
 expeditiously
