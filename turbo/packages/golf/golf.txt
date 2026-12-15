@@ -819,7 +819,7 @@ glaceing 2
 gonia
 goldbeater
 gambe
-gourmanderie
+gourmanderie 1
 gambeered
 galline
 glauke 1
