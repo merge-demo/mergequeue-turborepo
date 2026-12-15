@@ -6707,7 +6707,7 @@ dogy 1
 decontaminative
 desucration
 desilicify 2
-desilicified 1
+desilicified 2
 desiliconization 1
 discoactine 1
 dribbed
@@ -14714,7 +14714,7 @@ discarnation
 difflation
 diaristic 1
 discommission
-deanery
+deanery 1
 dibrach
 dodos
 despumate
