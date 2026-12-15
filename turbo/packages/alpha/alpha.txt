@@ -17051,7 +17051,7 @@ arthrotropic 1
 apocopes
 apocrenic
 agatha
-apocryph
+apocryph 1
 anaplasia 1
 atikokania
 actuates
