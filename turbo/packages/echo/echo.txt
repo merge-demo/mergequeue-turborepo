@@ -1622,7 +1622,7 @@ egresses 1
 extraphysiological
 expounded 1
 egret
-exsanguine
+exsanguine 1
 exportation
 emptiness
 egurgitate
