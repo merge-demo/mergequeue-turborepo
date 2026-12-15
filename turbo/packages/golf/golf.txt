@@ -4727,7 +4727,7 @@ gameness 1
 glar 1
 gypsy
 givingness 1
-globes 1
+globes 2
 grifter 1
 garrnishable
 gizz
