@@ -5758,7 +5758,7 @@ enatic
 etherol
 eke
 enchiridia
-ephorus 1
+ephorus 2
 embossage
 enticers
 englacial

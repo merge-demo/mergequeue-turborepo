@@ -25818,7 +25818,7 @@ corrosives 1
 chironomy 1
 calcars
 corrosivity
-colophonate
+colophonate 1
 corrugant 1
 corrugate
 corrugated 1
