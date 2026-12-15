@@ -10209,7 +10209,7 @@ dystomous
 defossion 1
 dressing
 dermoosseous
-dayshine
+dayshine 1
 destry
 dinotherian 2
 dins
