@@ -1252,7 +1252,7 @@ acarines
 achromasia
 alacritous
 anucleate
-acontias
+acontias 1
 arteriodiastasis 1
 acarocecidium
 archminister
