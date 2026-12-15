@@ -20558,7 +20558,7 @@ cipherable
 costerdom 1
 colorability
 clayware
-copepodan
+copepodan 1
 compelling
 cornerways
 compellingly
@@ -28543,7 +28543,7 @@ credible
 concealers
 crimogenic
 credibly 1
-creditable
+creditable 1
 coinfinite
 creditably
 crediting
