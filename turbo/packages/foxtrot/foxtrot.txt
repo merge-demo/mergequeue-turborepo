@@ -3311,7 +3311,7 @@ featheredge 1
 forchase
 fameworthy
 frist
-fruggan 1
+fruggan 2
 fullmouthedly
 fenester 2
 fulcra
