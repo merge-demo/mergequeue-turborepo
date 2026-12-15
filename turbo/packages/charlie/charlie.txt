@@ -12862,7 +12862,7 @@ churingas
 churl
 curmurring
 churlier
-corrugations
+corrugations 1
 cowslip 1
 churlishness
 churn
