@@ -710,7 +710,7 @@ goldney 3
 genteelness
 grass 1
 gals
-galtrap
+galtrap 1
 gurgly
 gianthood
 gastroenterologically 1
