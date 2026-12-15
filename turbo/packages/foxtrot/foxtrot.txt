@@ -9936,7 +9936,7 @@ fiercely
 feazing
 fossilated
 fantoms 1
-fumatorium
+fumatorium 1
 fa 1
 fogbow 1
 frigates
