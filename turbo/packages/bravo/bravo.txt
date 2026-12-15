@@ -2641,7 +2641,7 @@ borana 1
 bonne 1
 briers
 barkery 1
-befortune
+befortune 1
 brainstormer 1
 behn
 barkhan 1
