@@ -2367,7 +2367,7 @@ dayakker
 deciduity 1
 daver
 discommendable 1
-deciduously
+deciduously 1
 dessertspoonful
 dimercuric
 decyl
