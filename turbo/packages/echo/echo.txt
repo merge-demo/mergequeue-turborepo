@@ -5110,7 +5110,7 @@ epilogic
 estray
 exsanguinous
 exprobratory 1
-exsuscitate
+exsuscitate 1
 endocoele
 enaliosaurian 2
 exploiter
