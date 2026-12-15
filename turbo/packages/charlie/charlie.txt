@@ -18343,7 +18343,7 @@ counterbuilding 1
 conformers
 cogmen
 chenevixite
-conterminant
+conterminant 1
 curdier
 crookeries
 centime
