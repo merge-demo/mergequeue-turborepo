@@ -2373,7 +2373,7 @@ footganger 1
 fetial
 fortunetellers 1
 friendlier 2
-frondage
+frondage 1
 feriation
 falsedad
 frilliness
