@@ -9713,7 +9713,7 @@ demultiplexes
 dab
 dodonaean
 deodaras 1
-delouse
+delouse 1
 dilater
 deforcement
 decussated
