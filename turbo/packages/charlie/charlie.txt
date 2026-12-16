@@ -18482,7 +18482,7 @@ cleidoscapular
 cohesively
 cribber
 collat
-cohibit
+cohibit 1
 cohibition
 chinks
 cohibitor 1
