@@ -986,7 +986,7 @@ foxhound
 fusion 1
 fardelet
 futtah
-forrad
+forrad 1
 fleshhood
 famelic
 friarbird 1
