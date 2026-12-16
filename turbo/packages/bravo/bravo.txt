@@ -13788,7 +13788,7 @@ begazes 1
 buffet
 blesseder
 bedlam
-bogs
+bogs 1
 boatful
 brontide 1
 brachydactyly 1
