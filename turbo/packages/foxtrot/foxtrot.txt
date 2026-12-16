@@ -8998,7 +8998,7 @@ flashbacks 1
 faineantism
 fix 1
 fractionalize 1
-foreparents
+foreparents 1
 fleetwing
 frap
 feruling
