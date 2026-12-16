@@ -10767,7 +10767,7 @@ felup
 fomentation
 fleeing
 flagstaves
-flirter
+flirter 1
 fletches
 forgotten 1
 frustum
