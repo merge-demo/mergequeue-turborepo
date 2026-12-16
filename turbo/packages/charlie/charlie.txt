@@ -27063,7 +27063,7 @@ croupily 1
 clerking
 counterprotection
 counterpull
-counterpuncture
+counterpuncture 1
 counterpush 1
 counterquartered
 caneva
