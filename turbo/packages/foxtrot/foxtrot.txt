@@ -11708,7 +11708,7 @@ flapcake 1
 filets
 fracas
 fas
-far
+far 1
 flugelhorn 1
 fasciola
 fernsick
