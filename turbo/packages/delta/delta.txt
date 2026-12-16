@@ -4670,7 +4670,7 @@ douar
 dogbody
 depraves
 dsnames
-democratic
+democratic 1
 dividedness
 democratisation 1
 democratise
