@@ -7220,7 +7220,7 @@ foeffment 2
 flares
 forecasts 1
 formiate 1
-fustet
+fustet 1
 fameuse 2
 fancysick 1
 fortlet 1
