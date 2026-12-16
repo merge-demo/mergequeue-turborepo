@@ -10791,7 +10791,7 @@ euphemizer
 emanation 1
 echoingly
 ethicalism
-exequatur
+exequatur 1
 extremal
 eighteenth
 exoplasm 2
