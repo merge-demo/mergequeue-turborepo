@@ -17920,7 +17920,7 @@ angiospermatous
 akinetic
 atherogenic
 appreve
-anticipation
+anticipation 1
 advected
 apprisers
 apprising
