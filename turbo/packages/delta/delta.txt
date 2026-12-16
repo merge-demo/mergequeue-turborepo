@@ -14929,7 +14929,7 @@ dracontine
 dev
 dumbbells 2
 divulgater
-defendants
+defendants 1
 deridingly
 dispensible
 dodgily 1
