@@ -12730,7 +12730,7 @@ angelize
 alliterated 1
 angelized 1
 angellike
-auf 1
+auf 2
 almoravid
 arthrography
 antiquarism
