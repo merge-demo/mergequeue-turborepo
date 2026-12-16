@@ -5382,7 +5382,7 @@ embroidered
 edges
 ethylidene
 engorges
-envolupen 1
+envolupen 2
 endotheliomas 1
 excercise
 explicators
