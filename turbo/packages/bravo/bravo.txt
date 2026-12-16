@@ -4215,7 +4215,7 @@ beastship
 beat 1
 benches 2
 beatee
-bleery
+bleery 1
 botling
 beaters
 bureaucratism
