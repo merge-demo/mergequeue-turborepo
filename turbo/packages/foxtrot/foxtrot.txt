@@ -4576,7 +4576,7 @@ frees
 festing 1
 fesswise
 fringilliformes
-forcipated
+forcipated 1
 foliages 1
 fossilify 1
 fieldstone
