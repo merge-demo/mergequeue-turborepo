@@ -4143,7 +4143,7 @@ eiffel
 ensheathed
 every 1
 etymologically
-entombments
+entombments 1
 enteroclysis
 emydinae
 emundation
