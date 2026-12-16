@@ -7682,7 +7682,7 @@ dealerdom 1
 deviled 2
 dallis
 demonically
-devilet 1
+devilet 2
 duits
 dismembrate
 defuse
@@ -12425,7 +12425,7 @@ dishonors
 decerned 1
 deficient
 desulfurate
-discontinue 1
+discontinue 2
 dislocable 1
 diastematic
 dishrags 2
