@@ -120,7 +120,7 @@ dingier
 drumsticks
 deviascope
 dekko 1
-dinar
+dinar 1
 daddles
 dowdyism
 decollete
