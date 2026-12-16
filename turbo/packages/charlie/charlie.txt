@@ -17548,7 +17548,7 @@ camelot
 coccerin
 corr 1
 coccic
-coccidae 1
+coccidae 2
 cookies 1
 coagency
 coccidial 1
