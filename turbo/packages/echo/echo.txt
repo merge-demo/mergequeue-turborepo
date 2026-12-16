@@ -2359,7 +2359,7 @@ edulcoration
 exhaustable
 empoisonment
 engorged
-exocone
+exocone 1
 excudit
 egoistic
 exergonic
