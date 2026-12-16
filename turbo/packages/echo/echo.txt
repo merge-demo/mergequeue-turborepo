@@ -5107,7 +5107,7 @@ embracingness
 electrosensitive
 emanatistic
 epilogic
-estray
+estray 1
 exsanguinous
 exprobratory 1
 exsuscitate 1
