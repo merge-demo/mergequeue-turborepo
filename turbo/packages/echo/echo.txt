@@ -9640,7 +9640,7 @@ emphases
 encloud
 euselachii
 enhydritic
-especialness
+especialness 1
 esperantido
 extrapatriarchal
 enclosing
