@@ -4231,7 +4231,7 @@ excitedness 1
 enterochlorophyll
 empuzzle
 eosinophilous 2
-eerie
+eerie 1
 empirically
 epicurism 1
 euascomycetes
