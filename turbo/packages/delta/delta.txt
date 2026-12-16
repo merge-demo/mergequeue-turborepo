@@ -17183,7 +17183,7 @@ dimensions 1
 diander
 dryopteroid 1
 dysmerism
-dripolator
+dripolator 1
 deaves 1
 dribbing
 drippage 1
