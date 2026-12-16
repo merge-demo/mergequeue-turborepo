@@ -715,7 +715,7 @@ behav
 boregat
 bouffante 1
 bemantle
-badass
+badass 1
 brasseries
 bactriticone 1
 basidiomycetous

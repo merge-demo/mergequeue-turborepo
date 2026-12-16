@@ -23785,7 +23785,7 @@ contrariwise 1
 contrarotation
 conjunctival 1
 crofts 1
-centrifugal
+centrifugal 1
 continuative
 cyclopedic
 contrascriptural
