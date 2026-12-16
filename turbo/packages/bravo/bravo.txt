@@ -3617,7 +3617,7 @@ bedstands
 banker
 befathered
 bathoflore
-batholithic 2
+batholithic 3
 balaamite 1
 butchers
 balconet
