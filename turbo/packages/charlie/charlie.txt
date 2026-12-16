@@ -16017,7 +16017,7 @@ cliack
 chondrosis
 clubmobile
 clianthus
-clansmanship
+clansmanship 1
 columned
 coxalgia 1
 clich
