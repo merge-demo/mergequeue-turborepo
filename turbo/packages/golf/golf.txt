@@ -7894,7 +7894,7 @@ germanically
 gummy
 gripier 1
 generalist
-gouged
+gouged 1
 geochemistry
 graphitoidal
 granary 1
