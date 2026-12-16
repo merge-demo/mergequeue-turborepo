@@ -3791,7 +3791,7 @@ bowstringed
 beachwear
 battues
 batture 2
-biunivocal
+biunivocal 1
 bielded
 barasingha
 benzohydrol
