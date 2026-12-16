@@ -12105,7 +12105,7 @@ bokhara
 baronized 1
 boronic 1
 bovinely
-bokharan
+bokharan 1
 biddy
 bokom
 bolag 1
