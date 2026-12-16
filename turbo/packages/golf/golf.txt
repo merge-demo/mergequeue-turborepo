@@ -10534,7 +10534,7 @@ gunge 1
 germinability
 gunjah 1
 gaucheries 2
-genisaro
+genisaro 1
 gard
 gunk
 grateman
