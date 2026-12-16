@@ -9201,7 +9201,7 @@ growthiness
 gluttons 1
 glucagon
 gyroceran
-gristy
+gristy 1
 gemeled
 gristlier 1
 grazingly
