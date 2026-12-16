@@ -8666,7 +8666,7 @@ grassily 1
 greedyguts 2
 gibier
 greedless 1
-grecism
+grecism 1
 guttled
 germiniparous
 greekize 1

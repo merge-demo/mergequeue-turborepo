@@ -7327,7 +7327,7 @@ faubourg
 forebodingly
 footplate
 flakiness
-fortunous
+fortunous 1
 feedlots 1
 flyness
 findy
