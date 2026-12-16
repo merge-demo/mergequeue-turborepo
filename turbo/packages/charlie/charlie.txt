@@ -17731,7 +17731,7 @@ caved 1
 cocoons
 cystidiums
 cocopan
-cocoroot
+cocoroot 1
 choup
 cocotte
 cheniller
