@@ -26059,7 +26059,7 @@ colotyphoid
 creches 1
 colicystitis
 cosies
-circumscriber
+circumscriber 1
 cosign
 convallariaceae
 concubinal 1

@@ -11569,7 +11569,7 @@ encephalosepsis 2
 elegize
 enchiridion
 explicating 1
-entablatured
+entablatured 1
 electroretinogram
 engregge
 eternalising
