@@ -3954,7 +3954,7 @@ footsteps
 focalise
 forfends
 fingerer 1
-flaunch
+flaunch 1
 fingerers 2
 feed 2
 fono 2
