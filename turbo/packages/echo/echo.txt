@@ -12011,7 +12011,7 @@ enthusiasts 1
 ectromelian 1
 exclusive
 enaunter
-exclusiveness
+exclusiveness 1
 effectuality 1
 enforceability
 enamelled
