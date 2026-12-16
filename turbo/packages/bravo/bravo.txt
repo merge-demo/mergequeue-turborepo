@@ -18088,7 +18088,7 @@ boatsman
 barrancos 1
 benzhydrol
 butacaine
-bidi
+bidi 1
 butadiyne 1
 beshout
 berthierite 1
