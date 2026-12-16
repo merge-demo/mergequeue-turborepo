@@ -7822,7 +7822,7 @@ adequative 1
 alchemically
 acrylyl
 aortosclerosis
-auriculoid
+auriculoid 1
 amarantus
 ale
 adoze 1
