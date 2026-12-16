@@ -8551,7 +8551,7 @@ enorganic 2
 epibenthos
 easts
 exclusively
-epichoristic 2
+epichoristic 3
 equative
 electre
 echini 1
