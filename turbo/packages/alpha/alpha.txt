@@ -11353,7 +11353,7 @@ asyllabic
 apriori
 amphitene
 amphitheatre
-arrivance
+arrivance 1
 aglycons 1
 anilin
 aniliid
@@ -17122,7 +17122,7 @@ archfool
 antimarian
 allotropism
 anaphrodisiac
-achiever
+achiever 1
 avocets
 anisochromia
 apogeotropism
