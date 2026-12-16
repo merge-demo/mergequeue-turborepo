@@ -14449,7 +14449,7 @@ aphesis
 anthranyl
 afterswarming 1
 adrue
-anthranol
+anthranol 1
 atechny
 acuminulate
 anthraquinone
