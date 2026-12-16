@@ -5167,7 +5167,7 @@ dynamogenously
 devalued 1
 denouncement 1
 denouncements
-digladiate 2
+digladiate 3
 deprehensible
 denouncer 1
 dissymmetry 1
