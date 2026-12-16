@@ -10581,7 +10581,7 @@ earthiness 1
 expectance
 euchrome
 euclideanism
-euclidian
+euclidian 1
 epicoeliac 1
 exhalant
 eucone
