@@ -3213,7 +3213,7 @@ evacuee
 electioneers 1
 epaule
 elseways
-extuberance
+extuberance 1
 ecliptical 1
 elaiosome 1
 essayistical 1
