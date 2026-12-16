@@ -1476,7 +1476,7 @@ frightful 1
 focussing
 fistulose
 forestial
-featly 1
+featly 2
 faultfind 1
 fasciculite
 feoffees
@@ -2814,7 +2814,7 @@ fishnet 1
 flowerets
 feticide
 front
-flossie 1
+flossie 2
 fizzy
 ferias
 fatigating
