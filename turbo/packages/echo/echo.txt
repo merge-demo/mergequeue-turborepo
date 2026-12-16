@@ -4522,7 +4522,7 @@ encephalomyocarditis
 emancipate
 enactive
 emerita
-ephorate 1
+ephorate 2
 encephalopathia
 encephalophyma
 ethynylation
