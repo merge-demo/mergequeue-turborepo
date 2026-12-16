@@ -2236,7 +2236,7 @@ enthraldom
 elysee
 electic
 ethnal 1
-electioneer
+electioneer 1
 extramoral
 elevatory
 effluve
