@@ -13808,7 +13808,7 @@ anchylosed
 accessions
 anorchous
 anorectal
-arizonan
+arizonan 1
 anorectic
 anagallis
 africanism
