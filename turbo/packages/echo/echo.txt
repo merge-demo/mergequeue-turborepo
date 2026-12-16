@@ -9576,7 +9576,7 @@ epopt
 emigrated
 expediente 1
 excurse
-equinia
+equinia 1
 esculent
 egocentristic
 encephaloma 1
