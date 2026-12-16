@@ -16287,7 +16287,7 @@ downingia
 digestif 1
 diabrosis
 degenerescent
-discoloring
+discoloring 1
 downlink 2
 desertion
 downloading
