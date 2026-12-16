@@ -1972,7 +1972,7 @@ gruelly 1
 gypsite
 genealogically
 greywacke
-ghostlify 1
+ghostlify 2
 glairs 1
 gastricism 3
 garnishments
@@ -3372,7 +3372,7 @@ gerontic 1
 generale
 graphometry
 glomi 1
-gondolier
+gondolier 1
 gnatling 1
 gorkun
 galbe
