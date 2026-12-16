@@ -2150,7 +2150,7 @@ fornical
 foliature 1
 flarer
 fitch
-fawnier 1
+fawnier 2
 filippi
 fallenness 1
 flypapers 1
