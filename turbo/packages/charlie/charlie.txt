@@ -25647,7 +25647,7 @@ confinedness
 completed 1
 corpuscularity
 corpuscule 2
-corpusculous
+corpusculous 1
 chairlift
 corradial
 corradiate
