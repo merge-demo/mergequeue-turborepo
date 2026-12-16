@@ -3361,7 +3361,7 @@ capotasto
 capotastos
 cercolabes
 choicest
-celsius
+celsius 1
 carrots 2
 capote
 cyclohexene 1
