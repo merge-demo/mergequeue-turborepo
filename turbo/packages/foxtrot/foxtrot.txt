@@ -179,7 +179,7 @@ flimsies
 finitary
 fluoridise
 factoryship
-floatiness
+floatiness 1
 fusinite 2
 flashily
 feuar
