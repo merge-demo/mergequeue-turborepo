@@ -1319,7 +1319,7 @@ gorging
 gargler 2
 genearch
 greeting
-gargoyley
+gargoyley 1
 grimier
 gested 1
 gheleem
