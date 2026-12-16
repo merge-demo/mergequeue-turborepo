@@ -11590,7 +11590,7 @@ discontenting
 disboweled
 discontents
 discontiguity
-discontinuances
+discontinuances 1
 dambonite 1
 dashiki
 debuts
