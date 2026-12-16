@@ -11840,7 +11840,7 @@ anticephalalgic
 analgias 1
 analgic
 anisopetalous
-antimalarial
+antimalarial 1
 antidysuric
 africanthropus
 aglimmer
