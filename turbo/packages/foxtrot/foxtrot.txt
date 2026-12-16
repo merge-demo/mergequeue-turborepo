@@ -4295,7 +4295,7 @@ forficulate
 freshest 1
 fease 2
 florescence
-fluyt
+fluyt 1
 factive 1
 fet
 flamethrower
