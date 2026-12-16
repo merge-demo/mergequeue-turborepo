@@ -10541,7 +10541,7 @@ grateman
 grilling
 guillemot 1
 graverobber 1
-gimpy 1
+gimpy 2
 glowworm
 gambetta
 guayules 2
