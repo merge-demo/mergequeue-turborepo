@@ -3372,7 +3372,7 @@ gerontic 1
 generale
 graphometry
 glomi 1
-gondolier
+gondolier 1
 gnatling 1
 gorkun
 galbe
