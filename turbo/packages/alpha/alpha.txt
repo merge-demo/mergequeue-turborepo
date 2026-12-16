@@ -13542,7 +13542,7 @@ annates
 armada 1
 alberich
 azeotropism 1
-amoebida
+amoebida 1
 amputated
 annotative
 amaurotic
