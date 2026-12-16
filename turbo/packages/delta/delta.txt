@@ -3449,7 +3449,7 @@ detention
 dislikers
 demasculinizing 1
 deforested
-dereign
+dereign 1
 demipremise 1
 downheartedness 1
 draftswoman
