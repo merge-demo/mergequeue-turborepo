@@ -11880,7 +11880,7 @@ coverside
 cationically
 chordomesoderm
 cameist
-chore
+chore 1
 caviare
 chorea
 choreal
