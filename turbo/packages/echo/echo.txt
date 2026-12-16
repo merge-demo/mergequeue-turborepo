@@ -12393,7 +12393,7 @@ estriol 1
 encephalology
 ephemerida 1
 exposures 1
-epigeous
+epigeous 1
 exhibition 1
 enforce 1
 eradiate
