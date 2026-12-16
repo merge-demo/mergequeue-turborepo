@@ -10432,7 +10432,7 @@ duenna
 dashikis 1
 demibath 1
 diphonia 3
-dismiss 1
+dismiss 2
 drowsy 1
 duumvirs
 deglutitive
