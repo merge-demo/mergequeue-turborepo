@@ -7309,7 +7309,7 @@ gosports 2
 grainless
 gossamered
 galega
-gossamers 1
+gossamers 2
 galloglass 2
 geochronometric
 geratology 1
