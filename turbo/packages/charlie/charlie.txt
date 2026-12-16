@@ -16314,7 +16314,7 @@ czardases
 circumspectness
 clisere 1
 cullibility
-clyses
+clyses 1
 clishmaclaver 1
 clysma
 cribral

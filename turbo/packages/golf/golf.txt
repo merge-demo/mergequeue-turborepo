@@ -3052,7 +3052,7 @@ garnetz 1
 gossipper
 giant
 girons 1
-graphiter
+graphiter 1
 greensauce
 gamelin 1
 genepi 1
@@ -3941,7 +3941,7 @@ guesstimating 2
 grabbed 1
 gnide
 gigster 1
-guarinite 3
+guarinite 4
 gleeked 1
 gemonies 1
 gravic 1
