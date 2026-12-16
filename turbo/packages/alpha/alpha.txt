@@ -24977,7 +24977,7 @@ aweel
 anaerobism 1
 autogamic 1
 acyl
-arthrophyma
+arthrophyma 1
 aphidiinae
 aerosolize 1
 awelessness
