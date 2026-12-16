@@ -19532,7 +19532,7 @@ columbaria
 columbaries 1
 clours
 columbate 1
-columbeion
+columbeion 1
 climath
 columbiad
 columbidae
