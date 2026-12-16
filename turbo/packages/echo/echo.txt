@@ -12516,7 +12516,7 @@ effare 2
 erythrean
 existimation
 eof
-embarcation
+embarcation 1
 eunicid
 epicalyx
 etymologized 1
