@@ -292,7 +292,7 @@ coreopsis
 cacimbo
 cacimbos
 caciques
-cosmolined
+cosmolined 1
 countenances
 construers
 customable 1
@@ -22361,7 +22361,7 @@ congressionist
 cobaltic
 congressist
 casettes
-congresswomen
+congresswomen 1
 congridae 1
 campanologists
 centigramme 1
