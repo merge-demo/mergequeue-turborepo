@@ -2689,7 +2689,7 @@ genioglossal
 gastroenterologists
 ganodont 1
 geoteuthis
-gelling
+gelling 1
 genitocrural
 grout
 gallooned
@@ -3923,7 +3923,7 @@ guested 1
 geds
 genospecies
 gynecocratical
-guano
+guano 1
 guardage
 grassnut 2
 gunhouse

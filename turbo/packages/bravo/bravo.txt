@@ -6944,7 +6944,7 @@ balmony
 beshadowed
 beauxite
 boggled
-briolette 1
+briolette 2
 biplosive
 breediness
 betail 1
