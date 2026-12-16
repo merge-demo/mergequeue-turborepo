@@ -334,7 +334,7 @@ bluming 1
 backcap
 backchats
 boule
-bogieman 1
+bogieman 2
 burg
 bohemian
 beneficially
