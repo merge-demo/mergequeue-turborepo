@@ -28843,7 +28843,7 @@ comte
 cretaceously
 creach
 cretacic 1
-cretan
+cretan 1
 cripplingly
 cymotrichy
 cretefaction
@@ -31552,7 +31552,7 @@ culled
 conjobble
 cyriological
 cycliae
-curt
+curt 1
 curtailed 1
 curtailedly
 curtailing 1
