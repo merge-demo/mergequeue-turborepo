@@ -11122,7 +11122,7 @@ dayroom
 discomforted
 dissaves
 despect
-deploredly
+deploredly 1
 dishabituating
 dowve
 dyslectic
