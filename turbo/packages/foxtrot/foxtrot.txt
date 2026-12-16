@@ -10611,7 +10611,7 @@ fibrination 1
 finement
 fulgent
 fuddler
-foiling
+foiling 1
 foilsman 1
 filaceous
 fringillaceous 1
