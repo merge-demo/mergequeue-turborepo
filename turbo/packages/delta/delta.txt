@@ -8698,7 +8698,7 @@ demagnetise
 distort
 dichrooscopic
 dodecylene
-disenfranchisements
+disenfranchisements 1
 dorsonuchal
 dumky
 diathermy

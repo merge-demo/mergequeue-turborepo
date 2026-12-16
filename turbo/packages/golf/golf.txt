@@ -8011,7 +8011,7 @@ gallocyanine 1
 gumless 1
 gettering
 gasbags 1
-gustable
+gustable 1
 glossopalatine
 gasolinic
 gabby
