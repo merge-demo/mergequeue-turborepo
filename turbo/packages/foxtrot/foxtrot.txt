@@ -2246,7 +2246,7 @@ fengite
 fanout
 feudalisation
 frolics 2
-fayalite
+fayalite 1
 funnymen
 fathering
 fsiest
