@@ -45,7 +45,7 @@ euchromosome
 earflap 1
 expender
 enzyms 1
-excites
+excites 1
 exciton 1
 exulcerative
 electroretinograph
