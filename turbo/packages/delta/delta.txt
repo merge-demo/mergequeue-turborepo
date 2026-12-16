@@ -11848,7 +11848,7 @@ dinned
 dunked 1
 denying
 diadems
-diffusionist
+diffusionist 1
 discussionist
 donatress
 decurrence
