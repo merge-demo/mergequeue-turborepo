@@ -2917,7 +2917,7 @@ bottleful 1
 broadcasts 1
 broadthroat
 biverbal 2
-beclatter
+beclatter 1
 bestride
 boxlike
 braked
