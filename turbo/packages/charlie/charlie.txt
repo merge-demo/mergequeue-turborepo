@@ -567,7 +567,7 @@ ciconiiform
 councilors
 convokes
 colloque
-confort
+confort 1
 cuselite
 caduac 1
 cruiseway
