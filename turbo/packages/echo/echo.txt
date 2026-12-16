@@ -7903,7 +7903,7 @@ experimentation 1
 epileny 1
 endopeptidase
 exotospore
-entomeric
+entomeric 1
 exuccous
 exarchic 1
 eidola
