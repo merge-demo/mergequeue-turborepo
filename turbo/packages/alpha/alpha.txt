@@ -6090,7 +6090,7 @@ availment 1
 abulia
 amphigene
 apogeny
-agitatorial
+agitatorial 1
 aromaticness
 astrosphere
 albuminoidal
