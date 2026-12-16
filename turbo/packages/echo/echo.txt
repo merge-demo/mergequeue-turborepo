@@ -10325,7 +10325,7 @@ epeirogenic
 encyclopaedical
 eclecticist 1
 extraquiz
-epibole
+epibole 1
 ethnogeographic 1
 extirpator
 embillow
