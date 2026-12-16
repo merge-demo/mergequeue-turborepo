@@ -961,7 +961,7 @@ calaite
 calamancoes
 calamander
 catti
-calamansi 1
+calamansi 2
 calamar
 calamary 1
 calamariaceous
@@ -16314,7 +16314,7 @@ czardases
 circumspectness
 clisere 1
 cullibility
-clyses
+clyses 1
 clishmaclaver 1
 clysma
 cribral
