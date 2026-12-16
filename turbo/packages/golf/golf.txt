@@ -6578,7 +6578,7 @@ glegnesses 2
 gyrostachys
 gyrohorizon
 gonaduct 1
-guiling 1
+guiling 2
 grinner 1
 gonalgia 1
 gallinipper
