@@ -11484,7 +11484,7 @@ exoergic 2
 exaction 1
 equipotent
 echinopanax
-exhibited
+exhibited 1
 embowerment
 electromyogram 2
 emendate 1
