@@ -6584,7 +6584,7 @@ darkroom 1
 deescalated
 deacidification 2
 denotational
-dissentism
+dissentism 1
 desorb
 defatigated 1
 duendes 1
