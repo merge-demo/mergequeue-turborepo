@@ -11082,7 +11082,7 @@ agednesses 1
 amorphophallus
 armorician 2
 abnormalised
-antisocially
+antisocially 1
 amorphously
 aristodemocracies
 amorphousness
