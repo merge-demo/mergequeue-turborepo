@@ -8521,7 +8521,7 @@ divisionism
 daggletailed
 diplomatized
 diapente
-dehydrofreeze
+dehydrofreeze 1
 diet
 dyschromatopsia
 dethrone
@@ -11012,7 +11012,7 @@ defamingly
 dogmatising
 disanalogy 1
 deinosauria
-disanalogous 1
+disanalogous 2
 disanchor
 deliberations
 disanimation
