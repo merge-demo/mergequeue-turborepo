@@ -4777,7 +4777,7 @@ ahimsa
 atrichia
 apalachee
 autarky
-askewness
+askewness 1
 avows
 acutifoliate
 antimonarchist
