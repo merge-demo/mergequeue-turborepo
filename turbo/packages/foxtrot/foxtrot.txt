@@ -5418,7 +5418,7 @@ fabian
 fiftypenny 1
 forefigure 1
 furor
-flurt
+flurt 1
 fittingness 1
 fault 1
 fleecy 2
