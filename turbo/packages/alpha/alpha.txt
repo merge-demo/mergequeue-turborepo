@@ -21503,7 +21503,7 @@ aspers
 adenosarcoma
 asperse
 abecedaries
-agapeically
+agapeically 1
 asperser
 astrochronological
 amphophilous
