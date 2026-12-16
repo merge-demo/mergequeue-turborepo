@@ -5941,7 +5941,7 @@ granuloadipose
 gingelies 1
 giftedness 1
 guaba 1
-gamori
+gamori 1
 gaur 1
 glutose 1
 gainspeaking 1
