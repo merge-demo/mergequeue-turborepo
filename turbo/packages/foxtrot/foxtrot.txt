@@ -1517,7 +1517,7 @@ fanaticism 1
 faulx
 fatherless
 flugelman
-faults
+faults 1
 focusers
 fastidiously 1
 fluoridize
