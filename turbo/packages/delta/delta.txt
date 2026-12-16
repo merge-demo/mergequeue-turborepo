@@ -4526,7 +4526,7 @@ disusing
 detected 1
 digitigrade
 demiox
-dharmasmriti
+dharmasmriti 1
 disenthrall
 derere
 diastases
