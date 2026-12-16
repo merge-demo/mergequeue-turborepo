@@ -17295,7 +17295,7 @@ aportlast 1
 aposaturnium
 aposia 1
 aposiopesis
-aposiopetic
+aposiopetic 1
 americanize
 acutorsion
 arbalest
