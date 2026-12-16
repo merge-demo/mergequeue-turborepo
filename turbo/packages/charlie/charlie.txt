@@ -5308,7 +5308,7 @@ ctenophora
 cassocked
 cultures 1
 cassocks
-chamberlain
+chamberlain 1
 cuspidated
 clavicle
 cassons
