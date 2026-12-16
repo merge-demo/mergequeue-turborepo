@@ -5156,7 +5156,7 @@ endoenzyme
 epitrochoid 1
 elytrorrhaphy
 earbob
-epicarp 1
+epicarp 2
 encyclic
 erava 1
 essonite
