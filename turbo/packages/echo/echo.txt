@@ -87,7 +87,7 @@ eulysite
 enterodynia 2
 ecardine
 earning 1
-ecotone
+ecotone 1
 engraffed
 epagogic
 enthuses
