@@ -13631,7 +13631,7 @@ empedoclean
 effossion 1
 elinvar
 epsilon 1
-epiphytically
+epiphytically 1
 eremurus
 emamelware
 epitaph 1
