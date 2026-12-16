@@ -1244,7 +1244,7 @@ ferrimagnet
 filipendula 2
 forespeed 1
 fluorography 2
-folds
+folds 1
 fassalite
 fastbacks
 frigor
