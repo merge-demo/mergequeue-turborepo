@@ -1254,7 +1254,7 @@ grogged
 galactostasis 1
 gooding 1
 gonglike 1
-garbill
+garbill 1
 guyline 2
 goosebone
 ganomalite 2
