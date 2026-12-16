@@ -6892,7 +6892,7 @@ bettergates
 bioluminescent 1
 bescourge 1
 buckeroos 2
-bust
+bust 1
 balls
 bescramble
 bescreen
