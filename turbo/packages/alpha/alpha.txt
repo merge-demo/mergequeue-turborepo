@@ -10504,7 +10504,7 @@ acanthoma
 aponogetonaceous
 apportionments
 amianthus 1
-arcform 1
+arcform 2
 amyatonic 1
 amic
 amicability
@@ -18796,7 +18796,7 @@ archelogy
 archelon
 archemastry 1
 airdrops
-absinthol 1
+absinthol 2
 apotropaism
 apomecometry
 alebench 1
