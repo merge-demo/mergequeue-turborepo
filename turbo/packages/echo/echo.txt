@@ -1228,7 +1228,7 @@ estamin
 equicaloric
 exstemporal 1
 eme 3
-extrascripturality 1
+extrascripturality 2
 evenmete 1
 epit 3
 enneastyle 1
