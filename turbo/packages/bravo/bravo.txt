@@ -18346,7 +18346,7 @@ bucellas 1
 bipontine
 bensail 2
 braw
-bisectionally
+bisectionally 1
 backberend
 bressomer
 buttwoman
