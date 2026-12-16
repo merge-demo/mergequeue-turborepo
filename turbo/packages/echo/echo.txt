@@ -4712,7 +4712,7 @@ exponentiating
 encircle
 emittent
 elocutive
-entryway
+entryway 1
 epulo 2
 euchologion
 euripides
