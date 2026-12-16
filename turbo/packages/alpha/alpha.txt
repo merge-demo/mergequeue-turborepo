@@ -5617,7 +5617,7 @@ aftward
 afunctional
 autocystoplasty
 anticorrosion 1
-angioataxia
+angioataxia 1
 afwillite
 afzelia 1
 apsychia
