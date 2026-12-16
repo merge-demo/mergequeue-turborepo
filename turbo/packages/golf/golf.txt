@@ -6122,7 +6122,7 @@ genovino 2
 gazetteers 1
 goal
 griffithite
-galactophore
+galactophore 1
 greenly
 galactolysis 1
 goniatite 1
