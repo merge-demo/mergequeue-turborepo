@@ -4067,7 +4067,7 @@ engorgement
 esquimau
 expositorily
 enforcement 1
-encrusting
+encrusting 1
 eremian
 epileptiform 1
 engross 1
