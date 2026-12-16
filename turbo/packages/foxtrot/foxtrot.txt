@@ -11339,7 +11339,7 @@ faujasite
 fuseplug 1
 foalhood 2
 fashioners 2
-fallacy
+fallacy 1
 fricandel 1
 formalith 1
 fulvene 3
