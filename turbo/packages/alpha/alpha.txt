@@ -9241,7 +9241,7 @@ advocaat
 ambient 1
 auctions
 audit
-arriviste
+arriviste 1
 antiknock
 almury
 alnaschar
