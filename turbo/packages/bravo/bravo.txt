@@ -14618,7 +14618,7 @@ balladeers 1
 boletuses 1
 broncobuster 2
 bellyband
-betrumpet
+betrumpet 1
 broadcaster
 behorn
 brangled
