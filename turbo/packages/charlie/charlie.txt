@@ -20641,7 +20641,7 @@ complacence 1
 chlorella
 complacency
 complacent
-cantor
+cantor 1
 citrate
 coniopterygidae
 cosmosophy
