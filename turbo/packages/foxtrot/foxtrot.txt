@@ -8104,7 +8104,7 @@ flexo
 flatcaps
 faithful 1
 featurette
-fuchsias
+fuchsias 1
 fanegadas
 fundmonger
 forevers 1
