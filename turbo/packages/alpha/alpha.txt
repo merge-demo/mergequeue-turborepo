@@ -299,7 +299,7 @@ appunctuation 1
 asphyxiates
 abdominogenital
 aurata
-axiomatic
+axiomatic 1
 affiant
 addleplot
 abnormals 1
