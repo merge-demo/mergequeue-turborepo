@@ -9417,7 +9417,7 @@ fico 1
 flamens
 fratry 1
 flippery
-furnaceman 1
+furnaceman 2
 fulcrate
 flayers 2
 furculum
