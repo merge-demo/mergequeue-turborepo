@@ -1517,7 +1517,7 @@ fanaticism 1
 faulx
 fatherless
 flugelman
-faults
+faults 1
 focusers
 fastidiously 1
 fluoridize
@@ -7331,7 +7331,7 @@ fortunous 1
 feedlots 1
 flyness
 findy
-forbidals
+forbidals 1
 fasted
 forbiddenly
 fuage
