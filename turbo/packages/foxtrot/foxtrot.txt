@@ -893,7 +893,7 @@ flap 1
 flyaways
 faventine 1
 flamfew
-flaff 1
+flaff 2
 forcepses 1
 fulmars
 fingerlet
