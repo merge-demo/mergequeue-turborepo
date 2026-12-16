@@ -4998,7 +4998,7 @@ golconda
 graduses
 gentility 2
 gecarcinus 1
-gv
+gv 1
 gustful
 gularis
 garland
