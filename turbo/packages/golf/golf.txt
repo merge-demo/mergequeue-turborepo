@@ -4996,7 +4996,7 @@ gradus 1
 goalkeeper
 golconda
 graduses
-gentility 1
+gentility 2
 gecarcinus 1
 gv
 gustful
