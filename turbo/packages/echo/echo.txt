@@ -4406,7 +4406,7 @@ ensigncies 1
 eubacteria 1
 ecumenist 2
 elaeis 1
-ebriously
+ebriously 1
 encapsulation
 emitted
 enure
