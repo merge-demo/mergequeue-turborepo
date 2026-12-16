@@ -6998,7 +6998,7 @@ gomart 1
 gigameter 1
 gaudish
 gooseberry
-gramash
+gramash 1
 greenweed
 garages 1
 glacially 1
