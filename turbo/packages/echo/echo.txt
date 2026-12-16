@@ -1462,7 +1462,7 @@ enfarce
 euxanthate
 euhemerism 1
 efforts
-effraction
+effraction 1
 eighths
 etymologised
 electrometric
