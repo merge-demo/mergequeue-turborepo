@@ -3052,7 +3052,7 @@ garnetz 1
 gossipper
 giant
 girons 1
-graphiter
+graphiter 1
 greensauce
 gamelin 1
 genepi 1
