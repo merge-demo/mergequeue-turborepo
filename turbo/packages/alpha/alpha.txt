@@ -5956,7 +5956,7 @@ aggregateness
 antiagglutinin 1
 anatomicophysiologic
 amaranthaceous
-aggregative 1
+aggregative 2
 aggregatively 1
 aggregator
 alepole
