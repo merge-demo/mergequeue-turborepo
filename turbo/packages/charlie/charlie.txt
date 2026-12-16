@@ -25126,7 +25126,7 @@ coughers
 corers
 cores
 carbonates 1
-chlorospinel
+chlorospinel 1
 caenogenetically
 coresign
 coresonant
