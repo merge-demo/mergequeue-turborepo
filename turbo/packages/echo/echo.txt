@@ -13280,7 +13280,7 @@ eyliad
 egregious 1
 enflagellation
 extrorsely
-entozoarian
+entozoarian 1
 exhaustlessness
 exploitatory
 endocrinopath
