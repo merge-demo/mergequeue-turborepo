@@ -3181,7 +3181,7 @@ bronchography 1
 bleat 2
 briskly
 brachiating 1
-biphase
+biphase 1
 baseplug 1
 basepoint
 behavers 1
