@@ -1072,7 +1072,7 @@ bailiffs 2
 bakutu
 blennorrhea
 billons
-busway
+busway 1
 bustiest
 boyaus
 basanite
