@@ -166,7 +166,7 @@ dopiest
 decipherer 1
 di
 diel
-diaplasma 1
+diaplasma 2
 divulgated
 defilable 2
 decontamination
@@ -13127,7 +13127,7 @@ derogated
 deathy
 dispericraniate
 disenvelop
-discoverability
+discoverability 1
 diaphototropism
 dethyroidism
 decompositions 1
