@@ -8606,7 +8606,7 @@ gulfed 1
 gingerleaf
 guideposts
 goldfielder 2
-gaslight
+gaslight 1
 greened
 gradal
 greyish 1
