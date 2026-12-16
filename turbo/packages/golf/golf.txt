@@ -1770,7 +1770,7 @@ guanine
 gentisein 1
 gossypine 2
 gastropulmonic
-granitic
+granitic 1
 globously
 gambados
 guiba
