@@ -2692,7 +2692,7 @@ entrep
 escrol 1
 evenfalls
 expectorating
-erosions 2
+erosions 3
 excitors 1
 enmesh
 enduros
