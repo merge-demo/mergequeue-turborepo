@@ -3188,7 +3188,7 @@ ancylose
 ahs
 ahems 1
 antipathogen
-allocability 1
+allocability 2
 arachide
 anagrammatising
 affrighting
