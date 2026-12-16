@@ -2319,7 +2319,7 @@ ceremoniously
 canaliculated
 capricorns 1
 coffining
-coendear
+coendear 1
 corector
 canaliculus
 clannishly
