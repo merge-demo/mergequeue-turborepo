@@ -11434,7 +11434,7 @@ downcomes 1
 delete
 dissuasive
 discodactylous
-damasse
+damasse 1
 dispositive
 deskbound
 dyotheletic
