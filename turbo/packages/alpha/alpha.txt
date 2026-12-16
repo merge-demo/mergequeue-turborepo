@@ -9305,7 +9305,7 @@ aloid
 ashfall
 anamorphous
 astragaloscaphoid
-acapulco
+acapulco 1
 ateba 1
 analyser
 afflate 1
