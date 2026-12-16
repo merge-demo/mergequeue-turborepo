@@ -906,7 +906,7 @@ attributive
 absit
 acorn
 absterging 1
-antient
+antient 1
 absolent
 aliases
 appenzell
