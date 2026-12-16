@@ -1755,7 +1755,7 @@ governmentish
 gootee 1
 gingery 2
 guberla 1
-gandharva
+gandharva 1
 gynopara
 geminately
 glycolipin
