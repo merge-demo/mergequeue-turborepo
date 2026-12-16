@@ -12435,7 +12435,7 @@ bonbo
 bowerlike
 bonbon 1
 bicolligate
-betsimisaraka
+betsimisaraka 1
 behap 2
 bicapitate
 backcast
