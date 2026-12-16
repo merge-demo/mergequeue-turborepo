@@ -3288,7 +3288,7 @@ glent 1
 grabbable
 glosseme
 gula 2
-gabback
+gabback 1
 geneticists
 germanized 2
 germanizer
