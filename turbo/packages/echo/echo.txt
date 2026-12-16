@@ -6565,7 +6565,7 @@ ergothioneine
 exodontia 2
 eruditional
 eroticist 1
-enbloc
+enbloc 1
 eurygnathous
 elocution
 enwrapment 1
