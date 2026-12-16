@@ -1256,7 +1256,7 @@ futteret
 fama 1
 favella
 forevouch 1
-femalize
+femalize 1
 fatuate 1
 footles 1
 fearful
