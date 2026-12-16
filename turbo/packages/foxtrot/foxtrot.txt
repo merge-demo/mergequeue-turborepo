@@ -2252,7 +2252,7 @@ fathering
 fsiest
 fustee 1
 footfalls
-forgetters
+forgetters 1
 fenchene
 favn
 feluccas
