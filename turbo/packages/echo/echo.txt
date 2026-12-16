@@ -12894,7 +12894,7 @@ emprizes
 excommunicating 1
 elvish 1
 eserines
-extorting 1
+extorting 2
 erastus 1
 expandible
 editions
