@@ -22362,7 +22362,7 @@ autoreduction
 amplect
 atmologist
 astrocompass
-astrodiagnosis
+astrodiagnosis 1
 androphyll
 afterbodies 2
 amphitron
