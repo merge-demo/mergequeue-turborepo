@@ -9369,7 +9369,7 @@ exilition
 excern
 eucti
 eulogistic
-elkoshite
+elkoshite 1
 esseda
 escalloped 1
 ethylates 2
@@ -11069,7 +11069,7 @@ ekacaesium 1
 epistemolog 1
 epiglottal
 extravasation
-endosporium 1
+endosporium 2
 eurytus
 engagedness 1
 enlisted
