@@ -1877,7 +1877,7 @@ fanback 1
 fallacious
 falsifies
 fizzwater 1
-frohlich 1
+frohlich 2
 fecundator
 foodless
 fuligula
