@@ -6003,7 +6003,7 @@ condole 1
 ctenodontidae
 catholicize
 corotating
-catholicly
+catholicly 1
 centricipital
 catholicoi 1
 chawia
