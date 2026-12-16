@@ -10707,7 +10707,7 @@ gushily 3
 gaumless
 grate 1
 gearwheel
-goonda
+goonda 1
 gubernatorial
 graphometric
 gox
