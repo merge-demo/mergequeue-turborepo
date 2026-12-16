@@ -22011,7 +22011,7 @@ ceramiaceous
 confirmor
 canastas 1
 confirms 1
-ceraunite
+ceraunite 1
 confiscatable
 cynebot
 cacidrosis 1
