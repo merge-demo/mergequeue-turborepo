@@ -15737,7 +15737,7 @@ dicht
 drubbly
 dogshore 1
 distilling
-dorm
+dorm 1
 donec
 downlie 3
 doggoneder 1
