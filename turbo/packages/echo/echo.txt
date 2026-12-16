@@ -3838,7 +3838,7 @@ estamene
 emery
 europa
 emeril
-exarticulate
+exarticulate 1
 einkanter
 encyclopediast 2
 emerituti
