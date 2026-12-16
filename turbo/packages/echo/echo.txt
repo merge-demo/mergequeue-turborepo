@@ -4932,7 +4932,7 @@ emporetic 3
 emulsifiers 1
 earnestful
 eyries 1
-ephemerally
+ephemerally 1
 endearedness
 enterocele
 endearingness 1
