@@ -12348,7 +12348,7 @@ evase
 expects 1
 exhibitors
 endorsers
-excrescencies
+excrescencies 1
 exflect
 exarchist
 endower 1
