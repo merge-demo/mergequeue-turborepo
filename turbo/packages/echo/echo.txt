@@ -860,7 +860,7 @@ eddic 1
 entourages
 epistolizer
 eigenfunction 1
-erythrocytolysin 1
+erythrocytolysin 2
 electrocution
 endophyte 1
 entailed
