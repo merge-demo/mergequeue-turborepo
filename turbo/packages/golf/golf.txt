@@ -10430,7 +10430,7 @@ gardbrace
 groundsill 2
 gilia 1
 goudy
-gesneraceous 1
+gesneraceous 2
 gomphodont
 geobiologic 1
 gumdigging
