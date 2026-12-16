@@ -5618,7 +5618,7 @@ flimflamming 1
 flimflams
 favouritism 1
 fishbolt
-florist
+florist 1
 fellowshiped
 fascism
 frumpiest

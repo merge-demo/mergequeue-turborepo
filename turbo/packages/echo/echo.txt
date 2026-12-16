@@ -12034,7 +12034,7 @@ excommunicative
 excommunicator
 expetible 1
 exauthorate
-extrication
+extrication 1
 excoriated 1
 electroanalysis
 excoriating
