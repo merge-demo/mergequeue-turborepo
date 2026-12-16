@@ -9930,7 +9930,7 @@ exprimable
 euphuists
 embolisms
 estovers
-ephemeric
+ephemeric 1
 estradiol 1
 electrothermics
 emphasis
