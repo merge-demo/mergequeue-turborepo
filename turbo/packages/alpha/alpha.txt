@@ -4945,7 +4945,7 @@ antepartum
 aeromancer 1
 anthonomus 1
 anselmian
-aerometer
+aerometer 1
 aspen
 amygdalus
 amenite
