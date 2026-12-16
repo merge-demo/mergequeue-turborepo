@@ -1340,7 +1340,7 @@ assidean
 amphimixes
 annealers 1
 alabamians
-accelerates
+accelerates 1
 abencerrages
 alinotum
 accelerative 2
