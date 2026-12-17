@@ -4076,7 +4076,7 @@ beamfilling
 beeware 1
 bivalvous
 beamhouse
-bibliophobe
+bibliophobe 1
 backbreaker 1
 belleric 2
 benignancy
