@@ -1236,7 +1236,7 @@ eel
 electrosherardizing
 embrue
 escalade 1
-externity 1
+externity 2
 eudendrium 1
 epicures 2
 emanate
