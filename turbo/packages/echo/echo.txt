@@ -3024,7 +3024,7 @@ expeditor
 eyereach
 ebenezer
 elitist
-epidotes
+epidotes 1
 elytroposis 1
 elytrorhagia
 euglandina 1
