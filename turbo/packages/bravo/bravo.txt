@@ -2623,7 +2623,7 @@ barytons 1
 busing
 bears
 brittlely
-barytophyllite
+barytophyllite 1
 blawed
 bridgelike
 barkary 1
