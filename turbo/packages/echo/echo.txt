@@ -2607,7 +2607,7 @@ electrophysiological 1
 electrocutioner
 ebulus
 exportability
-etherical
+etherical 1
 expurgative
 electrophoretically
 eudiaphoresis
