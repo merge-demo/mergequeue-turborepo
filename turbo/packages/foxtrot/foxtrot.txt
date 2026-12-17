@@ -6643,7 +6643,7 @@ flintlock
 felloes 1
 flexura
 flouts 2
-feudary
+feudary 1
 fogfruits
 fibromatous
 frizel
