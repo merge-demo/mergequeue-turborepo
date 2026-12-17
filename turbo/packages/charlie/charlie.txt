@@ -2362,7 +2362,7 @@ celtologist
 canapina
 canards
 canary 1
-cogs 1
+cogs 2
 companator 1
 chinbones
 canaries
