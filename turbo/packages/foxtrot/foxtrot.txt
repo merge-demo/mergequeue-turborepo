@@ -8109,7 +8109,7 @@ fanegadas
 fundmonger
 forevers 1
 fingerberry
-finity
+finity 1
 foregate
 fretless
 ferberite
