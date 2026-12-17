@@ -9962,7 +9962,7 @@ alveolodental
 airers 1
 adminiculate 1
 abducens
-anticlastic
+anticlastic 1
 auricled
 amativeness
 arcing
