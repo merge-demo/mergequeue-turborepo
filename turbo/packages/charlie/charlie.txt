@@ -16383,7 +16383,7 @@ clo
 controverts
 cloaca
 cloacae
-cryptanalyzed
+cryptanalyzed 1
 cloacaline
 cents
 connellite
