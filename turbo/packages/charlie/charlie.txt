@@ -17950,7 +17950,7 @@ coelenterate
 canoodler
 catharses
 crotin 1
-coelenterates
+coelenterates 1
 cardmaking
 coelenteric
 copyman 1
