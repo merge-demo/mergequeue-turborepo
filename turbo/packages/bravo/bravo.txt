@@ -5609,7 +5609,7 @@ bekisses
 boletes
 borons
 beknighted 1
-ballistite
+ballistite 1
 beknotted 1
 burrio
 brassicaceous
