@@ -2550,7 +2550,7 @@ baggy
 bariatrician 1
 banderilla 1
 bemused
-burmite
+burmite 1
 brillolette
 butcherous
 boche
