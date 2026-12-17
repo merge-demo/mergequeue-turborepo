@@ -3439,7 +3439,7 @@ gestaltist
 gallicisms
 gynecology
 grum
-gubernance 1
+gubernance 2
 gaveler 1
 gravimeters 1
 gudgeons
