@@ -6573,7 +6573,7 @@ enlinking
 ectocarpaceous 1
 emm
 epodes
-episcopalians
+episcopalians 1
 etcher
 entreating 1
 enterocleisis
