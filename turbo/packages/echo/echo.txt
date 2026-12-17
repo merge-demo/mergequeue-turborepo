@@ -8532,7 +8532,7 @@ exsufflicate
 esophagotome 1
 equatable
 epiphanised 1
-eudaemons
+eudaemons 1
 ecclesiasticize 2
 essentializing
 echinated
