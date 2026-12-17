@@ -10040,7 +10040,7 @@ fortune
 fibrocystoma 1
 fleetly
 favors
-fringilline
+fringilline 1
 freedom 2
 frothsome
 forold
