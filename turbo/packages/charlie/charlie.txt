@@ -18626,7 +18626,7 @@ catallactics 1
 coinspire
 chesil
 cartonnier
-coadmitting
+coadmitting 1
 coinstantaneously
 centrolinead
 causeful
@@ -23255,7 +23255,7 @@ cohobation
 construes
 ciceroning
 constuctor
-circumstantiated
+circumstantiated 1
 caprifoil
 constupration
 cadaverousness

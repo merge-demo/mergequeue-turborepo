@@ -8127,7 +8127,7 @@ bicrofarad
 bicrural
 bremsstrahlung
 broodiness
-biometrics
+biometrics 1
 bellypinch
 brogue
 borshts
