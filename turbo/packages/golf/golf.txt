@@ -458,7 +458,7 @@ goldless 1
 galipoidine 1
 galei 1
 gynecotelic
-glandlike
+glandlike 1
 garliclike
 gloating
 gaping
