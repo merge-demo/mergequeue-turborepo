@@ -8801,7 +8801,7 @@ charabanc
 compensativeness 1
 clitoridectomies
 characeae
-clabbered
+clabbered 1
 characids
 cheville
 characine
