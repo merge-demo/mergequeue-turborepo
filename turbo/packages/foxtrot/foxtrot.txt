@@ -7988,7 +7988,7 @@ freeways
 fungaceous
 forestal
 funerals
-flutterer
+flutterer 1
 fundraise 1
 fitment
 fishwives
