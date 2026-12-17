@@ -17580,7 +17580,7 @@ colloxylin 1
 comprehendingly
 coccygomorph
 coccygomorphae
-cougnar
+cougnar 1
 coccin
 canyonside
 contractive
