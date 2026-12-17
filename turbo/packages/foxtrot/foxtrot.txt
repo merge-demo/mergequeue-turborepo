@@ -5172,7 +5172,7 @@ farsakh
 flatulency 1
 flatfeet
 flatulencies
-fictions 3
+fictions 4
 flameflower
 feeding
 flued
@@ -8553,7 +8553,7 @@ fanegada 1
 flocculus
 freehold
 fainters 1
-farfara
+farfara 1
 floodmark
 farmplace
 forrard
