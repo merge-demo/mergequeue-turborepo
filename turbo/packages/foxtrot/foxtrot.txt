@@ -8364,7 +8364,7 @@ fightings
 followed
 funaria 1
 fuchsian
-fimbrial
+fimbrial 1
 fiberfill 1
 futhorcs
 foreking 1
