@@ -8336,7 +8336,7 @@ gheraoes
 geast 3
 gulfing
 geoblast
-gaize
+gaize 1
 guru 1
 glycoluric
 grandstander 1
