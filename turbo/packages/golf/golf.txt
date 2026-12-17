@@ -7486,7 +7486,7 @@ gamogenesis
 gileno
 gaen
 glycolytic
-glaucophanize 1
+glaucophanize 2
 gangs
 glitzy
 grayfly
