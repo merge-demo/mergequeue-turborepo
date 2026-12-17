@@ -597,7 +597,7 @@ fivefold
 floorless 1
 fellon 1
 foreknows
-forpet
+forpet 1
 fossilisation 2
 forints 1
 feasted 1
