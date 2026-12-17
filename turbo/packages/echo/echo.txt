@@ -9749,7 +9749,7 @@ everyplace 2
 eddo
 enneahedron
 emarcid 1
-euhedral
+euhedral 1
 emblematicize
 ectogenesis 2
 enrobing
