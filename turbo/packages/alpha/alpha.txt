@@ -2642,7 +2642,7 @@ anomaliflorous
 ashkenazim 1
 acquitter
 agnates 1
-acrab
+acrab 1
 anacleticum
 acrania
 arius

@@ -2151,7 +2151,7 @@ ensorceling 1
 explicandum
 electropult 1
 erotica
-elation
+elation 1
 enrib
 effloresces 1
 extrapolar 1
