@@ -7028,7 +7028,7 @@ chumpivilca
 centerboard
 centerer
 centerfold 1
-coofs
+coofs 1
 chelators
 colonus
 centerfolds 2
