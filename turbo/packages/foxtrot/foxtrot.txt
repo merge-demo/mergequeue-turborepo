@@ -9244,7 +9244,7 @@ foggily
 foldboats
 fistulization 2
 frowsiness 1
-frances 1
+frances 2
 figurants 1
 forcelet 2
 franchisees 1
@@ -9786,7 +9786,7 @@ fluozirconic 1
 farrows 1
 feldspathic 1
 floweret
-fuds
+fuds 1
 followup
 firedamps
 fragmentary 2
