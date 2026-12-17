@@ -15939,7 +15939,7 @@ aromatise
 acquital 1
 achaenodon
 aliasing
-antiquated
+antiquated 1
 anticreational
 anacreontic 1
 aceanthrenequinone
