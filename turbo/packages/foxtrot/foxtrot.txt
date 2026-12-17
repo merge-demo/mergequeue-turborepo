@@ -4564,7 +4564,7 @@ frutices
 flisk 1
 flaunted
 fossilized
-fool 2
+fool 3
 feigned
 fingery
 flippance 1
@@ -7377,7 +7377,7 @@ fasciolar
 flagellariaceae
 floreate
 fasciculation 1
-fey
+fey 1
 faucets
 fasti 2
 figgum
