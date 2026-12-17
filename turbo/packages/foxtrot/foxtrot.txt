@@ -7555,7 +7555,7 @@ forjudgment 1
 fatimid
 foredoomer
 fgn
-fructuarius 2
+fructuarius 3
 funiculus 1
 fanciers 1
 flintworker
