@@ -4923,7 +4923,7 @@ gangliest
 gateage
 graunt
 gantry 2
-gauging 3
+gauging 4
 gymnospermal
 gallantize 1
 gyrenes
