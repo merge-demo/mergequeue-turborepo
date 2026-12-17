@@ -63,7 +63,7 @@ down 1
 doggerelizer 1
 dactylically
 disputants
-dactylics
+dactylics 1
 darndests 1
 dacoiting
 depressibility
