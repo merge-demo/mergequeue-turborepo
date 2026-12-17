@@ -7463,7 +7463,7 @@ betrothment
 betroths
 bromine 1
 betrousered
-boshboks
+boshboks 1
 balinese
 bierstuben
 beaners 1
