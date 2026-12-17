@@ -15646,7 +15646,7 @@ buzzardlike
 biting
 britannically
 brashy
-bumpkins
+bumpkins 1
 blennophlogosis
 blimy 1
 british 1
