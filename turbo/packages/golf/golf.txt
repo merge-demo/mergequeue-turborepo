@@ -8472,7 +8472,7 @@ glossotype
 gravely 1
 galops 2
 groupers
-gayal
+gayal 1
 grata
 galleon 1
 geomorphological 1
