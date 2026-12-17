@@ -6913,7 +6913,7 @@ esau
 entoprocta 1
 entoptic
 entoptics
-evections
+evections 1
 expense 1
 embargoed 2
 evangelicality
