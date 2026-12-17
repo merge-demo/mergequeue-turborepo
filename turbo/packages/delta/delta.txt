@@ -9217,7 +9217,7 @@ drosophilidae
 debarkation 1
 disilluded 1
 dundees 1
-discolour
+discolour 1
 decorament
 divined
 disinsectization 2
