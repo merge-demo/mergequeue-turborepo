@@ -5069,7 +5069,7 @@ glaucidium
 gainyield
 gandhist
 gummas
-glaucionetta 1
+glaucionetta 2
 gromatics
 gubbo
 glycoside
