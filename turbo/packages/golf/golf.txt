@@ -7203,7 +7203,7 @@ guaruan 1
 gonesome
 glutinously
 grayouts 1
-guerickian
+guerickian 1
 gambeering 1
 gamond 1
 gesticulative
