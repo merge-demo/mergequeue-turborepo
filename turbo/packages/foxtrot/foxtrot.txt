@@ -5172,7 +5172,7 @@ farsakh
 flatulency 1
 flatfeet
 flatulencies
-fictions 3
+fictions 4
 flameflower
 feeding
 flued
@@ -5862,7 +5862,7 @@ fates
 flexity 2
 feague 2
 fangas
-flinted 1
+flinted 2
 ferrichloride 1
 flocculent
 flaxier 1
