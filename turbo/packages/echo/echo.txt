@@ -300,7 +300,7 @@ ealderman
 endark
 espousage
 extensible 1
-exserting 1
+exserting 2
 extortionate
 expedient
 ebon 1
