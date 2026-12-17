@@ -10474,7 +10474,7 @@ exsurgent
 event
 etrog
 extinguish
-equatoreal
+equatoreal 1
 etruscology 1
 excalation
 endosteally
