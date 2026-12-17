@@ -6537,7 +6537,7 @@ flexile 1
 forthcomer
 flatteners
 frocks
-floriculturally
+floriculturally 1
 fultz
 fullness 1
 fidgetation
