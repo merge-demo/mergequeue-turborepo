@@ -17580,7 +17580,7 @@ appendant
 aouellimiden
 androspore
 antixerophthalmic
-appendency
+appendency 1
 aquacultural
 ausonian 2
 antipodist
