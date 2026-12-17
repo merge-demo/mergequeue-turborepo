@@ -3194,7 +3194,7 @@ decorativeness
 defenestrating
 danae
 dayside 2
-derricking
+derricking 1
 defenseless 1
 defenselessness
 devitalising
