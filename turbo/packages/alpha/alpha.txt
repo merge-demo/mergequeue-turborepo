@@ -12102,7 +12102,7 @@ alpenhorns
 autocratical
 abduced
 anastases
-anthropophagize
+anthropophagize 1
 admiral 1
 assentation
 anastasia
