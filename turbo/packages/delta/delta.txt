@@ -2538,7 +2538,7 @@ decretist
 declimatize
 driblets
 declinational
-dipneumones
+dipneumones 1
 dimmed
 distelfink
 dynasty 1

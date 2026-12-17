@@ -8917,7 +8917,7 @@ chemisms
 chargable
 combmaker
 charge
-chargeable
+chargeable 1
 collective
 clements 1
 chargeably
