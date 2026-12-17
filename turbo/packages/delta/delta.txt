@@ -14547,7 +14547,7 @@ denudant 1
 dissimuler 1
 discoverers
 divinized
-divinizes
+divinizes 1
 decoratively
 demarche
 diatomean

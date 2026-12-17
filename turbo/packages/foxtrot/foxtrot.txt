@@ -6012,7 +6012,7 @@ fluoresce 1
 flagellator 1
 fustic 1
 fleam 2
-finking
+finking 1
 fractal
 fluviology
 fibromas
