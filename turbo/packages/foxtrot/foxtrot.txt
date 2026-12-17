@@ -5810,7 +5810,7 @@ farmeries 1
 fayal
 feverously
 fluochloride
-fattening
+fattening 1
 faulds 1
 fervidly 1
 firepower
