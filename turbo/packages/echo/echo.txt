@@ -4119,7 +4119,7 @@ ecardinal
 endosarc
 epitonic 1
 electrorefine 1
-emplecton
+emplecton 1
 employability
 evenly 1
 electrovalence
