@@ -3096,7 +3096,7 @@ ambling
 antechambers
 amsterdam
 athyroidism
-atones
+atones 1
 anaboly
 atmosteon
 arhythmic 1
