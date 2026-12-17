@@ -6675,7 +6675,7 @@ enterozoon
 enterprise
 exploitations
 elongations 1
-enterprize
+enterprize 1
 egestion 2
 earlish 1
 epee
