@@ -31,7 +31,7 @@ fibrolitic 1
 fibrocyst
 fabricates
 fabricator 1
-formularize
+formularize 1
 flintless
 furies
 fervently
