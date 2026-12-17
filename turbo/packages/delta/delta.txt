@@ -5269,7 +5269,7 @@ deadheadism
 dentelure 1
 duftry
 dealable
-derider
+derider 1
 dorsimesal 2
 disblame
 daraf 2
