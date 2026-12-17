@@ -8511,7 +8511,7 @@ dinked
 diapause
 diapauses 2
 donaries 1
-dodecastylos
+dodecastylos 1
 divinations
 dispence
 decongesting 1

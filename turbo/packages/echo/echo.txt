@@ -3369,7 +3369,7 @@ ethylenediamine 1
 extranormal 2
 emballonuridae 1
 eulachons
-essentialities 1
+essentialities 2
 equus 1
 energeticalness 1
 eternising
