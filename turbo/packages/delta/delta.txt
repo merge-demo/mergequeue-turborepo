@@ -6670,7 +6670,7 @@ disorderliness
 darnex
 diatribes
 desiderta
-decoratory
+decoratory 1
 diptycas
 duckmole
 designable
