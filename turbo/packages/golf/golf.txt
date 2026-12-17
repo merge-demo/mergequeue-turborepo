@@ -1061,7 +1061,7 @@ gasteromycete 1
 ganglioid 1
 ganglioma
 gangliomas 1
-ganglionate
+ganglionate 1
 ganglionated
 gymnoconia 2
 gift 1
