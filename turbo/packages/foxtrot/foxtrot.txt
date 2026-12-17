@@ -2662,7 +2662,7 @@ fertilizational
 funeral 1
 fallowed
 fume 1
-fantoccini 2
+fantoccini 3
 foremelt
 feasing 1
 ferulaceous 1
