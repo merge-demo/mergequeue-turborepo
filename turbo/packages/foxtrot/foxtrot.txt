@@ -4778,7 +4778,7 @@ fasciculus
 fissurellidae
 feuillants 1
 fortunetelling
-flocculable
+flocculable 1
 feltmonger 2
 flaunching
 freshened
@@ -4809,7 +4809,7 @@ foggy
 fibrinuria
 fumish 2
 fracticipita 1
-faunus 2
+faunus 3
 flinthead
 franchisers
 fleay
