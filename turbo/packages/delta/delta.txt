@@ -4045,7 +4045,7 @@ delubrum 1
 disanswerable
 deuteromyosinose
 daalder
-disconnecter
+disconnecter 1
 discomplexion
 dihybrid
 disreason 1
@@ -16212,7 +16212,7 @@ derailer 1
 dichogamous 2
 dowf
 daren
-dextroamphetamine
+dextroamphetamine 1
 dermatotherapy
 dowsets 1
 densitometer
