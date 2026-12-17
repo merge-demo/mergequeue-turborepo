@@ -10944,7 +10944,7 @@ fub
 foehn
 flexure
 field
-fetal
+fetal 1
 floorage 1
 fadridden 1
 fack
