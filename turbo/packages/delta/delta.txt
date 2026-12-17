@@ -13865,7 +13865,7 @@ dross 1
 deplorate
 displaces
 donee
-distaves
+distaves 1
 dern
 dioxide
 drapetomania
