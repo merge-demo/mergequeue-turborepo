@@ -8200,7 +8200,7 @@ exigeant
 epiphany 1
 enkraal 1
 electrothermometer
-extinctive
+extinctive 1
 eucrasia 3
 empiecement
 exothermal
