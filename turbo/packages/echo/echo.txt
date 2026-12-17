@@ -9516,7 +9516,7 @@ electromotivity 1
 eruptives
 eternalness
 escrow
-escrowing 1
+escrowing 2
 esculents
 ethnog
 esculin
