@@ -965,7 +965,7 @@ ethmolachrymal
 embryulci
 eddied 1
 eponymic
-enterococcus
+enterococcus 1
 eastwards
 ethyl 1
 esoterics
