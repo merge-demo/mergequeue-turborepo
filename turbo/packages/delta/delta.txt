@@ -13155,7 +13155,7 @@ daces
 derelicta
 dogmatizing 1
 dispersing
-dynastid
+dynastid 1
 daggerlike
 dispersonate
 dysanagnosia 1
