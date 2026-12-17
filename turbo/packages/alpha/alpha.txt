@@ -15030,7 +15030,7 @@ anticrisis
 anticritic 2
 agglomerations
 anaglyptics
-anticritical
+anticritical 1
 anasarcas
 attestant 1
 antipewism 1
