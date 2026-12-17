@@ -17908,7 +17908,7 @@ anakrousis 1
 appressoria
 appressorial
 anticold
-anabathmos
+anabathmos 1
 ataxic
 allodesmism
 appressorium
