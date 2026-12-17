@@ -570,7 +570,7 @@ feminie 1
 fallen
 ferny
 fumigatory 1
-flichtering
+flichtering 1
 faradized 1
 famine
 fll
