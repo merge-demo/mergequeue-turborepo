@@ -3004,7 +3004,7 @@ evaluate
 extine
 efflorescence 1
 evocative
-extern 1
+extern 2
 encorpore
 episememe
 economy
@@ -3157,7 +3157,7 @@ eloins
 exergue 1
 etioporphyrin 1
 explorativeness 2
-embalms
+embalms 1
 eloise 1
 exocoelom
 epigonousepigons 1
