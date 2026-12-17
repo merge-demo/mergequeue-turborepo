@@ -26331,7 +26331,7 @@ choleromania
 costs
 certifying
 caddices
-chevrone
+chevrone 1
 costumed 1
 chlore
 coccygomorphic
