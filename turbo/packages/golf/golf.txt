@@ -8525,7 +8525,7 @@ gith
 gourmand 1
 grabbling
 geranomorph
-gatelike 1
+gatelike 2
 geodetical 1
 glucosine 1
 gusla
