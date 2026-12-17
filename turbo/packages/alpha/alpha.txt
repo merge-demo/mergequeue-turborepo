@@ -10407,7 +10407,7 @@ angiotonase
 autonym
 aneled
 audio
-americanizing
+americanizing 1
 addicted
 americanly 1
 aguroth
