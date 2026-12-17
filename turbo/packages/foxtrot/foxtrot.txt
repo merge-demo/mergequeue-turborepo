@@ -6340,7 +6340,7 @@ factionism 1
 fragrantness
 floreal
 funiliform 3
-firing 1
+firing 2
 finick
 fetichic 1
 farinas 1
