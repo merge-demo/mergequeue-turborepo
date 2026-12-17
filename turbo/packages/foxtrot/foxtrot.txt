@@ -8434,7 +8434,7 @@ foresinger
 formelt
 ferritic 1
 filmsetter
-fortin 1
+fortin 2
 frondesce
 factorized
 formatter
