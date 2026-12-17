@@ -9054,7 +9054,7 @@ goatherds
 glads 1
 gappy
 grugous 1
-galactidrosis
+galactidrosis 1
 giraffa
 garishness
 gherkin 3
