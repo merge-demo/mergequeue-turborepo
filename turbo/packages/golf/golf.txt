@@ -5205,7 +5205,7 @@ grouted 1
 garnets 1
 grizzel
 gorgonising
-guitarfish 1
+guitarfish 2
 gliadine 2
 galvanism 3
 geomedicine 1
