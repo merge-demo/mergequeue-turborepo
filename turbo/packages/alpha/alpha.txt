@@ -18964,7 +18964,7 @@ anisamide
 alhacena 1
 archiplasmic
 apopyle
-adoptious
+adoptious 1
 angiomyocardiac
 archisynagogue
 auditor
