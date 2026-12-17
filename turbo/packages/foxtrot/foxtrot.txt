@@ -5006,7 +5006,7 @@ fissive
 filmcard 2
 flaneur 2
 frescoes 1
-foremartyr 1
+foremartyr 2
 fiddlewood
 filet
 fluctuable 1
