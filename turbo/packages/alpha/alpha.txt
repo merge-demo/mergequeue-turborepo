@@ -11736,7 +11736,7 @@ anaerobiont
 anaerobiosis 1
 anaerobiotic 1
 anaerobium
-avanti 1
+avanti 2
 anaphylactic
 angulating 1
 anaesthesis 1
