@@ -9363,7 +9363,7 @@ bewet 1
 basnat 1
 blousily
 bipupillate
-bleaunt
+bleaunt 1
 bagattini
 barringtonia
 biquintile
