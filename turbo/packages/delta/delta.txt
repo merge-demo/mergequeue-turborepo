@@ -14308,7 +14308,7 @@ dytiscid
 daubier 1
 dytiscus
 ditokous
-dichrooscope
+dichrooscope 1
 dibasic
 ditolyl 1
 ditremid
