@@ -1005,7 +1005,7 @@ flyaway 1
 filigerous 2
 formyl
 fondlings
-forritsome
+forritsome 1
 fontanges
 flamiest
 foreshop
