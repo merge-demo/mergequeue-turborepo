@@ -4778,7 +4778,7 @@ fasciculus
 fissurellidae
 feuillants 1
 fortunetelling
-flocculable
+flocculable 1
 feltmonger 2
 flaunching
 freshened
