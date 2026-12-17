@@ -5294,7 +5294,7 @@ frightless
 fogbound
 flukes 1
 fumage 2
-fishingly 1
+fishingly 2
 fatwood
 flemishing
 flain
