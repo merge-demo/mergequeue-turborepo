@@ -97,7 +97,7 @@ gadabouts 1
 gualaca
 guanos
 glauber
-gymnopaedes
+gymnopaedes 1
 galabia 1
 gnomology
 garbling
