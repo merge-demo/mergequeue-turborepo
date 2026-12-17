@@ -6324,7 +6324,7 @@ ergotin 1
 eschar
 euchred
 ensphered
-eyespot 1
+eyespot 2
 enseal 1
 embryotegae 1
 estancias
