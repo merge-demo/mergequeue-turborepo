@@ -8378,7 +8378,7 @@ biggies
 bise
 biventral 1
 buttonholing
-biggish
+biggish 1
 bepelt
 bigheaded 1
 blastostylar
