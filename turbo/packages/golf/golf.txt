@@ -4973,7 +4973,7 @@ gilliflirt
 gamekeepers
 glariness 1
 gregarinae 2
-gills
+gills 1
 gatch 1
 gaedelian
 grutched
