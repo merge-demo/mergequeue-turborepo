@@ -2289,7 +2289,7 @@ eyebeams
 expert
 essene 1
 entheal
-endosteum 1
+endosteum 2
 eval
 escalatory 1
 epidemiologist 1
