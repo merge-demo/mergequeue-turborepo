@@ -7022,7 +7022,7 @@ electricalize 1
 eglatere
 ethos 1
 enepidermic 1
-eliquate 2
+eliquate 3
 excorticated
 ephods
 enheritance 1
@@ -13480,7 +13480,7 @@ embraceorr
 enallachrome
 eyeservice
 eutopian
-eucrasite
+eucrasite 1
 ethan
 ergophobic
 exquire
