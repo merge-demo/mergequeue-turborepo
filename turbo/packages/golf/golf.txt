@@ -2912,7 +2912,7 @@ glittering 1
 garfishes
 gledes 1
 gonocyte
-gallinulelike
+gallinulelike 1
 greenside 1
 gombos 1
 gabelled 1
