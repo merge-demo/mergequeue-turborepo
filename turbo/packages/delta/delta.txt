@@ -4045,7 +4045,7 @@ delubrum 1
 disanswerable
 deuteromyosinose
 daalder
-disconnecter
+disconnecter 1
 discomplexion
 dihybrid
 disreason 1
