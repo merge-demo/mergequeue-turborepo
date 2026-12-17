@@ -9977,7 +9977,7 @@ exhausts 1
 entonement
 entreatment 1
 esurient 1
-electroform
+electroform 1
 epilobe 1
 easygoingly 1
 endocrinal
