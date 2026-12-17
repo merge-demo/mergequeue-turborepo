@@ -2200,7 +2200,7 @@ achroiocythaemia
 anabasse
 anguinidae
 autoptic
-assessably
+assessably 1
 abbreviatory 1
 alginic
 anthropomorph
