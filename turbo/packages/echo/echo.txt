@@ -2776,7 +2776,7 @@ eighteenmo
 economicalness
 erect
 empalement
-elementalistic
+elementalistic 1
 extrathoracic
 erythrosis 1
 epimerize
