@@ -698,7 +698,7 @@ gamine
 gallying 2
 gemaric
 goniotropous
-governors
+governors 1
 gynandromorphous 2
 greeters
 gaspereaus
