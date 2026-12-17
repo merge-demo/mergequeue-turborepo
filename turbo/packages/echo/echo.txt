@@ -8358,7 +8358,7 @@ estranged 1
 expeding
 eastlins
 epicontinental
-erosive
+erosive 1
 endogenetic 1
 electrobiology 1
 ecch
