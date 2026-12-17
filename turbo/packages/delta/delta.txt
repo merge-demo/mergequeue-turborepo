@@ -2008,7 +2008,7 @@ dogleg
 dogwoods
 decagynous 1
 dinornis
-dearling
+dearling 1
 denationalized
 diplococcal
 daucus
