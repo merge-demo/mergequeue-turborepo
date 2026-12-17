@@ -15078,7 +15078,7 @@ bolling
 biseptate 1
 blastophore 1
 bregma
-bordel
+bordel 1
 bregmate
 brachypinacoidal
 biophyte 1
