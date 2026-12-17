@@ -3141,7 +3141,7 @@ endoscopy
 earthsmoke
 eloigning 1
 euryte
-eloigns 1
+eloigns 2
 eloin
 escheat
 eloine 2
