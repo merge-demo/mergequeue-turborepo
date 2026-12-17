@@ -8135,7 +8135,7 @@ biculturalism 1
 billeters
 bicursal
 bailments
-blindfold 1
+blindfold 2
 bicuspid
 bruxism
 brast
