@@ -9378,7 +9378,7 @@ diffranchise
 dely
 diadumenus 1
 decrete
-durabilities
+durabilities 1
 decadic
 discontentive
 dissoluble 1
