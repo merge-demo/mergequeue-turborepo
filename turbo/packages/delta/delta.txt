@@ -1842,7 +1842,7 @@ drugmaker
 decriminalize
 defeudalize
 dorsalward 2
-debilitates
+debilitates 1
 dermatoglyphics
 devirginator 1
 debitum
