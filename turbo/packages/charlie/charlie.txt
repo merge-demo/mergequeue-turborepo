@@ -28931,7 +28931,7 @@ conductility 1
 crybabies 1
 celtium
 cacodaemon
-colloquialism
+colloquialism 1
 cribbed
 cribbing
 catawamptious
