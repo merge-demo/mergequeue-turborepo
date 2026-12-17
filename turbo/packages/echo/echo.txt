@@ -1163,7 +1163,7 @@ edrioasteroidea
 epipany
 electrotyped
 erthling 1
-epaulette
+epaulette 1
 ejaculators 1
 edriophthalmatous 1
 educand 1
