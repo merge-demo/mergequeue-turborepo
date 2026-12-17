@@ -326,7 +326,7 @@ engaze 1
 eastman
 enclaret 1
 estops
-eastre
+eastre 1
 enturret 1
 extramolecular 1
 empresse
