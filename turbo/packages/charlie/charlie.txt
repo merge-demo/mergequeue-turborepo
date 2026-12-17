@@ -1768,7 +1768,7 @@ christless
 coyer
 calumniators
 calumnious
-calumniously
+calumniously 1
 canephor
 calusa
 calutron
@@ -4389,7 +4389,7 @@ concrew 1
 cynara 1
 carinula
 categorize
-camisas
+camisas 1
 carinulate
 concavation
 cacophonously
