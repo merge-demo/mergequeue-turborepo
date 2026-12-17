@@ -268,7 +268,7 @@ bedfellow
 bacillarieae 1
 bacillariophyta
 buckwasher 1
-beroe
+beroe 1
 bacilli
 biffs
 bothros
