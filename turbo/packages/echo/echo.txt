@@ -12353,7 +12353,7 @@ exflect
 exarchist
 endower 1
 enteromyiasis
-earshell 1
+earshell 2
 epicleidium
 extent
 emerod
