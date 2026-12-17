@@ -10268,7 +10268,7 @@ enspangle
 effodientia 1
 elasticizer
 eulogium
-excipulum
+excipulum 1
 experimentize 1
 electronography
 entrapper
