@@ -2348,7 +2348,7 @@ gavials 2
 guaiacols 1
 galopin 1
 geldings 1
-garlandage 1
+garlandage 2
 gelated
 gorgets
 gustfulness
