@@ -9221,7 +9221,7 @@ grizzly 1
 gaugeably 1
 grizzling
 glorioles
-ghosts 1
+ghosts 2
 groanful 2
 gizzened
 gayly 1
