@@ -965,7 +965,7 @@ ethmolachrymal
 embryulci
 eddied 1
 eponymic
-enterococcus
+enterococcus 1
 eastwards
 ethyl 1
 esoterics
@@ -2262,7 +2262,7 @@ encoach 1
 extremely
 evenhand
 ethnarchies
-endothys
+endothys 1
 electricize
 electriferous
 elongated
