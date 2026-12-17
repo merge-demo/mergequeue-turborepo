@@ -8181,7 +8181,7 @@ empowered
 exclamative 1
 eirene
 executiveship 1
-excalfaction
+excalfaction 1
 episiotomies
 eequinoctium
 enroots
