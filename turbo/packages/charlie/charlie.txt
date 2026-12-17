@@ -13524,7 +13524,7 @@ cymatia
 cymation
 cerebriform
 curtsies
-confricamenta
+confricamenta 1
 compensation
 centricality
 cymbalist
