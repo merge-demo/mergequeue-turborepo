@@ -3421,7 +3421,7 @@ gesturist 1
 geothermic 1
 girdingly
 goaled
-gynecic
+gynecic 1
 goutily 2
 glaucosis
 gamont
