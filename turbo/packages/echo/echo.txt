@@ -13094,7 +13094,7 @@ epidermomycosis
 erasement 1
 expensiveness
 expergefaction 1
-embedding
+embedding 1
 epistolographic
 eyeshine 1
 effeminatize
