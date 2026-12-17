@@ -7333,7 +7333,7 @@ cephalogram
 cephaloid
 culminates
 crepuscle 1
-cephalology 2
+cephalology 3
 cephalom
 catalogic
 coquettishness
