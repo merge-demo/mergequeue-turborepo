@@ -11543,7 +11543,7 @@ evoe
 ensilaging 1
 exoculating
 estrange
-endites
+endites 1
 evernia
 expressman
 equipartisan

@@ -8772,7 +8772,7 @@ glimpsers 1
 grandchildren 2
 gelatinochloride 2
 gunslinger 1
-garbles
+garbles 1
 generable
 gerful
 gangan 2
