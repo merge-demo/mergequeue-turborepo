@@ -13189,7 +13189,7 @@ ensilate
 expiational 1
 expirate
 endostracal
-eyrar
+eyrar 1
 exponentiation
 epaxial
 exotica
