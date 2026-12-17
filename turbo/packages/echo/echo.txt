@@ -4564,7 +4564,7 @@ empeoplement
 enchanted
 eschara 1
 empiry 1
-eunuchise
+eunuchise 1
 euthycomic 1
 encephalola
 esoterism 1
