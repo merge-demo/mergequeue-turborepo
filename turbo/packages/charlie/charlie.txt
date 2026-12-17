@@ -3563,7 +3563,7 @@ capture 1
 captured
 casebearer
 captures
-capturing 1
+capturing 2
 curricular 1
 capuan
 capuched 1
