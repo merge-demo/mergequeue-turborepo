@@ -1519,7 +1519,7 @@ caramelen
 calliandra
 cedulas
 curraghs
-calligrapha
+calligrapha 1
 chemurgy
 colleens
 calligraphers
@@ -7333,7 +7333,7 @@ cephalogram
 cephaloid
 culminates
 crepuscle 1
-cephalology 2
+cephalology 3
 cephalom
 catalogic
 coquettishness

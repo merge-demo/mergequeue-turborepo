@@ -2948,7 +2948,7 @@ affrighted
 ankus
 actaea
 aphanes
-actaeon
+actaeon 1
 actg 1
 actualised
 algometric 1
@@ -17908,7 +17908,7 @@ anakrousis 1
 appressoria
 appressorial
 anticold
-anabathmos
+anabathmos 1
 ataxic
 allodesmism
 appressorium
