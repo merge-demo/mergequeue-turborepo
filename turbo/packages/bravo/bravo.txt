@@ -15322,7 +15322,7 @@ bastian
 bridewell 2
 blister
 birdwitted
-bridewort
+bridewort 1
 bridge
 basiliscan 1
 bighorn
