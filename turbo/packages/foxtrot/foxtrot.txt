@@ -7888,7 +7888,7 @@ foresees
 fonder 1
 foreseize 1
 flatteries 2
-fike 1
+fike 2
 firy
 fantasticness
 fervorous
