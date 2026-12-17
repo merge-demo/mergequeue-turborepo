@@ -8125,7 +8125,7 @@ disembodied
 duodenoscopy 1
 decommissions
 diacetin
-damager
+damager 1
 descenders
 diaplexal
 dromiacea
