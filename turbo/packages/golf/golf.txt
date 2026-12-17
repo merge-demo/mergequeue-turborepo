@@ -10354,7 +10354,7 @@ gallivorous
 glaur
 gullibly
 grouseberry 1
-gelate
+gelate 1
 gynic
 gonidiospore
 gastrothecal
