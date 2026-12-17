@@ -19867,7 +19867,7 @@ agnoetae
 attributives
 armiger
 aweto
-armigeros
+armigeros 1
 armigerous 1
 aeroneurosis
 autotomized 1
