@@ -3004,7 +3004,7 @@ evaluate
 extine
 efflorescence 1
 evocative
-extern 1
+extern 2
 encorpore
 episememe
 economy
