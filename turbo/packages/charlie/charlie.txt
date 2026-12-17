@@ -12743,7 +12743,7 @@ chummage
 chummed
 congelifract
 chummery
-chummier
+chummier 1
 chummies
 chumminess 1
 chump
