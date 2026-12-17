@@ -18238,7 +18238,7 @@ balistarius 1
 besweatered 1
 butterflower
 bleinerite 1
-bugproof
+bugproof 1
 battles
 bacteraemia
 bases
