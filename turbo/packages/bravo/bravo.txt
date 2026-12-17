@@ -3672,7 +3672,7 @@ bipinnately 1
 batlon 1
 blackball
 budded 1
-bumbleberry
+bumbleberry 1
 betacism
 beastliest
 brazenfacedly
