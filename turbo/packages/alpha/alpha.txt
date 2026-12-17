@@ -20259,7 +20259,7 @@ arrivist 1
 attender
 acropodia
 amphiblastula
-anisotropies
+anisotropies 1
 archisymbolical
 accumber
 antinomian 1
