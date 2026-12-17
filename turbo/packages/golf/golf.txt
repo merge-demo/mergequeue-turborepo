@@ -9692,7 +9692,7 @@ gasoliery
 goodish
 girlfriend
 gruyere 2
-gasterosteidae 3
+gasterosteidae 4
 getfd
 gratefully
 gorfly 1
@@ -10700,7 +10700,7 @@ gracioso
 goosery 1
 guywire
 gulfweed
-gerbera
+gerbera 1
 gpad
 germinated
 gushily 3
