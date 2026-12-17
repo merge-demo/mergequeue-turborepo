@@ -10700,7 +10700,7 @@ gracioso
 goosery 1
 guywire
 gulfweed
-gerbera
+gerbera 1
 gpad
 germinated
 gushily 3
