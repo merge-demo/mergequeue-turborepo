@@ -4918,7 +4918,7 @@ growled
 glandered 1
 global
 genially
-gangamopteris 1
+gangamopteris 2
 gangliest
 gateage
 graunt
