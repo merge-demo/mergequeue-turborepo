@@ -4949,7 +4949,7 @@ fluttery
 farmhold 1
 fictionist 2
 foxing 2
-flamy
+flamy 1
 fan
 facepiece 1
 floorages 1
