@@ -18715,7 +18715,7 @@ conquistador
 colberter
 colbertine
 colascioni
-corinthianism
+corinthianism 1
 clearweed
 colbertism
 colcannon
