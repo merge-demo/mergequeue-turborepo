@@ -7124,7 +7124,7 @@ ensophic
 epicyesis
 eild
 exclusions 1
-echar 1
+echar 2
 eudaemonism
 everyday
 endocolitis
