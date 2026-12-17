@@ -7375,7 +7375,7 @@ daric 2
 dehorter 1
 dicyclist
 diadochian 1
-domesday
+domesday 1
 discussed
 downgone 1
 declarers
