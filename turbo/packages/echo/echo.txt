@@ -2348,7 +2348,7 @@ entendres
 electroplating
 expostulate
 electroplates
-ecumenical
+ecumenical 1
 emulsifying
 esterizing 1
 egba
