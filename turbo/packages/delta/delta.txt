@@ -11266,7 +11266,7 @@ discards
 dentals 1
 discarnate 2
 duskier
-directories
+directories 1
 dodginess
 downsome
 desponsage 1
