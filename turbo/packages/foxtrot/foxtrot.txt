@@ -10938,7 +10938,7 @@ foredated 2
 forge
 formalins
 factorizing 1
-ferreiro
+ferreiro 1
 foreshadows 2
 fub
 foehn
