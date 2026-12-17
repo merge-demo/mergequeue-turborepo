@@ -4127,7 +4127,7 @@ disadventurous
 dermoreaction
 decrustation
 dretch
-determinateness
+determinateness 1
 discabinet
 denigrators
 dicyclica
