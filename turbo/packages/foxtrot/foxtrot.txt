@@ -10341,7 +10341,7 @@ fraenula
 floodlighted 2
 fluoridized
 formful
-faceman
+faceman 1
 fortiori 1
 flexible
 feezing
