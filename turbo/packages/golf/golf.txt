@@ -7267,7 +7267,7 @@ gamostelic
 garcon
 gastraea
 gortonite
-gauffer
+gauffer 1
 glutaric
 gubernator
 grough 1
