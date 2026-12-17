@@ -9703,7 +9703,7 @@ demythologized
 dimethyl 1
 deceive
 desugarize
-diffracts
+diffracts 1
 days
 dilatedness
 dreamtide 1
