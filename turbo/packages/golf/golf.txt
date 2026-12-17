@@ -9767,7 +9767,7 @@ galvanotropic
 gruntling
 gazook 1
 gruppo
-galeate
+galeate 1
 glider
 grutch 2
 galeche
