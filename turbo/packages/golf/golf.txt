@@ -5034,7 +5034,7 @@ gypper
 griffins 1
 granza 1
 gastroptosia 1
-glycan 1
+glycan 2
 guilders 1
 gravery
 glassmaking 2

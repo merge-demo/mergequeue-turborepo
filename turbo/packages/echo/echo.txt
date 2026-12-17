@@ -3008,7 +3008,7 @@ extern 1
 encorpore
 episememe
 economy
-eliot
+eliot 1
 eliphalet
 elbowroom
 excrementize
