@@ -13879,7 +13879,7 @@ contributiveness
 casusistry 1
 calliopes
 calombigas
-criminalities
+criminalities 1
 cynomys
 criticizingly
 cynomolgus
