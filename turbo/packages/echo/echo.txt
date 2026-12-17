@@ -7290,7 +7290,7 @@ eimeria 1
 extemporariness
 eurypygae
 enterpillar 1
-eat
+eat 1
 enigmatize
 encushion
 epagomenae
