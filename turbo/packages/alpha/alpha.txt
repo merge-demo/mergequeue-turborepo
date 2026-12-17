@@ -20266,7 +20266,7 @@ antinomian 1
 alluvio 1
 anauxite
 adjacence 1
-avicide
+avicide 1
 androecium
 arrivistes 1
 assuager

@@ -11289,7 +11289,7 @@ dinner
 discepts
 diffidentness
 discerned
-dizzier
+dizzier 1
 disorganised 1
 dyspeptical
 discumb
