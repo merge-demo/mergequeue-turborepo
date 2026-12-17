@@ -6524,7 +6524,7 @@ gpcd
 glaziest 1
 gemminess
 ganowanian
-gnatty
+gnatty 1
 grovelingly
 gleditsia
 gandoura 1
