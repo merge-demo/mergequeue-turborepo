@@ -2035,7 +2035,7 @@ excussing 1
 enmist 1
 evangelican
 embreathement
-eskimo
+eskimo 1
 electrometeor 1
 entamebic
 encephalometric
