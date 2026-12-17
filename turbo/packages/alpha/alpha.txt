@@ -10793,7 +10793,7 @@ amyroot 1
 allodiaries
 alodiary
 amirs
-appalled
+appalled 1
 amirship
 archegay 1
 albumin
