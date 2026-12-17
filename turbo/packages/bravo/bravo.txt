@@ -2913,7 +2913,7 @@ bracero
 bacchanalianism 1
 barramundies
 bilocation
-bottleful 1
+bottleful 2
 broadcasts 1
 broadthroat
 biverbal 2
@@ -15604,7 +15604,7 @@ broadcasted
 bluehead
 bewilder
 bouget
-biliprasin
+biliprasin 1
 bromlite
 bird 1
 benthon
