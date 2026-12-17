@@ -7804,7 +7804,7 @@ feedstuffs 1
 figulated
 forepaws
 flingdust
-foveolets
+foveolets 1
 friaries
 fractionisation
 fungify
