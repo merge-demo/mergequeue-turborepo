@@ -57,7 +57,7 @@ friskily
 faster 1
 fibrolite
 fconv
-fabulously
+fabulously 1
 facebar
 facebow
 fenchone
