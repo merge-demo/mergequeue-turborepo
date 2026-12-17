@@ -98,7 +98,7 @@ gualaca
 guanos
 glauber
 gymnopaedes
-galabia
+galabia 1
 gnomology
 garbling
 grayfishes 1

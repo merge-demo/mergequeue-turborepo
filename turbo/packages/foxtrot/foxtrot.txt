@@ -10329,7 +10329,7 @@ futurely 1
 ferrochrome 1
 farriers
 fingerleaf
-fingering
+fingering 1
 fishmen
 forecourt 1
 fere 1
