@@ -126,7 +126,7 @@ ethnological
 evolate 1
 erosionist
 evitable
-europocentric
+europocentric 1
 enderonic
 excellency
 episomes
