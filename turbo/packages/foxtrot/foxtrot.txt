@@ -991,7 +991,7 @@ fleshhood
 famelic
 friarbird 1
 fares
-feats 2
+feats 3
 faretta
 financialist
 foresaid 1
@@ -11579,7 +11579,7 @@ faucet
 fluoric 1
 feu
 feuing
-fluctigerous
+fluctigerous 1
 fusillading
 feuage 2
 furzechat
