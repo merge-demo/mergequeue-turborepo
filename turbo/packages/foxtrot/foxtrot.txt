@@ -11354,7 +11354,7 @@ fellic 1
 fibroma
 footsores
 fluoroid
-fustinella
+fustinella 1
 forewind 1
 fraxinus 1
 firepans 1
