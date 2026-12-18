@@ -5802,7 +5802,7 @@ galvanoplastic 1
 grundel 2
 gadger
 gate
-globulous 2
+globulous 3
 gymnosporangium 2
 gynoecium 1
 glucate
