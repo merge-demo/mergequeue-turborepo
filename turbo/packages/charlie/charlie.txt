@@ -23111,7 +23111,7 @@ carraways
 conspiratress
 conspire
 curiality 1
-constablery 2
+constablery 3
 carefulness 1
 cowgate 1
 chkalik
