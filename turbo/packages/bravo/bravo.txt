@@ -9353,7 +9353,7 @@ biprism
 burgaudine
 blackguardism
 biprong
-baume
+baume 1
 bongoist
 begloomed 1
 befit 1
