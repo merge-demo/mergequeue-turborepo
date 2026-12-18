@@ -1106,7 +1106,7 @@ designado 1
 doctorization
 dashed
 dicentra 1
-dipnoid
+dipnoid 1
 dermopathy
 dryfist
 dashee
