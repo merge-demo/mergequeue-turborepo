@@ -6014,7 +6014,7 @@ deoppilative
 dilutent 2
 dermorhynchi
 dysphemized 1
-diencephala
+diencephala 1
 dermatherm
 disgraded
 disannulling
