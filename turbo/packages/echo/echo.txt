@@ -950,7 +950,7 @@ effluvium
 ecumenicism
 expulser
 embalming
-evader
+evader 1
 entailments 1
 euchrone 1
 effronteries 1
