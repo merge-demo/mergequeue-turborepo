@@ -945,7 +945,7 @@ foragers
 fed
 fasola
 fourchite
-fortunateness
+fortunateness 1
 forms 1
 fanfishes
 fulminant 1
