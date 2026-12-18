@@ -29504,7 +29504,7 @@ coevality
 crystallurgy
 ceruminiferous 1
 companion 1
-coroniform
+coroniform 1
 chithe
 cryste 1
 counterattired
