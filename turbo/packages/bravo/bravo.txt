@@ -3398,7 +3398,7 @@ byordinary
 basophilic
 basques 1
 bass
-brans 1
+brans 2
 bassa
 balaenicipites
 basiphobia
