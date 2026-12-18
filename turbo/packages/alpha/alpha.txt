@@ -18261,7 +18261,7 @@ ar
 ara
 arabesks
 anguish
-arabesquely
+arabesquely 1
 alleluja 1
 aptyalia
 antiprofiteering 1
