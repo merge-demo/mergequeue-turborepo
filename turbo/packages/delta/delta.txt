@@ -17587,7 +17587,7 @@ dogbite 1
 drunkenwise 1
 dirtiest
 dryopteris 1
-drunker
+drunker 1
 denaturising
 dubitant
 dexterical
