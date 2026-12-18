@@ -14810,7 +14810,7 @@ depleting
 disulphoxid
 detests 1
 docoglossate
-dewata
+dewata 1
 diswarren
 decidua
 docs 1
