@@ -1823,7 +1823,7 @@ acequia
 assignable 1
 aethered 1
 aceraceous
-acerae
+acerae 1
 arcual
 angling
 acerate
