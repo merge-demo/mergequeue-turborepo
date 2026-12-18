@@ -11052,7 +11052,7 @@ blitz 1
 bal
 bleeder 1
 bobbie
-bonnily 1
+bonnily 2
 baccilla 2
 bawbee
 bumblingly
