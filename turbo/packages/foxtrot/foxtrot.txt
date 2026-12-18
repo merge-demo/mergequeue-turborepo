@@ -10616,7 +10616,7 @@ foilsman 1
 filaceous
 fringillaceous 1
 fusht 1
-furtive 1
+furtive 2
 finickingness
 famular
 finched
