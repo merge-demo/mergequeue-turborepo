@@ -1706,7 +1706,7 @@ glunch
 gurged 1
 gambado
 glossoscopy
-gadoids
+gadoids 1
 glycerinate
 gorkhali
 gynocracy 2
