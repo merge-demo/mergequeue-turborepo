@@ -6007,7 +6007,7 @@ embolomerism
 electrodynamism
 exhortative 1
 estampedero
-erosion
+erosion 1
 ejects
 electroethereal
 earns 2
