@@ -1215,7 +1215,7 @@ episcias 1
 epimeric
 encyclopedically
 eductors 1
-enterodelous
+enterodelous 1
 eardrop
 excursionists
 epitrite
