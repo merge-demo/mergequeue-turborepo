@@ -6415,7 +6415,7 @@ flurn
 flurried 2
 futhorks
 fernbird
-ferried
+ferried 1
 fumagine
 fouquieriaceous 2
 flightful 1
