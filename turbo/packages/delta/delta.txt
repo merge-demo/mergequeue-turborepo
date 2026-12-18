@@ -612,7 +612,7 @@ doff
 damnability
 damnabilities 1
 deloul
-disegno 1
+disegno 2
 deadrize 1
 disintegrating 1
 deadhand
