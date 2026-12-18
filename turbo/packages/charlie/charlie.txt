@@ -27367,7 +27367,7 @@ chartographer
 courteousness 1
 courtepy
 courter
-cozily
+cozily 1
 courtesan
 citriculturist
 courtesanship
