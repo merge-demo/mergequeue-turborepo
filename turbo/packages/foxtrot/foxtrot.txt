@@ -2241,7 +2241,7 @@ fain
 fenced 1
 fascinated 2
 fimbrilla 1
-fencelessness
+fencelessness 1
 fengite
 fanout
 feudalisation
@@ -11579,7 +11579,7 @@ faucet
 fluoric 1
 feu
 feuing
-fluctigerous
+fluctigerous 1
 fusillading
 feuage 2
 furzechat

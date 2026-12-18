@@ -10802,7 +10802,7 @@ affa
 antiphthisical 1
 asterisked
 amissible
-amissing
+amissing 1
 amita
 apartmental
 adherends
@@ -16644,7 +16644,7 @@ aurally
 apocarpies
 arcking
 adventures
-autoelevation
+autoelevation 1
 apertural
 affrighter
 antichorus
