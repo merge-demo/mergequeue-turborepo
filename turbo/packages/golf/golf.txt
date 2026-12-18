@@ -6081,7 +6081,7 @@ gustoes 1
 gypsoplast
 gnathostome
 gjetosts
-gallivants
+gallivants 1
 glasgow
 gammarus 1
 gnosis 1

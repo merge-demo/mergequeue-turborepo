@@ -1965,7 +1965,7 @@ expressively
 escheatable 1
 eppy 1
 eastland
-eventration
+eventration 1
 enduringness
 ejoo 2
 enravishing
