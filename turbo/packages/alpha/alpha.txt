@@ -13568,7 +13568,7 @@ astrophyllite 1
 announcing 1
 affronting
 annualized
-apair
+apair 1
 annueller
 asherites
 audiences 1
