@@ -7100,7 +7100,7 @@ encarnalise
 eightfold
 enmarbled 2
 epicedian
-enverdure
+enverdure 1
 enlarging
 ectosphenotic
 edicts

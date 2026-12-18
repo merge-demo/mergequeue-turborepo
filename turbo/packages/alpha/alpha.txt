@@ -1823,7 +1823,7 @@ acequia
 assignable 1
 aethered 1
 aceraceous
-acerae
+acerae 1
 arcual
 angling
 acerate
@@ -5330,7 +5330,7 @@ albedograph 1
 afforce
 atheisticalness
 alkines
-affordable 1
+affordable 2
 argoletier
 attestation
 afforesting
