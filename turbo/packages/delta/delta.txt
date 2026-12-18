@@ -7289,7 +7289,7 @@ deashed
 disagreed
 diclytra 1
 doomage 1
-disvulnerability
+disvulnerability 1
 determiner
 diameters
 dreaming
