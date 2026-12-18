@@ -10190,7 +10190,7 @@ carps
 chamomilla
 chorisepalous
 chiarooscuro
-chiaroscuros
+chiaroscuros 1
 chuvash
 coulis
 chias
