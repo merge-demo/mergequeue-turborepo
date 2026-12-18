@@ -13188,7 +13188,7 @@ detonable 2
 dyssystole
 dispiteousness 1
 decomposed
-diuturnal
+diuturnal 1
 disgruntles 1
 displaceability
 dilly 1
