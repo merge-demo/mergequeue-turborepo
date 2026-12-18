@@ -3504,7 +3504,7 @@ drumlin
 defunction
 deul
 disbelieve
-disfrock 1
+disfrock 2
 disseminate
 diethylamine
 decarchy
