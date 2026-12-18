@@ -13348,7 +13348,7 @@ ataraxias
 ancient 1
 agree
 archworkmaster
-astricted 1
+astricted 2
 actinoscopy
 anthesterol
 anisopoda
