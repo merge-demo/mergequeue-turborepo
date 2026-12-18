@@ -9406,7 +9406,7 @@ explainer
 endeavor
 eagre
 expection 1
-electroretinographic
+electroretinographic 1
 ecaudate
 enstool
 enantobiosis
