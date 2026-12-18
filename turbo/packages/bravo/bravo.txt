@@ -8231,7 +8231,7 @@ bayaderes
 bespurred 1
 bier 3
 broid
-briolet 1
+briolet 2
 baleens
 byronically
 bindoree
