@@ -8887,7 +8887,7 @@ epiblast
 embreastment
 ergatogyne 1
 ergatomorphic 1
-extrameridian
+extrameridian 1
 educationally
 enfollow 1
 ergodic 1
@@ -10285,7 +10285,7 @@ empemata
 enteromycosis
 escorial 1
 exile
-emulsifiability
+emulsifiability 1
 ethylamine
 extralite 1
 elevatedly 3

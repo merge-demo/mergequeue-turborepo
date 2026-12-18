@@ -1298,7 +1298,7 @@ frigs
 foins
 footlocker
 fossoria
-fluctuous
+fluctuous 1
 feminophobe
 falconoid
 fop 1
