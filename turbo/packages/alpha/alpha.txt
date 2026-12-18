@@ -12050,7 +12050,7 @@ analyzation
 affrights
 adela 2
 astromancy 2
-anarchist
+anarchist 1
 anarchists
 anarcho
 antisophistry

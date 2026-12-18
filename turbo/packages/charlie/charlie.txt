@@ -30388,7 +30388,7 @@ claughting
 charted
 cresotinic
 crustalogy 1
-crustalogical 1
+crustalogical 2
 crustalogist 1
 cyrenaic
 crustated
