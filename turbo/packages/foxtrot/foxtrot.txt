@@ -5318,7 +5318,7 @@ foregather 1
 fifteen 2
 feasts 2
 filial
-faltboats
+faltboats 1
 fant
 foulmouthedly
 flimflam
