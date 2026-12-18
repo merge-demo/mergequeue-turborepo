@@ -19294,7 +19294,7 @@ colonnette 1
 congregationer
 clubbing
 cadmean
-colopexy
+colopexy 1
 colopexia
 colopexotomy
 colophene
