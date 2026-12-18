@@ -3711,7 +3711,7 @@ digitoxin
 decompensation 1
 duckweed
 dehumanization 1
-draftswomanship
+draftswomanship 1
 diallers
 distrustingly 2
 dehumidified
