@@ -13933,7 +13933,7 @@ extorter 1
 ectoderm
 eburnated
 electee 1
-epimerizing
+epimerizing 1
 exorcized 1
 errordump
 emigrative
