@@ -17146,7 +17146,7 @@ alodian
 anastasimos
 amnigenia
 autocycle 1
-apokrea
+apokrea 1
 assurge 2
 authenticly
 androecia
