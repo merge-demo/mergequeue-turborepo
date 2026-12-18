@@ -12892,7 +12892,7 @@ egoism
 endsheet
 emprizes
 excommunicating 1
-elvish 1
+elvish 2
 eserines
 extorting 2
 erastus 1
