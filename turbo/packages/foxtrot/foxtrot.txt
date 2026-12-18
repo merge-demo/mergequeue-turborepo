@@ -4469,7 +4469,7 @@ factorize
 furthermost 1
 fleshing
 foreloop
-fishspear
+fishspear 1
 fantocine
 fluffier 1
 fountainwise
@@ -9671,7 +9671,7 @@ freith
 foamingly
 feoffor
 frankensteins
-faying
+faying 1
 foeship
 fremontodendron
 fidging
