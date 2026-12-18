@@ -7655,7 +7655,7 @@ florences
 forspeak
 favourers
 forehoofs
-fewter
+fewter 1
 forehooves 1
 forpit 2
 fetidity

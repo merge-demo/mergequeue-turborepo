@@ -13695,7 +13695,7 @@ anethum
 aboriginal 1
 antivariolous
 anomalies 1
-anomaliped
+anomaliped 1
 afferent 1
 avatar
 anomalism
