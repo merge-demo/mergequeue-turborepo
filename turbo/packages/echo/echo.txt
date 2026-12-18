@@ -1211,7 +1211,7 @@ epimorphosis
 excerptive 1
 educible
 eucryphiaceous 1
-episcias
+episcias 1
 epimeric
 encyclopedically
 eductors 1
@@ -13933,7 +13933,7 @@ extorter 1
 ectoderm
 eburnated
 electee 1
-epimerizing
+epimerizing 1
 exorcized 1
 errordump
 emigrative
