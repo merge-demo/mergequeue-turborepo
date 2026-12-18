@@ -17117,7 +17117,7 @@ coadmitted
 caner
 coadnate
 chloronaphthalene
-conspicuousness
+conspicuousness 1
 coadsorbent 1
 coprophobic
 caddisfly 1
