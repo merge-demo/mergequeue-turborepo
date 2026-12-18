@@ -5314,7 +5314,7 @@ equivocalities 1
 eradicators
 egeran
 emmeniopathy
-endoscopies
+endoscopies 1
 eringoes
 epipodia 1
 epicycles
