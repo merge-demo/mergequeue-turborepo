@@ -6732,7 +6732,7 @@ demultiplex
 daeva 1
 dolichocephal
 drafts 1
-detachments
+detachments 1
 dahlias
 desinence
 desinent
