@@ -5665,7 +5665,7 @@ enfree
 exordiums
 exposable 1
 eligibly
-erysiphaceae
+erysiphaceae 1
 ectocelic 1
 extranatural
 everbearing
