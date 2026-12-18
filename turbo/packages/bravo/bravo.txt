@@ -6372,7 +6372,7 @@ badinerie
 biblic
 billbroking 1
 barrer
-butment
+butment 1
 baratte
 benzanthracene
 boxboard 1
