@@ -8926,7 +8926,7 @@ debitrix
 discursively
 dioptrometry 1
 drifter
-dimethoxymethane 1
+dimethoxymethane 2
 dom
 duellize
 desirably
