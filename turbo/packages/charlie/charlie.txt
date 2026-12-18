@@ -9481,7 +9481,7 @@ checkerbelly
 centrolepidaceous
 checkerbellies
 caffiso
-checkerberry
+checkerberry 1
 checkerberries
 checkerbloom
 calyciform
