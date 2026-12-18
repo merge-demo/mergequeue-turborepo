@@ -4739,7 +4739,7 @@ gizzern
 glycogenize
 gjedost 1
 gastropleuritis 1
-gyniatrics
+gyniatrics 1
 gravedo
 gonytheca
 geisa 1

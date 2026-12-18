@@ -2266,7 +2266,7 @@ fimble 2
 flatulence
 firebombed
 forshape
-flavones
+flavones 1
 finlandization 3
 filamentiferous
 fantails
