@@ -15744,7 +15744,7 @@ antiperistatic
 acridines
 antiperspirant 1
 agileness 1
-antiperspirants
+antiperspirants 1
 acronycal 1
 anterolaterally
 atremble
