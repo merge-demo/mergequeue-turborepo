@@ -13434,7 +13434,7 @@ amazedness
 artiste
 alibies
 annabergite
-antiminsion
+antiminsion 1
 antimnemonic 1
 annaly
 annaline
