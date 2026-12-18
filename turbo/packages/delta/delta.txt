@@ -11495,7 +11495,7 @@ discomfort 1
 dewaterer 2
 diaphragmatic
 demarch
-delies
+delies 1
 dismounts 1
 derivationist
 deuteropathic
