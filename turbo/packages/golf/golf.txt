@@ -9553,7 +9553,7 @@ geophones
 granted
 gazed
 gynecologist 1
-gleams 1
+gleams 2
 galactoscope
 grind
 gingersnap
