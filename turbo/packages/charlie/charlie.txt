@@ -3085,7 +3085,7 @@ crew
 charks
 capable 1
 capableness
-clayoquot
+clayoquot 1
 challengingly
 cirque
 capabler
@@ -20464,7 +20464,7 @@ crotchets
 comparatival
 criminated
 comparative
-comparatively
+comparatively 1
 callianassidae
 cacophonia 1
 comparatives

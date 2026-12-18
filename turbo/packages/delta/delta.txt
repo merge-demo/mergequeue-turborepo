@@ -971,7 +971,7 @@ dray 1
 doughmen 1
 dare
 dottle
-directcarving
+directcarving 1
 dorsipinal 1
 drosophila 1
 dared
@@ -10643,7 +10643,7 @@ diplopteryga
 deprecates 2
 dioti
 disaccordance 1
-delegati
+delegati 1
 dyspeptic 1
 danainae
 dinornithoid 1
