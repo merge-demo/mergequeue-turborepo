@@ -10294,7 +10294,7 @@ amelanchier
 archical 1
 androgyn
 avarice
-argus
+argus 1
 auxoblast
 amelcorn
 alchemister 1
