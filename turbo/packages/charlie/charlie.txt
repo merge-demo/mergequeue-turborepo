@@ -16627,7 +16627,7 @@ closer
 chlorophyllose
 chrysler
 checkerwise
-closers
+closers 1
 closes
 closeting
 crampit 1
