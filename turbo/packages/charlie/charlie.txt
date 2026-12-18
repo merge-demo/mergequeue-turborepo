@@ -21527,7 +21527,7 @@ concretionary
 concretist
 concretive
 concretively
-concretized
+concretized 1
 cardsharping
 comblike
 concretor
