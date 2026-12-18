@@ -4661,7 +4661,7 @@ fragrantly 2
 foreby
 fructescence 1
 fibroreticulate
-fortitudes
+fortitudes 1
 fixer
 freshhearted
 fixidity 1
