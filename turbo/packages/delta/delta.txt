@@ -9195,7 +9195,7 @@ disdainly 1
 diehards 1
 dieyerie
 disguiser
-dentinoma
+dentinoma 1
 dieing
 dagged
 dramshops
