@@ -5515,7 +5515,7 @@ deperdit
 disentrancing 1
 duffel
 determiners
-discussive
+discussive 1
 dictyosiphonaceae
 dedecoration
 deprisure 1

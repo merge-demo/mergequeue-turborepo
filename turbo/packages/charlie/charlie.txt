@@ -15255,7 +15255,7 @@ clamour
 concuss
 contune 2
 cordant
-copalchi
+copalchi 1
 collembolan
 clamourist
 coadmired
