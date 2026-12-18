@@ -6681,7 +6681,7 @@ gastronephritis
 gonidic
 genes 1
 gauges 1
-gametangia 1
+gametangia 2
 gyrostats
 glomerate 1
 globulimeter
