@@ -7529,7 +7529,7 @@ cervices
 caliology
 cyclanthaceae
 chuncho
-cereals
+cereals 1
 coached
 chariotry
 counterindoctrination
