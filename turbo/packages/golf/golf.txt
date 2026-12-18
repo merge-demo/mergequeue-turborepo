@@ -275,7 +275,7 @@ gumminess
 grapta
 graziery 1
 geoplagiotropism
-grenada 1
+grenada 2
 gnomon
 glauconiferous
 glomeroporphyritic
