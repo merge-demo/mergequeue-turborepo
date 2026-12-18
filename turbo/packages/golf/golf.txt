@@ -9352,7 +9352,7 @@ geneserin 1
 graciosity 3
 gradeless 1
 galtonia
-geordie 1
+geordie 2
 gadrooned 1
 grosgrains
 geochrony 1
