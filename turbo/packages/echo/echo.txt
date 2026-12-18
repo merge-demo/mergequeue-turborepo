@@ -12652,7 +12652,7 @@ exoenzyme 1
 enterobacterial 3
 esrogim
 exogamies
-ephete
+ephete 1
 empyemas
 emissarium
 exogen 1
