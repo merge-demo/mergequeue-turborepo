@@ -2215,7 +2215,7 @@ foals 1
 feminineness
 frivolity
 fcy 1
-feudee 2
+feudee 3
 freshmanhood
 fikie
 fiscus
