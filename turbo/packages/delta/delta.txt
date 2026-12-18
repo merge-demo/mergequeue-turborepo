@@ -4185,7 +4185,7 @@ deltalike
 downcry
 diluvial
 disacknowledge
-deltas
+deltas 1
 dukeling 1
 dook
 desipiency
