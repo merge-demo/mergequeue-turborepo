@@ -790,7 +790,7 @@ endosulfan
 earthmaking 1
 exodus
 epeira 1
-egyptians
+egyptians 1
 eurytopic
 encephalography 1
 enter
