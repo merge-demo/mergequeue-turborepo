@@ -308,7 +308,7 @@ flexuosity 1
 fraternation 1
 fillagree
 feints
-feint
+feint 1
 frenchize 2
 fostell
 finagles
