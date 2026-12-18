@@ -10660,7 +10660,7 @@ chimes
 chymes 1
 caseoses 2
 covering
-ctenophorous
+ctenophorous 1
 coprolite
 compassless
 chymia
