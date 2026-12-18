@@ -10168,7 +10168,7 @@ exertion 1
 endodermis 1
 expressness
 endocarpoid 1
-elenctical 1
+elenctical 2
 elodeaceae
 epistolet 2
 emerant
