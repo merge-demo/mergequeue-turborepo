@@ -12359,7 +12359,7 @@ autotoxicity
 argentum
 ambay
 amiranha
-andamenta 1
+andamenta 2
 allopatric
 andantino
 almicore
