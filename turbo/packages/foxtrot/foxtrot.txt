@@ -8396,7 +8396,7 @@ formalist 1
 fallibilist
 foreboded
 floweriness 1
-forpine
+forpine 1
 freethink
 fictitiously
 felonsetter
