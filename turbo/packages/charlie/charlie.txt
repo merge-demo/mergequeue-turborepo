@@ -6383,7 +6383,7 @@ couve 1
 cerebromedullary 1
 calcareosiliceous
 coulterneb
-copsing
+copsing 1
 compurgatorial
 collocationable 2
 cautioner
