@@ -10615,7 +10615,7 @@ gloomiest
 gunpower 3
 gasping
 gentled
-gimmickry 1
+gimmickry 2
 gunshop
 gulches 1
 gunsmithing
