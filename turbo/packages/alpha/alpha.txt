@@ -6834,7 +6834,7 @@ airlift
 aerobics
 airlifting 1
 abiologically
-airlifts
+airlifts 1
 antiparliamentary
 adjectival
 airline
