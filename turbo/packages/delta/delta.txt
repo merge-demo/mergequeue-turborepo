@@ -2226,7 +2226,7 @@ dinoflagellatae
 dungeonlike 1
 drummed
 diapyetic
-deceiving
+deceiving 1
 definitized
 defuzes
 domineerer
