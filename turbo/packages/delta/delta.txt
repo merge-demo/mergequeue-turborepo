@@ -6100,7 +6100,7 @@ derelicts
 demast
 droshkies
 dolours
-decrepitness 1
+decrepitness 2
 derestrict
 drumwood
 disputations
