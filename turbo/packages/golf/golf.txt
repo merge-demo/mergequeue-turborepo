@@ -8966,7 +8966,7 @@ griffaun
 glamorization
 glumaceae
 glagah
-gargarism 1
+gargarism 2
 grantedly 2
 griffonage 1
 gynandry
@@ -10837,7 +10837,7 @@ guemul
 guttar 1
 guaiacum 2
 grudgefully
-germanistic
+germanistic 1
 gentilize
 guzul 2
 genotypical
