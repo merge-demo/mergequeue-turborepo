@@ -4460,7 +4460,7 @@ footstool 1
 fishskin 2
 formidable
 frouzier
-frankenia
+frankenia 1
 flattercap
 fermal 1
 fishberry
