@@ -5384,7 +5384,7 @@ glyptodontoid
 glebae
 ghostwrites 1
 galactophlebitis
-griphosaurus 1
+griphosaurus 2
 gephyrean 1
 golaseccan
 gingivitis
