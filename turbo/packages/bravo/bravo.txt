@@ -8295,7 +8295,7 @@ bergschrund
 bekilted 1
 bifurcation
 benzophenone 2
-bourgeoise
+bourgeoise 1
 basketry
 biga
 battological 1
