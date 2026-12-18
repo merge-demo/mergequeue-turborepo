@@ -5416,7 +5416,7 @@ floatless
 foisonless 2
 fabian
 fiftypenny 1
-forefigure 1
+forefigure 2
 furor
 flurt 1
 fittingness 1
