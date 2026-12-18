@@ -8094,7 +8094,7 @@ epiploitis
 enthuse
 epiprecoracoid
 extrude 2
-elegant
+elegant 1
 epipterous
 epipubis 1
 erminois 1
