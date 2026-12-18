@@ -6542,7 +6542,7 @@ gimmerpet 2
 groyne 1
 ghostwrite
 gingivolabial 1
-gabbing
+gabbing 1
 guttiferal 1
 gruis 1
 geldesprung
