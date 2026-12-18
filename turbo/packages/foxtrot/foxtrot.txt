@@ -9280,7 +9280,7 @@ finnicky
 fatback 1
 formicicide
 fromages
-fluxility 1
+fluxility 2
 francolite
 fro
 forlain
