@@ -6436,7 +6436,7 @@ gastraead 1
 galactogogue 1
 guarded
 guanare
-gump
+gump 1
 gangrenate 1
 gapeworms
 gurry
