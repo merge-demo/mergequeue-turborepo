@@ -10057,7 +10057,7 @@ cheselip
 coxocerite
 cyclogram
 cheskey 1
-campine
+campine 1
 connature
 cheslep
 crestings 1
