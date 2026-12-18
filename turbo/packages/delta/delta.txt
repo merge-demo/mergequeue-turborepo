@@ -17812,7 +17812,7 @@ dragging
 duckmeat 1
 duckpin
 diabolarch
-dower
+dower 1
 dermatological
 demographies
 descendants
