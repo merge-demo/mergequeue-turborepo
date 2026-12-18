@@ -5392,7 +5392,7 @@ barodynamic 1
 barbarisation 2
 burly 1
 broomshank
-birne
+birne 1
 begrett
 begrim 1
 blithesome 3
