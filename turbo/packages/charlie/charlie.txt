@@ -17946,7 +17946,7 @@ cubicle
 cookshack
 colics
 cecum
-coelenterate
+coelenterate 1
 canoodler
 catharses
 crotin 1
