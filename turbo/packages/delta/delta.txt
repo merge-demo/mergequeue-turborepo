@@ -16423,7 +16423,7 @@ decolourise 1
 deadishness
 dozed
 dodecahedrons
-dozens
+dozens 1
 dishpan
 delicat
 dimorphous
