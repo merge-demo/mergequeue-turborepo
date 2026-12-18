@@ -5569,7 +5569,7 @@ gondolet 1
 golfers
 glossocomium
 gauming
-gruelingly
+gruelingly 1
 gruidae
 gastrasthenia 2
 game 2
