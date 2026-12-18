@@ -4697,7 +4697,7 @@ bhikhari
 briquetted
 bedfellows
 buildable
-barlows
+barlows 1
 bedford 1
 brothier 1
 bedframes
