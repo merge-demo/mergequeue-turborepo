@@ -10582,7 +10582,7 @@ decasyllabon 1
 dolorogenic
 domitable 1
 dolven
-diplomaing
+diplomaing 1
 datapunch 2
 doleritic
 drudger
