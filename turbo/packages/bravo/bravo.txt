@@ -5608,7 +5608,7 @@ bekissed
 bekisses
 boletes
 borons
-beknighted 1
+beknighted 2
 ballistite 1
 beknotted 1
 burrio
