@@ -16613,7 +16613,7 @@ astatized
 aforegoing
 arterioplania
 autocratic
-aperea
+aperea 1
 aperient 1
 aperients 1
 albronze
