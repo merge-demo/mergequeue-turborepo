@@ -26703,7 +26703,7 @@ cyanosed
 counterannouncement 1
 counterarch
 compulsative
-chende
+chende 1
 cloisters 1
 counterassociation
 cammock
