@@ -1038,7 +1038,7 @@ geologer
 ginnle
 gastroenteralgia
 gloriette
-galvanoscopy
+galvanoscopy 1
 geodist 2
 grasp
 golp
