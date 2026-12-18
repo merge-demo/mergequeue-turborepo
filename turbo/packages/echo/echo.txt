@@ -13345,7 +13345,7 @@ epicotyleal
 encyclopaedias
 ethicist
 extortionately
-enlength
+enlength 1
 embog
 engrasp 1
 enfonce 1
