@@ -10932,7 +10932,7 @@ equability
 eggnogs
 eggbeater
 epipelagic 1
-ends
+ends 1
 ecbolic 1
 eupnoea 1
 emboweler
