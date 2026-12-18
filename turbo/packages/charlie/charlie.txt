@@ -31357,7 +31357,7 @@ curiae 1
 cobwebbing 1
 curiage
 calcisponge
-curialist
+curialist 1
 cabalas 1
 changed
 curialistic
