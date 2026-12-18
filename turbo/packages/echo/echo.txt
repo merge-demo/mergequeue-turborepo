@@ -5048,7 +5048,7 @@ emphaticalness 1
 ectoproct
 endmost
 enrage
-enamellar
+enamellar 1
 exemplum 1
 eyelid
 endoaortitis
