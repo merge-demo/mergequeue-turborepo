@@ -3867,7 +3867,7 @@ emesis
 entrapment 1
 easiness
 exemplarily
-effeminacy
+effeminacy 1
 exallotriote 1
 euryclea 1
 emyde
