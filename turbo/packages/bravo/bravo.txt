@@ -6564,7 +6564,7 @@ berakah
 bosnisch 2
 bewelcome 2
 bavarois
-blameable
+blameable 1
 bilsted 1
 backplanes
 bagel
