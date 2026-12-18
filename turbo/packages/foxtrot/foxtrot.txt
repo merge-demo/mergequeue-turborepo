@@ -11164,7 +11164,7 @@ fingerhold 1
 feodaries 1
 funeralize
 footnoted
-ferulae
+ferulae 1
 featurally
 flowerbed
 flintwork 2
