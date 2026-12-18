@@ -2718,7 +2718,7 @@ electrotype
 entosphenoid 1
 enolase
 earwigged 1
-eightyfold
+eightyfold 1
 esquamulose 1
 evaporated
 electrolytical
