@@ -3614,7 +3614,7 @@ degradement 1
 dozing
 depsid
 disrupt
-deuterostomatous 1
+deuterostomatous 2
 discalced
 denigrate
 dropworts 1
