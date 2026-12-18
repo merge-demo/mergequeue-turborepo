@@ -9125,7 +9125,7 @@ erythrosiderite 1
 eerinesses
 exosporous
 egoistically
-exacerbescent
+exacerbescent 1
 endocarpic 1
 eriglossa
 ephemeras
