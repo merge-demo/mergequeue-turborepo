@@ -15375,7 +15375,7 @@ diobolon
 deciliters
 difformity
 disconducive
-dikaryotic
+dikaryotic 1
 disencumbrance
 domett
 demicivilized
