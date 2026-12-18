@@ -10232,7 +10232,7 @@ gematria
 gonophorous
 gastroptosis 1
 grape
-gossypin
+gossypin 1
 granjeno
 graminivore
 glycogenase

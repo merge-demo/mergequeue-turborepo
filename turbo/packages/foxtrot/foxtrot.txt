@@ -2701,7 +2701,7 @@ figpecker
 fantasts
 fiefs 1
 farcicalness
-fimbriated
+fimbriated 1
 fusain
 frigged 1
 fleuronne 1
