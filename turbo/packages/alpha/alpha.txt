@@ -10212,7 +10212,7 @@ anthropogenic
 analphabetism
 avo
 acmaesthesia 1
-amburbial
+amburbial 1
 anxiolytic 2
 aughtlins
 ambury
