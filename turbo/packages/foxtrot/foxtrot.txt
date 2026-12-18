@@ -1210,7 +1210,7 @@ finochio
 figury
 fash 2
 friborgh
-fasherie
+fasherie 1
 fusilier
 foolishness
 fashing 1
