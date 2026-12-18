@@ -1605,7 +1605,7 @@ gingili
 gametogenesis
 giblet
 gastralgia 1
-gastreas
+gastreas 1
 gramper 1
 glaucosuria
 gyrinid
