@@ -11364,7 +11364,7 @@ fannies 1
 fenagler
 ferlied 1
 flustrine
-fuchsin
+fuchsin 1
 forfended
 furmenty
 faintly
