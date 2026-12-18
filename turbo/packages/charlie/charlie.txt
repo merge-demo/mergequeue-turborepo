@@ -15502,7 +15502,7 @@ classable
 coplanarity
 classbook
 conquinine
-classed 1
+classed 2
 cyclicism
 classers
 classfellow
