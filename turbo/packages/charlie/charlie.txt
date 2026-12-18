@@ -7561,7 +7561,7 @@ carus
 corrugating
 cooked 1
 citrulline
-chondric
+chondric 1
 corydaline
 cerebrifugal 1
 cartoonists
