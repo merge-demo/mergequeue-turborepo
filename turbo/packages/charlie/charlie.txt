@@ -13223,7 +13223,7 @@ coadapt 1
 cyclohexadienyl
 cashoos
 crossrow 1
-cyclohexanol
+cyclohexanol 1
 crass
 cyclohexanone
 cyclohexyl
