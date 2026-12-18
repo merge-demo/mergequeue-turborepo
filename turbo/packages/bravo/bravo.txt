@@ -10056,7 +10056,7 @@ baroscopical
 bargainor 1
 biverb
 beblear 1
-bedfast
+bedfast 1
 breeched
 bossism 1
 bivocalized
