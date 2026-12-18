@@ -9084,7 +9084,7 @@ controversional
 charruas 1
 combinative 1
 cloamer
-charshaf
+charshaf 1
 charsingha 2
 container
 chartable
