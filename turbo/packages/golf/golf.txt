@@ -6432,7 +6432,7 @@ grandisonianism 1
 glossopodium
 garrupa
 gannister
-gastraead 1
+gastraead 2
 galactogogue 1
 guarded
 guanare
