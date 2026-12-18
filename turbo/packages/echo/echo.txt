@@ -4270,7 +4270,7 @@ esotrope
 echoless
 excruciatingly 1
 etymologist
-erysibe
+erysibe 1
 earjewel
 encephaloscopy
 emulsions
