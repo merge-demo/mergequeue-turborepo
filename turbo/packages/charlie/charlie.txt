@@ -9051,7 +9051,7 @@ cardplayer
 coleophora
 charophyta 1
 courantes
-cannily
+cannily 1
 cabala
 charoses
 charoseth 1
