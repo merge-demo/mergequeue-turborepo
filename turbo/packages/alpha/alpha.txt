@@ -23031,7 +23031,7 @@ attachableness
 apocamphoric 1
 attaches
 ascitan 1
-amebas
+amebas 1
 aftership
 attacheship
 administrating
