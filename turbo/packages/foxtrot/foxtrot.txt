@@ -2639,7 +2639,7 @@ feedings
 fainaigue
 froufrou
 flickering 1
-foxfishes
+foxfishes 1
 fifty 2
 frostbow 1
 fetish
