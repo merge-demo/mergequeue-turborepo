@@ -502,7 +502,7 @@ dalibarda
 dismantler
 dalle
 diamylene
-desmotropic 1
+desmotropic 2
 dividing
 dalliances 1
 dallied
