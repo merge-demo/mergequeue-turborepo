@@ -11579,7 +11579,7 @@ faucet
 fluoric 1
 feu
 feuing
-fluctigerous
+fluctigerous 1
 fusillading
 feuage 2
 furzechat
