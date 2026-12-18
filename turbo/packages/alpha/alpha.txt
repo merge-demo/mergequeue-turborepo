@@ -9439,7 +9439,7 @@ adverts
 alsike 1
 actinolite
 amidofluoride
-aspersoir
+aspersoir 1
 arbitrage 1
 avoir
 alsmekill
@@ -25013,7 +25013,7 @@ argid
 apama
 awing
 adephagous
-antiprohibitionist
+antiprohibitionist 1
 arusha
 awiwi
 alimentative
