@@ -10832,7 +10832,7 @@ grayhead
 gyrofrequency
 gasteralgia
 genethlialogical 2
-gyrograph
+gyrograph 1
 guemul
 guttar 1
 guaiacum 2
