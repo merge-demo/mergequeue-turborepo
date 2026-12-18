@@ -1355,7 +1355,7 @@ endoskeletal 2
 essentialness
 exomis 1
 evasional
-ebcdic
+ebcdic 1
 excludability
 earlocks
 emarginula
