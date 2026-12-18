@@ -10717,7 +10717,7 @@ exedra 2
 elicitory
 etherializing 1
 equiformal 1
-egriot
+egriot 1
 eulachan 1
 ensulphur
 embedder
