@@ -12713,7 +12713,7 @@ chugged
 chuggers
 ceylonese
 chugging 1
-centilitre
+centilitre 1
 chuje
 ciceronically 1
 clockmaker
