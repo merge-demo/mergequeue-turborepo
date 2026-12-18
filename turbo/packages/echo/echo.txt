@@ -9902,7 +9902,7 @@ extrinsication
 exilian
 elongative 1
 earmarks
-estimations
+estimations 1
 eprosy 1
 exhaustively
 envelopers 1
