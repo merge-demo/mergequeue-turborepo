@@ -9122,7 +9122,7 @@ glaceed
 garapata 1
 geogonic 2
 gouldian
-glauconitization
+glauconitization 1
 gripgrass
 grouchily
 grantsman 1
