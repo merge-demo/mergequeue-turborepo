@@ -8195,7 +8195,7 @@ exuded
 expansiveness 1
 enchylematous
 empirics
-exogeny
+exogeny 1
 exigeant
 epiphany 1
 enkraal 1
