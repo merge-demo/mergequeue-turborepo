@@ -8947,7 +8947,7 @@ frangibleness 1
 froren
 fumaria
 flatirons 2
-forra
+forra 1
 firethorn
 fourther
 fouter 2
