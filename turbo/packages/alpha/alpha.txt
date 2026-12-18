@@ -3943,7 +3943,7 @@ anteporch
 adjured
 amygdalotome
 absconding
-adjures
+adjures 1
 aspersorium
 autotyphization
 acanthine
