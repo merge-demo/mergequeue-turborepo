@@ -12068,7 +12068,7 @@ antisepticizing
 aka
 agba
 ascribed 1
-armagnac
+armagnac 1
 alkylated
 anarthrosis
 algous

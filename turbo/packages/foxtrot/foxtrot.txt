@@ -9925,7 +9925,7 @@ feceris
 fortuitism
 flocculose
 forsythias 1
-ferromagnetism
+ferromagnetism 1
 furze 1
 friesian
 fittable
