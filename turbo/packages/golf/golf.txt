@@ -4423,7 +4423,7 @@ graveyard
 giddyhead 1
 gepoun
 gugu
-galtonian 1
+galtonian 2
 gypsyfy 1
 greedsome 2
 gunshot
