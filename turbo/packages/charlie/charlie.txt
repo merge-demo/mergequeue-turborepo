@@ -18138,7 +18138,7 @@ condylarth
 calendry 1
 crowdweed
 cutbacks
-coercers
+coercers 1
 coercible
 coercionary
 coercitive
