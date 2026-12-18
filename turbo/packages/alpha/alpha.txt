@@ -5342,7 +5342,7 @@ affrayers
 affraying 2
 affrays 1
 admeasured
-affranchise
+affranchise 1
 automen
 adiadokokinesi
 acanthous
