@@ -10422,7 +10422,7 @@ engraved 1
 enstatitite 1
 estruation 1
 etymologization 1
-edentalous
+edentalous 1
 eurypteroid
 eviscerated
 eloinment
