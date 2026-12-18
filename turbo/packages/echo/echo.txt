@@ -6852,7 +6852,7 @@ extramarginal
 ey
 entomophila
 entomophobia
-ensue
+ensue 1
 earwaxes 1
 esthesiography 1
 embarked 1
