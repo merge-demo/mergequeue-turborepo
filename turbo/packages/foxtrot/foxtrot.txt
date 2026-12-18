@@ -3630,7 +3630,7 @@ floatsman
 froglets
 figurate 1
 forebitter
-facticide 1
+facticide 2
 fretsaws 1
 footwarmers 2
 filigrained
