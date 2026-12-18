@@ -14447,7 +14447,7 @@ diversisporous 1
 deindividuate
 doctus
 datedness
-depreciatory
+depreciatory 1
 douma
 demeter
 diversory
