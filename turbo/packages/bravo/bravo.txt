@@ -9696,7 +9696,7 @@ biol
 bishopstool
 bishopweed
 bobbinets
-bathochromic
+bathochromic 1
 bestir
 benison
 barterers
@@ -10812,7 +10812,7 @@ brags 1
 blennosis 1
 bureaucracy
 beethovenish
-bolectioned 1
+bolectioned 2
 brassie
 bridgings 1
 beavered 1
