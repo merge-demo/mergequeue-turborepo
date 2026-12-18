@@ -21895,7 +21895,7 @@ chiasm 1
 conferruminate
 catslide
 checkstrap
-classificational
+classificational 1
 congregate
 corpusculated
 chamberwoman
