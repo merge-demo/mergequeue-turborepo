@@ -245,7 +245,7 @@ absorptiometric
 abbott
 adenomyxoma
 actable
-aselline
+aselline 1
 apostate
 abraded
 acantholysis
