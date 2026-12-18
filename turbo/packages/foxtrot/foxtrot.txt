@@ -6806,7 +6806,7 @@ favoringly
 favourableness 2
 facemaking 2
 friarhood 3
-fistiness 1
+fistiness 2
 floridities
 foozler
 fraudulency
