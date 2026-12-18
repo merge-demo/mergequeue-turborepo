@@ -6678,7 +6678,7 @@ elongations 1
 enterprize 1
 egestion 2
 earlish 1
-epee
+epee 1
 expertising 2
 entosclerite
 eulogiser 2
