@@ -3411,7 +3411,7 @@ goldenrod
 gers
 gliffs 1
 gershonite
-grandiosely 1
+grandiosely 2
 gertie 1
 geggery
 glamourize
