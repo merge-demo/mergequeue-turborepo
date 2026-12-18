@@ -16644,7 +16644,7 @@ aurally
 apocarpies
 arcking
 adventures
-autoelevation
+autoelevation 1
 apertural
 affrighter
 antichorus
