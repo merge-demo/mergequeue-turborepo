@@ -1382,7 +1382,7 @@ gorb
 gastrostegal
 gravitometer
 garnetter
-glyconeogenetic
+glyconeogenetic 1
 guttular 1
 governs 3
 ganodonta 1
