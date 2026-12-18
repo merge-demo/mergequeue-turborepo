@@ -2232,7 +2232,7 @@ bodword 1
 blockade
 benzophthalazine
 bostonite
-bedrivelled
+bedrivelled 1
 barauna
 barba
 bayards 1
