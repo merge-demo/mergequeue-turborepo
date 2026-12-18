@@ -7703,7 +7703,7 @@ albumenize 1
 aquilino
 alcoholometric
 antitaxation 1
-alcohols
+alcohols 1
 ambitionlessly 1
 alcor
 apostolicism
@@ -10566,7 +10566,7 @@ aromatites
 abusing
 articled 1
 allantoidea 1
-ascomycetous
+ascomycetous 1
 amidol
 aping 1
 atheling
