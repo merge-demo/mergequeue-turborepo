@@ -6630,7 +6630,7 @@ gong 1
 gekkota 1
 gild
 gynodioeciously
-gunsman
+gunsman 1
 gaufferer 1
 glitters
 garmentless
