@@ -24402,7 +24402,7 @@ altruistic
 autosomal 2
 alopecic
 arbalo
-autosomes
+autosomes 1
 appalls
 astoundable 1
 aani
