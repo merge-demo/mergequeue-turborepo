@@ -5330,7 +5330,7 @@ albedograph 1
 afforce
 atheisticalness
 alkines
-affordable 1
+affordable 2
 argoletier
 attestation
 afforesting
