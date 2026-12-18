@@ -6069,7 +6069,7 @@ accouters 1
 alphecca
 acridone 1
 agitant
-agitate
+agitate 1
 agitated
 agitational
 aftosa
