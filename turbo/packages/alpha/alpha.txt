@@ -21514,7 +21514,7 @@ aspersive
 anguillulidae
 abirritant
 adephaga
-assertorical
+assertorical 1
 allagophyllous
 anderun 1
 aspersively
