@@ -11176,7 +11176,7 @@ fungia 1
 fades 1
 fungicide
 fremdness 3
-folly
+folly 1
 fungian
 felspar
 fideists 1
