@@ -7260,7 +7260,7 @@ fourteenfold
 flubdubbery 1
 furled
 forelock
-farreation
+farreation 1
 fistical
 fopperies 1
 famille
