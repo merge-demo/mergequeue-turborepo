@@ -6878,7 +6878,7 @@ greekdom 1
 gametophobia 1
 grandmama
 gristhorbia 1
-gunpapers
+gunpapers 1
 gruffest
 grimness
 grandeval
