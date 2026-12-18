@@ -9498,7 +9498,7 @@ grimp 1
 giftbook
 gymnosporous
 granting
-guiltiness
+guiltiness 1
 gentilitious
 graals
 glutinize
