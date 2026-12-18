@@ -2232,7 +2232,7 @@ bodword 1
 blockade
 benzophthalazine
 bostonite
-bedrivelled
+bedrivelled 1
 barauna
 barba
 bayards 1
@@ -5085,7 +5085,7 @@ blazoned
 bloodthirst
 befamilied 1
 biogeography
-bibracteolate 1
+bibracteolate 2
 bewith
 befeather
 becoming
