@@ -7257,7 +7257,7 @@ eosate
 endurableness
 effigial 1
 eosinic 1
-ergatogynous
+ergatogynous 1
 enolizable
 endothorax
 eosinoblast
