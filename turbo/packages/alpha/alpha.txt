@@ -19422,7 +19422,7 @@ advertisee
 astrolog 1
 argentine
 argentineans
-argentinian
+argentinian 1
 argention
 axonophorous
 apish
