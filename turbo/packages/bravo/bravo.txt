@@ -3383,7 +3383,7 @@ baraithas
 beltine
 banus 1
 bayberries
-breast
+breast 1
 blowfish 1
 bellote
 buoyant 1
