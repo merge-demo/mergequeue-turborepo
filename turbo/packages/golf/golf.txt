@@ -8231,7 +8231,7 @@ grammarians 1
 gimp 1
 gospel
 ginglyform 1
-giardiasis
+giardiasis 1
 gre
 garamond
 gaseosity
