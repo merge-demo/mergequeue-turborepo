@@ -3555,7 +3555,7 @@ enfoeffment 1
 eiders
 exothermic
 exanthematous 1
-ergographic
+ergographic 1
 entozoon
 epithecial 1
 ethanamide 1
