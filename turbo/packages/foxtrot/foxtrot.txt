@@ -6633,7 +6633,7 @@ flores
 fogdogs 3
 frippery 1
 fairways
-fraileros 1
+fraileros 2
 fogdom
 fogfruit 2
 fibrins 1
