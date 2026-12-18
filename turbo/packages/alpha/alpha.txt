@@ -24378,7 +24378,7 @@ antagonise
 autosight
 albuminuric
 autosymbolical
-airplaning
+airplaning 1
 archiereus
 antiquarianism
 anthracometer
