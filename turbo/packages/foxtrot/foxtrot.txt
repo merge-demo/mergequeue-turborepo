@@ -1228,7 +1228,7 @@ firmitude
 frigidity
 fenders 2
 flexural 1
-flinched
+flinched 1
 furious 1
 fatuities
 feodatory 1
