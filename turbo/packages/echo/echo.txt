@@ -3013,7 +3013,7 @@ eliphalet
 elbowroom
 excrementize
 endometrial
-eviscerate
+eviscerate 1
 eliquidate 2
 eudora
 extraclaustral 1
