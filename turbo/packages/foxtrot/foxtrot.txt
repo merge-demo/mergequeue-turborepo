@@ -1056,7 +1056,7 @@ flopper
 felspathose 1
 floricomous 1
 fringillidae
-foraging 2
+foraging 3
 fastigiately 2
 faro
 fluoridization
