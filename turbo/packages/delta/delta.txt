@@ -16324,7 +16324,7 @@ dedolency
 derelinquendi
 diarchy 1
 drubs
-duratives
+duratives 1
 dorothy 1
 daffled 1
 dials
