@@ -3857,7 +3857,7 @@ fcs
 fanglomerate
 figurings
 farleu 1
-fimbrillate
+fimbrillate 1
 fany
 fig
 fluorophosphate
