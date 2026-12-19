@@ -685,7 +685,7 @@ bungles
 bkpr
 backbitten
 boigid 1
-bacterized
+bacterized 1
 barefacedly
 brisk
 bullroarer
