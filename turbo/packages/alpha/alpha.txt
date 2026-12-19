@@ -15350,7 +15350,7 @@ antikings
 arachnoidal
 agenes
 anatherum 1
-akalimba
+akalimba 1
 anticonstitution
 anemoses 1
 antisabbatarian
