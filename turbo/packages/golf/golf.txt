@@ -9062,7 +9062,7 @@ gentlehood
 gasiform 1
 grinch
 grovellings 1
-goldwork 1
+goldwork 2
 geoid
 garotte
 governableness
