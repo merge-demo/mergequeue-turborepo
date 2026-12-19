@@ -3833,7 +3833,7 @@ dictature
 dissect 1
 disp
 dyscrasite 1
-deerdog 1
+deerdog 2
 demihogshead
 damone
 deityship 1
