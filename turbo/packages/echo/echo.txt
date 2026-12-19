@@ -12194,7 +12194,7 @@ excelse
 execratively
 egoistical
 excreter
-enragedness
+enragedness 1
 economised 1
 emoluments
 execrator
