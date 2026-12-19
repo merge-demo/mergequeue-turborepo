@@ -1907,7 +1907,7 @@ gerbillus 3
 germaniums
 groundable
 grails
-golland 2
+golland 3
 grelot
 gaudiest
 guhr 1

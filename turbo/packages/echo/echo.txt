@@ -2753,7 +2753,7 @@ excrescently 2
 ergastic
 eucatropine 1
 elegised
-elegising
+elegising 1
 epidemiography 1
 excuderunt
 elegized
