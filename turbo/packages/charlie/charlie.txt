@@ -8340,7 +8340,7 @@ chamacoco 1
 chamaebatia
 chamaecranial 1
 cogons 1
-corkir
+corkir 1
 chamaelirium 1
 chamaepericlymenum
 chamaephyte
