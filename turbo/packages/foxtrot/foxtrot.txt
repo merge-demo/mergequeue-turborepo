@@ -876,7 +876,7 @@ fibronuclear
 flakes
 flavicant
 foremarch
-forkman
+forkman 1
 fluorogenic 2
 fulicine 1
 formatively
