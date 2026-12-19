@@ -12880,7 +12880,7 @@ birthplace
 bg
 bangster
 bkpt
-burk 1
+burk 2
 barthian 2
 breastwise
 boong
