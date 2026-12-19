@@ -301,7 +301,7 @@ caciquism 1
 cacked
 collidine
 crumbing
-cackerel
+cackerel 1
 crinogenic
 counterend
 cacklers
