@@ -1713,7 +1713,7 @@ earpieces 1
 echolocate
 enterosyphilis 1
 embolon 1
-epidosite
+epidosite 1
 exomorphism
 employ
 epistilbite 2
