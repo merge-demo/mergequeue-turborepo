@@ -170,7 +170,7 @@ bombastic
 babudom 1
 butternut
 budgeting
-bustler
+bustler 1
 baburd 2
 bac
 bacca 1
