@@ -7113,7 +7113,7 @@ gore 1
 gordioid 1
 gearboxes
 gloggs
-gored
+gored 1
 gores
 gup
 goldenness

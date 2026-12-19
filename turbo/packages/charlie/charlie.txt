@@ -9037,7 +9037,7 @@ charmonium 1
 configurate
 charms
 charneco
-charnockite
+charnockite 1
 covarecan 1
 charnockites
 cathartes
