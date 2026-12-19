@@ -1699,7 +1699,7 @@ fearedness
 fluidizes 2
 fathometer
 frypan 1
-fellest
+fellest 1
 firesafety
 fieldmice
 fragmentation

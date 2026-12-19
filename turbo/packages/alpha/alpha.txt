@@ -15998,7 +15998,7 @@ acidification
 anaeroplasty
 astor
 antireducer
-amygdaloncus
+amygdaloncus 1
 acetones
 authoritative 1
 autotrophically 1
