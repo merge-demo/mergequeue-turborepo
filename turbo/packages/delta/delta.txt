@@ -18099,7 +18099,7 @@ denatures
 discourageable 1
 despisers
 dumby
-dumbing
+dumbing 1
 duplon
 deictically 1
 defatting 2

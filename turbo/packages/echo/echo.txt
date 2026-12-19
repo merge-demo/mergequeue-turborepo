@@ -10446,7 +10446,7 @@ endocortex
 emplume
 erstwhile
 etypic
-equiponderation
+equiponderation 1
 elytrtra 2
 effluviums
 ericius
