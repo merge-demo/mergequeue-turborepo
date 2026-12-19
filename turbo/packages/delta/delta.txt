@@ -665,7 +665,7 @@ damosel
 divorcement
 decapitalize
 damped 1
-desquamated
+desquamated 1
 dukely
 decard
 deafen
