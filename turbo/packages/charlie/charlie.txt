@@ -26328,7 +26328,7 @@ costraight
 cloudberries
 chasteness
 choleromania
-costs
+costs 1
 certifying
 caddices
 chevrone 1
