@@ -12337,7 +12337,7 @@ ethernet 1
 eschscholtzia
 estuate 1
 elric
-exertions
+exertions 1
 enurny 1
 eseptate
 equilobate 2
