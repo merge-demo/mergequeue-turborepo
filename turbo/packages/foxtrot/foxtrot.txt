@@ -2845,7 +2845,7 @@ fibrillose 1
 fortuity
 faeries
 forepreparation
-fetwa 1
+fetwa 2
 ferlies 1
 fetterlock 2
 foretype 1
