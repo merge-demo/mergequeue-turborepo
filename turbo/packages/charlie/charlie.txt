@@ -31384,7 +31384,7 @@ counterconquest
 chocked 1
 croutons
 curio 1
-curiolofic
+curiolofic 1
 culinarily
 chemotropic
 camoufleurs
