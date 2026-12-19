@@ -6723,7 +6723,7 @@ enthral 1
 eschewers 1
 enthralldom
 exurb
-eolithic
+eolithic 1
 enormously
 enveloping
 esterifies 1
