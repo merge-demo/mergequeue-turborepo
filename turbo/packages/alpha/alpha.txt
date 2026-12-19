@@ -7052,7 +7052,7 @@ avick
 aphyllous
 autoist 1
 aquench
-affinite
+affinite 1
 axolotl 1
 attiring
 akees
