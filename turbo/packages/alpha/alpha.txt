@@ -4941,7 +4941,7 @@ admonitioner
 antepalatal
 aerolitic
 aerological
-antepartum
+antepartum 1
 aeromancer 1
 anthonomus 1
 anselmian
