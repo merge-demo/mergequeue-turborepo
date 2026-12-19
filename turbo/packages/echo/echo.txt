@@ -7831,7 +7831,7 @@ espressivo 1
 entomotaxy
 exegetes
 epigonic 1
-expletive
+expletive 1
 excardination 1
 encrinoid 1
 exoascus
