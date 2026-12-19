@@ -13281,7 +13281,7 @@ aniseikonic
 anisic
 autosuggestible
 apriorism 1
-addossed
+addossed 1
 anisobranchiate
 assailant
 autocoid
