@@ -9916,7 +9916,7 @@ giddea 4
 gulleting
 gambir
 guardable 1
-gastroparalysis 1
+gastroparalysis 2
 greening
 gathered 1
 glanditerous
