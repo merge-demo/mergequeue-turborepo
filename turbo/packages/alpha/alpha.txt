@@ -3328,7 +3328,7 @@ archiprelatical
 apardon
 arrestors 1
 abiogenous
-aerology
+aerology 1
 adays 2
 adjustors 1
 agrestal

@@ -3010,7 +3010,7 @@ felstones 2
 friendlies
 fibbers
 fustin
-fiber
+fiber 1
 fiberizes
 fritillary
 frogginess
