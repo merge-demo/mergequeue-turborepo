@@ -3133,7 +3133,7 @@ exhorting
 elogium
 enthrallingly 1
 egohood 1
-eloigned
+eloigned 1
 eleometer 2
 euphonetic
 emissive 1
