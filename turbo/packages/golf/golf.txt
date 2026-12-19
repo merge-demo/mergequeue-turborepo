@@ -8703,7 +8703,7 @@ grubby 1
 glucosuric
 garrets 2
 games 1
-glom 1
+glom 2
 galeus 1
 gnathobase 1
 gobbin 1
