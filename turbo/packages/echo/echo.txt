@@ -9489,7 +9489,7 @@ exurge
 enghosted
 exequial
 excurved
-eupneas
+eupneas 1
 essayistic
 esca 1
 eulogia
