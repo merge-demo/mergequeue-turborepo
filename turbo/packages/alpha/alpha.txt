@@ -10639,7 +10639,7 @@ anamnesis
 aftershine 1
 acidifier
 aminated
-amygdule 2
+amygdule 3
 affirmative
 amigos
 appertaining
