@@ -18296,7 +18296,7 @@ adultlike
 arabism
 aquiculture
 arabist
-appreciator
+appreciator 1
 arabit
 appreciative
 acetometrical
