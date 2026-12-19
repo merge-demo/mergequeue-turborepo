@@ -4106,7 +4106,7 @@ generalissimos
 gustatorily
 gaitt 1
 gibleh 1
-gratewise
+gratewise 1
 gilding
 gypsum
 gouda

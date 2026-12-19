@@ -16237,7 +16237,7 @@ clinopinacoid
 cephalin
 chayaroot
 convector
-clinopodium
+clinopodium 1
 conterminous
 constrainment 1
 cosmopolitan
