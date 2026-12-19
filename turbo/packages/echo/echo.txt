@@ -8615,7 +8615,7 @@ equielliptical 1
 equigranular
 equilateral
 eriogonum
-equilibrant
+equilibrant 1
 extractively
 enframe 1
 europiums
