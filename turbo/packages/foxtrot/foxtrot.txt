@@ -3137,7 +3137,7 @@ frolicful
 fluxibleness 2
 fadedly 1
 filing
-foreright
+foreright 1
 fibrositis
 farreate
 ferrugo
