@@ -13994,7 +13994,7 @@ eyepoint 1
 equalising
 erythromania 1
 eisegetic
-encoignures
+encoignures 1
 embryo
 ecchymosis 1
 emboitement 1
