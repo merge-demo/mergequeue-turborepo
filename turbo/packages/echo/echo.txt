@@ -3606,7 +3606,7 @@ epitomically 1
 embows
 exanimate
 enculturate 2
-enclog
+enclog 1
 entamoeba
 enraptures
 encyclopaediac
