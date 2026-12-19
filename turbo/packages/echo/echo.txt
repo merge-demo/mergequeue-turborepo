@@ -3390,7 +3390,7 @@ espier 2
 enteropneustal
 estimator
 equivocally
-ebullate
+ebullate 1
 exacters 1
 eggplants
 exhibiter
