@@ -13354,7 +13354,7 @@ basilosaurus
 barometry
 both 2
 bradyphagia 1
-bothered
+bothered 1
 bester
 bothers
 beety
