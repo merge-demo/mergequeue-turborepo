@@ -24764,7 +24764,7 @@ alternators
 antistrike 1
 avidin
 abacot
-angioasthenia
+angioasthenia 1
 anaphylactogen
 aymara
 alexines 1

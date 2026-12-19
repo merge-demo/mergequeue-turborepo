@@ -6666,7 +6666,7 @@ flame
 felted
 fernery
 frescoists 2
-fighters 1
+fighters 2
 feast 1
 fellowships
 fogon 2
