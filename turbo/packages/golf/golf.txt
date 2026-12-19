@@ -9710,7 +9710,7 @@ greyhounds
 grocerwise
 greenhorn 2
 greediness
-glossaries
+glossaries 1
 gelants
 gratiosolin 2
 guying
