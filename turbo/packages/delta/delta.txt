@@ -9811,7 +9811,7 @@ dynamometamorphism
 diluvia
 disarmament
 disillusionizer 1
-deviancies
+deviancies 1
 diamicton
 defacers 1
 darnings 1
