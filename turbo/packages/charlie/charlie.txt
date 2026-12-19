@@ -26517,7 +26517,7 @@ cottid
 capitulating
 cottise
 chunkhead
-cephalically 1
+cephalically 2
 colorations
 cotton
 cottonbush

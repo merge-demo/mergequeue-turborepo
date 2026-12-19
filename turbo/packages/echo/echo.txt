@@ -2974,7 +2974,7 @@ etagere
 eligibles
 entrecotes
 equipede
-elbowchair 1
+elbowchair 2
 enjoining
 ensepulchering 1
 encephalopsychesis 1
