@@ -10029,7 +10029,7 @@ extill 1
 embarking
 emphasizes 1
 exempting
-equalist
+equalist 1
 endoperidial
 endogamous
 eterne
