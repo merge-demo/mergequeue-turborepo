@@ -24567,7 +24567,7 @@ argentarius
 anachorism
 auxotonic
 annihilator 1
-auxotox
+auxotox 1
 auxotroph
 aul 1
 auxotrophy
