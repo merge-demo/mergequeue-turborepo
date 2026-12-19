@@ -4540,7 +4540,7 @@ emplaned 1
 embarkation
 encephalotome
 ethics 1
-epionynychia
+epionynychia 1
 euphony 1
 epagoge 1
 echinodermal
