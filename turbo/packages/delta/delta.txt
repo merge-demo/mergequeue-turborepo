@@ -5906,7 +5906,7 @@ decimation
 deckswabber
 decuples 1
 dragons
-diopside
+diopside 1
 delictus
 deed
 durezza
