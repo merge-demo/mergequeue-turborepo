@@ -8552,7 +8552,7 @@ epibenthos
 easts
 exclusively
 epichoristic 3
-equative
+equative 1
 electre
 echini 1
 eburneous
