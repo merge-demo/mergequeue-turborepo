@@ -7466,7 +7466,7 @@ allonge
 albricias
 achromic
 agalwoods
-agma
+agma 1
 anchoress
 albuginea
 archivist

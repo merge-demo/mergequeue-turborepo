@@ -2685,7 +2685,7 @@ fuminess 1
 flamant 2
 flambe 1
 faithing
-fungused
+fungused 1
 firebird
 feigher 1
 flaggella 1
