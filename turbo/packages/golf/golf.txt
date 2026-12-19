@@ -3973,7 +3973,7 @@ gellert
 gastrogenous 1
 gilds
 grandness
-gerundive
+gerundive 1
 gushingly
 graybacks
 grossierete 1

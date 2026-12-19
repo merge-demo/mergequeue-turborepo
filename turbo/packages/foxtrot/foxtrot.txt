@@ -1203,7 +1203,7 @@ fund
 fluoroscopy
 fleech
 fascistization
-foxproof
+foxproof 1
 fleckled 2
 fleckiness
 finochio
