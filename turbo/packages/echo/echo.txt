@@ -12966,7 +12966,7 @@ entotic
 empurple 1
 enchafe
 enhardy
-examines 2
+examines 3
 enfeeble
 erythrol 1
 expectation
