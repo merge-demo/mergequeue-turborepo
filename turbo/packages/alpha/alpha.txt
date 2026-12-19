@@ -3250,7 +3250,7 @@ acupuncturator
 acupuncture 1
 abonne
 acupunctured
-armagnacs
+armagnacs 1
 acupuncturing
 apoenzyme
 antivenomous 1
