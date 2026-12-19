@@ -8536,7 +8536,7 @@ geonoma 1
 gravicembalos
 gamphrel
 garrotter 1
-glutton
+glutton 1
 gravida 1
 gynecomasty 1
 garcons 1
