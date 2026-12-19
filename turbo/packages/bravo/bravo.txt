@@ -12628,7 +12628,7 @@ bonspiel
 bookbind
 boruca
 bronchocele
-beatniks
+beatniks 1
 bite 1
 bagels
 baguets

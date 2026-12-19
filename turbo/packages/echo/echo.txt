@@ -10154,7 +10154,7 @@ elope
 extraorbital
 epicrates 1
 elaborators
-exsomatic
+exsomatic 1
 edgier
 emmove
 encroaching
