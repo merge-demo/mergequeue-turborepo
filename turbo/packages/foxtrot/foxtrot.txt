@@ -4880,7 +4880,7 @@ fraternalism 1
 fulvidness
 farina 1
 flyman
-federationist
+federationist 1
 flakage
 floggings
 flotsen

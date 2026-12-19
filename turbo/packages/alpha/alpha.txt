@@ -12513,7 +12513,7 @@ anechoic 1
 amazed
 adar
 annexationist
-anelasticity
+anelasticity 1
 augurship
 antirationalism
 anelectrode
