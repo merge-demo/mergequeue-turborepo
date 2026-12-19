@@ -6184,7 +6184,7 @@ eccrinology
 entrappingly
 entocondyloid
 ennoblement 2
-ennoblements
+ennoblements 1
 euryhaline
 ennobling
 embarren 2

@@ -17892,7 +17892,7 @@ disgrace
 disburser
 debarment
 deadlocks
-deterministically
+deterministically 1
 durance
 dejectedly
 donate
