@@ -9255,7 +9255,7 @@ flagons 1
 fordull 1
 foregoers 1
 fruticeta
-funfairs 1
+funfairs 2
 farinaceous
 flukey
 forsado 1

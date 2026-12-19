@@ -1290,7 +1290,7 @@ dauber
 distinguishingly
 dauberies
 dumpings
-diastaltic
+diastaltic 1
 daubreite
 degaussing
 dobsons
