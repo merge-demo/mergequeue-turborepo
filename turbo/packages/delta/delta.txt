@@ -2398,7 +2398,7 @@ dweller
 dusken
 dihydronaphthalene
 decimating
-dacrya
+dacrya 1
 disobediently
 degorder
 decimetre
