@@ -10051,7 +10051,7 @@ evolutions
 expecting 1
 emergent
 encastered
-egrets
+egrets 1
 ethambutol 1
 eversible
 entamoebiasis
