@@ -10338,7 +10338,7 @@ egomaniacal
 ethnohistoric
 equinox
 elephantine
-enquired
+enquired 1
 epithem
 explain
 etwite
