@@ -11822,7 +11822,7 @@ eulogization 1
 extromit 1
 excalceate
 emasculatory 1
-excalceation
+excalceation 1
 excalibur
 esophagectasia 1
 elutriate
