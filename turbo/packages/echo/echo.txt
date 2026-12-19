@@ -5865,7 +5865,7 @@ extravagence
 engraver 1
 expalpate
 entree
-engysseismology
+engysseismology 1
 episyntheton
 estamp
 erasures 1

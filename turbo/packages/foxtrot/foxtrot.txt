@@ -6176,7 +6176,7 @@ fairest 2
 flaring
 foragement
 frumpishness
-foe 1
+foe 2
 forecatharping 1
 fudder
 fluctuating
