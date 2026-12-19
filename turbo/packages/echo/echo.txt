@@ -8377,7 +8377,7 @@ errands 2
 epistolography 2
 epitrachelia
 estrum 1
-exceedable 1
+exceedable 2
 englory
 earplug
 equestrial 1
