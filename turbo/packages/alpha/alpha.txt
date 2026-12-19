@@ -9976,7 +9976,7 @@ androeccia
 airlocks
 akroterial
 autotrophy 1
-addict
+addict 1
 amplitudes
 altoun
 antineoplastic
