@@ -2923,7 +2923,7 @@ gobiiformes 3
 gwiniad
 glitter
 gabbled
-geocerite
+geocerite 1
 glove
 gubernation
 gallons 1

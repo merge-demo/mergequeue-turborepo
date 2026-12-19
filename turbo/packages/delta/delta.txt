@@ -6830,7 +6830,7 @@ dewlight
 drailed
 dsp
 desolate
-doughtiness
+doughtiness 1
 dahoons 1
 dealbation
 deadheading
