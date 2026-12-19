@@ -1055,7 +1055,7 @@ focalization
 flopper
 felspathose 1
 floricomous 1
-fringillidae
+fringillidae 1
 foraging 3
 fastigiately 2
 faro

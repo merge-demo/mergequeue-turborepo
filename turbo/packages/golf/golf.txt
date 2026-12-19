@@ -1526,7 +1526,7 @@ gilpy
 gravaminous 1
 galileo 1
 gracilariid
-grype 1
+grype 2
 gulfiest
 grandiloquence
 gearless
