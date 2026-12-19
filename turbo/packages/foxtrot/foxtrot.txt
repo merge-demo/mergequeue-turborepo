@@ -5196,7 +5196,7 @@ formularist
 fidel 1
 foliaging 1
 foxiness
-frontierlike
+frontierlike 1
 frivolers 1
 foreclaw
 formalin
