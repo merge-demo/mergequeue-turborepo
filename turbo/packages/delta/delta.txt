@@ -32,7 +32,7 @@ dachas
 dachshund
 dachshunds
 disaligning 1
-dacian
+dacian 1
 dyce 1
 deservedly
 depoliticizing 1
