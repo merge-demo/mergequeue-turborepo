@@ -11393,7 +11393,7 @@ facies
 furnish 1
 fluorindine
 furnishable
-feckulence 1
+feckulence 2
 fluoroformol
 frontirostria 1
 forgiveably 1
