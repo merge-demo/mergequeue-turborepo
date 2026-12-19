@@ -10003,7 +10003,7 @@ framableness
 fenceless
 fanga
 forerevelation 1
-fecundations
+fecundations 1
 foredeclare
 foxite 1
 frilled
