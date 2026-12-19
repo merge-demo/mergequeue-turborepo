@@ -2375,7 +2375,7 @@ deciles
 decylic
 durst 1
 dorsiparous
-deciliter 1
+deciliter 2
 druidry
 destituent
 decoat
