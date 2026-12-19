@@ -11968,7 +11968,7 @@ aftersend 1
 aftermarket
 aupaka
 anchylosis 1
-ancientness
+ancientness 1
 ataraxic
 anew
 amenism
