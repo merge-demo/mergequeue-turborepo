@@ -9768,7 +9768,7 @@ fulminator
 fossilise
 feasance 1
 freshmen 2
-fanners
+fanners 1
 fostering 1
 floorwalker 1
 fraudless 2
