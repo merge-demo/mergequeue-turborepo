@@ -7883,7 +7883,7 @@ drillet
 dooryard 1
 dewflower
 detractive
-distantly
+distantly 1
 doxographer
 doh
 dewing 1

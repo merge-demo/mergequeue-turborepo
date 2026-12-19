@@ -20595,7 +20595,7 @@ compensatory
 cotillions
 compensators
 compenser
-countree 1
+countree 2
 compere
 compered
 cumulous
