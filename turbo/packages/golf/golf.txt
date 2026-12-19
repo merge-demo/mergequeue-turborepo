@@ -7498,7 +7498,7 @@ graypate 1
 gloomfully 1
 glitch
 glottalized 1
-gat
+gat 1
 governed 1
 gotten 1
 graecizing 1
