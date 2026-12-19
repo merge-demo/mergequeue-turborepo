@@ -13852,7 +13852,7 @@ allylation
 antiheroes 1
 afterhend
 anoscope
-angstrom
+angstrom 1
 achariaceae 1
 acyloin
 anoscopy
