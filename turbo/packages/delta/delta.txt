@@ -18001,7 +18001,7 @@ dislodgeable
 dizen
 disseminator 1
 deporture
-dentelle
+dentelle 1
 dyers
 dulcified
 dulcifluous

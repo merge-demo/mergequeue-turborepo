@@ -8127,7 +8127,7 @@ fillercap
 fairishness
 fibulas 2
 fasthold
-fribbling
+fribbling 1
 fideicommissor 1
 fingerboards 1
 fuliginous 1
