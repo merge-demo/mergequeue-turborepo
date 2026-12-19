@@ -16940,7 +16940,7 @@ doless
 dzerin
 dianthaceae
 dyspeptics 1
-directive
+directive 1
 drearies
 danseuse
 desterilizing
