@@ -3527,7 +3527,7 @@ ghaffir
 ginniest
 garnishes
 guacho
-gewgaws
+gewgaws 1
 ghan 1
 gandertmeeth
 glowerer
