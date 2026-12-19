@@ -5616,7 +5616,7 @@ glissando
 grandsons
 grafts 1
 grumes 1
-glorying
+glorying 1
 gastrosoph
 glycines
 gatemen
