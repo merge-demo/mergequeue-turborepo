@@ -855,7 +855,7 @@ eudemonism
 endorsation
 epiderms 1
 emraud
-englobement
+englobement 1
 eddic 1
 entourages
 epistolizer
