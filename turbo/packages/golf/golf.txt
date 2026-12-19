@@ -2058,7 +2058,7 @@ gavels 2
 gavia
 gossamery 1
 gisants
-geminiform
+geminiform 1
 gederathite
 gio 1
 grapheme 1
