@@ -8296,7 +8296,7 @@ electrolyzability 1
 embryonated
 eluxate
 ependytes
-embrown
+embrown 1
 extremis
 epigyny
 epistemic 1
