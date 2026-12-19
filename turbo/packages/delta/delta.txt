@@ -5392,7 +5392,7 @@ donation
 disenablement
 deorsum
 deossification
-dissipates 1
+dissipates 2
 dyakisdodecahedron 2
 deoxycorticosterone
 dandically
