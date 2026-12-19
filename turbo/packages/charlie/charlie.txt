@@ -14295,7 +14295,7 @@ circumspangle
 crystalwort
 calorific
 cointers 1
-corniness
+corniness 1
 cystorrhagia
 circumspheral
 circumsphere
