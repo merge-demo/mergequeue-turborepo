@@ -2688,7 +2688,7 @@ chaperone
 chaka
 carriable
 cankereat
-cankered 1
+cankered 2
 codders
 cephalosporium
 cording
