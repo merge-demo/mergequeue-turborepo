@@ -6793,7 +6793,7 @@ berry
 buchnerite
 binturong 1
 brotherlike
-banshee
+banshee 1
 bedscrew 1
 boteler
 bumpier
