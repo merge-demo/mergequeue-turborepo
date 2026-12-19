@@ -10988,7 +10988,7 @@ extund 1
 endomorph 1
 expostulatingly
 encreel 2
-exceptiveness
+exceptiveness 1
 enquire 1
 eagers
 encyclopaedic
