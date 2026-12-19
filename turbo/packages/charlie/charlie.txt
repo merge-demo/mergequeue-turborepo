@@ -9847,7 +9847,7 @@ chemisette
 chemism
 choosy 1
 coprophilic 1
-copperytailed
+copperytailed 1
 chemistry
 chemists
 coenactor

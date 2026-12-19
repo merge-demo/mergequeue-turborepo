@@ -5134,7 +5134,7 @@ desmosis
 declination
 declaimers
 denunciations
-deputy 1
+deputy 2
 date 1
 denominations
 desired
