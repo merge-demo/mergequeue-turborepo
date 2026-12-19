@@ -9752,7 +9752,7 @@ flyspeck
 flummoxed 1
 fastiia
 fascists 1
-fencers
+fencers 1
 frescoed 1
 forthcoming
 fraxinella
