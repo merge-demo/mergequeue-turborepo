@@ -2398,7 +2398,7 @@ gaulish
 gambadoes
 gobioidei
 geminid
-geminous
+geminous 1
 gratinating 1
 gemma
 gardeners
