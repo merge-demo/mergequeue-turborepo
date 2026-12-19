@@ -16401,7 +16401,7 @@ autotypy 1
 antonym
 antonymy
 antonymies
-antoniniani
+antoniniani 1
 antoninianus 1
 acidophil 1
 appointed
