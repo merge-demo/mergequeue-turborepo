@@ -8502,7 +8502,7 @@ fulgid 1
 farctate
 flacourtia
 fished 1
-flapped
+flapped 1
 foreanswer
 forehatchway
 flusterate
