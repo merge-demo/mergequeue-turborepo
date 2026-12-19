@@ -644,7 +644,7 @@ gonapophysis 1
 gonangial
 gabionage 1
 gemmaceous
-gerodontia 1
+gerodontia 2
 gasometry 3
 globous
 gestatorial

@@ -10891,7 +10891,7 @@ disabled 1
 doorplates 1
 defrayer 1
 deterges
-divulgement 1
+divulgement 2
 dioeciodimorphous 1
 dentelated
 doohinkus
