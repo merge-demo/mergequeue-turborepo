@@ -12576,7 +12576,7 @@ exobasidiales
 etc
 exclaim
 ergonovine 1
-exobasidium
+exobasidium 1
 eupathy
 enlure 1
 echuca 2
