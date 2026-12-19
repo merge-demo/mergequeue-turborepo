@@ -14009,7 +14009,7 @@ extraposition
 exosseous 1
 electrolytic
 extraprofessional
-evocation
+evocation 1
 existences
 extrapunitive
 endogen 2
