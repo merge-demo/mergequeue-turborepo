@@ -8448,7 +8448,7 @@ glossingly 1
 guajira 1
 glossopalatinus
 gov
-ginglymoarthrodial
+ginglymoarthrodial 1
 grignet
 gleyde
 gilders
