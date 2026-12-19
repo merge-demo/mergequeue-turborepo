@@ -9958,7 +9958,7 @@ fumette 1
 floatingly 2
 fishworks
 frumentum
-flatlanders
+flatlanders 1
 flanche
 frantic
 favor

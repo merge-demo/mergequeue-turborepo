@@ -1957,7 +1957,7 @@ germicides 1
 glucosidal 2
 gorbellied 1
 glutetei
-gruft
+gruft 1
 gustoso
 gastrilegous
 gamasidae
