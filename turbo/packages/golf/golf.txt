@@ -8808,7 +8808,7 @@ globe
 gnostic
 gorged
 gaufer
-guanay 1
+guanay 2
 gablelike
 graecized 2
 goldeye

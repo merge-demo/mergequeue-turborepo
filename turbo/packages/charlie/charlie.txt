@@ -10598,7 +10598,7 @@ cosmopolis 1
 campanology 1
 colleterium
 chilomastix
-chylomicron
+chylomicron 1
 chylopericardium
 chylophylly
 complexionally
