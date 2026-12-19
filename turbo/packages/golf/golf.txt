@@ -6420,7 +6420,7 @@ guary
 goldentop 1
 glochideous 1
 gorgonized
-governor
+governor 1
 geyseric
 golder
 glimpse 1

@@ -1670,7 +1670,7 @@ enlivening
 euphuized
 ethylenes
 epiphloedal 1
-electrotaxis
+electrotaxis 1
 emigr
 eyeish
 eisteddfodic 1
