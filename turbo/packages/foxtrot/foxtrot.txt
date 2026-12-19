@@ -3647,7 +3647,7 @@ flagella 1
 foredate 1
 flameproofer
 forelooper
-floorings
+floorings 1
 furthers 1
 fuzzing
 fertilised 2
