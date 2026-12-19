@@ -4528,7 +4528,7 @@ encephalophyma
 ethynylation
 entoptoscope
 emigrationist 3
-electrical
+electrical 1
 encapsulated
 easement
 encephalospinal
