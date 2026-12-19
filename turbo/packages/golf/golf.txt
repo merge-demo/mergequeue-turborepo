@@ -1620,7 +1620,7 @@ grants 1
 galimatias
 gamobium 1
 gastroxynsis 1
-gourdy 1
+gourdy 2
 gunnera
 geom 1
 greetingly
