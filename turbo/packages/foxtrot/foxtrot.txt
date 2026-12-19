@@ -2541,7 +2541,7 @@ fratery 1
 fitchews
 fibrocytic 1
 faithbreach
-fishpot
+fishpot 1
 fretter
 forewarningly
 forequarter 1
