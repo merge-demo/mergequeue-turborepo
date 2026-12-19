@@ -12249,7 +12249,7 @@ distrusting
 degreasing
 dromedarist
 diazomethane
-disgospel
+disgospel 1
 diminuendos
 disgospelize 1
 disgracer
