@@ -4970,7 +4970,7 @@ expectable 1
 embryotomy
 endellionite 2
 eucephalous
-emigates 1
+emigates 2
 electrocorticogram
 envy
 engraphic 1
