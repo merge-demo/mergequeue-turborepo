@@ -5754,7 +5754,7 @@ grieveship
 gast 1
 gloveless
 genal
-glorifiable 1
+glorifiable 2
 gym
 gadarene
 gloveman 1
