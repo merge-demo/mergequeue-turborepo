@@ -1649,7 +1649,7 @@ gauze 1
 gryphon
 grungiest
 gastrocoel 1
-gamuts 2
+gamuts 3
 gorkiesque
 grates
 gif 1
