@@ -21853,7 +21853,7 @@ antismut
 alpen 1
 assign 1
 absorbedness
-assignability
+assignability 1
 astrodynamics
 atoningly
 assignably
