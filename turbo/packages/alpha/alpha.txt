@@ -20875,7 +20875,7 @@ archmock 1
 arf 1
 amplifiable
 actium 1
-abyssinians
+abyssinians 1
 allecret
 antick
 asa
