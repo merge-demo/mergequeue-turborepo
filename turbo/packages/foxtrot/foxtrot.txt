@@ -2272,7 +2272,7 @@ filamentiferous
 fantails
 folktale 2
 fulmineous
-fluorocarbons
+fluorocarbons 1
 fibrochondrosteal 1
 floored
 fends 2
