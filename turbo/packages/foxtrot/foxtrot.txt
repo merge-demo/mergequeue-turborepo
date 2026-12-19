@@ -831,7 +831,7 @@ fenny 1
 ferratin
 frogeyes 1
 fishberries
-fixatives
+fixatives 1
 fluctuations
 fanjet
 fastened
