@@ -1077,7 +1077,7 @@ downpour
 dysoxidizable
 depolarization 1
 defluxion
-datiscaceae
+datiscaceae 1
 dhyal 1
 declivitous
 divisibleness
