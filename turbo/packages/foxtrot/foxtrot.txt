@@ -10681,7 +10681,7 @@ fargood 1
 fivepence 1
 fitments
 forenamed
-florican 1
+florican 2
 fundamental 1
 fidicinal 1
 flatulent
