@@ -8439,7 +8439,7 @@ frondesce
 factorized
 formatter
 father
-flong
+flong 1
 flunkeyite 1
 fuzztail
 formularizing 1
