@@ -9625,7 +9625,7 @@ espadon 1
 engraves
 effervescible
 ewer 2
-endoblast
+endoblast 1
 encense
 entangleable
 equipper 1

@@ -11433,7 +11433,7 @@ fishings
 furfuraceously 1
 furred
 frieze
-ferrated
+ferrated 1
 frowstiest
 fettering 1
 forebemoaned
