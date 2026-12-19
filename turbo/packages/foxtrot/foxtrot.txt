@@ -9813,7 +9813,7 @@ fennoman
 freudist
 foretrysail
 friar
-fremitus
+fremitus 1
 filchingly
 fellated
 firings
