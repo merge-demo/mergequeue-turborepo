@@ -8506,7 +8506,7 @@ barostat
 blighted
 bloomed 1
 bilection 1
-bileve
+bileve 1
 bilewhit
 bavardage
 berbery
