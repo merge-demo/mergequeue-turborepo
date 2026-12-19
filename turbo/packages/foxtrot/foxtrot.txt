@@ -10147,7 +10147,7 @@ frivolling
 feasibility
 falchions 1
 finalize
-fricatives 1
+fricatives 2
 fluid
 frivolousness
 foray 1
