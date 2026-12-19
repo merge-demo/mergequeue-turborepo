@@ -7536,7 +7536,7 @@ gemini
 gibbetted
 glossatorial
 gillotype
-gelatiniferous 1
+gelatiniferous 2
 grounded
 generability
 grinagog

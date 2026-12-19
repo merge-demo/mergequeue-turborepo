@@ -19537,7 +19537,7 @@ climath
 columbiad
 columbidae
 cobblestones
-cankerous
+cankerous 1
 cos
 columbiferous
 costula
