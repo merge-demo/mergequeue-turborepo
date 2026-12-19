@@ -3741,7 +3741,7 @@ erodability 1
 excessiveness
 enslaving
 encumbers 3
-enfetter
+enfetter 1
 embrocates
 efflower 1
 endiaper
