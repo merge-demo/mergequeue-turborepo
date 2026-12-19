@@ -12446,7 +12446,7 @@ exhorts 1
 exaltations 1
 exhumate
 egoisms
-elusoriness
+elusoriness 1
 echoic
 esquire
 evacuative
