@@ -27618,7 +27618,7 @@ cowardness 1
 cowbane
 coolheaded
 chamfered 1
-cowbanes
+cowbanes 1
 cowberry
 cardiology
 circumplect
