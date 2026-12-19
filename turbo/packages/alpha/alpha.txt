@@ -14842,7 +14842,7 @@ antimachinery 1
 anticyclic
 arrondi
 alife
-ambrosias 1
+ambrosias 2
 anticyclical
 apocodeine
 amorously

@@ -4926,7 +4926,7 @@ flamen 1
 fuzziness
 flamandization
 firefanged
-funneling
+funneling 1
 firepan
 firmware 1
 fulcraceous 1
