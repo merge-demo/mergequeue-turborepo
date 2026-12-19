@@ -2305,7 +2305,7 @@ canaled
 cobs
 cithrens
 carthaginian
-canaler
+canaler 1
 chimeres
 caprone
 chylocyst

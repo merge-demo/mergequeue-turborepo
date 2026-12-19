@@ -4989,7 +4989,7 @@ goosish
 gastrohypertonic 1
 grizzlers
 gisarmes 1
-gassy 1
+gassy 2
 glandulousness
 groused
 gradus 1
