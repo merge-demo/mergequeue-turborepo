@@ -3021,7 +3021,7 @@ cantonize
 colectomy 1
 countergager
 cantoral 1
-cantoria 1
+cantoria 2
 cardsharps
 calabooses
 crystallographic
