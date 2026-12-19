@@ -4973,7 +4973,7 @@ beegerite
 bootlick 2
 bairnliness
 beneficial 1
-badchan
+badchan 1
 bouncing
 bitriseptate
 braggite 2
