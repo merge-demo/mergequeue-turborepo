@@ -8139,7 +8139,7 @@ detribalize
 disruptively 1
 deferrization
 diachronic 1
-dipleurule
+dipleurule 1
 daer
 darger
 diachronically 1
