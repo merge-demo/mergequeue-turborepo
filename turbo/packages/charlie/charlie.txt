@@ -2575,7 +2575,7 @@ chlorotrifluoromethane
 catalan
 ceraunograph 2
 carbona
-cerianthoid
+cerianthoid 1
 cracowe
 canduc
 crepier 2
