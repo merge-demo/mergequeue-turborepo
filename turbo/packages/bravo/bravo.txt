@@ -4048,7 +4048,7 @@ brevier
 beakerman
 bellite
 beakermen
-bacitracin
+bacitracin 1
 bunraku 1
 birdseeds 1
 beakers

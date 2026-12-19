@@ -18305,7 +18305,7 @@ dunnite
 dagger 1
 dubonnets
 dextorsal 1
-doray
+doray 1
 desmepithelium
 danaan
 deposits
