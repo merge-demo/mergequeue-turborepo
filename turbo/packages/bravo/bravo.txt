@@ -17272,7 +17272,7 @@ bumboat
 bumclock
 biguttulate 1
 batling
-birddom
+birddom 1
 braguette
 brite 1
 batik

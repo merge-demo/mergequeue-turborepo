@@ -3890,7 +3890,7 @@ fevertrap
 footslogged
 fluidextract
 findable 1
-fruz 2
+fruz 3
 familiarize
 function
 formfitting 2
