@@ -6364,7 +6364,7 @@ duster
 discriminatory
 decree
 drung
-decenter
+decenter 1
 disaggregative 1
 disencumbered
 denizening
