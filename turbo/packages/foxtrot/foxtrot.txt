@@ -2901,7 +2901,7 @@ furazane 3
 foreswearing
 frustums
 fencing
-floccipend
+floccipend 1
 frasera
 farfetch 2
 fluellite
