@@ -9504,7 +9504,7 @@ equipondious 1
 escribientes
 escrime
 ephyrula
-embryoferous
+embryoferous 1
 epiphanising
 escript
 excerpta 2
