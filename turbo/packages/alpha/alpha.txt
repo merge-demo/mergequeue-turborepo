@@ -12035,7 +12035,7 @@ anarcestes
 alteregoistic
 abators 1
 archibuteo
-anarchy
+anarchy 1
 aerocolpos
 auberges
 antique

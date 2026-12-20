@@ -21652,7 +21652,7 @@ condigness
 condignity
 chromatopathia
 choristic
-condignly 1
+condignly 2
 comethers
 condylar 1
 chichis 1
