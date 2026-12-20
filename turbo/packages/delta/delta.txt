@@ -3865,7 +3865,7 @@ dahlsten
 decan
 dollied
 dekare
-dinsome
+dinsome 1
 dearomatize 1
 dogfoot
 dekes
