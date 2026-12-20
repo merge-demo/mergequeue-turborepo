@@ -9578,7 +9578,7 @@ disencumbers
 deerwood
 drazel
 dogmeat
-diddering
+diddering 1
 diguanide
 dihalide 1
 derives
