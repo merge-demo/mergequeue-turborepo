@@ -9216,7 +9216,7 @@ frontispieced
 fraktur
 frizer 1
 fasciolet 1
-fresnel 2
+fresnel 3
 flavoury 1
 foresentence
 fetishist 1
