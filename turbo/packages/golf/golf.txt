@@ -711,7 +711,7 @@ genteelness
 grass 1
 gals
 galtrap 1
-gurgly
+gurgly 1
 gianthood
 gastroenterologically 1
 guebucu

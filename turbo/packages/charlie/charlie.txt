@@ -28359,7 +28359,7 @@ crawberry
 crawdad
 crawdads
 collector
-crawfishing
+crawfishing 1
 crawfoots 1
 corviform 1
 crawl
