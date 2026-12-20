@@ -14135,7 +14135,7 @@ eutrophy
 endosternite
 embusqu 2
 exopterygotic 2
-exegetical
+exegetical 1
 endosiphonal 1
 extensory 1
 episcopates 1
