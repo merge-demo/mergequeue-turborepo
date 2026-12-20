@@ -8341,7 +8341,7 @@ finickily 1
 foundations
 foliage
 fossilological
-fatten
+fatten 1
 fetted 1
 flanning
 fruitcakes
