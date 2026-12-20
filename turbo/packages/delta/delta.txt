@@ -17714,7 +17714,7 @@ disinvestiture
 dubber 1
 dingus 1
 drabnesses
-dubbin
+dubbin 1
 disused 1
 demipauldron
 discriminable
