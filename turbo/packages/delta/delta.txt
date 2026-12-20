@@ -12748,7 +12748,7 @@ dissemblingly
 dantesque
 droughtier 2
 dislocatory
-drivecap
+drivecap 1
 detroit 1
 dodrans
 dupondii
