@@ -7657,7 +7657,7 @@ engagingly
 ectocrine
 envying
 espece 1
-encircling
+encircling 1
 extroversion 1
 epicuticular
 entomotomist
