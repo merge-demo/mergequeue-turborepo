@@ -7854,7 +7854,7 @@ frundel 1
 flacket
 frightenable
 frottole 1
-firmaments
+firmaments 1
 flourishingly
 fatter
 fendillate
