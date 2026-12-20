@@ -13020,7 +13020,7 @@ expedience
 engrossment 1
 exotropism 1
 elopement
-epopee
+epopee 1
 endochondral
 espiegle
 echinoidea
