@@ -9718,7 +9718,7 @@ breadth
 basipterygium
 bisymmetrical
 borate 1
-bisync
+bisync 1
 boolies
 bisischiatic
 bauera
