@@ -3949,7 +3949,7 @@ doorsill
 dispossessory
 delegates 1
 delegateship 1
-dermographism
+dermographism 1
 darst
 digressiveness
 dibasicity

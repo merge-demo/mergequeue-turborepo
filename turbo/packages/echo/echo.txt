@@ -9315,7 +9315,7 @@ ericaceous 1
 espieglerie
 erubescent
 entelechy
-ecus
+ecus 1
 electroori
 erucivorous
 eructance 1
