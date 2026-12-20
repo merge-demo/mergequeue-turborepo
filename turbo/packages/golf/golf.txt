@@ -3534,7 +3534,7 @@ glowerer
 greekling
 glumella
 glycerolysis
-gourmandize
+gourmandize 1
 galvanisation 1
 gausses
 gharnao

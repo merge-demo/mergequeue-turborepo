@@ -2379,7 +2379,7 @@ falsedad
 frilliness
 flinting
 flexors 2
-fricandeau
+fricandeau 1
 folksiness
 foredating
 fromfile 1
