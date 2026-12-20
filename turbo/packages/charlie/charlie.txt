@@ -15460,7 +15460,7 @@ contraposition
 cowtail
 competitioner 1
 constrainable
-chirotonsor
+chirotonsor 1
 clarre
 clarseach 1
 corrodes
