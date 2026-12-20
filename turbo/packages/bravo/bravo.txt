@@ -9377,7 +9377,7 @@ bayldonite 1
 bifolia 1
 bloviating 1
 beany 1
-bawdry
+bawdry 1
 brotulid
 buzuki
 birational

@@ -9366,7 +9366,7 @@ gesticulating 1
 grosshead
 grosso
 gowans
-gaskings
+gaskings 1
 generates
 grizzled
 genocide 1
