@@ -1209,7 +1209,7 @@ fleckiness
 finochio
 figury
 fash 2
-friborgh
+friborgh 1
 fasherie 1
 fusilier
 foolishness
