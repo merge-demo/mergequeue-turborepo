@@ -4714,7 +4714,7 @@ gelidly
 gametophyll 1
 gesticulates 1
 goosegirl
-glucke
+glucke 1
 glene
 gilbertite 1
 gnathites

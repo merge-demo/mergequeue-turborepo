@@ -1649,7 +1649,7 @@ actualities
 accrued
 accruement
 accruer 1
-anatta
+anatta 1
 adiabatic 1
 accruing
 antiprophet
