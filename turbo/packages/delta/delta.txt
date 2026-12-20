@@ -5969,7 +5969,7 @@ discommendably
 dammit
 dolesomeness 1
 desterilize 1
-desmotrope
+desmotrope 1
 deflates
 discriminately 1
 dripple 1

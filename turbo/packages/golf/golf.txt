@@ -4942,7 +4942,7 @@ grolier
 greensward
 glebeless
 grippe 1
-gammed
+gammed 1
 glykopectic
 griddles
 galleypot 1
