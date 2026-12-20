@@ -4567,7 +4567,7 @@ fossilized
 fool 3
 feigned
 fingery
-flippance 1
+flippance 2
 forestwards 1
 fibrinokinase 1
 fooldom
