@@ -2678,7 +2678,7 @@ decontrolled
 deconvolution
 deconvolve
 desmon 1
-decor
+decor 1
 debuggers
 decurves
 downbend
