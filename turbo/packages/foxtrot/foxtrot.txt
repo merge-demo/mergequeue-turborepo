@@ -5097,7 +5097,7 @@ flavaniline
 friskers
 fluidacetextract
 freighting
-falasha
+falasha 1
 forebespeak 1
 fatherling 1
 fractionise 1
