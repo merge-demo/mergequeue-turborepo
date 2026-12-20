@@ -965,7 +965,7 @@ bidarkas
 bagwig
 buddhology
 branny
-bungaloid
+bungaloid 1
 brownout
 boastfulness 1
 bagwigged
