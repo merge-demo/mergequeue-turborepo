@@ -7555,7 +7555,7 @@ ependyma 2
 endomysium
 endovenous
 electrocapillarity
-equivalently
+equivalently 1
 equalling
 electrocoating 1
 extemporal 1
