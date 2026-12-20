@@ -8806,7 +8806,7 @@ grandparenthood 1
 gardenlike 2
 globe
 gnostic
-gorged
+gorged 1
 gaufer
 guanay 1
 gablelike
