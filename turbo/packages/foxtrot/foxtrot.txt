@@ -7146,7 +7146,7 @@ fruitions
 footie 1
 footier
 frontwise 1
-fleerer 1
+fleerer 2
 frore 1
 formedon
 faecalith
