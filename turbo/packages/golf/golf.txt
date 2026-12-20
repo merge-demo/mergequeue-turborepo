@@ -3177,7 +3177,7 @@ glossiness 1
 governmentalist 3
 glottological
 geotilla
-grigs
+grigs 1
 geotropy 1
 guardant
 glossolabiolaryngeal 1
