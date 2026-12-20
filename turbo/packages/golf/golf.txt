@@ -1469,7 +1469,7 @@ gaselier 1
 golet
 gastrophilus
 gastric
-gisarme
+gisarme 1
 greta
 gasolier
 gasped
