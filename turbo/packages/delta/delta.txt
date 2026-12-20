@@ -7822,7 +7822,7 @@ delates 1
 diglyphic
 dissertationist
 dinoceras 1
-dogsleds 1
+dogsleds 2
 deckhands 1
 diadochokinesis 1
 dismantle 1
