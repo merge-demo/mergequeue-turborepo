@@ -13229,7 +13229,7 @@ boskier 1
 boasters 1
 bosn
 balneologist 2
-brinkless
+brinkless 1
 bundists
 bosniak
 battlewise

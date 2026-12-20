@@ -16073,7 +16073,7 @@ doughface
 doughfaceism
 deracialize
 dissaving
-damas
+damas 1
 disintegrous
 decontaminate 1
 dactylographer
