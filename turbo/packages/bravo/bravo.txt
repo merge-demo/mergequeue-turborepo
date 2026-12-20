@@ -1954,7 +1954,7 @@ bework
 boreus 1
 bandsawn
 bandsman
-bandstand
+bandstand 1
 beacon
 beseechment
 broadly
