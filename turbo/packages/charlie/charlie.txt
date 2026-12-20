@@ -16790,7 +16790,7 @@ comfortroot
 clowders
 clower
 clownade
-clownage
+clownage 1
 chromammine
 clownery
 capitative
