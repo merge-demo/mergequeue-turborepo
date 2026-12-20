@@ -9152,7 +9152,7 @@ fragileness
 foreknown
 faceplate 1
 futilize 1
-fucus
+fucus 1
 fledged
 fumously 2
 firebugs

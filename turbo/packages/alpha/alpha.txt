@@ -5679,7 +5679,7 @@ agalenidae
 ambalam
 agallochs 1
 acupunctuation
-afunction
+afunction 1
 aquafortist
 agalma
 ardea
