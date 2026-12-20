@@ -2092,7 +2092,7 @@ ardor
 amiral
 antapices 1
 aiguillesque
-adreno
+adreno 1
 achieving
 archsin
 achill 1

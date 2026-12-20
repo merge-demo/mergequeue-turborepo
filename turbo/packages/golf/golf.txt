@@ -6899,7 +6899,7 @@ guitarfishes 2
 geometrised
 genep
 gradients 1
-geostatics
+geostatics 1
 grulla
 goodwife
 grecians
