@@ -835,7 +835,7 @@ gastrocolic
 grazeable 1
 gyppo
 gletty 1
-galoots 2
+galoots 3
 granose
 gnarring
 gramp
