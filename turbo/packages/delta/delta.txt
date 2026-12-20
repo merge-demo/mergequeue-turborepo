@@ -13322,7 +13322,7 @@ directrix 1
 disproportional
 dossety
 disproportionately
-dynamism
+dynamism 1
 demographics
 demorphinization 1
 dysprosia
