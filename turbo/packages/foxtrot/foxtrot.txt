@@ -7924,7 +7924,7 @@ fluidifier 1
 formoxime
 fluorometry
 filicidal 1
-fenerate
+fenerate 1
 fozier 1
 foreshot 1
 ficelle 1
