@@ -6289,7 +6289,7 @@ fixtureless 1
 fourb
 fasciculately
 fighting
-flunkyish 1
+flunkyish 2
 flunkyize 2
 forefingers
 ferments 1
