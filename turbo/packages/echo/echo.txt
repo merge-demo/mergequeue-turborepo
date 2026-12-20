@@ -2336,7 +2336,7 @@ electromobilism 1
 excrete 1
 espaliering 3
 encore
-encomia
+encomia 1
 evenlong 1
 evangelists
 electrocataphoresis
