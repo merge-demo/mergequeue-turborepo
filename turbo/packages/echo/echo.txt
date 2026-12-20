@@ -3470,7 +3470,7 @@ epees
 elaeothesium
 endnote
 enginemen
-excusative 1
+excusative 2
 epistemologist
 evinces
 eductive 1
