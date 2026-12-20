@@ -17315,7 +17315,7 @@ decurion
 deduct 1
 devolvement
 drony
-droningly
+droningly 1
 degelatinize
 deadlocked
 dronish
