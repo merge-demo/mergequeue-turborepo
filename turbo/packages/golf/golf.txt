@@ -8458,7 +8458,7 @@ glands 1
 golfing
 gelatinising
 graveclod
-gonfalon 3
+gonfalon 4
 genl
 gynaecocrat
 gauby
