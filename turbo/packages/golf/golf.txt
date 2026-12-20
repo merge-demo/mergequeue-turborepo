@@ -6050,7 +6050,7 @@ gneiss
 glengarries
 gerontoxon
 gryphosaurus 1
-gnessic
+gnessic 1
 gastromancy
 golcondas
 grogging 1
