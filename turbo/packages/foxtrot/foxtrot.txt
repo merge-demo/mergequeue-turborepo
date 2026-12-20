@@ -9522,7 +9522,7 @@ fursemide
 floreated
 forgone
 factabling 1
-ferulic
+ferulic 1
 frederik
 futilitarian 1
 filthier

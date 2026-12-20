@@ -485,7 +485,7 @@ clinics 2
 chincough
 caddises
 cattalos 1
-caddishness
+caddishness 1
 caddisworm
 chupon 1
 cadeau
