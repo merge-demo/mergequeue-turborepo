@@ -18548,7 +18548,7 @@ deviltries 1
 denuding
 dourahs 1
 debars
-duros
+duros 1
 dissensious
 drouks
 despaired 1
