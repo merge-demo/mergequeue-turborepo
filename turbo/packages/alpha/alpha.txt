@@ -18513,7 +18513,7 @@ anthropoidal
 amphicondylous
 allotype
 amias
-arborea
+arborea 1
 archididascalian 1
 arrhenoid
 akroasis
