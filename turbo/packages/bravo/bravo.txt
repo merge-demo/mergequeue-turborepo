@@ -13709,7 +13709,7 @@ bowlfuls 1
 brashly
 bridged 1
 barwin
-bindery 1
+bindery 2
 besmottered 1
 bushes
 botulinum 1
