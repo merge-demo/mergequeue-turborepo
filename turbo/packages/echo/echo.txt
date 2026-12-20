@@ -1266,7 +1266,7 @@ equilibriate
 eeliest 1
 epiky
 estotiland
-embowl
+embowl 1
 exploringly
 escaloping 1
 eneugh
