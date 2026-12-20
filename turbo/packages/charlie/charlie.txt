@@ -14476,7 +14476,7 @@ conster 1
 cissy
 cartman
 compassionless
-cissies
+cissies 1
 cissoidal
 chionis
 chateaubriand
