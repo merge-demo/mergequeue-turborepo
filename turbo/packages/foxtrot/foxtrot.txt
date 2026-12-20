@@ -7195,7 +7195,7 @@ forel
 foreboom 1
 feudalising 1
 flanderkin
-fb
+fb 1
 fecial 3
 flashback 1
 famishing 2

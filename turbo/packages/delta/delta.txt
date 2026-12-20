@@ -7512,7 +7512,7 @@ drivels 1
 decatizer
 deuterogamy
 dalmatians
-deactivates
+deactivates 1
 dihydromorphinone
 dreegh
 duniwassal 1
