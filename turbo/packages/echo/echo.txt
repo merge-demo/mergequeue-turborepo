@@ -12785,7 +12785,7 @@ enmask
 exorcizer
 epiceratodus 1
 exordium
-engold 2
+engold 3
 exotism 1
 earlike 1
 elsewise 3
