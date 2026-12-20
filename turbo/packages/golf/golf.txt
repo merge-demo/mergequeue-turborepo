@@ -7514,7 +7514,7 @@ gladify
 gangman 1
 goldsmithing
 gunyah
-geodesies
+geodesies 1
 greenths 2
 garbled
 gurging

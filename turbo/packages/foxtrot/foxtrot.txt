@@ -5168,7 +5168,7 @@ flatted
 flatteringness 1
 flustered
 fistulina
-farsakh
+farsakh 1
 flatulency 1
 flatfeet
 flatulencies
