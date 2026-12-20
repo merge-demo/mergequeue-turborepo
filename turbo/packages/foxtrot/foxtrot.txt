@@ -3347,7 +3347,7 @@ funereality
 flatfoot 1
 fattener
 fossores 1
-foveolate
+foveolate 1
 fascili
 firestop
 flamines

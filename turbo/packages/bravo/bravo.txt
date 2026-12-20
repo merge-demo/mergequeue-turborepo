@@ -12404,7 +12404,7 @@ bombonne
 bombora
 bowlmaker 1
 beswarmed
-bombus 1
+bombus 2
 bombardelle
 bon
 backrope
