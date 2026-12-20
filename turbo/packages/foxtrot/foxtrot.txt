@@ -8348,7 +8348,7 @@ fruitcakes
 filed
 frass
 foot 1
-fuchsine
+fuchsine 1
 framers 1
 federalized
 fiddlerfishes 1
