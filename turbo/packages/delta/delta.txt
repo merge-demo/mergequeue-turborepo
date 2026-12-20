@@ -2731,7 +2731,7 @@ decortization 1
 decorum
 dactylorhiza
 diamber
-dirige
+dirige 1
 dineric
 daddies 1
 drawhorse
