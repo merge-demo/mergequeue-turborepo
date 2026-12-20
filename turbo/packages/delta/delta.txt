@@ -18057,7 +18057,7 @@ divisionist
 disturbing 2
 deanimalize
 desiccates 1
-dullity
+dullity 1
 disgaveling
 deluster
 damnifying

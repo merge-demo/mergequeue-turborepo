@@ -2865,7 +2865,7 @@ foaled
 flowstone
 farcin 1
 freighted
-fackins
+fackins 1
 firefighters
 fettucini
 fungiferous 1
