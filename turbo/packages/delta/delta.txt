@@ -5073,7 +5073,7 @@ defer
 deading
 dismastment
 densitometric
-deniably
+deniably 1
 denial
 disminister
 decentralizes 2
