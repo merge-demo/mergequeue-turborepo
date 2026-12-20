@@ -22755,7 +22755,7 @@ arras
 antispast
 atimon 1
 asthenobiotic
-advantageousness
+advantageousness 1
 attainture
 agoho
 atypy
