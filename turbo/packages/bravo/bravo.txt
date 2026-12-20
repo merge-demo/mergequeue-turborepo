@@ -10879,7 +10879,7 @@ blessedness 1
 bronchi 1
 blesser
 brusquer
-bowered
+bowered 1
 blurb
 befriz
 bromate
