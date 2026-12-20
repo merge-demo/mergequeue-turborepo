@@ -1351,7 +1351,7 @@ funniment 1
 flichtered 2
 forkable 2
 financiering 1
-forewit
+forewit 1
 faticableness
 felspath
 filmography 2
