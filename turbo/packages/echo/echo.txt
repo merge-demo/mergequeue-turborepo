@@ -1846,7 +1846,7 @@ errabund 1
 edaciousness 1
 equitemporal
 entoparasitic
-eremology
+eremology 1
 erastian
 eila
 evenoo
