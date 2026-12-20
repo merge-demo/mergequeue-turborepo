@@ -6047,7 +6047,7 @@ creedalist
 craftsperson
 cryptoporticus 1
 canephroi
-cantharidizing
+cantharidizing 1
 cumene
 cameroonian
 casuistical
