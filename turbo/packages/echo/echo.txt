@@ -14145,7 +14145,7 @@ enseraph
 enplanement 1
 emulates 1
 enlard 1
-entocuneiform 1
+entocuneiform 2
 excussion 1
 endearment
 entrails
