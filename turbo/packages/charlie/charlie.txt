@@ -4384,7 +4384,7 @@ centimes
 clothlike 1
 coleochaete
 coheartedness
-cusec
+cusec 1
 concrew 1
 cynara 1
 carinula
