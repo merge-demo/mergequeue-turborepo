@@ -5688,7 +5688,7 @@ brasiers
 bocher 1
 busks
 benjoin
-bloodstones
+bloodstones 1
 besped 1
 beldams
 bacchar 1

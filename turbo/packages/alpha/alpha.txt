@@ -18986,7 +18986,7 @@ architypographer 2
 astringence 1
 angiolith
 actinine
-ambagiousness
+ambagiousness 1
 abstention
 archaeostomatous
 ageratum
