@@ -13444,7 +13444,7 @@ employless 1
 etas 1
 expressway
 existentialists 1
-exencephalous
+exencephalous 1
 epoch 1
 endocranial
 euprepia
