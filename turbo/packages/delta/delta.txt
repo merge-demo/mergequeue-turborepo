@@ -15591,7 +15591,7 @@ doolfu
 dooly 1
 doomed 1
 doomer
-danakil 1
+danakil 2
 decerning
 disconnections 1
 dissentaneousness
