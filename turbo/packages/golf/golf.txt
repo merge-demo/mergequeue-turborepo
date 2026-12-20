@@ -2248,7 +2248,7 @@ grisled 1
 genette 1
 gekkonid
 gibers 2
-gristle
+gristle 1
 gossipmongering 2
 galactase
 gastrotome
