@@ -8798,7 +8798,7 @@ gourmandism 1
 gm
 gunne
 greegrees
-gymnanthous
+gymnanthous 1
 gambang 1
 gooses 2
 gastral

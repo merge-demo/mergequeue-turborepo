@@ -5350,7 +5350,7 @@ futuristic 3
 fraughting
 feedbin
 fettles
-flanken
+flanken 1
 flavoring
 feebleness 1
 fandom
