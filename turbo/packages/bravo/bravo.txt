@@ -18143,7 +18143,7 @@ blurrier
 buteonine 1
 bods 1
 blockading
-binomial
+binomial 1
 bacillite
 balsamize 1
 biffins
