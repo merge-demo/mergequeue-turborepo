@@ -17148,7 +17148,7 @@ divvers
 drunkenness
 dero 1
 decuries
-decine
+decine 1
 dipygi 1
 devarshi
 drilling

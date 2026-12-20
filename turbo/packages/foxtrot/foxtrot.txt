@@ -5143,7 +5143,7 @@ freezable
 froom 1
 furoid
 flatlands 1
-fiberized
+fiberized 1
 fatigued 3
 falangism
 flywheels 1
