@@ -2081,7 +2081,7 @@ glossers
 gingkoes 1
 gnawer 1
 glorious 1
-glossophorous
+glossophorous 1
 gambade 1
 gader 1
 gaulin 1

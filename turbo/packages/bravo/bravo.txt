@@ -11426,7 +11426,7 @@ berairou
 bayness 1
 bibliographies
 blousy 1
-bitingness 1
+bitingness 2
 beteela 2
 blueblood
 boro
