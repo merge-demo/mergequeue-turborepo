@@ -1430,7 +1430,7 @@ blithemeat
 bursitis
 bickern
 bombastically
-boun
+boun 1
 balestra 1
 batoneer
 bouffants
