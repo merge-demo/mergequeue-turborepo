@@ -4743,7 +4743,7 @@ flagellatae
 footlike 1
 fulmination
 forfeitableness
-follies
+follies 1
 fastuously 1
 fortress 1
 forereach
