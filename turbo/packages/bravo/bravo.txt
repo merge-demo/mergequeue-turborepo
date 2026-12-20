@@ -13284,7 +13284,7 @@ baulking
 bromide
 bullydom 1
 blitzkriegs 1
-beano
+beano 1
 boswellian
 boswelliana 1
 barrulet 1
