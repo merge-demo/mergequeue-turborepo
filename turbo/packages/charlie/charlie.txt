@@ -29779,7 +29779,7 @@ crooksided
 crooksterned 1
 crool
 counterambush
-crooned 1
+crooned 2
 cankeredness
 cullible
 citable 1

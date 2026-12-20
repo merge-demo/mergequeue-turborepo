@@ -2547,7 +2547,7 @@ forewarningly
 forequarter 1
 fluvicoline 2
 farrand
-flimp
+flimp 1
 ferricyanide
 fervency 2
 freshmanship
