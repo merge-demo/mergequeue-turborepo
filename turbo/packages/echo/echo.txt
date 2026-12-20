@@ -5667,7 +5667,7 @@ exposable 1
 eligibly
 erysiphaceae 1
 ectocelic 1
-extranatural
+extranatural 1
 everbearing
 elephanta 2
 eng

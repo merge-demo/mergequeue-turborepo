@@ -7740,7 +7740,7 @@ bumblebee
 backfilling
 bezzo
 bhabar 1
-belemnites
+belemnites 1
 bacchanalization 1
 bromonaphthalene 2
 behypocrite
