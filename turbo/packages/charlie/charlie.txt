@@ -30037,7 +30037,7 @@ compulsions 1
 cuggermugger
 clearstarch
 chromo 1
-capriciously
+capriciously 1
 challengeable
 casualties
 cinchonate
