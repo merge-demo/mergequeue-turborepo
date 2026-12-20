@@ -8932,7 +8932,7 @@ gallicola
 grizzlyman
 greenth
 gregariousness
-gesso
+gesso 1
 glycogelatin 1
 grimalkin
 goodbys
