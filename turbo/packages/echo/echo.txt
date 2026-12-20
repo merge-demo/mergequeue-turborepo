@@ -8803,7 +8803,7 @@ extracurial
 elide 1
 ensellure
 eight 1
-egritude 1
+egritude 2
 esteems 1
 electropsychrometer
 enskyed
