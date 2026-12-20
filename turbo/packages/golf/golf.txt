@@ -3376,7 +3376,7 @@ gondolier 1
 gnatling 1
 gorkun
 galbe
-glaciable 1
+glaciable 2
 gainor 2
 gravy 1
 gentiles

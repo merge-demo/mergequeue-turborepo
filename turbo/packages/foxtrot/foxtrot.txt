@@ -7620,7 +7620,7 @@ forst 1
 filler 1
 feudatory
 flippancies
-fables
+fables 1
 factualism
 foreworn 1
 forestalls 1
