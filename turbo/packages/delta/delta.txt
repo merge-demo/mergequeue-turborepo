@@ -13456,7 +13456,7 @@ disreputableness
 dittologies
 dispersiveness
 dading
-defamous 1
+defamous 2
 diphyesis 1
 darnix
 disrespect 1
