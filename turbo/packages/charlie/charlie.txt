@@ -16897,7 +16897,7 @@ clumpish
 cinquecentism
 capitano 1
 consociationism
-clumpishness
+clumpishness 1
 cohere
 clumps
 corance

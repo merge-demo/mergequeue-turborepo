@@ -14703,7 +14703,7 @@ dystectic
 divid
 dioecisms
 dorsoposterior
-devilling
+devilling 1
 discipled
 dismarketing 2
 dendroceratine
