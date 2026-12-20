@@ -4089,7 +4089,7 @@ foresightedness
 fluctisonant
 fenestellid 1
 fartherer
-felicitously
+felicitously 1
 foresightless
 fungusy
 frostation
