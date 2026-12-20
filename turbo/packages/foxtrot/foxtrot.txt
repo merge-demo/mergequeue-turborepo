@@ -3876,7 +3876,7 @@ figurato 1
 fungicidal 1
 fanwe
 foregrounds 2
-frequencies 1
+frequencies 2
 fits
 foretime 1
 fortuitously
