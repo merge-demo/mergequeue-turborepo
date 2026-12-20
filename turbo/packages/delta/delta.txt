@@ -11074,7 +11074,7 @@ daturas
 disennui 1
 disarms
 dishonouring
-decentralist
+decentralist 1
 defector
 disarray 1
 dictatorial
