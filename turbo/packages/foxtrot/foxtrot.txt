@@ -9696,7 +9696,7 @@ festinate
 footmanry 1
 frontrunner 2
 flumerin 1
-faunch
+faunch 1
 facework 1
 fluviograph
 flabs
