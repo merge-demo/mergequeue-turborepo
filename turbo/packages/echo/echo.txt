@@ -6941,7 +6941,7 @@ emissaryship 1
 entrancedly 1
 entrancement
 ectotrophi
-endocrinism 1
+endocrinism 2
 exequy
 ebonites
 enscene
