@@ -5845,7 +5845,7 @@ amovability 1
 agene
 anticonscription 1
 aerogram
-ageneses 1
+ageneses 2
 ancestorial
 anthropomorphise
 agenesis
