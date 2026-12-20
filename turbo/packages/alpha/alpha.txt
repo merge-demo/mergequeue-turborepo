@@ -12514,7 +12514,7 @@ amazed
 adar
 annexationist
 anelasticity
-augurship
+augurship 1
 antirationalism
 anelectrode
 appui

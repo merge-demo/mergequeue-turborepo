@@ -8892,7 +8892,7 @@ fourre 2
 friedelite
 fraternizing 2
 fourble
-frigiddaria
+frigiddaria 1
 folktales
 fermental
 faroeish
