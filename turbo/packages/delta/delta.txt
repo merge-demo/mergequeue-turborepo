@@ -11465,7 +11465,7 @@ deads
 doffer
 disrespectfulness 2
 discolorment
-discolouring
+discolouring 1
 discolourization
 discourt 1
 discombobulate

@@ -10569,7 +10569,7 @@ entomophily
 epiclidal
 equibiradiate
 esprits 2
-elpidite
+elpidite 1
 electrodes
 equiprobable
 euphroes
