@@ -1573,7 +1573,7 @@ gulanganes
 galleria
 gunlock
 gasterotheca
-gandermooner 1
+gandermooner 2
 gymnetrous 1
 glabellar
 glutaeous
