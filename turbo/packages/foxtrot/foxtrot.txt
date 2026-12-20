@@ -2669,7 +2669,7 @@ ferulaceous 1
 ferular 1
 foreimpression
 fireshaft 1
-faunistic
+faunistic 1
 feruled 2
 floodboard
 fissipedate
