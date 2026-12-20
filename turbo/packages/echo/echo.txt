@@ -404,7 +404,7 @@ evangelist
 entrenching 2
 extruct
 erythrinus
-espanol 2
+espanol 3
 echowise
 essera
 exomphalus
