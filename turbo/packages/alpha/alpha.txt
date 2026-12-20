@@ -16070,7 +16070,7 @@ atomises 1
 autoparasitism
 antiscientific
 ande 2
-armorica
+armorica 1
 auto
 antiscolic
 antiscorbutical
