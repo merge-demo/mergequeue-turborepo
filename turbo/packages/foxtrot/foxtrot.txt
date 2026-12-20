@@ -3271,7 +3271,7 @@ forefeet 2
 fungilliform
 filopodium 1
 fiddlestick
-frambesia 1
+frambesia 2
 fulldo
 farsight 2
 fivescore 1
