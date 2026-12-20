@@ -4667,7 +4667,7 @@ aljoba
 antrostomus
 armet
 aggravates
-arthriticine
+arthriticine 1
 ataxias
 asphaltus
 abasing

@@ -10639,7 +10639,7 @@ ferity
 franc
 frontalis
 fondak 1
-forswearing 1
+forswearing 2
 flumped
 forwaste
 fleeting 2
