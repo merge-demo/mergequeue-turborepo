@@ -4929,7 +4929,7 @@ gallantize 1
 gyrenes
 gingelis 1
 germanization
-ganof
+ganof 1
 gastrelcosis 1
 ginger 1
 gregarian
