@@ -8884,7 +8884,7 @@ fossicker 1
 flueman 1
 factious
 filosus 2
-faultfinder
+faultfinder 1
 funambulist
 fuddling
 footsoreness
