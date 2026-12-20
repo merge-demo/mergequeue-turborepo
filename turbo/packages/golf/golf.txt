@@ -10870,7 +10870,7 @@ gastrulation 1
 gils
 gyrophora
 goggan 1
-goaltending 1
+goaltending 2
 graperoot
 geniculated
 goonies 1

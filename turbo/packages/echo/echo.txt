@@ -1569,7 +1569,7 @@ extraversion
 encampment 1
 epinasty 1
 envigor 1
-enterate
+enterate 1
 exaggeratedness
 egises
 euosmite
