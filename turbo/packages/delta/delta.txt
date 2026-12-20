@@ -13281,7 +13281,7 @@ demogenic
 daidly
 domines 1
 deleerit 1
-dolichohieric
+dolichohieric 1
 deutomerite
 daphnoid
 dementate
