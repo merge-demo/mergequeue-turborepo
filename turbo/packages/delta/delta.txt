@@ -7941,7 +7941,7 @@ dextrad
 dextral 1
 directed
 dextran
-dextranase 1
+dextranase 2
 doublelunged 2
 disallowable
 downsteepy
