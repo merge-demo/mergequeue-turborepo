@@ -7333,7 +7333,7 @@ dogtoothing 1
 drumheads 1
 dueful 1
 dematerialisation
-demeritorious
+demeritorious 1
 detinet
 daising 1
 decriminalizes
