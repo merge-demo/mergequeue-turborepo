@@ -9159,7 +9159,7 @@ duelled 1
 desoxycinchonine 1
 decalog
 diptych
-digitalize
+digitalize 1
 dialyse
 delobranchiata 1
 dyeability
