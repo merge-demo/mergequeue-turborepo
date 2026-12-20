@@ -481,7 +481,7 @@ fetiferous
 fullbacks 1
 frogmouth
 foremastman 1
-finalisms
+finalisms 1
 fireflies
 foin
 fracturs
