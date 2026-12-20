@@ -8539,7 +8539,7 @@ echinated
 embezzling
 encrinitical
 eastlin 1
-etherify
+etherify 1
 existing 2
 enviable 1
 epizoa 1
