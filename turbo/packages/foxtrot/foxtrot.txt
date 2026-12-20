@@ -9420,7 +9420,7 @@ flippery
 furnaceman 1
 fulcrate
 flayers 2
-furculum
+furculum 1
 fastwalk
 febricitant 2
 fidele 1
