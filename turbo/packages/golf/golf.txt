@@ -461,7 +461,7 @@ gynecotelic
 glandlike 1
 garliclike
 gloating
-gaping
+gaping 1
 galeid 1
 galantuomo
 gyms
