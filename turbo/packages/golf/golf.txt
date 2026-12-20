@@ -5294,7 +5294,7 @@ gyrencephalate
 goiters 2
 gormands 1
 ganoses 1
-gipsyism
+gipsyism 1
 geotechnics
 gadgetry
 glycosidically 1
