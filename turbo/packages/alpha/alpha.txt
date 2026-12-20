@@ -2220,7 +2220,7 @@ achromatocyte
 agarum
 arctalian
 awestruck 2
-aerosolizing
+aerosolizing 1
 anent
 achromatope
 autodecrement
