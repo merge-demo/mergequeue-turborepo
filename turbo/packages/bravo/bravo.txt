@@ -11278,7 +11278,7 @@ borghalpenny 1
 bletia
 bespeaker 1
 bisilicate 1
-blotty
+blotty 1
 buckets
 barmskin
 bopyridae 1

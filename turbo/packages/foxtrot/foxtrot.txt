@@ -7865,7 +7865,7 @@ fusillades
 froeman
 fictionalizing
 foresail
-feuilletonistic
+feuilletonistic 1
 fasten
 fork 1
 flakily 2
