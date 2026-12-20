@@ -5824,7 +5824,7 @@ deodars
 duffy
 discard
 duplicity
-deprehend
+deprehend 1
 disprofit
 damsel 2
 diploptera
