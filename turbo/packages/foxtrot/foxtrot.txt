@@ -5787,7 +5787,7 @@ freiezlebenhe
 fluoridations
 fritted
 firehouse
-figgery
+figgery 1
 furbishes 3
 flintlocks
 filemark

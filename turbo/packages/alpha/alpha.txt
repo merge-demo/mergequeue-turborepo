@@ -8912,7 +8912,7 @@ alicula
 anteroflexion
 amniatic 1
 amidogen
-allodiality
+allodiality 1
 asherim
 amphistomoid
 apiaries
