@@ -3142,7 +3142,7 @@ fibrositis
 farreate
 ferrugo
 forgedly 1
-failingly
+failingly 1
 funkier 2
 fingerpost
 farnovian

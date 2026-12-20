@@ -18645,7 +18645,7 @@ decury
 definiteness 1
 disjects
 dalles
-disforest
+disforest 1
 drowsily
 disubstitution
 discountenanced 1
