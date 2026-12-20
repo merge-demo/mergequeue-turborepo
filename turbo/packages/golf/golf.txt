@@ -1055,7 +1055,7 @@ glochis
 gossamer
 garvock 1
 gestapo 1
-gerardias
+gerardias 1
 gorgonin
 gasteromycete 1
 ganglioid 1
