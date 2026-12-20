@@ -12557,7 +12557,7 @@ disinheritance 1
 dinaphthyl 1
 deirdre 1
 darac
-ditrematous
+ditrematous 1
 dhole
 deluxe
 doand
