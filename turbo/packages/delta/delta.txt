@@ -3246,7 +3246,7 @@ dopamines
 dicyanine 1
 dentinalgia
 daggle
-degummed
+degummed 1
 dorsoposteriad 1
 defeatment 1
 deleteriously
