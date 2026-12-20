@@ -1780,7 +1780,7 @@ fluoridates
 fn
 frogface
 foreslack
-forsterite
+forsterite 1
 farfet
 farsalah 1
 forlorn 1
