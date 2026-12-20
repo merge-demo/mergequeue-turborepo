@@ -6966,7 +6966,7 @@ geir 1
 gallerian
 gapes
 guaconize
-glad
+glad 1
 guld 2
 gossipry
 garrat
