@@ -14255,7 +14255,7 @@ afflatuses
 acerathere
 asepticize 1
 argilliferous
-acephal
+acephal 1
 aptitudinal
 anterosuperior
 antesternal 1

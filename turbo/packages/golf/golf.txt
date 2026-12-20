@@ -8044,7 +8044,7 @@ gravels 1
 glenoidal 1
 granitiform
 geomancer 2
-gastrostomus 1
+gastrostomus 2
 geotonic
 gaslightness 1
 geomagnetism
