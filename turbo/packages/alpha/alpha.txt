@@ -19373,7 +19373,7 @@ assure
 arithmetics 1
 ahorseback
 arrayer
-acolytus
+acolytus 1
 ambulated
 ambrosian
 allergins
