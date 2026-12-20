@@ -1330,7 +1330,7 @@ feinted
 flookan 1
 flout 1
 functionality
-fabulize
+fabulize 1
 fineleaf
 fyttes
 famose 2
