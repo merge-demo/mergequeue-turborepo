@@ -1613,7 +1613,7 @@ dicecup
 disenrol
 decl
 dealcoholize
-datisca 1
+datisca 2
 deutsche
 disorientated
 didymia
