@@ -7680,7 +7680,7 @@ graduands
 glade
 geopolitic
 girning
-geolatry 1
+geolatry 2
 globus
 grizzliest
 goldworker
