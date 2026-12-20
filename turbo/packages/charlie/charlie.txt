@@ -14039,7 +14039,7 @@ circean
 circensian
 circinate
 coxcombs 1
-chirinola
+chirinola 1
 circiter
 counterapproach
 calvity
