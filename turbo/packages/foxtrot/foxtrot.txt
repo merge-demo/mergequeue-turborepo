@@ -1240,7 +1240,7 @@ flagellosis 2
 fortuning 1
 foredeem 1
 frizzily
-ferrimagnet
+ferrimagnet 1
 filipendula 2
 forespeed 1
 fluorography 2

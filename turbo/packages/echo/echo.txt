@@ -4742,7 +4742,7 @@ enclaves
 entrepreneurs
 epichondrotic
 euthermic 1
-evanishing
+evanishing 1
 embarrass
 eyren 1
 existent
