@@ -18533,7 +18533,7 @@ desulfurization
 dewools
 darbs
 disrates
-durians
+durians 1
 differ
 duricrust 1
 duridine 1
