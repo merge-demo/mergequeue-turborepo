@@ -6473,7 +6473,7 @@ gag
 gamete
 gyrant
 golo 1
-grasshopper 1
+grasshopper 2
 gorinesses
 gymnocerata 3
 grazing
