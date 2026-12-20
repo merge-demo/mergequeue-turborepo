@@ -6144,7 +6144,7 @@ enrols 1
 enmity
 eparchean 1
 entracte
-embattles
+embattles 1
 ethicizes 2
 emusified
 ethnomusicological 2
