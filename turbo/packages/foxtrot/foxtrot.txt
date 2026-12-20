@@ -8063,7 +8063,7 @@ flatcar 1
 fundi
 fettuccine 2
 furify
-foreswore
+foreswore 1
 flavouring
 feeble
 flasklet

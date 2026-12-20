@@ -2114,7 +2114,7 @@ effete
 eberthella
 ethicized
 evangelical
-eyeteeth
+eyeteeth 1
 elasticity
 effortlessly
 equably
