@@ -13768,7 +13768,7 @@ disenshroud
 dunpickle
 dreamboat 1
 desugaring
-degression
+degression 1
 damndests
 dangering 1
 digraphic
