@@ -8975,7 +8975,7 @@ coquettish
 colloq
 charities
 circumrotated 1
-condition
+condition 1
 charityless
 columboid
 caridoid
