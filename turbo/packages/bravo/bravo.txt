@@ -2681,7 +2681,7 @@ biopsychologist 1
 barleybrake
 broadener
 barleycorn 1
-bournonite
+bournonite 1
 bilge
 bimensal
 bellying
