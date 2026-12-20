@@ -10461,7 +10461,7 @@ forestian 1
 fluxional
 frontspieces
 fwd
-fisted
+fisted 1
 feeblish 1
 frontstall
 forstall 2
