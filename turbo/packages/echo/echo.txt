@@ -1871,7 +1871,7 @@ embolization
 extramorainic
 endaseh 1
 equilibriria
-exploded
+exploded 1
 everting
 evechurr 1
 endocarps

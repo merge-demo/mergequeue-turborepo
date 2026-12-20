@@ -29506,7 +29506,7 @@ ceruminiferous 1
 companion 1
 coroniform 1
 chithe
-cryste 1
+cryste 2
 counterattired
 caprimulgidae
 cristiform
