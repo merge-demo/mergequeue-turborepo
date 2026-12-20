@@ -7660,7 +7660,7 @@ espece 1
 encircling
 extroversion 1
 epicuticular
-entomotomist
+entomotomist 1
 ectodactylism
 enoughs
 eustele 1
