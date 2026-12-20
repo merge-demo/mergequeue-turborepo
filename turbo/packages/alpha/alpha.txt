@@ -24327,7 +24327,7 @@ autopsies
 ambrose 1
 archprophet 1
 abaters
-autoptically
+autoptically 1
 aeromancy
 attractionally
 alpinists
