@@ -7529,7 +7529,7 @@ burtree
 bully
 berhymed
 burd
-bistre
+bistre 1
 bramantesque 2
 bullragged
 bleariest 1
