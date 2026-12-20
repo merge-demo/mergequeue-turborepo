@@ -2074,7 +2074,7 @@ grotto 1
 gavots 1
 gazetteership
 glycerophosphoric 2
-gomari
+gomari 1
 giftless 1
 gutturonasal 2
 glossers
