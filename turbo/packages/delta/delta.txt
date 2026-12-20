@@ -8484,7 +8484,7 @@ diane 2
 dianetics
 desulfuration
 didactically 1
-drepanoid
+drepanoid 1
 dianilid 1
 deathworm
 dilate
