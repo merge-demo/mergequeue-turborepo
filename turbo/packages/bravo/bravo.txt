@@ -484,7 +484,7 @@ battik
 benzoates
 backspaces 1
 blepharocera
-backspacing 2
+backspacing 3
 beedged
 brubu
 broomier

@@ -2243,7 +2243,7 @@ articulability 1
 allows
 achronism
 atmograph
-announcement 1
+announcement 2
 ateloprosopia
 arusa
 albanians
