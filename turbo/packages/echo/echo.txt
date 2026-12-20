@@ -1731,7 +1731,7 @@ exonerated
 eyelash
 euroclydon
 eliding 2
-enticeful
+enticeful 1
 eyelessness
 epikia 2
 exert
