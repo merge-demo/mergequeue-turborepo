@@ -2385,7 +2385,7 @@ galloots
 ghiordes
 gadwall 2
 greenboard
-gedds 1
+gedds 2
 grampa 1
 give 1
 granddaughterly 1
