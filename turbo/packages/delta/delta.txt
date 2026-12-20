@@ -9166,7 +9166,7 @@ dyeability
 denazification
 demilance
 devilman 1
-ditriglyph
+ditriglyph 1
 dieb
 dusterman
 displeasure 1

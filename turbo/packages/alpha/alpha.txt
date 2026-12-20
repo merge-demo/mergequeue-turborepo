@@ -16548,7 +16548,7 @@ autolithographic 1
 ach
 athanasy
 anadem
-anorthosite
+anorthosite 1
 acerbically
 alisanders
 apanthropia 1
