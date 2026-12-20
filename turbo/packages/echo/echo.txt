@@ -9113,7 +9113,7 @@ eccrisis
 egyptologist 2
 evasion 1
 embordered 1
-erythropsia
+erythropsia 1
 electrograving
 entwist
 etruscan

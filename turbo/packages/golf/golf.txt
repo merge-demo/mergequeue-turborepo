@@ -3098,7 +3098,7 @@ garo
 groaned
 geophilid 1
 galvanoscopic 1
-granula
+granula 1
 gymnasisia 2
 gelatinity
 grassie
