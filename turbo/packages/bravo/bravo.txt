@@ -11349,7 +11349,7 @@ bedels 3
 blowproof
 blows
 bleachability 1
-barograms
+barograms 1
 boneyard 1
 biologism
 bipunctate 2

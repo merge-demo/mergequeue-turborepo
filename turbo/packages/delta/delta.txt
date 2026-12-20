@@ -1266,7 +1266,7 @@ danthonia 1
 dusted 1
 diazoic 2
 denari
-datives
+datives 1
 deplane
 desmids
 dossil
