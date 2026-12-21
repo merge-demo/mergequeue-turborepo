@@ -7358,7 +7358,7 @@ ephedra 1
 epeiric 1
 exciseman 1
 ecclesiastically
-ephesian 1
+ephesian 2
 execrableness
 euclases 1
 eucyclic 1
