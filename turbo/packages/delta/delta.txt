@@ -8533,7 +8533,7 @@ dharani 1
 debateful
 daimonion
 dewfall 1
-diaphanously
+diaphanously 1
 douglas
 diphthongal
 diaphyseal

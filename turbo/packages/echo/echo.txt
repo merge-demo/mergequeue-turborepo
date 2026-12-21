@@ -5226,7 +5226,7 @@ etiotropically 1
 explodes
 endopelvic
 encyclopaedist
-endoperidium
+endoperidium 1
 epoptes
 endophagous
 ephebeion 1
