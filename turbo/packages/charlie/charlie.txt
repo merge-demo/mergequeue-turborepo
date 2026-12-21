@@ -21176,7 +21176,7 @@ clinophobia
 concelebrates
 concelebration
 concenter
-compasses
+compasses 1
 cyclonoscope 1
 concento
 concolor 1
