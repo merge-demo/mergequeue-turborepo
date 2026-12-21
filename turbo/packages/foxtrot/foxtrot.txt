@@ -6717,7 +6717,7 @@ foiter
 frayed 1
 fried 1
 fronded
-fissate
+fissate 1
 folacin 1
 fuchsone
 falsidical
