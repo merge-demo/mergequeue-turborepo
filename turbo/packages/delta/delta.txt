@@ -16420,7 +16420,7 @@ devalues
 dhoora
 doxography
 decolourise 1
-deadishness
+deadishness 1
 dozed
 dodecahedrons
 dozens 1
