@@ -5497,7 +5497,7 @@ fiddlies
 faroelite
 fleshliness
 faradmeter
-faceteness
+faceteness 1
 flacker
 feminization 1
 fleshmonger 3

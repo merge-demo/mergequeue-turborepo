@@ -3365,7 +3365,7 @@ gospodin 2
 gethsemanic
 greeks 2
 gerocomical
-gerodontic
+gerodontic 1
 geobiont 2
 gothicist
 gerontic 1
