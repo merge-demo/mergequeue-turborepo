@@ -2432,7 +2432,7 @@ ebonist
 electroencephalographical
 essentialize
 electionary
-evoker 1
+evoker 2
 electroendosmosis 1
 encipher 1
 epoist
