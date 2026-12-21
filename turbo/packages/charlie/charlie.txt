@@ -2810,7 +2810,7 @@ carajura
 cursitor
 cannulating
 chinafish
-canoeist
+canoeist 1
 canoeload
 canoes
 cardiogenesis

@@ -4873,7 +4873,7 @@ excludible
 explete
 encroachments
 epitaxic
-encrustation
+encrustation 1
 elepaio
 excitoglandular 2
 empoisons
