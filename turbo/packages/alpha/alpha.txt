@@ -13972,7 +13972,7 @@ algist
 apronlike 1
 aclidian
 antagonists 1
-antagonization
+antagonization 1
 aclu
 antiempiricism 1
 azaleamum
