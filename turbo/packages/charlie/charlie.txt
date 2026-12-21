@@ -3475,7 +3475,7 @@ capsizal 1
 collars
 canceler
 culverkeys 1
-cheimaphobia
+cheimaphobia 1
 crunt
 coulage 1
 cabalistical

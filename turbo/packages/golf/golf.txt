@@ -9945,7 +9945,7 @@ guarrau
 gogglers 1
 glegness 2
 grandsir 2
-glyptic 1
+glyptic 2
 googols
 gipsyfy 1
 galvayned
