@@ -14377,7 +14377,7 @@ concord
 caddoan
 connotively
 chiromancy 1
-continuity
+continuity 1
 cirques
 cirrate
 compounds

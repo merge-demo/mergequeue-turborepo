@@ -12416,7 +12416,7 @@ adenomeningeal
 amblyopic 1
 allumine 1
 atheroma
-armoniac 1
+armoniac 2
 amebiasis
 aortolith
 absistos
