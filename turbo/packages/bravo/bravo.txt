@@ -15951,7 +15951,7 @@ brazilianite 1
 broaching
 bruising 1
 bullhide 1
-bromomania
+bromomania 1
 buncal
 bopper 1
 buro 2
