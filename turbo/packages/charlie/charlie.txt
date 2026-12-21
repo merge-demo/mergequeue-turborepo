@@ -3923,7 +3923,7 @@ choleate
 coadventurer
 corpuscular
 carburetant 1
-carbureted
+carbureted 1
 carburetest
 circumspectively
 carburetion
