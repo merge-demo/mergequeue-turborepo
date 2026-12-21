@@ -8988,7 +8988,7 @@ embiotocid 2
 extinctionist 2
 extraplacental
 electrocardiograph
-eristically
+eristically 1
 externality 1
 employer
 exophthalmos
