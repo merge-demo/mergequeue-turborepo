@@ -3460,7 +3460,7 @@ belzebuth
 bedlamize 1
 bummers
 bastardry
-briny
+briny 1
 bastards
 bioptic
 barrelfishes 1
