@@ -12276,7 +12276,7 @@ demigrate
 desynchronize 1
 diphosphate
 diaconia
-delineates
+delineates 1
 daredevilism
 dormy
 depe
