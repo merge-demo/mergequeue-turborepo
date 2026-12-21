@@ -10393,7 +10393,7 @@ foreboard 2
 feldspathization
 flashcube
 formatting
-frontierless
+frontierless 1
 fireproofness
 farmyards 1
 flusterment 1
