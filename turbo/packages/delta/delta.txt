@@ -8492,7 +8492,7 @@ dianilide
 disheritor 1
 dianite
 dianoetically
-decanormal
+decanormal 1
 dianoia
 dwarflike 1
 doings

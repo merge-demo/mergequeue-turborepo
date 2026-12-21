@@ -27495,7 +27495,7 @@ chadri
 clitellar
 clavier 1
 cuban 1
-covariate
+covariate 1
 covariates
 covassal
 cove
