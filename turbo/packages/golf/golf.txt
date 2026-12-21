@@ -83,7 +83,7 @@ geometdecrne 1
 giddap
 glowing 1
 graticule
-geotical 1
+geotical 2
 gay 1
 grimful 2
 gabunese

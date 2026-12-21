@@ -14897,7 +14897,7 @@ breakaxe 3
 bitterless
 bilipurpurin
 burning 2
-baja 1
+baja 2
 breakers 1
 breakfast
 buffetings
