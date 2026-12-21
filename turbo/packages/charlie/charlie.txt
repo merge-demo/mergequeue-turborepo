@@ -22752,7 +22752,7 @@ consanguine
 coinsured
 consanguinean
 caballeros
-consanguineous
+consanguineous 1
 consanguineously
 caulocarpous
 coemptio 2
