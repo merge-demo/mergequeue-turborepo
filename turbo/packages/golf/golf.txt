@@ -9937,7 +9937,7 @@ grilladed
 guarico 1
 gonidial
 getaways
-grievousness
+grievousness 1
 gigadoid
 gritless
 geocratic
