@@ -1398,7 +1398,7 @@ anticompetitive
 amadavat
 acceptors
 antifreezes
-antibacteriolytic
+antibacteriolytic 1
 acceptress 1
 accepts
 attractants
