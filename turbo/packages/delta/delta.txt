@@ -14778,7 +14778,7 @@ dodonaea 1
 dilatancy
 discutable
 docker
-disaccharidase
+disaccharidase 1
 docket 1
 devouring
 doggie
