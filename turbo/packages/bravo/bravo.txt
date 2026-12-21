@@ -3517,7 +3517,7 @@ blotlessness
 biennium
 boyla
 biosis 1
-batarde
+batarde 1
 bullaces
 batatas
 batavi 1
