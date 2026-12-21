@@ -7339,7 +7339,7 @@ eriophyes 2
 eased
 etiolates
 eccoprotic
-eleut
+eleut 1
 enunciatory
 eparchies 1
 eternization
