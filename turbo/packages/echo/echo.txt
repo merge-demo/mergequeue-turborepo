@@ -4277,7 +4277,7 @@ emulsions
 equidistantial
 emacerated
 effluxes
-emphasise
+emphasise 1
 extoller
 emulsoids 1
 enteropathogenic

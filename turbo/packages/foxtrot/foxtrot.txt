@@ -1586,7 +1586,7 @@ farcelike 1
 frisca
 fissirostres
 fourer
-faltche
+faltche 1
 facially 2
 farcetta
 fooster
