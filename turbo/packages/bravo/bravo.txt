@@ -11059,7 +11059,7 @@ bumblingly
 belikely
 baalitical
 barbarise 1
-bribemonger
+bribemonger 1
 blackface
 bident 2
 buggymen
