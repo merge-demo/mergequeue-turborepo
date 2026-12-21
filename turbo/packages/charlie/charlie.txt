@@ -23340,7 +23340,7 @@ corrasive
 consumptional
 consumptions
 consumptively 1
-coordinates
+coordinates 1
 consumptives
 consute
 crambinae
