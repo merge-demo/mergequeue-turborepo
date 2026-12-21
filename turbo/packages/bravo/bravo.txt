@@ -5507,7 +5507,7 @@ behoovefulness 1
 barrier 1
 behooves
 behooving
-bacterioprotein
+bacterioprotein 1
 brine 1
 backiebird
 beatless 2
