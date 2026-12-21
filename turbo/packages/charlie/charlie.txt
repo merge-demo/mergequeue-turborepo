@@ -11612,7 +11612,7 @@ choler
 counterround 1
 circumjacent
 choleras
-civilising
+civilising 1
 cervelases
 choleriform
 cholerigenous

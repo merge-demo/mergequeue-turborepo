@@ -376,7 +376,7 @@ daimyos 1
 drinkers
 diluents
 daimiote
-defension
+defension 1
 deployable
 diphtheria
 didunculus
