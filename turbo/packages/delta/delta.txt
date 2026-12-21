@@ -12675,7 +12675,7 @@ dissolute 1
 disleafed
 dermatophone
 diffrangibility
-disleaved
+disleaved 1
 decolorized
 disjointure
 dentalize 1

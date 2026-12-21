@@ -3782,7 +3782,7 @@ gavialoid 1
 gulancha 1
 gorblimey
 glamorous 1
-genealogies
+genealogies 1
 geodaesia
 gorger 2
 girosol
