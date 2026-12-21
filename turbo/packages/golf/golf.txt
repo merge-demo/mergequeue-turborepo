@@ -4993,7 +4993,7 @@ gassy 1
 glandulousness
 groused
 gradus 1
-goalkeeper
+goalkeeper 1
 golconda
 graduses
 gentility 2
