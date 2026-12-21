@@ -21994,7 +21994,7 @@ anglification
 attestator
 arterin 2
 aquameter
-aminize 1
+aminize 2
 assuetude 1
 annualist
 arecaidin
