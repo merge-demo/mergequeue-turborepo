@@ -7694,7 +7694,7 @@ farcically 2
 florian
 freeish 1
 falconlike
-furs
+furs 1
 forsaken
 flamelike
 formalizations
