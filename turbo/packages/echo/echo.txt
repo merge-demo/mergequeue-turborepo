@@ -5182,7 +5182,7 @@ entangledness
 enlistment
 electo 1
 eleme 1
-existibility 2
+existibility 3
 ecchymoses
 embossment 1
 epigastrial 1

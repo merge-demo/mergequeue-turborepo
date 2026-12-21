@@ -10012,7 +10012,7 @@ flexitime
 finicky 1
 fowlpox
 fopped 1
-flenching
+flenching 1
 frillily 1
 falderal 1
 fen
