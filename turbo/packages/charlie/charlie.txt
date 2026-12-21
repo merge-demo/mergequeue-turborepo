@@ -8871,7 +8871,7 @@ cremains 2
 cochylis
 charadrius 1
 charango
-corrida
+corrida 1
 chorioidal
 colibacillosis
 chuddars
