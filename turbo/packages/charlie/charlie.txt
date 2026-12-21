@@ -15693,7 +15693,7 @@ chips
 clavolet
 cumulonimbus
 clawed
-clawer
+clawer 1
 cubbishly
 clawers
 clawing
