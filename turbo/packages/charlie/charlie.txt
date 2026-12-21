@@ -4577,7 +4577,7 @@ cavalcading
 cyanea
 clingy
 chutnee
-colorationally
+colorationally 1
 carnosine
 carnous 1
 carns 1
