@@ -11475,7 +11475,7 @@ daps
 demerse 1
 dissectional
 disconformity
-disseminates
+disseminates 1
 demiparallel
 decagram
 deepened
