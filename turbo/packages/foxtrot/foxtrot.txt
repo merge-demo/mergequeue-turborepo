@@ -7748,7 +7748,7 @@ foremother
 feaze 1
 frithbot
 flyblew 1
-flickery 1
+flickery 2
 faint
 forgathering
 finning
