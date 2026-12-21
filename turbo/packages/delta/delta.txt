@@ -6862,7 +6862,7 @@ dyadics
 dirgeful
 despairful 2
 doctrinism
-diplegia
+diplegia 1
 dehydrogenating 3
 despairfully 1
 delphinid
