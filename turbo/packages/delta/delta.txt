@@ -6478,7 +6478,7 @@ dreggily 1
 distomiasis 1
 discourages 1
 descort
-debruise
+debruise 1
 dosa
 dolorimetry
 deraign
