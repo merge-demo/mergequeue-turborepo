@@ -5991,7 +5991,7 @@ fourierist
 floral
 floras 1
 furnaced
-focusless 1
+focusless 2
 freakish
 frottage
 fluty 1
