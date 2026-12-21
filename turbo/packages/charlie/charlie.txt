@@ -19086,7 +19086,7 @@ collyrium
 cedes
 cystocyte
 collisive
-curtseying
+curtseying 1
 cunningest 1
 collyweston
 commonalty

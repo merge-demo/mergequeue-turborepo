@@ -7127,7 +7127,7 @@ glycuronid
 guans
 graphologist
 gaffs 1
-glycid 1
+glycid 2
 gross
 genecor 1
 gorgeret 1
