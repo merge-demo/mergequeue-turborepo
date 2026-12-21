@@ -1244,7 +1244,7 @@ glittered
 gemmuliferous
 generalizations 1
 groups
-goodship 1
+goodship 2
 galligaskin 3
 groff 1
 granivorous
