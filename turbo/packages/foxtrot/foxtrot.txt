@@ -1003,7 +1003,7 @@ frivoller
 foined 2
 flyaway 1
 filigerous 2
-formyl
+formyl 1
 fondlings
 forritsome 1
 fontanges
