@@ -12767,7 +12767,7 @@ dislodgment
 docimasy
 doily
 disloyal
-disencourage
+disencourage 1
 determents
 dotardly
 drawfiling 1
