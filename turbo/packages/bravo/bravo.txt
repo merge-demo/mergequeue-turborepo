@@ -11057,7 +11057,7 @@ baccilla 2
 bawbee
 bumblingly
 belikely
-baalitical
+baalitical 1
 barbarise 1
 bribemonger
 blackface

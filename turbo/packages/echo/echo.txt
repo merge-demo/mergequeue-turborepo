@@ -5952,7 +5952,7 @@ erythrose
 euflavine
 eking
 expectorates
-enigma
+enigma 1
 egotism
 enigmas 1
 enjambements 2
