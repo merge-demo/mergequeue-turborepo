@@ -6470,7 +6470,7 @@ golly 2
 gleanings 1
 glucolipine
 gag
-gamete
+gamete 1
 gyrant
 golo 1
 grasshopper 1
