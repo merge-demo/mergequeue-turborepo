@@ -325,7 +325,7 @@ euryprosopic
 engaze 1
 eastman
 enclaret 1
-estops
+estops 1
 eastre 1
 enturret 1
 extramolecular 1
