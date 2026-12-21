@@ -1333,7 +1333,7 @@ atom
 aiolis 1
 agnized
 accelerate
-anilide
+anilide 1
 arabize 2
 acceleratedly
 assidean

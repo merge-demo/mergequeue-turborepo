@@ -5785,7 +5785,7 @@ beparody 1
 bedsheets
 bandaite 1
 barrator 1
-bechance
+bechance 1
 belittle
 bailees
 burnettize
