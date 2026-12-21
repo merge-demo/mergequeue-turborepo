@@ -14172,7 +14172,7 @@ enjoyer
 epiloia
 escamoteur
 exuding 1
-ethane
+ethane 1
 euspongia
 equalled
 exsec
