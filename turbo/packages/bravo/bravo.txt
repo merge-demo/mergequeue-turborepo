@@ -11239,7 +11239,7 @@ bartering
 bacteriocidal
 blooped
 byways
-bertram
+bertram 1
 boxen
 bedclothes 1
 borean 1
