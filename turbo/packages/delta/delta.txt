@@ -15378,7 +15378,7 @@ disconducive
 dikaryotic 1
 disencumbrance
 domett
-demicivilized
+demicivilized 1
 deipara 1
 dorical 1
 demoralisation
