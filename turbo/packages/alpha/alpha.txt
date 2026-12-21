@@ -1483,7 +1483,7 @@ acroceraunian
 apportionate
 aiguilles
 auricularias 1
-acclivous
+acclivous 1
 accolade 1
 accolades
 antidysenteric
