@@ -6859,7 +6859,7 @@ belage
 biocide
 bushpig
 boaedon 1
-bivouac
+bivouac 1
 busboy
 battalia
 biochron
