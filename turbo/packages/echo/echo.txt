@@ -10547,7 +10547,7 @@ endboard 1
 eclectical
 ensurers
 equational
-encheck 1
+encheck 2
 excaudate 1
 elevates 1
 excursionary 1
