@@ -3882,7 +3882,7 @@ gigasecond
 glamorously
 galleried
 gisla 2
-ghat
+ghat 1
 geomorphy
 gnoff 1
 gladatorial
