@@ -12983,7 +12983,7 @@ disorganise
 deuteranopia
 designers
 despisal
-dimout
+dimout 1
 dawny 1
 debussy
 drossel
