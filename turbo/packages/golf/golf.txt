@@ -10621,7 +10621,7 @@ gulches 1
 gunsmithing
 grossification
 grank 2
-gunstocker
+gunstocker 1
 ganga
 glendale 2
 geronto 2

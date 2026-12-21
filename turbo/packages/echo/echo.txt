@@ -3270,7 +3270,7 @@ empiriological 1
 eyehooks
 effacement
 ethnographic
-effectuates
+effectuates 1
 eurafrican
 electrosurgically
 edgiest
