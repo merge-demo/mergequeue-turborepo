@@ -6551,7 +6551,7 @@ bequeathed
 bruges
 blooping 1
 bootlegged
-boson
+boson 1
 bartramiaceae
 bactericidin 2
 buckeyes 1
