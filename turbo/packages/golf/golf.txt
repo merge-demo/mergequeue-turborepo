@@ -9128,7 +9128,7 @@ grouchily
 grantsman 1
 gora
 gridding 1
-geographically
+geographically 1
 granulates
 glared
 goosed 2

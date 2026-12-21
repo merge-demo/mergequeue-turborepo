@@ -22984,7 +22984,7 @@ consistently
 consistible
 consisting
 cent
-corydon
+corydon 1
 consistorian
 consistories 1
 cookdom
