@@ -10190,7 +10190,7 @@ easeful
 encoders
 executives
 extrahazardous 1
-emancipation
+emancipation 1
 escrowed
 emmarbled
 electrotelegraphic 1
