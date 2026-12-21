@@ -15060,7 +15060,7 @@ antidiphtheria
 abrocome 1
 anapsida
 acidify 1
-antidisciplinarian
+antidisciplinarian 1
 allothigenous 1
 antidisestablishmentarianism 1
 abelmosk

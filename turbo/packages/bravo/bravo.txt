@@ -1937,7 +1937,7 @@ birny
 blowers
 bitmap
 bandolerismo 1
-buckayros
+buckayros 1
 bandoleros
 barouche
 bandor
