@@ -9308,7 +9308,7 @@ chaunoprockt
 childlikeness
 chartometer 1
 chaunted 1
-chaunter
+chaunter 1
 capillaritis
 chaunts
 contrariness
