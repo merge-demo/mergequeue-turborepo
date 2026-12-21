@@ -8278,7 +8278,7 @@ allactite 1
 alchemized
 aliene 1
 alaund
-auctors
+auctors 1
 antisera 1
 antisiccative
 athermous
