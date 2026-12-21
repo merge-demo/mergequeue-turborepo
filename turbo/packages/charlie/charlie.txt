@@ -6709,7 +6709,7 @@ celebrity
 canonists
 counterinterpretation
 cornbin
-ciscos
+ciscos 1
 coprophagist
 cribbages
 clavecin
