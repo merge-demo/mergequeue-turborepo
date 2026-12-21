@@ -4163,7 +4163,7 @@ fundal
 franchisor
 filaria 1
 fucaceae
-fanos
+fanos 1
 fingent
 floodtime
 falsehearted
