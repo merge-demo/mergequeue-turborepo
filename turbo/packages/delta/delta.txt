@@ -3979,7 +3979,7 @@ domineeringness
 directitude 1
 desuetudes 1
 dislikeful
-dysepulotic
+dysepulotic 1
 deliberalization
 duiker
 dilemite
