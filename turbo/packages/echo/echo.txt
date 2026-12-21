@@ -9742,7 +9742,7 @@ emotionable 2
 eomecon
 eastlings
 entotrophi
-entitles 1
+entitles 2
 epitomisation
 equisonance 2
 everyplace 2
