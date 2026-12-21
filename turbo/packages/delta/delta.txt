@@ -142,7 +142,7 @@ drugstore
 doltishly
 dareall
 dadoes
-deiparous
+deiparous 1
 demounted 1
 dadoxylon 1
 desireful
