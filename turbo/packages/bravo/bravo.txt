@@ -1416,7 +1416,7 @@ backjoint 1
 balearica
 balebos
 baleen 1
-bobance
+bobance 1
 beach
 benzotrichloride 1
 balefires
