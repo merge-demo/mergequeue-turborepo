@@ -4944,7 +4944,7 @@ estrada
 emulatress 2
 endeavour
 endamaging 1
-estreated
+estreated 1
 ericeticolous
 exilable 1
 equiliria 1
