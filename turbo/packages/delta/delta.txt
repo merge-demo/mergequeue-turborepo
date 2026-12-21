@@ -1579,7 +1579,7 @@ deadness 3
 dairyman
 doubtingness
 deadpanned
-deadpans 2
+deadpans 3
 depayse
 daikering
 doryanthes 1
