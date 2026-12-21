@@ -6265,7 +6265,7 @@ gymnasial
 glossospasm
 guidsire
 gaposis 1
-gyrons 1
+gyrons 2
 guijo
 gastroatonia 1
 gastrocele
