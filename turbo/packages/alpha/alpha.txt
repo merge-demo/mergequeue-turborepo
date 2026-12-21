@@ -18268,7 +18268,7 @@ antiprofiteering 1
 adherescent
 arbiters
 affidavit
-agoras
+agoras 1
 antiegoistic 1
 alsoon
 arabians
