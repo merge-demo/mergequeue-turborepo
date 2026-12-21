@@ -11229,7 +11229,7 @@ enchymatous 1
 epidictical 1
 encrotchet
 exserts
-earthquake
+earthquake 1
 exundate
 entelluses
 ethnologic

@@ -14304,7 +14304,7 @@ anthemia
 archebiosis
 archflatterer 1
 anthemion
-anthemis
+anthemis 1
 aecidiomycetes
 antheraea 1
 antheridia
