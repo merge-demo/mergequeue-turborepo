@@ -4831,7 +4831,7 @@ gyrotheca
 gimme 1
 grandstanding
 gladiola 1
-granatite 1
+granatite 2
 ghassanid 1
 goldurns 2
 goatly 2
