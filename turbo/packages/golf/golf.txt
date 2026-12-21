@@ -1126,7 +1126,7 @@ galatic 2
 gastrointestinal 2
 gruntled
 gashes
-gurnards
+gurnards 1
 globalization
 glossing
 goblins 1
