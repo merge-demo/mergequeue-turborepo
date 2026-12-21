@@ -8631,7 +8631,7 @@ aspiringness
 aegean 1
 anta
 allegiance
-allegiancy
+allegiancy 1
 admonitor 1
 apodeipna
 apoharmine
