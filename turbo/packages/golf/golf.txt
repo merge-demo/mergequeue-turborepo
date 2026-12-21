@@ -10726,7 +10726,7 @@ groupie
 gustfully
 groundlessly
 gypsyisms
-gnomonological
+gnomonological 1
 graille 1
 grittie
 gavage 1
