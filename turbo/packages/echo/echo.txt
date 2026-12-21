@@ -4666,7 +4666,7 @@ encyclics
 extroversive
 eucrites 1
 elbowing 1
-eyeopener
+eyeopener 1
 extraterritorially
 encyclopedia
 enwoman
