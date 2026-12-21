@@ -8566,7 +8566,7 @@ equatorward
 etesians 1
 equatorwards
 excessmen
-ectomeric
+ectomeric 1
 ecalcarate
 exceptant
 eskimauan
