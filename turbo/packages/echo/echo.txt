@@ -11199,7 +11199,7 @@ establishmentarian 1
 enalyron
 enforcers
 ethine
-enmove
+enmove 1
 electropuncture
 evangelic 2
 endoplastron
