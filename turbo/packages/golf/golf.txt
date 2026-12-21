@@ -5573,7 +5573,7 @@ gruelingly 1
 gruidae
 gastrasthenia 2
 game 2
-gunstick
+gunstick 1
 glueman
 gallinago 3
 gowkedness
