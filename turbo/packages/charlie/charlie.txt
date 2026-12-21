@@ -8910,7 +8910,7 @@ crinivorous
 crowds
 catechumenical
 catholicizing 1
-chareter
+chareter 1
 charette
 censers 1
 chemisms
