@@ -17577,7 +17577,7 @@ burgau
 benzidins
 bumbelo
 barons
-brightwork 1
+brightwork 2
 biltongue
 bervie
 bootlessness
