@@ -12638,7 +12638,7 @@ emeus
 entorganism 2
 elephantidae
 erwin
-equiaxial
+equiaxial 1
 epexegeses 1
 exodic
 equipped
