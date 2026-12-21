@@ -8416,7 +8416,7 @@ evisceration
 equip 1
 eglogue
 endothecate 1
-entemple 1
+entemple 2
 eradiates
 encephalomere 1
 epizootology 1
