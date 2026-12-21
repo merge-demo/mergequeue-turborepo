@@ -6725,7 +6725,7 @@ centrical
 cadiueio 1
 conjectures
 crustacea
-canstick
+canstick 1
 compartmentally
 concordantly
 colliculate
