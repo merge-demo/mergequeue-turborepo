@@ -14985,7 +14985,7 @@ clothy
 copulation
 civilisations
 choanoid
-countercondemnation
+countercondemnation 1
 cipollino
 circuitable
 civilizable
