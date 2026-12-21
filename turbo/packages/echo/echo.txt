@@ -3483,7 +3483,7 @@ evocable 1
 expiative 2
 eleutherosepalous 1
 ennuis
-expediters
+expediters 1
 expuition 1
 emblanch 2
 emblaze
