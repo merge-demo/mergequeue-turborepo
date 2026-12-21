@@ -4101,7 +4101,7 @@ fattable
 formal 2
 foozling
 forgery
-fatalness
+fatalness 1
 fissipedal
 ferth 4
 fiendful
