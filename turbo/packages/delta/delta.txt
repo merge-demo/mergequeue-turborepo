@@ -2639,7 +2639,7 @@ dogwatches
 decompoundable
 diffractional
 decompoundly
-delinquent
+delinquent 1
 downstairs 1
 desmoma
 decompress
