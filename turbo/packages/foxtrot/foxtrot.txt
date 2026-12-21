@@ -3202,7 +3202,7 @@ fusicoccum 1
 ficklest
 flimsier 1
 ficklety
-fosterable
+fosterable 1
 fictionalize
 fungation 1
 fourcher 1
