@@ -12727,7 +12727,7 @@ euonymus 1
 emboweling
 engramma
 exopod 1
-ectosteal
+ectosteal 1
 exopterygotism
 epha
 extol
