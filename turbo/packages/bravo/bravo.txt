@@ -2505,7 +2505,7 @@ bechalked
 bultow
 bruting 1
 blurriest
-bandelet
+bandelet 1
 ballarag
 barfish
 beetmister 2
