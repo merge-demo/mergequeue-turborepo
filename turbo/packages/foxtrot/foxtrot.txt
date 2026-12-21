@@ -5022,7 +5022,7 @@ forepad
 flipping 1
 fallows 1
 flatbeds
-fungoidal
+fungoidal 1
 forepaw 2
 ferries
 fumatory 1
