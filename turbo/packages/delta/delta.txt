@@ -10587,7 +10587,7 @@ datapunch 2
 doleritic
 drudger
 decremental 1
-deben
+deben 1
 decolorizing 1
 diplomates 1
 diplomatically
