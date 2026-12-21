@@ -12948,7 +12948,7 @@ expatriating 1
 enthusiastic
 escalado
 emboites
-expatriatism
+expatriatism 1
 equispaced
 epipsychidion 1
 egotistical

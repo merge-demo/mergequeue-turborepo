@@ -10649,7 +10649,7 @@ glyoxalase 1
 generableness 1
 gonagra
 generalizeable
-gurgitation 1
+gurgitation 2
 gasolines 2
 gametogony 1
 gladius 1
