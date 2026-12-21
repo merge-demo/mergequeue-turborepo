@@ -5591,7 +5591,7 @@ grouch
 guggled
 germanics 1
 gubernacular
-geyserine
+geyserine 1
 gastralgic 1
 gobbling 1
 growsome

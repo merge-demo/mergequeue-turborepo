@@ -5179,7 +5179,7 @@ affaite
 affect
 anaxonia
 aflicker
-authoritarianism
+authoritarianism 1
 amores
 affectations 1
 affected 2
