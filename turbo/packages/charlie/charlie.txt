@@ -4345,7 +4345,7 @@ crum
 caricologist
 cowlstaff 1
 caricous
-craker
+craker 1
 caridean
 chirarthritis
 cirrhous
