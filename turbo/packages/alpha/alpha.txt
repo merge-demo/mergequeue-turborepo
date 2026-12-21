@@ -7866,7 +7866,7 @@ appointable 1
 amicron 1
 antichreses
 anociassociation 1
-arrentable
+arrentable 1
 alectryomancy
 anaptotic
 alectrion
