@@ -10424,7 +10424,7 @@ estruation 1
 etymologization 1
 edentalous 1
 eurypteroid
-eviscerated
+eviscerated 1
 eloinment
 embryoniferous 2
 etymon 2
