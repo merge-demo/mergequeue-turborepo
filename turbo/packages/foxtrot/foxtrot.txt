@@ -11713,7 +11713,7 @@ flugelhorn 2
 fasciola
 fernsick
 fiancailles
-frowns
+frowns 1
 ferruled
 foredesign
 fosslology

@@ -8891,7 +8891,7 @@ extrameridian 1
 educationally
 enfollow 1
 ergodic 1
-evenhead
+evenhead 1
 euphoria 1
 expectorators
 esquireship
