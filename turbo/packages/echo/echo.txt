@@ -4407,7 +4407,7 @@ eubacteria 1
 ecumenist 2
 elaeis 1
 ebriously 1
-encapsulation
+encapsulation 1
 emitted
 enure
 encapsuling
