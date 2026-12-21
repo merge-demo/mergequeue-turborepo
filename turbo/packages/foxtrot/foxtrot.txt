@@ -9100,7 +9100,7 @@ fossorial
 fractionization
 forncast
 ferrimagnetic
-foolheaded
+foolheaded 1
 fads 1
 filariasis
 fiaschi
