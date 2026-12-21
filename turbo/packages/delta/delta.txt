@@ -7734,7 +7734,7 @@ deintellectualize 1
 deoxidant 1
 devise
 dayton
-domiciliary
+domiciliary 1
 diplotegia
 defeasance
 devised 1

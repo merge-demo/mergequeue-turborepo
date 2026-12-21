@@ -9177,7 +9177,7 @@ exterminatory
 enterclose 2
 enslavement
 enginelike
-exhorted
+exhorted 1
 eusuchia
 esoneural 1
 erotema
