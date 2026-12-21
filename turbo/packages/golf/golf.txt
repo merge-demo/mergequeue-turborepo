@@ -6291,7 +6291,7 @@ gobony 2
 gaily 2
 grail 1
 goosenecked 1
-geomance
+geomance 1
 gemots 2
 gearings 1
 genarchaship
