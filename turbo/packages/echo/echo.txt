@@ -4521,7 +4521,7 @@ erucin
 encephalomyocarditis
 emancipate
 enactive
-emerita
+emerita 1
 ephorate 2
 encephalopathia
 encephalophyma

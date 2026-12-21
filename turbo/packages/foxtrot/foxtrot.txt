@@ -9421,7 +9421,7 @@ furnaceman 1
 fulcrate
 flayers 2
 furculum
-fastwalk
+fastwalk 1
 febricitant 2
 fidele 1
 fraternities 1
