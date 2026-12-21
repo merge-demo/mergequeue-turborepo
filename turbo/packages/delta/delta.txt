@@ -14423,7 +14423,7 @@ doubtable
 divebomb
 divellent 1
 downstage
-dorsoapical
+dorsoapical 1
 dispireme
 divergement
 distensible
