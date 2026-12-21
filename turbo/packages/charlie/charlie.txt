@@ -2764,7 +2764,7 @@ cancerphobia
 cannetille 1
 claviers
 cereless
-cannibalization
+cannibalization 1
 cannibalized
 chimps 1
 colleagueship
