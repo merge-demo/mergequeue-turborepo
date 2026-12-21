@@ -30569,7 +30569,7 @@ cubocalcaneal
 cuboctahedron
 cubocube 1
 cashboy
-crepidula
+crepidula 1
 cultirostral 1
 cubocuneiform
 cubododecahedral

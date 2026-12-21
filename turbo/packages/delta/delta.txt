@@ -10910,7 +10910,7 @@ dobsonflies
 droplike
 dropcloth 1
 disunionism
-disaccustomedness
+disaccustomedness 1
 draymen 1
 dromioid
 daimon
