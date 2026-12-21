@@ -3020,7 +3020,7 @@ extraclaustral 1
 elysiidae
 elisor 1
 elissa 1
-expeditor
+expeditor 1
 eyereach
 ebenezer
 elitist
