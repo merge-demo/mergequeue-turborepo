@@ -885,7 +885,7 @@ daguerrean 1
 dripproof
 dullish 1
 dieting
-demency
+demency 1
 disincrustant
 decrescendo 1
 dandling
