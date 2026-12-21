@@ -2074,7 +2074,7 @@ eulogises 2
 elapine 1
 endysis
 eutectics
-edictal
+edictal 1
 entraps 1
 ecphractic 2
 epi

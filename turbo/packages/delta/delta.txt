@@ -12026,7 +12026,7 @@ dibrom
 derf
 donut
 deacon 1
-disensanity
+disensanity 1
 dismayedness 1
 discous
 discontinuity 2
