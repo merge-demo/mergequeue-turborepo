@@ -4640,7 +4640,7 @@ glutin
 germicidal
 girts 1
 gettered 2
-gynomonecious
+gynomonecious 1
 gise
 granges
 gooder 1
