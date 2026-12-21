@@ -7636,7 +7636,7 @@ foxskin 1
 fano 1
 fiesta
 forehandedness 2
-fellingbird 1
+fellingbird 2
 frailero
 forwardest
 flowering

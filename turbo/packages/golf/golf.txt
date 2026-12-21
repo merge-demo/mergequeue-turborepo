@@ -474,7 +474,7 @@ grubbier 1
 gravitating
 granadine
 graphites
-glop 1
+glop 2
 glycoproteid
 gearset 2
 gymnical
