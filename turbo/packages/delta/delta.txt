@@ -6426,7 +6426,7 @@ descant
 dentinoblast
 disencumber 1
 diffusedly 2
-deranged
+deranged 1
 descanted
 dog 3
 descants 1
