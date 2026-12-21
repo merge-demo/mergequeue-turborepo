@@ -1051,7 +1051,7 @@ folates
 farmership 2
 formicarian
 frieda 1
-focalization
+focalization 1
 flopper
 felspathose 1
 floricomous 1
