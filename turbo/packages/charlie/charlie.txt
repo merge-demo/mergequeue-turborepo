@@ -12021,7 +12021,7 @@ cyclops
 choroti
 chorous
 chort
-chortle 2
+chortle 3
 chondrodite
 chortlers
 cheating 1

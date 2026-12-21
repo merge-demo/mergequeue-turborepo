@@ -2567,7 +2567,7 @@ breadearner 1
 butyrousness
 blepharocoloboma
 besnare
-bs
+bs 1
 bilamellar
 boerdom 1
 begster
