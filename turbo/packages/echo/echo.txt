@@ -11786,7 +11786,7 @@ empoisoned
 epiphytous 1
 enrolment
 elaphrium
-euryon
+euryon 1
 exaudi
 embouchement 2
 earock
