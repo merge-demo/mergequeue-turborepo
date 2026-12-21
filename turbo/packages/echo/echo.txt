@@ -7010,7 +7010,7 @@ emote
 entrapping
 entrustment 1
 eurygaea
-exchequers
+exchequers 1
 enterocoela 1
 exocoetus
 eyeglass
