@@ -3047,7 +3047,7 @@ earthkin
 esophagoscope 2
 epigram 1
 everich
-eschalot
+eschalot 1
 exogamy
 epidermis
 exequies
