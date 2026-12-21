@@ -11168,7 +11168,7 @@ ferulae 1
 featurally
 flowerbed
 flintwork 2
-forefather
+forefather 1
 fiddly
 force 2
 frowy 1
