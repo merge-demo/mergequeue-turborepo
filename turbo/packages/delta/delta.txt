@@ -10380,7 +10380,7 @@ dioxime 1
 diverges 1
 dioxindole 1
 decoyers
-dipartite
+dipartite 1
 dipartition 2
 dominicks 1
 dekkos 1
