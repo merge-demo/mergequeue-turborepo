@@ -3098,7 +3098,7 @@ depauperization 2
 downfolded
 defaults 1
 decked
-defaulture
+defaulture 1
 dialings 1
 doat
 defeasibility
