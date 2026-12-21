@@ -12080,7 +12080,7 @@ dipodomyinae
 dividableness
 desertedness
 dysepulotical 1
-disequalizer
+disequalizer 1
 dyserethisia
 denominatively
 dysergasia

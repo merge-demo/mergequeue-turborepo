@@ -710,7 +710,7 @@ firebolted 1
 farmstead
 forenotion
 ferromagnetic 1
-futilitarianism 1
+futilitarianism 2
 fascioloid
 forehard
 feminity
