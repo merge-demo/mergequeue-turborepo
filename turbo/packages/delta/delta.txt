@@ -5763,7 +5763,7 @@ deafforest
 destrier
 disestablishes
 desistance
-depots
+depots 1
 dasyure
 dictating 1
 deprave 1
