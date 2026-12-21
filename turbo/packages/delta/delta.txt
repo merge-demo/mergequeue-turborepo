@@ -9967,7 +9967,7 @@ dimorph
 dimorphism
 dukker 1
 dissatisfactorily 1
-dally
+dally 1
 disparted
 desophisticate 1
 deforests
