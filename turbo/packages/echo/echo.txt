@@ -8261,7 +8261,7 @@ epitoke 2
 epigones
 erratums
 emulate 2
-endolaryngeal
+endolaryngeal 1
 endplay
 eucalyptian
 enlaurel 1

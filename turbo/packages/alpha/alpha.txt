@@ -18237,7 +18237,7 @@ aquilid
 anoetic
 aerosol
 aquinist
-anenterous
+anenterous 1
 allophone
 autotheism
 architect
