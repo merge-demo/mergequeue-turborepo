@@ -2049,7 +2049,7 @@ debilities
 decaying 2
 diopsimeter
 diety
-dummy
+dummy 1
 defaced 1
 disproportionally 1
 decal
