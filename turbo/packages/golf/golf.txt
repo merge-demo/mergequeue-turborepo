@@ -7109,7 +7109,7 @@ grasscut
 guayaba
 greenfly
 gile
-gore 1
+gore 2
 gordioid 1
 gearboxes
 gloggs
