@@ -3861,7 +3861,7 @@ exasperate 2
 emeses
 effigiate
 epalpate
-ethnobotanical
+ethnobotanical 1
 expectoration 1
 emesis
 entrapment 1
