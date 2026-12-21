@@ -5423,7 +5423,7 @@ glaciating
 galet
 guipure 1
 groundskeep
-glisk
+glisk 1
 gastruran 1
 grangerising
 gemmier 1
