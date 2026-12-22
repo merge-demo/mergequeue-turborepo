@@ -15073,7 +15073,7 @@ doggonest
 doggoning
 detant
 dislady 1
-difunctional
+difunctional 1
 dogget 1
 doggrelize
 dottrels
