@@ -644,7 +644,7 @@ burbs
 bodken
 bemingle 1
 bacteriolyze
-bipyramidal
+bipyramidal 1
 bacteriology
 bewelter
 breadnut 1

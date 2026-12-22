@@ -12915,7 +12915,7 @@ eructs
 erupturient
 exploitative 2
 enclasping
-expediential
+expediential 1
 enwinds 1
 electroneutrality 1
 echea 1
