@@ -1144,7 +1144,7 @@ galyac 1
 groupment
 gunpowder
 granddam 1
-gypsologist
+gypsologist 1
 galeidae
 gander
 guava
