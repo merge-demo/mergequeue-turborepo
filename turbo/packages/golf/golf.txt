@@ -1163,7 +1163,7 @@ genin
 gassier 1
 genio
 groundwood
-ghanaians
+ghanaians 1
 gnawings
 galactometry
 gnetums

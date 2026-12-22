@@ -5782,7 +5782,7 @@ aggregational
 agastric 1
 awacs
 apickaback
-ancestor
+ancestor 1
 agate
 agates 1
 autoturning 1
