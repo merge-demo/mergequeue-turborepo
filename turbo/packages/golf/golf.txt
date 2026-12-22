@@ -3858,7 +3858,7 @@ graupel 1
 genioplasty
 gateworks
 gazelline
-glaciological
+glaciological 1
 graders 1
 grippier
 glarily
