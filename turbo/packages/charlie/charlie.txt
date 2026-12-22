@@ -4646,7 +4646,7 @@ cholangitis
 companero
 chwana
 contrary 1
-comptoir
+comptoir 1
 centerline
 carotinemia
 carotinoid
