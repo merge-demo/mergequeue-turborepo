@@ -6483,7 +6483,7 @@ enlivens
 ectoethmoid 1
 erubescence
 excludable
-estimative
+estimative 1
 execration
 englishes 1
 ephemeris
