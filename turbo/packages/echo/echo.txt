@@ -4736,7 +4736,7 @@ euphemization
 emptings 1
 ericaceae
 exinite
-epactal
+epactal 1
 erotesis
 enclaves
 entrepreneurs
