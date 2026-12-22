@@ -3850,7 +3850,7 @@ drake 2
 dejeration 1
 dejeuner
 dekadrachm
-dekagramme
+dekagramme 1
 discommunity
 decumbiture
 designating
