@@ -21436,7 +21436,7 @@ antarthritic
 arapaima
 asp
 aspace
-asparagic
+asparagic 1
 afikomen
 asparagin 1
 arachnactis
