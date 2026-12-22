@@ -8928,7 +8928,7 @@ dioptrometry 1
 drifter
 dimethoxymethane 2
 dom
-duellize
+duellize 1
 desirably
 dichotomize 1
 despraise

@@ -8117,7 +8117,7 @@ adminiculary
 abaxile
 argalas 1
 aquaduct
-algates
+algates 1
 aquatical
 azha
 arylate
