@@ -8309,7 +8309,7 @@ broilers 2
 bigamies
 bigamist 2
 boyars
-betafite
+betafite 1
 burstiness
 bedesman
 bluegill 1
