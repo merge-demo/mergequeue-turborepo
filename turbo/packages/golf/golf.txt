@@ -2955,7 +2955,7 @@ gooseflower 1
 gunks 1
 guardingly
 gusts
-gaddang
+gaddang 1
 guilt 1
 gurkha 1
 guapilla 1
