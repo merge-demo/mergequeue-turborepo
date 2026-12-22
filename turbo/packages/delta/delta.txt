@@ -11802,7 +11802,7 @@ daydreamed
 depilated 1
 dogma
 defiler 1
-discruciate
+discruciate 1
 dived
 dislimning
 damascenine
