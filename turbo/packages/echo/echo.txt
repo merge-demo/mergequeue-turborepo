@@ -12133,7 +12133,7 @@ ejam 2
 eloper
 ebonite 1
 elegiac
-ensorcerize
+ensorcerize 1
 erpetologist
 eg
 eyelike 1
