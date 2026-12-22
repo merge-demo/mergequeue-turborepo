@@ -12917,7 +12917,7 @@ dognapping
 decolorising
 disobliges 1
 duff
-darkful
+darkful 1
 dilleniaceae
 dummying 1
 disoccluded 1
