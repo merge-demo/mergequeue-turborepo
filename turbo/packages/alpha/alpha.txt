@@ -5188,7 +5188,7 @@ affectibility 1
 affecting
 aerophore 1
 archinformer
-antitangent
+antitangent 1
 autopoint 1
 aloeswood 1
 aratinga
