@@ -6232,7 +6232,7 @@ gowpen 1
 gobbled
 gidjee 2
 gothicizer 1
-graecian
+graecian 1
 gyroidal 1
 grundyist
 galop
