@@ -13539,7 +13539,7 @@ dissuadable
 disseason
 disseat
 disgood
-diphyodont
+diphyodont 1
 donnism
 daredeviltry 1
 datelines
