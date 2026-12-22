@@ -2170,7 +2170,7 @@ elbowpiece 1
 elbows 1
 explores
 everywoman
-elfishness
+elfishness 1
 elcaja 1
 eld 1
 epimeritic
