@@ -8926,7 +8926,7 @@ eudaemonist
 exoskeletal 1
 eteoclus
 endosmotically 1
-epicanthi
+epicanthi 1
 exteroceptive 1
 etymological
 erythematic 1
