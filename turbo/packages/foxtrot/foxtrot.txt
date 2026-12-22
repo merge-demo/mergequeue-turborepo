@@ -5052,7 +5052,7 @@ fosses
 fetialis 1
 foveated 1
 fezes
-foreseers
+foreseers 1
 frsiket
 fowler
 fitches 1
