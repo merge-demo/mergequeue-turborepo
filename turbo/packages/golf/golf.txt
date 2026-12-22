@@ -10601,7 +10601,7 @@ glandaceous
 gowned
 goldsmith
 glossologist 1
-greenockite
+greenockite 1
 gallow 1
 glumose
 gallinules
