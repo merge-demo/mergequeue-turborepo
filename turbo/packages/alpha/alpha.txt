@@ -19304,7 +19304,7 @@ aristas
 absentmindedly
 arenoid
 australis
-areographical
+areographical 1
 areolae 1
 anteriors
 aluminothermics

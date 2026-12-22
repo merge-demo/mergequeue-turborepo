@@ -7480,7 +7480,7 @@ epidiascopic
 exiguousness 1
 ephor
 elaeosaccharum
-encounterer
+encounterer 1
 ekphory
 euda 2
 exocoetidae
