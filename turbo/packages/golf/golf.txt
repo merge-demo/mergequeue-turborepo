@@ -2096,7 +2096,7 @@ gawgaw
 graminological 1
 gozzard 2
 gerberia
-greatening
+greatening 1
 guerillaism 1
 geobotanist
 galvanizer 2
