@@ -939,7 +939,7 @@ absorb
 adulterously
 attracted
 anticivic
-acescency
+acescency 1
 afterhold
 absorbefacient
 azoflavine

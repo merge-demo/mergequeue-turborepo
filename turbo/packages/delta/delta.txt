@@ -17700,7 +17700,7 @@ duarchy 1
 duarchies
 dhauri
 dubb
-deferentitis
+deferentitis 1
 demidevil
 dilemmic
 dullhearted
