@@ -19066,7 +19066,7 @@ accentuating
 adulteration
 aphicide 3
 angst
-archswindler
+archswindler 1
 adenin
 arrisways
 assyrianize
