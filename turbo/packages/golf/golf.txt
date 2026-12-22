@@ -2043,7 +2043,7 @@ growers 1
 gerres 1
 grunion
 gyroscopics
-gibbous
+gibbous 1
 gerocomia
 gavelocks
 gattine
