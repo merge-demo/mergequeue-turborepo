@@ -5162,7 +5162,7 @@ funambulism
 flatness 1
 factored
 fadged 1
-fumulus
+fumulus 1
 faceting
 flatted
 flatteringness 1
