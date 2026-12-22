@@ -646,7 +646,7 @@ faltboat
 faltere 2
 flavored
 frequenter
-frithsoken
+frithsoken 1
 falx 1
 further
 fallbacks 1

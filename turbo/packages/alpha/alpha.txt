@@ -21962,7 +21962,7 @@ associativity
 adicity
 autochthones
 articulating
-anathemata
+anathemata 1
 aportoise
 anoxias
 andesinite 1
