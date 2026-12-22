@@ -10040,7 +10040,7 @@ bivascular
 bismuthyl
 binodous
 brahmic
-barrenness
+barrenness 1
 bivector
 biventer
 backseat
