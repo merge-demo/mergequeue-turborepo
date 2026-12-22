@@ -2508,7 +2508,7 @@ enervators
 endostylar
 epilepsia
 ensate
-eparcuale
+eparcuale 1
 expostulations
 excerebrate
 efferently 1

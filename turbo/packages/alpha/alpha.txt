@@ -13374,7 +13374,7 @@ alectoropodes
 anisum
 appinite 1
 aneuploid
-anitos
+anitos 1
 anyways 1
 anywhen
 advertize
