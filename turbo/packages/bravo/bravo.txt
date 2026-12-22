@@ -12804,7 +12804,7 @@ baskerville
 bookward 1
 bookwards 1
 byronite 1
-bookworm
+bookworm 1
 booleys
 bardy
 booly

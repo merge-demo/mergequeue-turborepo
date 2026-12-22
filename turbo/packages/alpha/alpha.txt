@@ -22722,7 +22722,7 @@ agribusinesses
 athletical
 arizonite
 athleticism
-adjacently
+adjacently 1
 athletism
 athlothetes 1
 applauds
