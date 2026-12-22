@@ -3006,7 +3006,7 @@ guildsmen
 geomancy 2
 garnered 1
 glosser 1
-gushingness
+gushingness 1
 gauchest
 gasify
 gravipause 2
