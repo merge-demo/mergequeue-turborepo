@@ -2151,7 +2151,7 @@ galeiform 1
 gynocratic 1
 ganglands
 guillermo
-gazette
+gazette 1
 gormaw
 ginnet 1
 gumshoing 1

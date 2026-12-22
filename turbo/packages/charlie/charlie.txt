@@ -15989,7 +15989,7 @@ cephaletron
 caleche 1
 comprizal
 cleve
-cleveite
+cleveite 1
 confiscatory
 clever
 cowberries
