@@ -8730,7 +8730,7 @@ fated 1
 frugality 2
 fashionative 2
 fumbler 1
-forhooie 1
+forhooie 2
 face 2
 floatiest
 foiblesse 1
