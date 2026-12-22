@@ -90,7 +90,7 @@ crenelate
 cabbies
 cabble 1
 cabbled
-cabbler
+cabbler 1
 chars
 cabdriving
 corydora
