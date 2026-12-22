@@ -14126,7 +14126,7 @@ circulators
 circulus 1
 circumambiency
 circumambient 1
-circumambulate
+circumambulate 1
 circumambulated
 compose
 cuisinier
