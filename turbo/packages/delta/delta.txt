@@ -12935,7 +12935,7 @@ daunii
 decreation
 disdiazo 1
 downswing 1
-dipping
+dipping 1
 dowment
 deniability
 dimensionless

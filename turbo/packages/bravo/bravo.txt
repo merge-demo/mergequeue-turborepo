@@ -15686,7 +15686,7 @@ broaches 1
 burgundies
 batterable
 buffone
-barrenest
+barrenest 1
 bulkheads 1
 belemnid
 benzoazurine
