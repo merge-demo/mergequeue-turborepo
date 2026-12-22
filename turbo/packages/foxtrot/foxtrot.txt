@@ -2626,7 +2626,7 @@ figuratively
 footingly
 fastidious 2
 frumentation
-familiarisation
+familiarisation 1
 fundable
 forcipulata
 farmyardy
