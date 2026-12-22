@@ -3501,7 +3501,7 @@ gawish
 gapo
 gilt 2
 grogginess
-gigtree
+gigtree 1
 griffe
 gamines 1
 gents
