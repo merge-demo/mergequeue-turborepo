@@ -9386,7 +9386,7 @@ erythrolitmin 1
 eventail
 embosoms
 embolies 2
-eucleid 1
+eucleid 2
 ebdomade 1
 extensionalism
 enantiobiosis

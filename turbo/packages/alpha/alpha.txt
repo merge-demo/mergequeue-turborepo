@@ -16356,7 +16356,7 @@ anthropomorphitic
 antiwaste
 anonym
 ashwort
-antiwear
+antiwear 1
 agnominal
 abiological
 amictus
