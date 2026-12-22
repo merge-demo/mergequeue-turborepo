@@ -11465,7 +11465,7 @@ choga
 chogset
 cussed 1
 choy
-choiceful
+choiceful 1
 cantatrici
 cyclitols 1
 choicely

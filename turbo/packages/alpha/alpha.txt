@@ -24670,7 +24670,7 @@ archimage
 autostylic
 averagely 1
 averageness
-averaging
+averaging 1
 ackeys
 adenemphractic
 accordant
