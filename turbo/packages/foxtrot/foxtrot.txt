@@ -2207,7 +2207,7 @@ fixe
 fogged 1
 feminal
 flawful
-fruiting
+fruiting 1
 fragrancy 1
 feminility 1
 fluorinates 1
