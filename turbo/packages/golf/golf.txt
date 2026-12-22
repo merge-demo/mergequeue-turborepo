@@ -4045,7 +4045,7 @@ gol
 gegenschein 1
 gogglebox
 genus 1
-gelechiid 1
+gelechiid 2
 goosemouth
 gaulic 1
 gamekeeper
