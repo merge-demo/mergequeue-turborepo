@@ -7549,7 +7549,7 @@ flightworthy
 fatuity 1
 footslogs
 fabrikoid 1
-forestaller
+forestaller 1
 flacherie
 forjudgment 1
 fatimid
