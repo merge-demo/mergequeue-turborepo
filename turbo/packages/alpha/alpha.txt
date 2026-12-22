@@ -24313,7 +24313,7 @@ autopolo
 anomalous
 autopoloist
 animalculae
-ambles
+ambles 1
 afflictionless
 antiparalytical 1
 autoproteolysis
