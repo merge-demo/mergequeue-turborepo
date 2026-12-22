@@ -19939,7 +19939,7 @@ coenenchyme
 crosstoes
 commandery
 commanding
-coalitionist
+coalitionist 1
 changeover
 corolitic
 commandingly
