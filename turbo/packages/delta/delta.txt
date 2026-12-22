@@ -16819,7 +16819,7 @@ disconnectedly
 datto
 drawerful
 dorhawks 1
-diametrical
+diametrical 1
 dubby
 delaines
 dominee
