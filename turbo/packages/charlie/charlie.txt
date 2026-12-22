@@ -4540,7 +4540,7 @@ chartula
 coacervating 1
 citoler 1
 carnets
-carny
+carny 1
 coccostean
 capsule
 cotoxo
