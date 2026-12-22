@@ -6359,7 +6359,7 @@ glassworks 2
 gonotyl
 gracer 2
 gasterozooid 1
-geoponic
+geoponic 1
 goshenite
 ganefs 1
 gewgaw 1

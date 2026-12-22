@@ -9076,7 +9076,7 @@ erythrocytosis
 embeds
 embryogony
 ectasia
-epistropheus
+epistropheus 1
 echevaria 2
 equivocations
 epithelioid 1
