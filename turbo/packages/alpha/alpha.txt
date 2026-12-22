@@ -14495,7 +14495,7 @@ anthropography
 antalkalies 2
 animatism 1
 antiphysicalness
-acritochromacy
+acritochromacy 1
 algologically
 aquatones
 adnoun 1
