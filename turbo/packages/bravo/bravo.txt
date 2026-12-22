@@ -11210,7 +11210,7 @@ bloodthirster
 beliquors
 ballow
 blindages
-beknot
+beknot 1
 bitewings 1
 breveted
 boronia
