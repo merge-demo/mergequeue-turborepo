@@ -9573,7 +9573,7 @@ ecotypes
 edestan 1
 expressing
 epopt
-emigrated
+emigrated 1
 expediente 1
 excurse
 equinia 1
