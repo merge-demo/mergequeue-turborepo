@@ -11272,7 +11272,7 @@ burkes 1
 batterfang
 brazenness
 bracts
-bf
+bf 1
 bezesteen 1
 borghalpenny 1
 bletia
