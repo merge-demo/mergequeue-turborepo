@@ -1596,7 +1596,7 @@ evacuations
 estopped
 euphonetics
 enablers
-eyewitnesses 1
+eyewitnesses 2
 elodea 1
 erecting
 emblems 1

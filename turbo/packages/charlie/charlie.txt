@@ -16902,7 +16902,7 @@ cohere
 clumps
 corance
 canavalin
-curst
+curst 1
 clumpst
 clumse
 clumsy
