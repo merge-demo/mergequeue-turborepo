@@ -27202,7 +27202,7 @@ callowness 1
 catholicus 1
 confessors
 collodionize 1
-consolatoriness
+consolatoriness 1
 countertruth
 chelas
 corses
