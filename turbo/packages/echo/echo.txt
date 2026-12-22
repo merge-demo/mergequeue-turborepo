@@ -2150,7 +2150,7 @@ eyestring
 ensorceling 1
 explicandum
 electropult 1
-erotica
+erotica 1
 elation 1
 enrib
 effloresces 1

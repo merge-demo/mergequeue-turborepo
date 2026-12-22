@@ -13491,7 +13491,7 @@ borstall
 baronethood 1
 bottoming
 betweenness 1
-balderdash
+balderdash 1
 bradyseismism
 basementward 1
 bebouldered 1
