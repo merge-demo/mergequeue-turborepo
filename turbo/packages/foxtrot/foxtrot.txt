@@ -1719,7 +1719,7 @@ fleeching
 fingertip
 foreordaining 1
 forehandsel
-fearsomeness 2
+fearsomeness 3
 foreshape
 feased
 fumigant 2
