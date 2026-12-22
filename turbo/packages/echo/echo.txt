@@ -2902,7 +2902,7 @@ elevenses 1
 eleventeenth
 eleventh
 evicts
-excitation
+excitation 1
 emplaning
 elevons
 eurydice
