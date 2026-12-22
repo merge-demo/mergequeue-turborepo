@@ -8308,7 +8308,7 @@ bovarysm 1
 broilers 2
 bigamies
 bigamist 2
-boyars
+boyars 1
 betafite
 burstiness
 bedesman
