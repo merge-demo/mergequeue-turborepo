@@ -6072,7 +6072,7 @@ exorableness
 enlief
 evertebrate
 excruciate
-escutcheon 1
+escutcheon 2
 encounters 1
 epilator 1
 enlightenedly 1

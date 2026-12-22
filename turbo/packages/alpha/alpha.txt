@@ -15774,7 +15774,7 @@ ands 1
 appropriament
 alkane
 acenesthesia
-agujon
+agujon 1
 asport 1
 antiphona
 antieugenic
