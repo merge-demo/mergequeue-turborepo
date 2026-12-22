@@ -6635,7 +6635,7 @@ gaufferer 1
 glitters
 garmentless
 giantism
-gunpowderous
+gunpowderous 1
 gastroscopies 2
 golach 1
 gimlets
