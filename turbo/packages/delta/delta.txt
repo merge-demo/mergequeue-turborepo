@@ -15855,7 +15855,7 @@ dorsoscapular
 diplohedron
 dorsothoracic
 diablotin
-ddt
+ddt 1
 discoursed 2
 dialdehyde 1
 dismalize
