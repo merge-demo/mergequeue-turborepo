@@ -18256,7 +18256,7 @@ darts
 deltoid 1
 dungiest 1
 disapprobative
-dacryorrhea 1
+dacryorrhea 2
 dippy 1
 deuterogamist 1
 draffs
