@@ -16557,7 +16557,7 @@ deteriorationist
 duos
 daza 1
 disingenuity
-dorsimeson
+dorsimeson 1
 draft
 dragee
 disputed
