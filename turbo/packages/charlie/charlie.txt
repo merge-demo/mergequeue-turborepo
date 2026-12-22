@@ -23060,7 +23060,7 @@ consonate
 consonous
 cataphractic
 coemption
-callused
+callused 1
 counteradvantage
 consopite
 consort
