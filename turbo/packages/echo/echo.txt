@@ -10554,7 +10554,7 @@ excursionary 1
 encoffinment
 egged
 ethylenic
-ephectic 1
+ephectic 2
 eckehart
 exitial
 ethmose 1
