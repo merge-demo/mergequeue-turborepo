@@ -3996,7 +3996,7 @@ delicately
 dominants
 dermatomycosis
 damning
-denier
+denier 1
 darknesses 1
 domicil
 dismissible
