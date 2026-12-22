@@ -29300,7 +29300,7 @@ cryptodirous
 cryptodouble
 cryptogam 1
 chilitis
-cryptogame
+cryptogame 1
 cryptogamy
 cryptogamic
 cryptogamical
