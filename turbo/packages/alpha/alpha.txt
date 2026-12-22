@@ -18374,7 +18374,7 @@ araise
 aronia
 auxospore
 arachnopia
-arakawaite
+arakawaite 1
 archway 1
 attitudinarianism
 antiunionist
