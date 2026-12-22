@@ -19545,7 +19545,7 @@ chronanagram
 columbiformes
 condemned
 coachmen
-colonizing
+colonizing 1
 creophagist
 columbine
 climactic 1
