@@ -6595,7 +6595,7 @@ biohazard
 berberid
 bricked
 bedevilled
-bahima
+bahima 1
 berberidaceae
 broils
 berberidaceous 1
