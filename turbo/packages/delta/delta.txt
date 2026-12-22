@@ -7937,7 +7937,7 @@ dollarbird 2
 desklike
 diaplex
 dashers 2
-dextrad
+dextrad 1
 dextral 1
 directed
 dextran
