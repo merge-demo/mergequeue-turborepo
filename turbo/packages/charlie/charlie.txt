@@ -20314,7 +20314,7 @@ communicative 1
 countrie
 cercospora
 combatter 1
-command
+command 1
 communicators
 communionable
 cornrows

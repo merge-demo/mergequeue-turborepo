@@ -12385,7 +12385,7 @@ euphemia
 electrophori
 eelbob
 eryon
-etalage
+etalage 1
 essencing
 electrolyze
 earn 1
