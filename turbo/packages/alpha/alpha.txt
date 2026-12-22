@@ -9552,7 +9552,7 @@ apholates
 ablution
 ajutment
 asterikos 1
-aspidate
+aspidate 1
 anargyroi
 ambassiate
 althorn
