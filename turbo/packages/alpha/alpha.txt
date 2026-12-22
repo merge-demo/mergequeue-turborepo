@@ -17704,7 +17704,7 @@ arillodium
 airborne
 allopaths 1
 argils
-avignonese
+avignonese 1
 averseness
 ambiguity 1
 aganippe
