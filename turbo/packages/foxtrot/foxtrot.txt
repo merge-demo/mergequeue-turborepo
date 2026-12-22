@@ -7727,7 +7727,7 @@ forsaker
 foremasts 2
 foremean
 fasciately 1
-fenouillette
+fenouillette 1
 flavour 1
 fili
 foremen
