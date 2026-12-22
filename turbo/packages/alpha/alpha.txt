@@ -24582,7 +24582,7 @@ aciliate 1
 arthrodynia 1
 antineutrality
 availed
-automania
+automania 1
 alabamian 1
 aquarian
 availer
