@@ -17024,7 +17024,7 @@ dundrearies 1
 drenches
 deserted 1
 drengage
-drepanidae
+drepanidae 1
 ductibility
 defray
 debullition 1

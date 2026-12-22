@@ -25124,7 +25124,7 @@ corer
 collinsonia 1
 coughers
 corers
-cores
+cores 1
 carbonates 1
 chlorospinel 1
 caenogenetically
