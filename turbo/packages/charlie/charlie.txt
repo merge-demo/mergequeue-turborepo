@@ -737,7 +737,7 @@ cephalata 1
 cordylanthus
 cageless
 cagelike
-canorous
+canorous 1
 cycloses 2
 cageman
 caranda

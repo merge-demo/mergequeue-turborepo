@@ -875,7 +875,7 @@ flowage 1
 fibronuclear
 flakes
 flavicant
-foremarch
+foremarch 1
 forkman
 fluorogenic 2
 fulicine 1
