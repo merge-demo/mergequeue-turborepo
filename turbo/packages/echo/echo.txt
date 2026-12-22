@@ -4748,7 +4748,7 @@ eyren 1
 existent
 exodos 1
 episcopacy
-estranging
+estranging 1
 endosmosic
 ebulliometry
 epistler
