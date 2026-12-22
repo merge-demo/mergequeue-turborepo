@@ -6052,7 +6052,7 @@ addisonian
 akrabattine
 agyrophobia
 appealability
-antigravitate
+antigravitate 1
 amaist
 afounde
 agism
