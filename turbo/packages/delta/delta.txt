@@ -9832,7 +9832,7 @@ demibastioned 2
 diluvium
 digests
 dextrality 2
-dimastigate
+dimastigate 1
 deli 3
 divergences
 delitescence 1
