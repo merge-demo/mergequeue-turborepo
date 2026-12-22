@@ -12389,7 +12389,7 @@ defibrillator
 deamidize
 deplantation
 desecate
-disheriting
+disheriting 1
 deforms
 declivate
 dishevelled 1
