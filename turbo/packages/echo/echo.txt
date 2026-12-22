@@ -7067,7 +7067,7 @@ escalloniaceous
 endamask 3
 evenminded
 electroanalytical 1
-ectropionization
+ectropionization 1
 egotisms
 ectocinereal 1
 epapophysial 1
