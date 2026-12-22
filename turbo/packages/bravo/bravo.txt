@@ -12274,7 +12274,7 @@ bancal
 bainite
 bolstered 1
 battologised 1
-boardwalk
+boardwalk 1
 biabo
 baysmelts
 brake
