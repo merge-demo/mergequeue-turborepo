@@ -14563,7 +14563,7 @@ divisibility
 divisibilities
 divisible
 division
-diapasm
+diapasm 1
 dollop
 degomme
 distill
