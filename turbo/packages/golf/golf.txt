@@ -3626,7 +3626,7 @@ galvanize
 gpm 1
 graeae 1
 granulations
-gangwa
+gangwa 1
 georgie
 gillnets 1
 goetae 1
