@@ -9689,7 +9689,7 @@ gyarung
 gallinuline
 gastroplication
 gasoliery
-goodish
+goodish 1
 girlfriend
 gruyere 2
 gasterosteidae 4
