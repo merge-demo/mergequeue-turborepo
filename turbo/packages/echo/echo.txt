@@ -1816,7 +1816,7 @@ egotheism
 ergatogyny 1
 ectepicondylar
 elbow 1
-exopodite
+exopodite 1
 eigenvalues
 evaginated
 effervescive
