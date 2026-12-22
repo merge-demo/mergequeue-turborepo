@@ -19415,7 +19415,7 @@ colorman
 cutose
 colossal
 colossality
-colossally
+colossally 1
 carcinogens
 colossean
 colosseum 2
