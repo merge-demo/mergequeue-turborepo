@@ -8270,7 +8270,7 @@ fraps 2
 foxglove
 fosterage 1
 faultiness
-freestyler 1
+freestyler 2
 fusspots 1
 forepole
 fountaining
