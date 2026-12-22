@@ -4558,7 +4558,7 @@ becudgeling
 bk
 bae 1
 bandolero 1
-bodenbenderite 1
+bodenbenderite 2
 blankest
 barricaded 1
 burnsides
