@@ -1230,7 +1230,7 @@ fenders 2
 flexural 1
 flinched 1
 furious 1
-fatuities
+fatuities 1
 feodatory 1
 freieslebenite 1
 funkias
