@@ -19238,7 +19238,7 @@ archconsoler 1
 ardish
 ardito
 amianthoidal
-arry
+arry 1
 azocorinth
 agriotype
 adulated
