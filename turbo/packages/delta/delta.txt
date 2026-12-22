@@ -6074,7 +6074,7 @@ derbend
 debauch
 deploringly 2
 devonite
-deft
+deft 1
 discostomatous
 derecho
 dereferenced

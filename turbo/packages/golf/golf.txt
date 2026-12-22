@@ -5068,7 +5068,7 @@ glinting 1
 glaucidium
 gainyield
 gandhist
-gummas
+gummas 1
 glaucionetta 2
 gromatics
 gubbo
