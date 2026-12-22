@@ -4117,7 +4117,7 @@ futuramic
 falsehoods 1
 forkiest 1
 faff
-fontanel
+fontanel 1
 flywheel
 fersmite
 fratriage

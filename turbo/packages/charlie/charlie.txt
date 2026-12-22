@@ -17092,7 +17092,7 @@ campement 1
 covotary
 commonweal 2
 confluent
-coemptional
+coemptional 1
 champ
 coadjutor 1
 coadjutors 1
