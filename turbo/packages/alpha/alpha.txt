@@ -12733,7 +12733,7 @@ angellike
 auf 2
 almoravid
 arthrography
-antiquarism
+antiquarism 1
 apodioxis
 awarrant
 anoretic
