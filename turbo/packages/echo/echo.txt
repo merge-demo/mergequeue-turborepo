@@ -5538,7 +5538,7 @@ enfeoffing
 enfeoffment
 exestuate 2
 exhaustedly
-ethions
+ethions 1
 enophthalmos 2
 expandability
 episcopality 1
