@@ -5087,7 +5087,7 @@ eremitic
 endochorion
 endochorionic
 endocyst
-epodic 1
+epodic 2
 enucleate
 experted
 extraditions
