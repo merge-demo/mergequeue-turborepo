@@ -12544,7 +12544,7 @@ aimlessness
 antipacifist
 anemography 1
 anemographically
-anemologic
+anemologic 1
 anemometrically 1
 attenuated
 amanuenses 1
