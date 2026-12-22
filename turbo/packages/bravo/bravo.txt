@@ -12549,7 +12549,7 @@ boniata
 bloodshot 2
 barnage
 balsamroot 1
-bourgeoning
+bourgeoning 1
 brails
 bridehead
 boniface
