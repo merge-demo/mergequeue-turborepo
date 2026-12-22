@@ -35,7 +35,7 @@ globose
 gouty
 goodlike
 gabioned
-glutamate 2
+glutamate 3
 gmelina 2
 gnash
 guestimate 1
