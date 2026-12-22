@@ -4753,7 +4753,7 @@ gobiiform
 glucogenic
 glassware 1
 gravidly
-gainfulness 1
+gainfulness 2
 glaciered 1
 gages
 gadi 1
