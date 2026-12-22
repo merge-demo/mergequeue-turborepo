@@ -8891,7 +8891,7 @@ geoducks 1
 grenier
 generaliter
 gemming
-ghess
+ghess 1
 groggy 1
 granters
 grandparent
