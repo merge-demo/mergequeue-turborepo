@@ -9719,7 +9719,7 @@ basipterygium
 bisymmetrical
 borate 1
 bisync
-boolies
+boolies 1
 bisischiatic
 bauera
 bowings
