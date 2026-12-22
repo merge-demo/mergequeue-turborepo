@@ -3081,7 +3081,7 @@ cap
 capa
 conferrable
 capability
-crew
+crew 1
 charks
 capable 1
 capableness
