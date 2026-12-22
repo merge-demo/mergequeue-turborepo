@@ -2327,7 +2327,7 @@ encloses
 electrocardiogram
 enclear
 ever
-electrocardiographic
+electrocardiographic 1
 euphuistic
 explorational
 entocele
