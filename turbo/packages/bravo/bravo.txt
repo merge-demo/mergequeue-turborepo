@@ -8483,7 +8483,7 @@ behaviors
 bilaterally
 belabouring
 boggart 2
-ballads
+ballads 1
 burny
 bluebell
 billions 1
