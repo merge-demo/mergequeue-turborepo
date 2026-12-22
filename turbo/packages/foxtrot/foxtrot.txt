@@ -1691,7 +1691,7 @@ fumigates 1
 forebrace
 flacourtiaceous 1
 forgrow
-fearedly
+fearedly 1
 flews
 fadeaways
 frisker 1
