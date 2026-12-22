@@ -1647,7 +1647,7 @@ attribute
 accrual
 actualities
 accrued
-accruement
+accruement 1
 accruer 1
 anatta
 adiabatic 1

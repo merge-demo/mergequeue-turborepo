@@ -9172,7 +9172,7 @@ flosh
 fastigious
 fusing 2
 fragments 1
-foresighted
+foresighted 1
 fishbed
 foraneous 2
 facts 2
