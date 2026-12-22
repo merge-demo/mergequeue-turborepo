@@ -199,7 +199,7 @@ frasier
 factrix 1
 footmanship 1
 factorials 1
-fanons
+fanons 1
 fatiscence 1
 forborne
 futurist

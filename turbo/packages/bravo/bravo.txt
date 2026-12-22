@@ -9182,7 +9182,7 @@ bodysuit 1
 beauts
 biosome 1
 boodledom 1
-biospeleology
+biospeleology 1
 biosphere
 breakdown
 bionomical
