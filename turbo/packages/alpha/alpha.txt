@@ -15407,7 +15407,7 @@ asperulous
 argentino
 antiloquy
 asafoetida
-antilottery 1
+antilottery 2
 adheres
 amplificatory
 antimalaria
