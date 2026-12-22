@@ -9994,7 +9994,7 @@ fairness
 fossilising
 flypaper 3
 frijole
-freyja 1
+freyja 2
 frightening 1
 footprint 2
 forewarner 3
