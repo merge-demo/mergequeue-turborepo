@@ -1037,7 +1037,7 @@ farinometer
 farinose
 flannelly 1
 flourishing 1
-farinosel
+farinosel 1
 foussa 1
 fulfill 1
 farmeress

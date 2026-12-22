@@ -17651,7 +17651,7 @@ blockish
 boris 1
 britchel
 belady
-bogglebo
+bogglebo 1
 blowier
 barrelfish
 burked 2
