@@ -8596,7 +8596,7 @@ dispunitive
 donatio
 diapophysis
 decigramme
-dibatis
+dibatis 1
 dystaxia 1
 diapsida 1
 dyskinetic

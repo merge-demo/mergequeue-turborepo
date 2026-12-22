@@ -8122,7 +8122,7 @@ goatling 2
 granulet 2
 gemsboks
 gallies 2
-granulization 1
+granulization 2
 gliff 1
 ghastful 1
 gleek 1
