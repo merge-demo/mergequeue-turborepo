@@ -8282,7 +8282,7 @@ featherer 1
 floralia
 fod 1
 fraughan 2
-fossilizable
+fossilizable 1
 familyish
 forhow
 filialness
