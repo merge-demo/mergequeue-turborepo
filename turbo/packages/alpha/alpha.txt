@@ -18843,7 +18843,7 @@ assever
 assumptiveness
 adhibit
 archfiend 1
-apprize
+apprize 1
 aroma 1
 archflamen
 archfoe
