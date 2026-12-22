@@ -2602,7 +2602,7 @@ cuttlefish
 canellas 1
 codified
 canelo
-chittak
+chittak 1
 craftswoman
 carbylamine
 caneology

@@ -16808,7 +16808,7 @@ budgerow 1
 bowdlerizer
 brujo
 budgeter
-beyrichite
+beyrichite 1
 bioassayed
 berycoidean
 budgies
