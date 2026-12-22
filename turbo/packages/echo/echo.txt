@@ -13414,7 +13414,7 @@ epicrisis
 energizer
 embruted 1
 encephalomalacosis
-expressio
+expressio 1
 exploring
 ensnaringly
 espinos 1
