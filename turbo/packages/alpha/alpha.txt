@@ -10840,7 +10840,7 @@ amplexuses
 alboin
 aminogen
 ammiaceous
-acidosis
+acidosis 1
 aspergillum
 arrowed
 arsonists
