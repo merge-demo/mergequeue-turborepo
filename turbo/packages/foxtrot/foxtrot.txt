@@ -3982,7 +3982,7 @@ formability 1
 forechoose
 furcula
 forestalled 1
-friese
+friese 1
 flattish 1
 forfeited
 forlay 1

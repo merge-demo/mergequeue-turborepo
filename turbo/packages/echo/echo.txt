@@ -4995,7 +4995,7 @@ eightscore 1
 endenization
 excusator
 ecarte
-escritorial
+escritorial 1
 equipollentness 1
 ensilaged
 eumoirous 1
