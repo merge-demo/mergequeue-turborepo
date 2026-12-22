@@ -11204,7 +11204,7 @@ amphibole
 alkide
 addictive
 analgesis
-alpinely
+alpinely 1
 adsorb 1
 amphiboles
 affliction 1

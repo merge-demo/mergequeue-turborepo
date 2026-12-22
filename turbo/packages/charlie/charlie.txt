@@ -12745,7 +12745,7 @@ congelifract
 chummery
 chummier 1
 chummies
-chumminess 1
+chumminess 2
 chump
 chumpa 1
 conglobing 1
