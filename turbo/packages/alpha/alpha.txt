@@ -19855,7 +19855,7 @@ araguato
 armhole 1
 agnomen
 allotropes
-acapsular
+acapsular 1
 adeptest
 acquereur
 armies
