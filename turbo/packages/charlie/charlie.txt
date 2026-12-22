@@ -4234,7 +4234,7 @@ coauthored
 cashel 1
 cursillo 1
 careless
-carelessly 1
+carelessly 2
 carelessness 1
 careme
 carene
