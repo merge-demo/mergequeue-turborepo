@@ -9620,7 +9620,7 @@ camelliaceae
 cheerier
 cautiousness
 cryptopapist
-curtals
+curtals 1
 cragginess 1
 coexistent
 cheerlead
