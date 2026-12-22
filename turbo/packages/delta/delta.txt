@@ -1556,7 +1556,7 @@ deadfalls
 deviler
 dim 1
 denominant 1
-deadheartedly 1
+deadheartedly 2
 deadheartedness
 dominancy 1
 defilades
