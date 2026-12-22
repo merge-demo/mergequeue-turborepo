@@ -25528,7 +25528,7 @@ coronership 1
 chasidim
 coroneted
 caburn
-cothurnate
+cothurnate 1
 chaise
 crutchlike
 cordeliere
