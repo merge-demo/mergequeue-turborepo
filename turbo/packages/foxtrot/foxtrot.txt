@@ -9500,7 +9500,7 @@ foveate 2
 fishmeals
 fermenter 1
 freckle 1
-furnace
+furnace 1
 fieldmouse
 fruitfullness
 financier 1
