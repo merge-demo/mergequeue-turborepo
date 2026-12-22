@@ -15410,7 +15410,7 @@ brigantines
 brigatry 1
 brigetty
 beliquoring
-buglewort
+buglewort 1
 bekick 2
 burgensic
 bloodbath
