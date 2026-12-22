@@ -6669,7 +6669,7 @@ disorganize
 disorderliness
 darnex
 diatribes
-desiderta
+desiderta 1
 decoratory 1
 diptycas
 duckmole
