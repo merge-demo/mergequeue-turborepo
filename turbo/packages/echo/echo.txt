@@ -4413,7 +4413,7 @@ enure
 encapsuling
 endurability
 empressment
-encaptivate
+encaptivate 1
 essence
 expectorate
 eternized
