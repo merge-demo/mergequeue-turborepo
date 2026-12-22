@@ -6615,7 +6615,7 @@ disembodiments
 dustrags 1
 deserved 1
 disesteemer
-deice
+deice 1
 deservers 1
 dollmaker
 droplight

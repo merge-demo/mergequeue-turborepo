@@ -6988,7 +6988,7 @@ gentil
 gumshoes
 gastronomes 1
 gowds 1
-glazier
+glazier 1
 glamorizes
 griffes 1
 grillade
