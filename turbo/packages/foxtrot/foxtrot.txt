@@ -8046,7 +8046,7 @@ flecnode
 ferrochromium
 forests
 fellies
-fissuriform
+fissuriform 1
 foxfires
 fumer 2
 flusterated 1

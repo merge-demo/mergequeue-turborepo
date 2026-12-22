@@ -10449,7 +10449,7 @@ etypic
 equiponderation
 elytrtra 2
 effluviums
-ericius
+ericius 1
 etypically
 emblemed 3
 everlastingly
