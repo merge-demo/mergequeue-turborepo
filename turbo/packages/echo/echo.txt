@@ -11259,7 +11259,7 @@ eikonogen
 evaporates
 edp 1
 eimer 1
-extrascholastic
+extrascholastic 1
 euphorbine
 evaporating 1
 eviscerating
