@@ -11195,7 +11195,7 @@ ethiops
 enactment
 eradiated 1
 evangeliarium
-establishmentarian 1
+establishmentarian 2
 enalyron
 enforcers
 ethine
