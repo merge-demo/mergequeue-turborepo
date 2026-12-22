@@ -9209,7 +9209,7 @@ grene
 grasper 1
 griths
 gritted
-gutturality
+gutturality 1
 gimpiest 1
 gel 2
 grivna 1
