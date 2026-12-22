@@ -18077,7 +18077,7 @@ arrenotokous 1
 areolate 1
 apterial
 apterygiformes
-almsgiver
+almsgiver 1
 arace
 apterygota
 arcanist 1
