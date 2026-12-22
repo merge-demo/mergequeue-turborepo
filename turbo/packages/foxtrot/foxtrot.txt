@@ -11124,7 +11124,7 @@ foambow
 formality 2
 farmscape
 firecrackers
-fondnesses 1
+fondnesses 2
 factionate
 fundatrices 1
 frizzed
