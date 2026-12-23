@@ -2356,7 +2356,7 @@ dewclaw
 dystonia
 decidence
 destabilized
-dwyka
+dwyka 1
 deciders
 diphenylguanidine
 dubitante
