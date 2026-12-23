@@ -12385,7 +12385,7 @@ bridgewards
 berime
 band 1
 buckshee
-brigades 1
+brigades 2
 biskop
 baskets
 bomble
