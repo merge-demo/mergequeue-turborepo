@@ -12821,7 +12821,7 @@ boomable
 best
 boomah
 boo
-baritonal
+baritonal 1
 basten 1
 boomboxes
 boomed
