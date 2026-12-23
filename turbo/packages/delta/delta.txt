@@ -3397,7 +3397,7 @@ dormient
 duelists
 dehumidifier
 damp
-discomfortably 2
+discomfortably 3
 deprecation
 defluent
 debyes
