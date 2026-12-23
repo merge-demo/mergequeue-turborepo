@@ -11960,7 +11960,7 @@ disparition
 dismission
 denominated 3
 disembowels 1
-depucel
+depucel 1
 deputizes 1
 dewater
 dilacerate

@@ -2072,7 +2072,7 @@ encumberer
 euthyneural
 eulogises 2
 elapine 1
-endysis
+endysis 1
 eutectics
 edictal
 entraps 1
