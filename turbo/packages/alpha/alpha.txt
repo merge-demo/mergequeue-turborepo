@@ -19249,7 +19249,7 @@ ardu
 adonian 1
 aerosiderolite 1
 aliners
-awabi
+awabi 1
 adventurish
 arduousness 1
 apathia
