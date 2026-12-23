@@ -1722,7 +1722,7 @@ forehandsel
 fearsomeness 2
 foreshape
 feased
-fumigant 2
+fumigant 3
 fingrigo 1
 forprise 1
 fibrinoalbuminous 1

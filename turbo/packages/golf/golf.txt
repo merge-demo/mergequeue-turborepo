@@ -1132,7 +1132,7 @@ glossing
 goblins 1
 ganoidian
 geonyctitropic 1
-graphics
+graphics 1
 gutsiest
 grammatolatry 2
 glycerophosphate 1
