@@ -13728,7 +13728,7 @@ bookplate
 benighten
 buffy
 bouse 3
-boused
+boused 1
 balija 1
 bouldery 1
 bouser
