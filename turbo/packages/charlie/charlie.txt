@@ -4973,7 +4973,7 @@ crystallizing
 chevrony
 cartulary
 cartularies
-carapache
+carapache 1
 chapped
 cabbagelike 1
 collaring 1
