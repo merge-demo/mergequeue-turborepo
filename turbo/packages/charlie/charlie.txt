@@ -653,7 +653,7 @@ choice
 caesious
 caespitose
 caespitosely 1
-cinemize
+cinemize 1
 crownal
 caestus
 creatins
