@@ -11650,7 +11650,7 @@ clerkdoms
 cardiopneumatic
 cholla
 cryogen 1
-criniger
+criniger 1
 chollas
 choller
 chameleonize 1

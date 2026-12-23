@@ -13811,7 +13811,7 @@ extorts
 ecteron
 enarch
 esparto 1
-eukaryote
+eukaryote 1
 endebt 1
 expurgated
 expressionism 1
