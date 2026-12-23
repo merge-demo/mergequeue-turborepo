@@ -28503,7 +28503,7 @@ creatures
 carapo
 creatureship
 conversibility
-creaturize
+creaturize 1
 churchanity
 creaze
 crebricostate
