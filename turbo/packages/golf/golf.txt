@@ -9497,7 +9497,7 @@ gyred
 grimp 1
 giftbook
 gymnosporous
-granting
+granting 1
 guiltiness 1
 gentilitious
 graals
