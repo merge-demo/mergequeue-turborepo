@@ -5611,7 +5611,7 @@ foetor
 forepassed
 fireboot 1
 flyless
-forbearingly
+forbearingly 1
 fuddle 1
 fulgurata 2
 flimflamming 1
