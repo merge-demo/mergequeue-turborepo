@@ -13028,7 +13028,7 @@ dopiness
 disparity
 disruptability
 dithecous 1
-dispeed
+dispeed 1
 dispark
 deutoplasm
 declarer 2

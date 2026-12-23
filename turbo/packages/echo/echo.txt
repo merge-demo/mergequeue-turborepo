@@ -6434,7 +6434,7 @@ ensnared
 ensnarer
 elementish 2
 edental 1
-euctical
+euctical 1
 ectropionize
 eskars
 encroachment
