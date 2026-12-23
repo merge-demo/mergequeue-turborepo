@@ -18931,7 +18931,7 @@ abrogation
 almacigo 1
 angiocardiographic 1
 archimime
-allopathetically
+allopathetically 1
 alarmism
 actinomycetales
 archimperialist
