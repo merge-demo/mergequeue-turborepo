@@ -5071,7 +5071,7 @@ gandhist
 gummas
 glaucionetta 2
 gromatics
-gubbo
+gubbo 1
 glycoside
 glossate
 gregarinous

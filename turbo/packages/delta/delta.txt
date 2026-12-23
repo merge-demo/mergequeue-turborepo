@@ -1790,7 +1790,7 @@ drawknife
 debarking
 digamist 1
 dishpanful
-discede
+discede 1
 dwelled
 debarkment
 doohickeys 1
