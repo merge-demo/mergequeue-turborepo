@@ -5230,7 +5230,7 @@ fourling
 fleas 1
 fluxroot 1
 fratcheous 1
-fluctuosity 2
+fluctuosity 3
 foetiferous 1
 fylker
 forecastingly 2
