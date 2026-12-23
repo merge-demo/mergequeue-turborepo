@@ -26397,7 +26397,7 @@ cinderlike
 coterie
 ciminite
 cryptoglioma
-cartaceous 1
+cartaceous 2
 concavities 1
 centipoise
 chronically 1
