@@ -11191,7 +11191,7 @@ disbosom 2
 disbowel
 developpe 1
 defendable
-disboweling
+disboweling 1
 dolomitization
 disbranch 1
 duffies
