@@ -12610,7 +12610,7 @@ dysyntribite
 driftfish 2
 deadhearted 1
 deodorise
-definitise
+definitise 1
 dephase
 disinvagination
 dighter
