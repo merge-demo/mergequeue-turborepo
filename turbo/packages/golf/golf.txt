@@ -7306,7 +7306,7 @@ gonfalonier
 glumpiness 1
 guildhall
 gosports 2
-grainless
+grainless 1
 gossamered
 galega
 gossamers 2
