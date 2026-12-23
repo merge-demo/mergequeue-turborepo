@@ -10162,7 +10162,7 @@ dinging
 dingleberry
 dreidl
 denuclearize
-dingman
+dingman 1
 doven 1
 dings
 despises

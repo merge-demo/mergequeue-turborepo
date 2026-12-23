@@ -7115,7 +7115,7 @@ gearboxes
 gloggs
 gored
 gores
-gup
+gup 1
 goldenness
 guango 2
 gingerbready 1
