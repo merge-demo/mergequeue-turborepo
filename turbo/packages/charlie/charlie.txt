@@ -14918,7 +14918,7 @@ citraconate
 citramontane 1
 cothurns 1
 citrangeade
-carronade
+carronade 1
 capsize
 clouring
 contorsion
