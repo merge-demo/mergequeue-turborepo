@@ -9491,7 +9491,7 @@ flitches
 farcinoma 1
 fricatrice 1
 flawn
-fatiguingly
+fatiguingly 1
 forested
 forfear 2
 founts
