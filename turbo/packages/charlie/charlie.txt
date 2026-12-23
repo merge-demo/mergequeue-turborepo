@@ -16622,7 +16622,7 @@ closeness
 cedric
 climbing 1
 cypselidae
-closeouts 1
+closeouts 2
 closer
 chlorophyllose
 chrysler

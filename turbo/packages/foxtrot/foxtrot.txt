@@ -3274,7 +3274,7 @@ fiddlestick
 frambesia 1
 fulldo
 farsight 2
-fivescore 1
+fivescore 2
 flounces
 fortier
 fulgency
