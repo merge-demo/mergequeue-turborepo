@@ -3374,7 +3374,7 @@ graphometry
 glomi 1
 gondolier 1
 gnatling 1
-gorkun
+gorkun 1
 galbe
 glaciable 1
 gainor 2
