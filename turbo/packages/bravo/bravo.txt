@@ -17863,7 +17863,7 @@ ballistocardiogram
 bus
 busaos
 bloodleaf
-bine
+bine 1
 busbars
 barotse
 biscanism
