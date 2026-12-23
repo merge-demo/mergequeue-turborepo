@@ -9905,7 +9905,7 @@ decimeter
 downcourt 1
 dodecatoic 1
 dipneustal
-dogmata
+dogmata 1
 diminisher 1
 diminishingly 1
 diminishment 1
