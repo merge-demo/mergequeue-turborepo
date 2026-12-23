@@ -8004,7 +8004,7 @@ fredricite
 forestation
 faceup
 festival 1
-fructiculture
+fructiculture 1
 fractiously
 foresteep
 flockmaster
