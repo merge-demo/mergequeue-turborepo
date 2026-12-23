@@ -16497,7 +16497,7 @@ demagogical
 dairywoman
 detached 2
 disagreeables
-dracontium
+dracontium 1
 disfavouring
 diastole 1
 dungan
