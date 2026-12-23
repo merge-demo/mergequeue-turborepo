@@ -12127,7 +12127,7 @@ alvah 3
 alichel
 afterbreast 1
 acrodynia 1
-adjunction
+adjunction 1
 aborning
 archaeologian
 arquerite
