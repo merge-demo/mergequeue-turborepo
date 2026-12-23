@@ -13080,7 +13080,7 @@ descantist
 dispeaceful
 dory
 dital 2
-decampment
+decampment 1
 decliners 1
 devitalised
 drollingly
