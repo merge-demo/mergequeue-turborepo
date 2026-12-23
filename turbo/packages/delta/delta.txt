@@ -14510,7 +14510,7 @@ degauss 1
 diphyzooid
 devitaminize
 drouk 1
-decemviri
+decemviri 1
 duumvirate
 diplomatique
 desk
