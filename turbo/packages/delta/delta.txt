@@ -3565,7 +3565,7 @@ degerminate
 doated
 degerminator 1
 domesticized
-distentions
+distentions 1
 degerms 1
 dinus
 douzeper

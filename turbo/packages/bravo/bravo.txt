@@ -14996,7 +14996,7 @@ belgians
 breathe 1
 bravuraish 1
 blennophlogisma 1
-breathes
+breathes 1
 boarstaff
 bottier
 breathiness
