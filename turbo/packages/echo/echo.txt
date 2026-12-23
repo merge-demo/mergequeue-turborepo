@@ -1782,7 +1782,7 @@ eparchs
 erinose 1
 entericoid
 epigraphical
-engravers
+engravers 1
 entera
 embankments
 epiblemata 1
