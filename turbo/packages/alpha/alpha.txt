@@ -10918,7 +10918,7 @@ ammocoetiform
 antischolastic 1
 ammoniuret
 archcozener
-antiproteolysis
+antiproteolysis 1
 argolian
 ammono
 ammonoidea 1
