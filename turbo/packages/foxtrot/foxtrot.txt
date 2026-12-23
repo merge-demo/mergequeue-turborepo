@@ -415,7 +415,7 @@ fusils
 factful 1
 foredesk
 fusetron
-friendliwise
+friendliwise 1
 festive
 frondless
 flints 1
