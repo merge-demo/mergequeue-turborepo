@@ -12384,7 +12384,7 @@ asphyxiant
 assisi
 andian
 arendalite
-automatable
+automatable 1
 andine
 angakut
 anding 1
