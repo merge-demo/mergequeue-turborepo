@@ -13577,7 +13577,7 @@ ergusia 1
 exsolving
 epochs
 expectative
-exposedness 1
+exposedness 2
 energies
 ebeneous
 exsudate
