@@ -30034,7 +30034,7 @@ croupe 1
 cabochons
 crouperbush
 compulsions 1
-cuggermugger
+cuggermugger 1
 clearstarch
 chromo 1
 capriciously
