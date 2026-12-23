@@ -10895,7 +10895,7 @@ fullish 1
 foeman 2
 frigorifico
 fulgurated 1
-finished 1
+finished 2
 fucused
 fractural
 ferrum
