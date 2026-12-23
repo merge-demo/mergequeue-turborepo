@@ -2959,7 +2959,7 @@ gaddang
 guilt 1
 gurkha 1
 guapilla 1
-gibes 1
+gibes 2
 gastroenterostomy 1
 geomant 1
 graviers 1
