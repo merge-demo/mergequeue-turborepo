@@ -6849,7 +6849,7 @@ fornacic
 forebackwardly
 farmout 1
 farris
-febriferous
+febriferous 1
 flammeous 2
 ficche
 fitly
