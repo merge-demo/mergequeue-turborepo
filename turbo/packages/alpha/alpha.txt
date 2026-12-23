@@ -11989,7 +11989,7 @@ aminta
 always 1
 archduchies
 attatches 1
-amalgamize
+amalgamize 1
 anaphylactically
 analytics
 araliaceae
