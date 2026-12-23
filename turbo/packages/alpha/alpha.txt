@@ -15283,7 +15283,7 @@ alleviator
 agamically
 awalim
 amorality
-antigravitational
+antigravitational 1
 angiemphraxis
 automobiling
 antigravity

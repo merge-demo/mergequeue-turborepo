@@ -1079,7 +1079,7 @@ grays 2
 glossic
 gangplows
 geomalic 1
-glaucoma
+glaucoma 1
 glor 1
 gonimous 1
 gilden
