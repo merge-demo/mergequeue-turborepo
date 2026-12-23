@@ -6761,7 +6761,7 @@ ergon
 educator
 extramural
 entire 1
-epithumetic 1
+epithumetic 2
 epinephelus
 entireness
 ethologic
