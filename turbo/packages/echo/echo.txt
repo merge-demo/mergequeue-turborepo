@@ -12669,7 +12669,7 @@ exornate
 elixed 2
 exogenetic 1
 enkolpion
-exometritis
+exometritis 1
 excogitate 1
 endeavors
 emotionless 1
