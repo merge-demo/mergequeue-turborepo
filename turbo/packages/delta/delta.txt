@@ -3108,7 +3108,7 @@ doorbell 1
 dinnery
 defeated
 demisemitone 1
-downs
+downs 1
 diluviate
 dissimulated
 dryness
