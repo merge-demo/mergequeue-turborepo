@@ -7684,7 +7684,7 @@ furbished
 fishy
 foreignness 1
 foreimpressed
-foreinstruct
+foreinstruct 1
 fallal 1
 feudality 1
 fruggin 1
