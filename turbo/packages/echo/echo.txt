@@ -4032,7 +4032,7 @@ empyemata 1
 empyemic
 enravish
 empiercement
-enwind
+enwind 1
 evirato
 evaporative
 exedent
