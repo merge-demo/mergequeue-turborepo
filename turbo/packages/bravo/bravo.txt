@@ -13568,7 +13568,7 @@ bratina
 blunderer
 bouffe
 botulin
-bumpiness
+bumpiness 1
 bouffon
 bremeness
 bopster
