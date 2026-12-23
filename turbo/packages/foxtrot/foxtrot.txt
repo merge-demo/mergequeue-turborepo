@@ -1884,7 +1884,7 @@ fuligula
 foretaster 1
 fallow
 fewer 1
-flintier
+flintier 1
 foredoom 1
 footstep
 fourdrinier 2
