@@ -16893,7 +16893,7 @@ bruskness
 blended
 bichromatic
 bathysophic
-buffoonish
+buffoonish 1
 bungle
 baret
 betorn
