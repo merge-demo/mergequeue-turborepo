@@ -884,7 +884,7 @@ cayugan
 cayugas
 cayuse
 cayuses 1
-cajan
+cajan 1
 capitare
 chiminage
 cajaputs
