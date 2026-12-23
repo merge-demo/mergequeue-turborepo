@@ -5633,7 +5633,7 @@ endocentric 1
 edenic
 encouraging 1
 epilogation
-enforest
+enforest 1
 epacme
 elicitable
 electrovalently 1
