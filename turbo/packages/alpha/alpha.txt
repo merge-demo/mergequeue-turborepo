@@ -117,7 +117,7 @@ apojove
 archipelagic
 abashless
 apiocrinite
-aludra
+aludra 1
 accumb 1
 astonying
 arsenicking
