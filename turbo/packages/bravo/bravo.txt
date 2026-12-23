@@ -6804,7 +6804,7 @@ bandleader
 bosquet
 bridgebuilding 1
 berrier
-berries
+berries 1
 bitterbur
 beaut
 buhls
