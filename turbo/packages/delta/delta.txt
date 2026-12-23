@@ -16772,7 +16772,7 @@ dictynid 2
 dextrocular
 diplasic
 dangersome 2
-diatomaceous
+diatomaceous 1
 dravidian
 delaying
 dayboy 1

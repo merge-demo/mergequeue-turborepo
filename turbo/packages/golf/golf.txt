@@ -2628,7 +2628,7 @@ gypsyweed 3
 gramma
 gonocalyx 1
 galores
-grayware 1
+grayware 2
 graal
 gymnosophist 1
 genethlic
