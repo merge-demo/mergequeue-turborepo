@@ -5175,7 +5175,7 @@ endogenae
 efference 1
 euchres
 echeloning
-enchanter
+enchanter 1
 expedition
 endogenous 1
 entangledness
