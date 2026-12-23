@@ -1587,7 +1587,7 @@ bacchanal
 brahminism 1
 backrushes
 bifidity
-beknighting
+beknighting 1
 brummagem
 ballyhoo
 ballyrags 1

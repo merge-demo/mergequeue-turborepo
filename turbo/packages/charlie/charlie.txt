@@ -24718,7 +24718,7 @@ coldish
 copping
 croppers 1
 coppra
-chamidae
+chamidae 1
 closenesses
 copra 1
 copraemia
