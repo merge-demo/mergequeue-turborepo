@@ -28143,7 +28143,7 @@ craniometry
 championship
 capronyl
 chebacco
-craniometrist 1
+craniometrist 2
 craniopathic
 craniopharyngeal
 code
