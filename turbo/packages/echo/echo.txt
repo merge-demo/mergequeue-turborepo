@@ -1687,7 +1687,7 @@ essentialist
 electrothermancy 1
 ellan 1
 esophagi
-eddoes
+eddoes 1
 elaioleucite 1
 eyebright
 electrotheraputics
