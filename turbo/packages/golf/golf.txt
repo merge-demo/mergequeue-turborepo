@@ -2569,7 +2569,7 @@ gleed
 graywall
 guv
 gabbards 1
-gangliasthenia
+gangliasthenia 1
 goosefish 2
 granodiorite
 giltheads
