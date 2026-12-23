@@ -17321,7 +17321,7 @@ deadlocked
 dronish
 dronishness
 dronkelew
-digitoplantar
+digitoplantar 1
 dronkgrass 1
 dicondylian
 diaclasis
