@@ -5208,7 +5208,7 @@ affective 1
 advocacies 1
 affectivity
 anomalonomy
-affector
+affector 1
 antagonisation
 accoast
 affeerer
