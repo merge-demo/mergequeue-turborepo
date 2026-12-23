@@ -5847,7 +5847,7 @@ crooisite
 catenating 1
 catenation
 catenative
-capomo
+capomo 1
 compositorial
 catenoid
 catenulate
