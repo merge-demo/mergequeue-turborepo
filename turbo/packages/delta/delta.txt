@@ -15929,7 +15929,7 @@ dotarie
 drybeard
 dehydrofroze
 dotation
-dictate
+dictate 1
 digammic 4
 discoid 1
 dotchin 1
