@@ -10695,7 +10695,7 @@ dippier
 depersonalizing
 densely
 dentes
-dippings
+dippings 1
 diaphanous 1
 draff
 dipppier
