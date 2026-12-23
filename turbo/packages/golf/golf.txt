@@ -7128,7 +7128,7 @@ guans
 graphologist
 gaffs 1
 glycid 1
-gross
+gross 1
 genecor 1
 gorgeret 1
 gangrenescent
