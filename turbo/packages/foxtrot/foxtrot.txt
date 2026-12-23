@@ -1109,7 +1109,7 @@ foughten 1
 farsighted
 fiddled
 flatiron
-flots 1
+flots 2
 farsightedness 2
 fifing 1
 flooring
