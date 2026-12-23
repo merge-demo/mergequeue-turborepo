@@ -8908,7 +8908,7 @@ glycosidic 2
 geranomorphic 1
 gothicize
 gringole
-gyrally
+gyrally 1
 guageable
 gras 3
 gombroon
