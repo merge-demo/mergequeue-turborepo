@@ -6843,7 +6843,7 @@ flaggings
 floss 1
 figurist
 feline 1
-feretrum
+feretrum 1
 fatuous
 fornacic
 forebackwardly

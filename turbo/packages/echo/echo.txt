@@ -9235,7 +9235,7 @@ eaters
 etruscans 1
 erythrozyme 1
 enweaved 1
-entrant
+entrant 1
 extirpate
 evocators
 ethnolinguistic
