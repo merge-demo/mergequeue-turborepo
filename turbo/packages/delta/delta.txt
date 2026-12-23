@@ -8021,7 +8021,7 @@ dhamnoo
 derivability
 distinctional 1
 dragaded
-dhangar
+dhangar 1
 dibutyl 1
 demonetising
 dactylist
