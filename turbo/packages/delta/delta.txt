@@ -15230,7 +15230,7 @@ dolichuric
 duplexer
 doliidae 1
 dolioform 1
-demitasses
+demitasses 1
 dabblings
 dioritic
 depreciated
