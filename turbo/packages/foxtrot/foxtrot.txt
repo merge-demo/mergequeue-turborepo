@@ -5689,7 +5689,7 @@ flirt
 fixatif 1
 footed
 flirtatiously 1
-flirtatiousness
+flirtatiousness 1
 fundament
 fitroot
 flurry

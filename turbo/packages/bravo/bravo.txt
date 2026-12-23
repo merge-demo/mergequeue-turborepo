@@ -1192,7 +1192,7 @@ blennoma
 bajarigar
 brideman 2
 bajau
-boxer
+boxer 1
 bajocco
 bajochi 2
 bemeaned
