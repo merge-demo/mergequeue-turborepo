@@ -6738,7 +6738,7 @@ gymnogyps 1
 gaboons
 geologically
 gazania
-gyrostatics
+gyrostatics 1
 genros
 gondola
 goniums

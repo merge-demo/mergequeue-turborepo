@@ -6041,7 +6041,7 @@ epistolical
 epistles
 exsects 1
 ecumenopolis
-exurbias
+exurbias 1
 escroll 1
 eolith
 exhusband 2
