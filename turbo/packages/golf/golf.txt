@@ -911,7 +911,7 @@ gooseflesh 1
 gueparde
 geognost
 grassfire 1
-gobioid
+gobioid 1
 gymnonoti
 goosebird 2
 gez
