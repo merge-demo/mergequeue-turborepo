@@ -18521,7 +18521,7 @@ antimusical
 azoturias
 assassinating 1
 arborer
-adulteress
+adulteress 1
 arbores
 arborescently
 arango
