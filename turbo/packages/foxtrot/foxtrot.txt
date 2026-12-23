@@ -5916,7 +5916,7 @@ flooder
 fowlpoxes 2
 freakiness
 foggers 1
-foreshadowing 1
+foreshadowing 2
 falstaffian
 flashtubes
 flatwash 1
