@@ -5772,7 +5772,7 @@ gurgeon 1
 gastrodisk
 gurjara 1
 geomantic
-glowingly 1
+glowingly 2
 glows
 grinny
 geometrize
