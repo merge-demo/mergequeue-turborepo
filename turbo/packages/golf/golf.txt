@@ -9500,7 +9500,7 @@ gymnosporous
 granting
 guiltiness 1
 gentilitious
-graals
+graals 1
 glutinize
 guanaco 1
 gemellion
