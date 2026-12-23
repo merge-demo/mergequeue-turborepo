@@ -1915,7 +1915,7 @@ grege
 gogetting
 glochids
 glommox
-gastrozooid 1
+gastrozooid 2
 glaikit
 glutting 1
 globulet
