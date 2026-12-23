@@ -11400,7 +11400,7 @@ forgiveably 1
 footballer
 flushness
 fleak
-furnishes
+furnishes 1
 fiddles
 flams 1
 functionlessness
