@@ -8097,7 +8097,7 @@ fathogram
 fumigator
 foretellers 1
 farmland 2
-foison
+foison 1
 fire
 formulates
 flexo
