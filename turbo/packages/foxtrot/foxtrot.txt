@@ -6894,7 +6894,7 @@ fedarie 1
 formalisation
 forbode
 fastball 1
-foxlike
+foxlike 1
 farthingales
 formication
 follicular
