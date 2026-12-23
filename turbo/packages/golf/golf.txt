@@ -3775,7 +3775,7 @@ gibstaff 1
 greyhound 2
 gratefulness
 greyling
-greenbugs 1
+greenbugs 2
 greenland
 goloka 1
 gavialoid 1
