@@ -4851,7 +4851,7 @@ globularity
 guest
 greensand 1
 grudge 1
-glaizie
+glaizie 1
 geologies
 glagolic
 gorillian 1
