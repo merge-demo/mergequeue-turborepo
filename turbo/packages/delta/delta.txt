@@ -12908,7 +12908,7 @@ disnew 1
 drachmae 2
 drawspan 2
 delving 1
-deorientalize 1
+deorientalize 2
 disobeying
 delineative
 desulphuration
