@@ -10583,7 +10583,7 @@ greaser 3
 glassine
 gowany
 gushed 1
-goatstone
+goatstone 1
 gonidium 1
 gunners
 gouvernantes
