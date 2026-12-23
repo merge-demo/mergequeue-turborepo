@@ -10685,7 +10685,7 @@ euripus
 exprobate
 erebus 1
 euglenoid 2
-exolve
+exolve 1
 electrotypic
 evenworthy 1
 ecossaise 2

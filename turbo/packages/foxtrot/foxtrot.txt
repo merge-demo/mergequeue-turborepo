@@ -9332,7 +9332,7 @@ franciums
 fascinates
 flocculant
 fleecier
-frankfurters
+frankfurters 1
 fivers
 fardh
 frayne 2
