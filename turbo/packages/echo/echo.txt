@@ -2745,7 +2745,7 @@ egos
 erythrocyte
 evangelary
 elegy 1
-elegiacally
+elegiacally 1
 eighthly
 encoil
 essie 1
