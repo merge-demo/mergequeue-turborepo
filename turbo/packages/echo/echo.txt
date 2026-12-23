@@ -632,7 +632,7 @@ earful 1
 excruciatingness
 empiricist
 empetrum
-ecphorable
+ecphorable 1
 embryogeny 1
 eyestones
 epizoite 2
