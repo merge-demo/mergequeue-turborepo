@@ -3949,7 +3949,7 @@ autotyphization
 acanthine
 absinthes
 animalculum
-abdal 1
+abdal 2
 astre
 armozeen
 adjusting
