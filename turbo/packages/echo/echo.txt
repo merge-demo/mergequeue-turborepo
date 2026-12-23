@@ -10681,7 +10681,7 @@ ensigning
 embraced
 endopleural
 elliptic 1
-euripus
+euripus 1
 exprobate
 erebus 1
 euglenoid 2
