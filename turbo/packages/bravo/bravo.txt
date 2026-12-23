@@ -11695,7 +11695,7 @@ blindfast
 boomless
 bdellatomy
 bedding
-beneficience 1
+beneficience 2
 bribability
 boattail
 byeworkman
