@@ -9295,7 +9295,7 @@ ferromagnesian 1
 feasten 1
 frangulic
 flichter
-flashlights
+flashlights 1
 fishless
 fetichistic
 felinities
