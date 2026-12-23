@@ -31414,7 +31414,7 @@ chiropodist
 curledly
 centranthus 1
 clockcase
-curledness
+curledness 1
 chondrules
 curler
 canoed
