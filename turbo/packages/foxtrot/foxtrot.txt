@@ -10061,7 +10061,7 @@ fleshling
 fibrosis 1
 fablemonger
 faddish
-fait 1
+fait 2
 featherhead
 flabbiest
 fascicular
