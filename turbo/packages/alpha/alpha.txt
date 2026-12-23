@@ -21404,7 +21404,7 @@ antonymous 1
 aftergame
 antherids
 anemochorous
-amitroles
+amitroles 1
 askip
 actiniohematin
 askos

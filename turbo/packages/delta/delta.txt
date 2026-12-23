@@ -4392,7 +4392,7 @@ diapyesis
 demesman
 depravities
 disentitle 2
-doctrinalism
+doctrinalism 1
 demesnial
 disseizin
 ditheist
