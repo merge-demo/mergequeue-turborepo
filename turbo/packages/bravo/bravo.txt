@@ -332,7 +332,7 @@ backbones
 backbrand
 bluming 1
 backcap
-backchats
+backchats 1
 boule
 bogieman 2
 burg
