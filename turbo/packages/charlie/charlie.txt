@@ -1308,7 +1308,7 @@ cunea
 calaverite
 caliber
 compulsatory
-calibers
+calibers 1
 colunar 1
 conelet
 calibrated

@@ -4082,7 +4082,7 @@ equitant 1
 enjambement
 erotophobia
 exteriorize
-epiphonemae
+epiphonemae 1
 empathized 1
 eugenical 1
 electrotonize 1
