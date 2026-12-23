@@ -12110,7 +12110,7 @@ biddy
 bokom
 bolag 1
 bosey
-bolas 1
+bolas 2
 bedell
 bartsia
 balmacaan 1
