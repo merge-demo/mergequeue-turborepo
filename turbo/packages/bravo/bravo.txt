@@ -8552,7 +8552,7 @@ boatman
 balsameaceae 2
 beaches
 bemusk 1
-barkle
+barkle 1
 bannerer
 bilingually
 bilinguar
