@@ -2677,7 +2677,7 @@ frogeater 1
 filaze
 fawner 1
 foretellable
-frizziness
+frizziness 1
 fervence
 ferventness
 fishify 2
