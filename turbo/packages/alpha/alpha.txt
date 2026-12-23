@@ -2785,7 +2785,7 @@ anarithmia 1
 argonauta
 accise
 abalienation
-acrodontism
+acrodontism 1
 acrodrome
 acrodromous 1
 amyxorrhoea
