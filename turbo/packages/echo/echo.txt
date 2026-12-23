@@ -1940,7 +1940,7 @@ enthelmintha
 endict
 elementalist 1
 ejaculatory
-ectental
+ectental 1
 erdvark
 elishah
 ejectively
