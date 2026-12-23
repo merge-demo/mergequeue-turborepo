@@ -13400,7 +13400,7 @@ evaluative 1
 express
 extralinguistic
 eudaemonical
-empire
+empire 1
 earlship
 expressage
 edacities 1
