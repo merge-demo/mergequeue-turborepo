@@ -11585,7 +11585,7 @@ albification
 anabibazon
 autochthons 1
 anabiotic
-autosauria
+autosauria 1
 antihypertensive 1
 alismataceae
 androdioecism
