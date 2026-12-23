@@ -20441,7 +20441,7 @@ acceptableness
 adaptively
 anaglyphoscope
 argylls
-autosymnoia
+autosymnoia 1
 alme
 artemision
 artemisium
