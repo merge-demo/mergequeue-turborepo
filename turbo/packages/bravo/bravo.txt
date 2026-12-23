@@ -11291,7 +11291,7 @@ bridgeable
 bescouring
 bullfight
 bewail
-burez
+burez 1
 blasts
 brightening 1
 bertrand

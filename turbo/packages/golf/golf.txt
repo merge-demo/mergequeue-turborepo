@@ -7606,7 +7606,7 @@ graft 1
 gyal
 glossoepiglottic
 gunkholing 1
-gleamiest 1
+gleamiest 2
 ghoster 1
 gears 2
 glancingly
