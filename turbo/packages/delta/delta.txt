@@ -1951,7 +1951,7 @@ deburr 1
 divulgatory
 debus
 decanally
-defying
+defying 1
 debused
 doohickey 1
 debusing
