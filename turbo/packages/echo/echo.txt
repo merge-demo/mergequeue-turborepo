@@ -14056,7 +14056,7 @@ edition 3
 excitonic
 e 1
 enterochromaffin
-extravagance 1
+extravagance 2
 eupatory
 extravagantly 1
 enchantingly

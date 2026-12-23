@@ -165,7 +165,7 @@ ghettoized
 galactosyl
 galvanosurgery 1
 gybe 1
-glacialize
+glacialize 1
 guesthouse
 gingerroot
 guaiaretic
