@@ -5906,7 +5906,7 @@ aarrghh
 agamobium
 assaut
 agglutinize
-anathematization
+anathematization 1
 alibamu
 agglutinogen 1
 agglutinoscope
