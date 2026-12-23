@@ -5005,7 +5005,7 @@ ergmeter
 executional
 escalop
 encapsule
-enfoncee
+enfoncee 1
 eutaxies 1
 epithelioblastoma
 effectress
