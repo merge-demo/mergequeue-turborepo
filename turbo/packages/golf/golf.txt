@@ -7684,7 +7684,7 @@ geolatry 1
 globus
 grizzliest
 goldworker
-gamins
+gamins 1
 grouf 2
 grewsome
 gliomatous 2

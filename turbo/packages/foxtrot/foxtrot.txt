@@ -1516,7 +1516,7 @@ florizine
 fanaticism 1
 faulx
 fatherless
-flugelman
+flugelman 1
 faults 1
 focusers
 fastidiously 1
