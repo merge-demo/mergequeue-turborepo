@@ -2768,7 +2768,7 @@ apotropaion
 autopista
 acrocephalic
 accompanable 1
-aw 1
+aw 2
 anguished
 acrochordinae 1
 almeh
