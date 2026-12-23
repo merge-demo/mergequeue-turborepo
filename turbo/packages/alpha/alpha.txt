@@ -700,7 +700,7 @@ ariot
 aspern
 absorbency
 adversely 1
-abortive
+abortive 1
 afebrile
 abortiveness
 allegorising
