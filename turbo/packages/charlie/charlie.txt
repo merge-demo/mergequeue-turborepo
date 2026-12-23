@@ -12090,7 +12090,7 @@ chowhound
 coapprehend 1
 consume
 cered
-cledonism
+cledonism 1
 ctenostome
 circler
 chowry 1
