@@ -5490,7 +5490,7 @@ depauperize 1
 dorsal
 dyscrase
 depeinct
-dwarfing
+dwarfing 1
 dependabilities
 donatistic 1
 dibber
