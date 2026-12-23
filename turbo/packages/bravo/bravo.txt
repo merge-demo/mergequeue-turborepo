@@ -3145,7 +3145,7 @@ bobet 1
 bisinuation
 baseborn
 becher
-birdlime
+birdlime 1
 baseburner
 basecourt
 boosting 1
