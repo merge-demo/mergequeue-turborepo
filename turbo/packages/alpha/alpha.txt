@@ -12558,7 +12558,7 @@ avidities
 anemony
 anaspida
 anemopathy
-astroscope 1
+astroscope 2
 antisudorific 1
 anemoscope
 albifying

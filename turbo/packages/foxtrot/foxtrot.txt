@@ -6727,7 +6727,7 @@ finder
 farls
 flukiest
 falciform
-fass
+fass 1
 founding 1
 fabulists 1
 fauns 1
