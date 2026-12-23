@@ -10077,7 +10077,7 @@ chessylite
 clericity
 chessist
 chirimen
-chessner
+chessner 1
 claves
 chesstree
 cerias

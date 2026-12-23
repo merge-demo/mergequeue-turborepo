@@ -3839,7 +3839,7 @@ fungistat 1
 flavanthrene
 forjudging 1
 favous
-fimbriating 1
+fimbriating 2
 farcer 1
 frizette
 forewarm
