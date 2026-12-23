@@ -11050,7 +11050,7 @@ fraction
 fumarate 1
 flammulated 1
 fontainea 1
-frontolysis 1
+frontolysis 2
 fancies
 flanerie 1
 friendliness 1
