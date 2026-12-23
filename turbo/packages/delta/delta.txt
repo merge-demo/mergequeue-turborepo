@@ -8068,7 +8068,7 @@ denaturant 1
 domesticated
 dysgenetic 2
 disendowment 1
-durzi
+durzi 1
 dispersedye 1
 dhritarashtra
 disables
