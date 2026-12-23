@@ -3580,7 +3580,7 @@ galilei 1
 genarcha 1
 grubber 2
 guiser 2
-goldic
+goldic 1
 guttatim
 gorilline 2
 gogos
