@@ -3226,7 +3226,7 @@ acuclosure
 acuductor
 anoine
 ametropic
-acuities
+acuities 1
 aerologic
 antiendotoxin 1
 antizymic
