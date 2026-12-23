@@ -6263,7 +6263,7 @@ conferrer 1
 capuchins 1
 catalases
 cofermentation 2
-colourize
+colourize 1
 crescence
 cravingly
 cecchine
