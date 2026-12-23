@@ -1318,7 +1318,7 @@ encapsulate
 elengeness
 effects 1
 enlarge
-edified
+edified 1
 enterocyst 1
 effectuated
 encastage
