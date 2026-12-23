@@ -1221,7 +1221,7 @@ fiddley
 forediscern 1
 fascinate
 fixator 1
-fissure
+fissure 1
 footlock 1
 foredoing
 firmitude

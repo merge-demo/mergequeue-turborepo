@@ -4644,7 +4644,7 @@ gynomonecious
 gise
 granges
 gooder 1
-gourmandise
+gourmandise 1
 gauping
 glazen
 geisothermal
