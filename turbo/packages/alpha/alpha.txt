@@ -5200,7 +5200,7 @@ affectional
 affectionally 1
 affectionateness
 affectioned
-anemographic 1
+anemographic 2
 affections
 affectious
 amotions
