@@ -5236,7 +5236,7 @@ decorators
 discomposing
 dentate 2
 disrange 1
-dentatoangulate
+dentatoangulate 1
 droud
 ducks 1
 distincter

@@ -10316,7 +10316,7 @@ blacksmithing
 betulites
 biochemy
 beastdom 1
-botargo
+botargo 1
 boyang
 beehead
 beforehandedness
