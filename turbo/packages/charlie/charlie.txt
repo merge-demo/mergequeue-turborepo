@@ -3433,7 +3433,7 @@ caprylic 1
 cymene
 caprylyl
 coat 1
-caprylone
+caprylone 1
 chivarro
 counterplan
 caprimulgiformes
