@@ -9765,7 +9765,7 @@ foraminal
 foist 1
 feminists
 fulminator
-fossilise
+fossilise 1
 feasance 1
 freshmen 2
 fanners
