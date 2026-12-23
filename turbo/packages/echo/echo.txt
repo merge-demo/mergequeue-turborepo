@@ -5944,7 +5944,7 @@ elains
 effate
 enhunger
 emissary
-equinate
+equinate 1
 epitheliogenetic
 eruc
 exemplupla
