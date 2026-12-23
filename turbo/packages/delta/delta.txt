@@ -16625,7 +16625,7 @@ dilutant 1
 detesting
 dragonwort
 dedolent
-dragoonable
+dragoonable 1
 dation
 denunciable
 dragoonage

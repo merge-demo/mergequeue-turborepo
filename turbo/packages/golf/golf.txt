@@ -6079,7 +6079,7 @@ greatly
 gnathostomous
 gustoes 1
 gypsoplast
-gnathostome
+gnathostome 1
 gjetosts
 gallivants 1
 glasgow
