@@ -13555,7 +13555,7 @@ dungeoner 1
 disperse
 disquisitive
 disrelishable
-dissentment
+dissentment 1
 dissemination
 dantonist
 distributival
