@@ -24601,7 +24601,7 @@ actinophryan 1
 avalanche 1
 agre 2
 apotheosize 1
-amantadine
+amantadine 1
 associateship
 avalanches 1
 actless
