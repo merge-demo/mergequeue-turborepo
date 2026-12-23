@@ -3057,7 +3057,7 @@ flakeboard 1
 foreboot
 fillmass
 fibrinose 1
-fibrinosis 1
+fibrinosis 2
 fibro 1
 fantasia 1
 fiercehearted 2
