@@ -6550,7 +6550,7 @@ estrangedness
 episcopant
 excusive
 eccritic 1
-embattled
+embattled 1
 epimedium 2
 enorthotrope
 electricity 1

@@ -12904,7 +12904,7 @@ dryope 1
 disnaturalization
 deviator
 dermaptera
-disnew 1
+disnew 2
 drachmae 2
 drawspan 2
 delving 1
