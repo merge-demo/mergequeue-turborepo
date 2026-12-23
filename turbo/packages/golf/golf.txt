@@ -5792,7 +5792,7 @@ geotactically 1
 gatten
 glochidia 1
 germanism
-gendarmes
+gendarmes 1
 gruiformes
 guilds 1
 glycolaldehyde 1
