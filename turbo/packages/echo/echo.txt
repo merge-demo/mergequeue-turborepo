@@ -11835,7 +11835,7 @@ effuse 1
 engrossingness
 eulogized 1
 enacts 1
-equationism
+equationism 1
 expenders
 excarnificate
 entoproctous
