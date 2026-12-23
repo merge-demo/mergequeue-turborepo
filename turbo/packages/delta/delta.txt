@@ -15523,7 +15523,7 @@ dongola
 drams 1
 decrew
 doni
-diopsides
+diopsides 1
 deliquesced 2
 disaffection
 disintegrationist
