@@ -28317,7 +28317,7 @@ craunchingly
 colatitude
 cravat
 capmaker 1
-cravats
+cravats 1
 cravatting
 chromidiogamy 1
 cloning
