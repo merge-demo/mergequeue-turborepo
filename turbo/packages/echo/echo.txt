@@ -6930,7 +6930,7 @@ enounces
 entozoologically
 entrain 1
 enantiomorphy 1
-elicitate
+elicitate 1
 embrocado
 entraining
 eurytomid
