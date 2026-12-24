@@ -2663,7 +2663,7 @@ botanise
 beckoningly
 barkless
 battening 1
-bandusia
+bandusia 1
 blocker 1
 bescorch
 batrachite 1

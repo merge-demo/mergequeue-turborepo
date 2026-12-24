@@ -22266,7 +22266,7 @@ calk
 congestive
 conceitedly
 conglaciate
-cornered 1
+cornered 2
 centrode
 circumlocutional
 cameleers
