@@ -552,7 +552,7 @@ froggy
 fatstock
 falters 1
 fronts
-formamidoxime
+formamidoxime 1
 foresays 1
 flosculose
 freshes

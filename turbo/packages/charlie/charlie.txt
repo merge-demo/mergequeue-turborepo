@@ -24523,7 +24523,7 @@ commandrie
 copartnership
 chronodeik
 counterquarterly
-copassionate
+copassionate 1
 countermotion 1
 clampdown 1
 cryotron
