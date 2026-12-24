@@ -12400,7 +12400,7 @@ bergeres
 beele
 boonk
 backtack 1
-bombonne
+bombonne 1
 bombora
 bowlmaker 1
 beswarmed
