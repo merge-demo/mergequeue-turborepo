@@ -10293,7 +10293,7 @@ elapses
 eemis 1
 epidemial 1
 expecters
-ethmopalatal
+ethmopalatal 1
 ectases
 epiphyllous
 ensignment 1
