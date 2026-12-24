@@ -6249,7 +6249,7 @@ disload 1
 dermatozzoa
 dermatrophia
 deallocate
-disgrade 1
+disgrade 2
 dephlegmatory 1
 dermenchysis 1
 delacrimation 1
