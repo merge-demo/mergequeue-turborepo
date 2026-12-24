@@ -5084,7 +5084,7 @@ gutturine
 gentlehearted
 gemel 1
 goldylocks
-gyps
+gyps 1
 glaucophanite
 gundogs
 guerdon
