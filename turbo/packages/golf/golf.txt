@@ -6487,7 +6487,7 @@ geanticlinal
 ghis
 gunster
 geotherm
-gamopetalous
+gamopetalous 1
 goldsmithry
 groveler 2
 gynecomaniacal
