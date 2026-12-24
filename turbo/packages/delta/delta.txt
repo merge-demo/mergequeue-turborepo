@@ -1834,7 +1834,7 @@ douzepers 1
 downwarp
 declinograph 1
 dewberry 1
-doorstead
+doorstead 1
 doughnut 1
 debellator 1
 darapti 1

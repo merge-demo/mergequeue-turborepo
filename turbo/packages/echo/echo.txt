@@ -4803,7 +4803,7 @@ estrogenicity 1
 embrangle
 encomiastically
 extols
-exflagellation
+exflagellation 1
 emulously
 encomic
 executory
