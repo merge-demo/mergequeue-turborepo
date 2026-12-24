@@ -7277,7 +7277,7 @@ dampproof 1
 depilate
 dairies 2
 dialogically
-dalesmen
+dalesmen 1
 disemploying
 dowless
 douceurs
