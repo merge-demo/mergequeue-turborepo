@@ -9866,7 +9866,7 @@ episodial
 expletiveness
 eupepsy
 erostrate
-experimentalize
+experimentalize 1
 epeeists
 eccrine
 ependymoma
