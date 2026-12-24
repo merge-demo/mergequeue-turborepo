@@ -9073,7 +9073,7 @@ flintlike 1
 furdle 1
 funambulated 1
 faulkner 1
-frizzers 1
+frizzers 2
 forepoint
 foldboating
 frusta
