@@ -7146,7 +7146,7 @@ epistemonic 1
 eucaryote
 enwallow
 excandescence
-earthshine
+earthshine 1
 endymion
 eposes 1
 empassion
