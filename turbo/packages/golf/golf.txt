@@ -6625,7 +6625,7 @@ gopak 1
 genocides
 gonfalcon
 glossopyrosis
-generational 1
+generational 2
 gong 1
 gekkota 1
 gild

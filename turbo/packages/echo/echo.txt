@@ -9822,7 +9822,7 @@ earthdrake
 eatables
 enanthema
 estats
-eternise
+eternise 1
 elenchtical
 englify 1
 exact
