@@ -24455,7 +24455,7 @@ coparty 1
 catchpole
 cooptate
 coopting
-coopts
+coopts 1
 cashment
 collybia
 coordination

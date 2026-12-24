@@ -6330,7 +6330,7 @@ embryotegae 1
 estancias
 esophoric
 extrovertish
-enseated
+enseated 1
 exgorgitation
 endostylic
 endodynamomorphic
