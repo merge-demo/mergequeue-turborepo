@@ -2122,7 +2122,7 @@ detectors
 diabolology
 downtime 2
 disturbs
-diosmosis 1
+diosmosis 2
 decantist
 decaffeinated 1
 decapitation
