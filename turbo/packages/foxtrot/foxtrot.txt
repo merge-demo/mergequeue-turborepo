@@ -1142,7 +1142,7 @@ falseheartedness 1
 fennels 2
 flexures
 flippers
-forefends
+forefends 1
 funje 2
 flockling 1
 fimbriodentate

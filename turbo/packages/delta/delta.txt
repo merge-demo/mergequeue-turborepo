@@ -1729,7 +1729,7 @@ diobol
 deathiness
 dasewe 1
 discantus 1
-duckpond
+duckpond 1
 deathless 1
 decad
 decumaria
