@@ -2330,7 +2330,7 @@ fasciole 1
 fra 1
 fogramite 1
 fiftyfold
-footstalk
+footstalk 1
 fer 1
 firecoat 2
 featherstitching
