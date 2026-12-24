@@ -7077,7 +7077,7 @@ estuous
 edicule 2
 equiprobability
 electrophoric
-earnest
+earnest 1
 enchainments 1
 epiplankton
 evadible 3
