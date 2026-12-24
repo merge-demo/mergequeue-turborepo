@@ -575,7 +575,7 @@ excision 1
 esophagoscopy 1
 eurypelma
 eurythermic 2
-elementalism
+elementalism 1
 ecclesiastes
 electrostatically 1
 excommunicates
