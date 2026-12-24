@@ -2281,7 +2281,7 @@ attempers 1
 acidaspis
 acider
 anaphoric
-azimech
+azimech 1
 acidy
 accessless
 acidiferous 1
