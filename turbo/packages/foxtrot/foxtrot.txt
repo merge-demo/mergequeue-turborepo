@@ -7259,7 +7259,7 @@ flutters
 fourteenfold
 flubdubbery 1
 furled
-forelock
+forelock 1
 farreation 1
 fistical
 fopperies 1

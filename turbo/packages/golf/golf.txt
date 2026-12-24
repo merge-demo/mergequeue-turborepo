@@ -8418,7 +8418,7 @@ gravelroot 1
 gymnospore
 gallstones
 gentisic
-goldbricks 1
+goldbricks 2
 glaciarium
 goonch 1
 glossograph
