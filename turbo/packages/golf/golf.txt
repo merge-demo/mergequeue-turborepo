@@ -10556,7 +10556,7 @@ gerbo 1
 gesneraceae 1
 gallivanter
 grasset
-glassworker
+glassworker 1
 gunmetal 1
 guacico
 guebre 2
