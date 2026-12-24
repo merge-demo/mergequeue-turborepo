@@ -5876,7 +5876,7 @@ gripped
 grackle
 grogshops 1
 goofs
-gambirs 1
+gambirs 2
 glamourizer
 gluepot 1
 gemitorial
