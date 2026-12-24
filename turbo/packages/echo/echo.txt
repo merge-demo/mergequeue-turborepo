@@ -5320,7 +5320,7 @@ epipodia 1
 epicycles
 endoskeletons 1
 endosmic 1
-embaphium
+embaphium 1
 emendicate
 epencephalic 1
 enjewel

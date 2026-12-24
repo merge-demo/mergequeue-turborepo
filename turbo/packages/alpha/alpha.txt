@@ -10913,7 +10913,7 @@ agnuses
 ammonitess
 ammonitic 1
 ammonitoidea 2
-affording
+affording 1
 ammocoetiform
 antischolastic 1
 ammoniuret
