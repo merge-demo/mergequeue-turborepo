@@ -7400,7 +7400,7 @@ filosa
 furnacite
 fishgarth
 francophone 1
-freckliest 1
+freckliest 2
 ferredoxin
 firecrest
 finner
