@@ -341,7 +341,7 @@ eighty 1
 enchantment 1
 empeirema
 epacridaceous
-espying
+espying 1
 emulsifier
 epitaphless
 erasion
