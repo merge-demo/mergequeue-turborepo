@@ -9020,7 +9020,7 @@ erythrite 1
 emaciating 1
 enfeeblement
 exponent
-espionage
+espionage 1
 erythritol 1
 equivalue 1
 expurgating
