@@ -5956,7 +5956,7 @@ discal
 driegh
 dandiprat
 disappoint
-disjointing
+disjointing 1
 deliberatively
 diverticula
 dealkalize

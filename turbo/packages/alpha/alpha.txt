@@ -13855,7 +13855,7 @@ anoscope
 angstrom
 achariaceae 1
 acyloin
-anoscopy
+anoscopy 1
 adytum 1
 aseismatic
 anospinal
