@@ -3465,7 +3465,7 @@ capsian
 collectress
 ceruses 1
 chullpa
-capsicums
+capsicums 1
 capsid
 coumarous
 chylosis
