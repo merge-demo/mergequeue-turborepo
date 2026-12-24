@@ -2769,7 +2769,7 @@ forgift
 furdel
 forbearer
 ftncmd
-fadeout
+fadeout 1
 foxtailed 2
 fotch 1
 filao 1

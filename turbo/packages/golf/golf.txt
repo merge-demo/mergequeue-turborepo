@@ -3948,7 +3948,7 @@ gravic 1
 gloomier
 gorgedly 1
 gastrology 1
-gnomological
+gnomological 1
 guatuso
 gearksutite 1
 gonepoietic
