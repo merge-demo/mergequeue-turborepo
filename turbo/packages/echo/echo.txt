@@ -10889,7 +10889,7 @@ electromyographically
 exothermic
 ethanoyl
 esthete
-electromuscular
+electromuscular 1
 eanlings
 eudemian 1
 epirotulian
