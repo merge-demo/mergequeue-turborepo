@@ -966,7 +966,7 @@ fabrile
 fruitling 2
 farceuses 1
 flenched
-facetiousness
+facetiousness 1
 fluorids
 fnese
 frape
