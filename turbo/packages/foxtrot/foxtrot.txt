@@ -11058,7 +11058,7 @@ fermented 1
 fumuli 1
 fungated
 fascias
-funambulator 1
+funambulator 2
 feels
 faon
 faunological
