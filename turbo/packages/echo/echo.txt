@@ -7799,7 +7799,7 @@ endotoxic
 eggers
 empest 1
 ectodynamomorphic
-extenuation
+extenuation 1
 echolalia
 exodermis
 edmund 2
