@@ -12070,7 +12070,7 @@ depilatory 1
 defuzed
 disrank
 diamondback 1
-dojiggy
+dojiggy 1
 disgrading 1
 daisies 1
 destemper
