@@ -3522,7 +3522,7 @@ expellee
 endemically
 emblemist
 exon
-emblemizing
+emblemizing 1
 electrootiatrics
 exsiccative
 epilogized 1
