@@ -7527,7 +7527,7 @@ faille 1
 fifers 1
 forerecited
 felsite
-fanal
+fanal 1
 felicitous
 frontosquamosal
 folliful
