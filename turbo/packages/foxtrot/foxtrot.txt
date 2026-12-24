@@ -1567,7 +1567,7 @@ filechar
 ferruminate
 faucitis
 faveolus
-forconceit
+forconceit 1
 factable
 flautino
 fleuronee
