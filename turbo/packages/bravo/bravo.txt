@@ -240,7 +240,7 @@ bedeck
 beneception
 betrothed
 bootlaces 2
-bathyanesthesia
+bathyanesthesia 1
 bachelordom
 bachelorette 1
 bachelorhood 1
