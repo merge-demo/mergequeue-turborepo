@@ -7330,7 +7330,7 @@ flakiness
 fortunous 1
 feedlots 1
 flyness
-findy
+findy 1
 forbidals 1
 fasted
 forbiddenly
