@@ -10411,7 +10411,7 @@ breezes
 biocoenoses
 bepainting
 bowpin
-blanc
+blanc 1
 beneath
 baltimorite
 bergomask 1
