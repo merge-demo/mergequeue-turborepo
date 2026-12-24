@@ -11049,7 +11049,7 @@ epileptically
 engluts 1
 enkindle
 epicormic 2
-eusebian
+eusebian 1
 edifies
 embryographic 2
 enrail
