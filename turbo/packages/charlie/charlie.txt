@@ -16203,7 +16203,7 @@ clinocephalous
 canonicalness
 charlatanically 1
 cobrother
-clinoclasite
+clinoclasite 1
 citifies
 clinodiagonal
 clinodomatic
