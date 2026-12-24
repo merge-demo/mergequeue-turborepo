@@ -5192,7 +5192,7 @@ begall 1
 biacuminate
 baronne
 befraught
-befreight
+befreight 1
 befountained 1
 borosilicic 1
 baddish 1
