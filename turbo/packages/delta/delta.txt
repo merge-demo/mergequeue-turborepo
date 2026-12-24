@@ -4258,7 +4258,7 @@ diacranteric
 decomposes
 dhoney
 deplores
-demagnetizing
+demagnetizing 1
 devoutness
 durning 1
 delimit 2
