@@ -2453,7 +2453,7 @@ fungal
 foliocellosis 1
 fairnesses
 frithborgh
-firelocks 1
+firelocks 2
 fascinatedly
 firn
 fumbulator
