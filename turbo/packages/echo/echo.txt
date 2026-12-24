@@ -3793,7 +3793,7 @@ enecate
 explored 1
 escalader
 enquirer 2
-emcumbering
+emcumbering 1
 eyewater
 electroneutral
 eclaircise
