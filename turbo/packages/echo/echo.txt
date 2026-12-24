@@ -10818,7 +10818,7 @@ enoptromancy
 engine 1
 electrocuting
 execrates 1
-eupepticity
+eupepticity 1
 eelfish
 eloigners
 ethicosocial

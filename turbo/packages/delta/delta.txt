@@ -16200,7 +16200,7 @@ dialector 1
 deerskins 1
 dalk
 dizens
-deallocates
+deallocates 1
 defats
 doweress
 dingeys
