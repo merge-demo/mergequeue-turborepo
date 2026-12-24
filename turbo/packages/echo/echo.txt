@@ -10563,7 +10563,7 @@ ergatandromorphic
 evaders
 erotomania
 ewry 2
-epephragmal
+epephragmal 1
 enthusing
 entomophily
 epiclidal
