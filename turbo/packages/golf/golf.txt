@@ -1088,7 +1088,7 @@ ghostliness
 gitoxigenin
 gypsums
 gegenion 1
-gunz 1
+gunz 2
 glares
 guarding
 graphicness 1
