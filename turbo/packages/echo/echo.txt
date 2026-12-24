@@ -13010,7 +13010,7 @@ expectorative
 ephebos
 exterior
 equipollently
-exhaustingly
+exhaustingly 1
 expostulatory 1
 estive 1
 expeded 2
