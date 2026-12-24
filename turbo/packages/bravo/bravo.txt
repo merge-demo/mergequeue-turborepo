@@ -7648,7 +7648,7 @@ boughed 1
 bewitcher
 bewitches 1
 bioaccumulation 1
-barbion
+barbion 1
 bryological
 beswink
 boons

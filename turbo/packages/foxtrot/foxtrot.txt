@@ -2713,7 +2713,7 @@ fyce
 fusses
 fraela
 folklore 1
-faunas
+faunas 1
 framing
 feedy
 fedity 1
