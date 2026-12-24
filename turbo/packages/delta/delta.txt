@@ -8806,7 +8806,7 @@ drachmas
 degame
 donkeyman 1
 dybbuk
-disfavourable
+disfavourable 1
 dominantly 2
 dibbuks
 defied

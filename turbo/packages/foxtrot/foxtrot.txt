@@ -7681,7 +7681,7 @@ fossa
 fidessa
 foreignly
 furbished
-fishy
+fishy 1
 foreignness 1
 foreimpressed
 foreinstruct
