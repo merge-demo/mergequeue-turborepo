@@ -8995,7 +8995,7 @@ gramashes
 glistered 1
 granatum 2
 geomorphogenist
-gnathonic
+gnathonic 1
 gorhens 2
 gastroenterologic
 gaper 1
