@@ -25093,7 +25093,7 @@ adiposuria
 annual
 ausforms
 advanceable
-antiastronomical
+antiastronomical 1
 airplaned
 accusativeness 1
 autochronograph
