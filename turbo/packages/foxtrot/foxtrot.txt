@@ -4474,7 +4474,7 @@ fantocine
 fluffier 1
 fountainwise
 frangulin
-fluctuant
+fluctuant 1
 ferrotitanium 1
 faddy 1
 flatting 1
