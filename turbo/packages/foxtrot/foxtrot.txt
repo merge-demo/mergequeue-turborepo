@@ -523,7 +523,7 @@ falco
 fermentive
 fusarole
 forgivableness
-forepaled
+forepaled 1
 fetterless
 frontbencher
 fustigating 1
