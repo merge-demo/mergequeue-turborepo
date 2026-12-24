@@ -2637,7 +2637,7 @@ goatee
 glossosteresis 1
 geoagronomic 2
 geniality
-genetics
+genetics 1
 graffito 1
 gastrolysis
 gudgeoned 1

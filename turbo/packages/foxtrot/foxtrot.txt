@@ -4169,7 +4169,7 @@ floodtime
 falsehearted
 firebrick 2
 foulmouthed 1
-fand 1
+fand 2
 firebug
 flagstones 1
 fado
