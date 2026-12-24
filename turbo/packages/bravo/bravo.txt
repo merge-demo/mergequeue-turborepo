@@ -6420,7 +6420,7 @@ benzine 1
 blackfly
 busynesses 1
 backsliding 2
-buts
+buts 1
 brandi
 bardo
 bacteriostasis
