@@ -9023,7 +9023,7 @@ grimaced 1
 gulose
 genoese 1
 gis
-gunpowdery
+gunpowdery 1
 gryllid
 glottogonic
 glassworking 1
