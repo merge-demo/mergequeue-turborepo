@@ -12486,7 +12486,7 @@ dipsosaurus
 dualization
 disimpark 1
 disimpassioned 1
-disempower
+disempower 1
 dispersoidological
 disimprison
 dentinitis
