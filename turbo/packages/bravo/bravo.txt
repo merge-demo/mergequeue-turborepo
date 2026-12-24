@@ -8697,7 +8697,7 @@ blockheaded 1
 behear
 basins
 bilobe
-besiegingly 2
+besiegingly 3
 bilobed
 bilocular 1
 braches 1
