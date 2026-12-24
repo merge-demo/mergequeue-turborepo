@@ -6188,7 +6188,7 @@ ennoblements
 euryhaline
 ennobling
 embarren 2
-ensteel
+ensteel 1
 ectosarcous
 exterritorialize
 enoint

@@ -28080,7 +28080,7 @@ curded
 cynicism
 crandallite
 cuspidine
-coastwise
+coastwise 1
 crane
 craned
 cerveliere
