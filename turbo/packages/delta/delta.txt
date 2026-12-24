@@ -17997,7 +17997,7 @@ dulcianas
 dulcify
 dulcification 1
 dropforging
-dislodgeable
+dislodgeable 1
 dizen
 disseminator 1
 deporture
