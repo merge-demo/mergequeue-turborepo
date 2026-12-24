@@ -3812,7 +3812,7 @@ bioenvironmental
 betatrons
 batwomen 1
 brevipennate
-betel
+betel 1
 buildups 1
 beetlestock
 batz
