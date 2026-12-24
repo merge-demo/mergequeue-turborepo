@@ -14764,7 +14764,7 @@ anticatalytically
 anticatarrhal 1
 afernan
 audiometry
-altiscope
+altiscope 1
 anticaustic
 affreighter
 anticensorial 1
