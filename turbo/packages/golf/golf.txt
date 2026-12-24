@@ -10696,7 +10696,7 @@ geothermal
 gu
 grams 1
 gastrolytic
-gracioso
+gracioso 1
 goosery 1
 guywire
 gulfweed
