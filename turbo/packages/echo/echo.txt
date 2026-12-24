@@ -13396,7 +13396,7 @@ expounder
 eulogised
 ems
 enthrong
-evaluative 1
+evaluative 2
 express
 extralinguistic
 eudaemonical
