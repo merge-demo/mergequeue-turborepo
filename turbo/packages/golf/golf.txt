@@ -4311,7 +4311,7 @@ gemstone 1
 galaxies 2
 gliriformia
 gravestead
-globules
+globules 1
 gumbotil
 ginglymostoma 1
 gnathion
