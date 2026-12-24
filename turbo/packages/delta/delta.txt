@@ -1420,7 +1420,7 @@ diapering
 dioptrate 1
 dogly 1
 dehydrogenates 1
-disassimilated 1
+disassimilated 2
 dicarbonic
 dealcoholist
 deflationist
