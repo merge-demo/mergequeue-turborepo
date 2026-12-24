@@ -2840,7 +2840,7 @@ eliza
 extrarhythmical 1
 eosins 1
 europhium
-elephantoid 1
+elephantoid 2
 elephantoidal
 enantiopathy
 equilocation
