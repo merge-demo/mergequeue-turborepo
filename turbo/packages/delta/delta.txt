@@ -9535,7 +9535,7 @@ diglots
 differentiation
 disenchantment
 diglottist
-duumvir
+duumvir 1
 diallists
 demasculinised
 disgruntled 1

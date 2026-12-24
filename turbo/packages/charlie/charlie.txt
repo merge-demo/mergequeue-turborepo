@@ -3142,7 +3142,7 @@ coatimondie
 closemouth 1
 caper
 caperbush 1
-capercaillie
+capercaillie 1
 chaulmoogric
 colored
 capercut
