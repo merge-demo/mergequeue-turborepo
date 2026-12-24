@@ -6027,7 +6027,7 @@ dactyliographic
 der
 deboites
 dendrometer 2
-deracinating
+deracinating 1
 demasculinising
 domiciliar
 deracination

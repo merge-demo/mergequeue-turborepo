@@ -13796,7 +13796,7 @@ earthliness
 euchite
 emirship
 extortioners
-entomogenous
+entomogenous 1
 elachista
 ethnicism 2
 exacuate
