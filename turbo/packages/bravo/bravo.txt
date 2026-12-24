@@ -865,7 +865,7 @@ boltholes
 baft 1
 bigate
 baftah
-battologizing
+battologizing 1
 behaving
 brecciation
 baga
