@@ -4362,7 +4362,7 @@ disassembled 1
 dementation
 dementedly
 draughtier 1
-dementholize
+dementholize 1
 deplorer
 disseated 1
 demiatheism 2
