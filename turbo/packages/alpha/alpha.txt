@@ -23942,7 +23942,7 @@ antarchistic
 aubergistes 1
 anisopleurous 2
 allayer
-anethole
+anethole 1
 atheologically
 abattage
 autobasidiomycetous
