@@ -10723,7 +10723,7 @@ ensulphur
 embedder
 epornitic 1
 eulachans
-eulamellibranchiata
+eulamellibranchiata 1
 exanthemas
 ethylenically
 etrier

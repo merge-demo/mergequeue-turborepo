@@ -23998,7 +23998,7 @@ conveneries
 chayma
 conveners
 convenience
-compliancies
+compliancies 1
 conveniences
 carpetweed 1
 curin 1
