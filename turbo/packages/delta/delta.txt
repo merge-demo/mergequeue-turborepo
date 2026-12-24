@@ -13472,7 +13472,7 @@ diuretic
 disguiseless
 despotism 1
 dyspnoea
-droyl
+droyl 1
 disrobement
 disrober
 douzaine
