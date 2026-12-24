@@ -232,7 +232,7 @@ easel
 expected
 eumerism
 espresso
-exhumer
+exhumer 1
 elate 1
 elaborative
 easer 1
