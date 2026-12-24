@@ -4516,7 +4516,7 @@ deadhouse
 demineralizing
 demiorbit
 disbarment
-dendrolagus
+dendrolagus 1
 discharging
 dustlike
 dolichocrany 1
