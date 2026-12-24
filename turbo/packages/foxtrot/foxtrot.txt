@@ -9740,7 +9740,7 @@ frapp 1
 fallacies 1
 frustulent
 falchion
-fessways
+fessways 1
 fatigability
 fishworm
 flenches 1
