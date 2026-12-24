@@ -404,7 +404,7 @@ guisian 1
 gps 2
 galant
 galanthus 1
-guilery
+guilery 1
 gradiometer
 ganymedes
 gains
