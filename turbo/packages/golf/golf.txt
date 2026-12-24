@@ -5644,7 +5644,7 @@ gahrwali
 guggling
 gumflower 1
 gillyflower
-glycopexia 1
+glycopexia 2
 glycosuric 2
 gushes
 greedier

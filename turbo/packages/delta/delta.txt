@@ -10383,7 +10383,7 @@ decoyers
 dipartite
 dipartition 2
 dominicks 1
-dekkos 1
+dekkos 2
 demersion
 dictyostelic
 disreputable
