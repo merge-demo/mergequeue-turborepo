@@ -13328,7 +13328,7 @@ agamidae 2
 antimerger
 abcess 1
 aquilawood
-artifacts
+artifacts 1
 albatross
 artery
 aproning

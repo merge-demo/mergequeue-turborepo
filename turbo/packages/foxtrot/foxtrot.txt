@@ -1971,7 +1971,7 @@ fluffing
 filatory
 fillock
 fernticle
-fouty
+fouty 1
 fibratus
 functionalize
 frigiferous
