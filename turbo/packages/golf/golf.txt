@@ -7500,7 +7500,7 @@ glitch
 glottalized 1
 gat
 governed 1
-gotten 1
+gotten 2
 graecizing 1
 governesses
 greathead
