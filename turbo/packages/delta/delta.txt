@@ -12309,7 +12309,7 @@ dishabilitate 1
 dishabille 2
 devilish
 duskishly
-dinomic
+dinomic 1
 dye
 dysphrenia 1
 deductively
