@@ -3925,7 +3925,7 @@ autarkik
 anchory
 adjudicated
 apostrophied 1
-adjudication 1
+adjudication 2
 agglutinin
 adjudicative
 aerostats
