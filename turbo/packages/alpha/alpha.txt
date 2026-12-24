@@ -2670,7 +2670,7 @@ avocados
 angara
 acreman
 adiadochokinesis 1
-acremen
+acremen 1
 acres
 atonally 1
 antiarcha

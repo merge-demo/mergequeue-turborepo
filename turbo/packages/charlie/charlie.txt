@@ -18524,7 +18524,7 @@ cataphyllary
 contingents
 considerateness 1
 clypeole
-coif
+coif 1
 ceratite
 coiffe
 coiffed
