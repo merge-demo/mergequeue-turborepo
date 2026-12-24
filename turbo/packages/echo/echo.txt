@@ -11802,7 +11802,7 @@ evanescently 1
 ethoxyl 1
 exceptio
 epileptics
-eoiths
+eoiths 1
 eplot 1
 externization
 enviably
