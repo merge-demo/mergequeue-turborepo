@@ -12288,7 +12288,7 @@ errorless
 exemptions
 ephemerist
 egalites
-excerp 1
+excerp 2
 exemptive 1
 exendospermous
 environal 2
