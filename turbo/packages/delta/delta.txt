@@ -6779,7 +6779,7 @@ dictyoceratina 1
 desmanthus
 disleafing
 decayed
-discoidal
+discoidal 1
 desmidiology 1
 dandyishy 1
 dethroner
