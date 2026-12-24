@@ -5943,7 +5943,7 @@ fibromembrane 3
 floods
 foisons
 fortifiable 1
-fantaisie 1
+fantaisie 2
 fisk 1
 filleter
 fets
