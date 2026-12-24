@@ -6480,7 +6480,7 @@ aheight 3
 abashedly
 ampullar
 adoptable
-apehood
+apehood 1
 anzanian 1
 antecardium
 allantiasis

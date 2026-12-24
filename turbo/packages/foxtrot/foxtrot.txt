@@ -6259,7 +6259,7 @@ ferryhouse
 falerian
 flumes 2
 fluminous
-freak
+freak 1
 floricultural
 flummer 1
 flickerproof 2
