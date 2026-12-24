@@ -1224,7 +1224,7 @@ datebook
 dilacerated
 doucine
 dentinal
-dibstones
+dibstones 1
 drivehead 1
 disembarkation
 defecating
