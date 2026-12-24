@@ -8965,7 +8965,7 @@ abortion
 apodan 1
 admiralships
 arris
-appreciate
+appreciate 1
 antenatal
 amalg
 alloo 2

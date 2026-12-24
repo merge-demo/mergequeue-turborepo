@@ -13913,7 +13913,7 @@ cinquanter
 cinque
 cinquecentist 1
 coquetries
-camias
+camias 1
 crowl
 commemoratory 1
 cinquefoil
