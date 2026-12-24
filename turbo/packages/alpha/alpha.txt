@@ -22548,7 +22548,7 @@ assidaean
 autecisms
 aspiratae
 ataxophemia 1
-ambitions
+ambitions 1
 apolitical
 abbassi
 anomalously
