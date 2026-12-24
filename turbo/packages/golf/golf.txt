@@ -10605,7 +10605,7 @@ greenockite
 gallow 1
 glumose
 gallinules
-graveolence 1
+graveolence 2
 gemmiform
 geld 1
 goy
