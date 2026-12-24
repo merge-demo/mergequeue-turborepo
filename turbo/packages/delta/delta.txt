@@ -594,7 +594,7 @@ drawboy
 devotionalism
 demifusion 1
 designfully
-dextrose 1
+dextrose 2
 dvigu
 disbeliever
 drek 1
