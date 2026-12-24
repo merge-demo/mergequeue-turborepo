@@ -11551,7 +11551,7 @@ evoking
 embrute
 enlighten
 extensiveness 1
-evolutionism
+evolutionism 1
 edaphosaurid
 epizeuxis
 evolutionistic
