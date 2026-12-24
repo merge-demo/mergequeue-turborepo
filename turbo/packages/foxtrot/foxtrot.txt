@@ -9586,7 +9586,7 @@ fortalice 2
 finalities
 flukier 1
 foamer
-frons
+frons 1
 freezer
 freeloaded
 florate
