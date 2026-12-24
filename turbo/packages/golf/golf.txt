@@ -4977,7 +4977,7 @@ gills 1
 gatch 1
 gaedelian
 grutched
-gleaners
+gleaners 1
 guards
 gandhara 2
 gladliest
