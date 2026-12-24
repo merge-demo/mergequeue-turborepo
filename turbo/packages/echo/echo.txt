@@ -2552,7 +2552,7 @@ eatable 1
 embracery
 ezra 1
 emptiable
-expertizing
+expertizing 1
 electrometer 1
 erical
 exstrophy
