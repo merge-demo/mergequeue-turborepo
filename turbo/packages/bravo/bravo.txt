@@ -2541,7 +2541,7 @@ buckler 1
 barguest 2
 barguests 1
 buzylene
-baria 2
+baria 3
 blameful
 baboodom
 bucca
