@@ -7142,7 +7142,7 @@ gestate
 galvayne 1
 grabbers 1
 gnawable 1
-gloryful 1
+gloryful 2
 granate
 gospoda
 gillotage
