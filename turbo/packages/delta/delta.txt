@@ -10979,7 +10979,7 @@ disrelation
 disagreing
 dredges
 dioptroscopy
-demonlike
+demonlike 1
 disseizure 1
 debeak
 defiers
