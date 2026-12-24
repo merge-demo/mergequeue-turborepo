@@ -898,7 +898,7 @@ census
 cajolement
 celure 1
 cajolements
-coagulating 1
+coagulating 2
 contrapuntalist
 cajolery
 caproic
