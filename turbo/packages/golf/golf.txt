@@ -8461,7 +8461,7 @@ graveclod
 gonfalon 3
 genl
 gynaecocrat
-gauby
+gauby 1
 gult
 gibaro 1
 gregarinina
