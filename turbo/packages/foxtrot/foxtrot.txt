@@ -2009,7 +2009,7 @@ fours 1
 feeze
 fimicolous 1
 furmity 2
-feezes
+feezes 1
 forejudge
 fefnicute
 fullam
