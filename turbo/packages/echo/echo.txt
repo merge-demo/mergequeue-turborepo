@@ -7505,7 +7505,7 @@ exemplifiers
 everywhence 2
 escarteled
 ephedras
-equiradial
+equiradial 1
 epiboulangerite 1
 efficacity 1
 entelechial

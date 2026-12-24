@@ -14590,7 +14590,7 @@ caduca
 cystolithiasis
 cystoma 1
 cystomas
-corpusculum
+corpusculum 1
 cystometer
 cystomyoma
 coadore
