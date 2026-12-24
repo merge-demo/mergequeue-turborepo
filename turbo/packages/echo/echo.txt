@@ -11914,7 +11914,7 @@ extraphysical
 enlightenedness 1
 endemiology
 eudaemonistically
-excursory
+excursory 1
 euphonise
 equiradical
 epikeia 1
