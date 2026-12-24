@@ -13589,7 +13589,7 @@ emulation
 esoteric 2
 exsufflate
 exsufflation
-epithymetical 2
+epithymetical 3
 endangering
 extracutaneous
 evasions

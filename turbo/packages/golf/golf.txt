@@ -6280,7 +6280,7 @@ gargantua 1
 gauster 1
 globetrotters 1
 geochemists
-geophysics
+geophysics 1
 gruneritization
 gallivanters
 gebang
