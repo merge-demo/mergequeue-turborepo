@@ -9781,7 +9781,7 @@ entrepot
 exfoliated 1
 equalisation 1
 ejectamenta 2
-extenuator 1
+extenuator 2
 envermeil
 emplanement
 extracellular

@@ -10319,7 +10319,7 @@ gamodesmic
 gravitates
 gymnostomous
 gigantostraca 1
-gastroenterology
+gastroenterology 1
 gridder
 gloomed 1
 gul
