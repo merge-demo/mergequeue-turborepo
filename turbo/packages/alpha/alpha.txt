@@ -20289,7 +20289,7 @@ aribin
 arrogation
 adenyls 1
 aleutian
-apothegm
+apothegm 1
 adsignification
 arroyos
 arroyuelo 1
