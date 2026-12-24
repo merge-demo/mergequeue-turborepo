@@ -12127,7 +12127,7 @@ excurrent
 edility
 eavesdrops 1
 excrementitiously
-enregister
+enregister 1
 electrodynamic
 ejam 2
 eloper
