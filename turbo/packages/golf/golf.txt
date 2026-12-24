@@ -310,7 +310,7 @@ gaist 1
 gladstonianism
 gulpingly
 grantsmanship
-giraffesque
+giraffesque 1
 grandstand 1
 greed
 galjoen

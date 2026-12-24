@@ -13396,7 +13396,7 @@ ankerhold
 annie 1
 annalistic
 antiinflammatory
-ankylodontia
+ankylodontia 1
 assumption 1
 auditress 1
 ankylopodia
