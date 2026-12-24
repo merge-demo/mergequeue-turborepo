@@ -4814,7 +4814,7 @@ aerobiosis
 addleheaded 1
 allotypy
 allophylic 1
-aramayoite
+aramayoite 1
 awedly
 agsam
 authenticatable

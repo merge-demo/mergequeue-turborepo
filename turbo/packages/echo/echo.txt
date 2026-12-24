@@ -12165,7 +12165,7 @@ embrittlement 1
 embergoose 1
 elytron 1
 endpoint
-exposure
+exposure 1
 euphuism 1
 ellipse
 econometrical
