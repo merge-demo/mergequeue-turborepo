@@ -2796,7 +2796,7 @@ fumigatories 1
 fcomp
 falcade
 fibrointestinal 2
-ficus 1
+ficus 2
 flagellums 1
 fluidly
 floorman 1

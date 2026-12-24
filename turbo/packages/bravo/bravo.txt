@@ -6127,7 +6127,7 @@ boarskin
 binauricular
 benchership
 bodge
-bristlelike 1
+bristlelike 2
 blusters
 benchful
 benchman
