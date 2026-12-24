@@ -12924,7 +12924,7 @@ engr
 eosaurus 1
 erne 1
 expeditiousness 1
-ecchymose
+ecchymose 1
 epithymetic
 energetically
 ethnographical
