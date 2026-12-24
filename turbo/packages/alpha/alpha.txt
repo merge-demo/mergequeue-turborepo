@@ -17682,7 +17682,7 @@ aggroup
 appl
 antienzymic
 acetylbenzene
-applanation
+applanation 1
 applaudably
 ancyroid
 alpine 1
