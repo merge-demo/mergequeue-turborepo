@@ -3355,7 +3355,7 @@ ghostcraft
 gagtooth 3
 glaucescence
 grooper
-griseous
+griseous 1
 garment 1
 gigartinaceae
 gypseous
