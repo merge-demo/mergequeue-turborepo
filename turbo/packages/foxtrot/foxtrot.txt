@@ -11254,7 +11254,7 @@ functional
 fylfot
 fabiform
 fatherkin
-funkiness 1
+funkiness 2
 fezzes
 forerunnings
 frontispieces 1
