@@ -5220,7 +5220,7 @@ bicentricity
 basihyoid 1
 blastodisk
 bypasser
-bachelry
+bachelry 1
 beleed
 behoove 1
 besmircher
