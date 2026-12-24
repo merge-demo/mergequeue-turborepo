@@ -1783,7 +1783,7 @@ erinose 1
 entericoid
 epigraphical
 engravers
-entera
+entera 1
 embankments
 epiblemata 1
 estimates
