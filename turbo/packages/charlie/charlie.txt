@@ -20096,7 +20096,7 @@ characterologist
 collectedness 1
 cretinous
 counterterm
-continence
+continence 1
 corpselike
 chesset
 commercial 3
