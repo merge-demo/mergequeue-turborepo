@@ -89,7 +89,7 @@ babelize 1
 beshlik 1
 babels
 belinda
-botrytis
+botrytis 1
 bulwarks
 baldachins
 babhan 2
