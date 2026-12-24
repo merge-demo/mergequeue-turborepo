@@ -7866,7 +7866,7 @@ biface 1
 bark 1
 bhar
 balconette 2
-bronzy 1
+bronzy 2
 bursautee
 bibble 2
 bamboozle 1

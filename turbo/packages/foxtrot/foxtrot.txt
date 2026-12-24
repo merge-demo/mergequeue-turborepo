@@ -11624,7 +11624,7 @@ forint 1
 facsimile
 fortissimi
 farci
-fibrous 1
+fibrous 2
 fylgja
 fosite 1
 funestal
