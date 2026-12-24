@@ -5385,7 +5385,7 @@ deoppilate 1
 dep
 doss
 deorganization
-decolouriser
+decolouriser 1
 doubtfully 1
 deregister
 donation
