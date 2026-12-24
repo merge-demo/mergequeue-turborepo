@@ -6616,7 +6616,7 @@ dustrags 1
 deserved 1
 disesteemer
 deice
-deservers 1
+deservers 2
 dollmaker
 droplight
 dragading
