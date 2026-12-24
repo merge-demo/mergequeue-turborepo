@@ -26918,7 +26918,7 @@ chauffers
 counterlegislation
 counterly 1
 creeshie
-counterlight
+counterlight 1
 conceivably
 counterlilit
 counterlove
