@@ -1638,7 +1638,7 @@ favoredly
 fawned 1
 fretize 1
 fleaseed
-fetchingly
+fetchingly 1
 fluoridation 1
 fellmongery
 fawners
