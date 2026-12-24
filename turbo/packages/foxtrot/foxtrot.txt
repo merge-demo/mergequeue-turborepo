@@ -9451,7 +9451,7 @@ facinorous 1
 floodwater
 ffa
 frauleins
-formaliter
+formaliter 1
 fissiparousness
 flatbottom
 fosterlings

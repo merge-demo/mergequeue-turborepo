@@ -6556,7 +6556,7 @@ enorthotrope
 electricity 1
 emigrates
 enhuile
-exolemma 1
+exolemma 2
 emove
 execeptional
 eligenda
