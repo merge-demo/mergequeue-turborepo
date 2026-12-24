@@ -3341,7 +3341,7 @@ balanops
 basiradial 1
 bacterioscopic
 basirostral
-basiscopic
+basiscopic 1
 bacterial 1
 blepharitic
 butleress
