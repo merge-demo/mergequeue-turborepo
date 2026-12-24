@@ -2794,7 +2794,7 @@ guzzledom 1
 gyges 1
 glovelike
 gathers
-gymnasiast 1
+gymnasiast 2
 gazettal 1
 grigris
 gormless 1
