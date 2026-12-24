@@ -4772,7 +4772,7 @@ erethic
 eguttulate
 enterotomy
 epiopticon 1
-excusatory 1
+excusatory 2
 encode
 epistolic
 exitance
