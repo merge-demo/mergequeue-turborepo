@@ -1977,7 +1977,7 @@ ameers
 acetamido
 amidoaldehyde
 acetonitrile 1
-amortised
+amortised 1
 aberrancies
 apathistical
 ample 1
