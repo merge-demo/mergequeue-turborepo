@@ -7438,7 +7438,7 @@ detruncation 1
 damneder
 dodgery 1
 detrusion 1
-detumescence
+detumescence 1
 dynasticism
 deposal
 detune
