@@ -5034,7 +5034,7 @@ dacryoadenalgia
 dendrolater
 dukuma
 desexes
-durango
+durango 1
 durwaun
 detect 1
 dendrology
