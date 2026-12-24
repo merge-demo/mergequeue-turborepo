@@ -10382,7 +10382,7 @@ gunda
 gynaecology 2
 glycyls
 gutta
-gullies
+gullies 1
 gems 1
 groans
 girandola 1

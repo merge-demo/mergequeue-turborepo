@@ -5378,7 +5378,7 @@ drawees
 detesters
 discoast
 dibutyrate 1
-deoppilant
+deoppilant 1
 deceives
 detectably
 deoppilate 1
