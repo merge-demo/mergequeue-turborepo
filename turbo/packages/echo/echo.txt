@@ -8322,7 +8322,7 @@ exercised
 emulating
 eagling
 epitheme
-effierce
+effierce 1
 evangelise 2
 enscrolls
 eternizing
