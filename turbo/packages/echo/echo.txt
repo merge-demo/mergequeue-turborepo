@@ -1489,7 +1489,7 @@ epics
 enwombing 1
 edomite
 ethicalness
-endosiphonate
+endosiphonate 1
 enervative 1
 equippers 2
 estivate 2
