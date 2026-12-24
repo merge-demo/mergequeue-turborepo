@@ -10045,7 +10045,7 @@ andorite
 anthracemia
 ambidextral 1
 accusation
-andrenid 1
+andrenid 2
 arctisca
 avidya
 ambidextrously
