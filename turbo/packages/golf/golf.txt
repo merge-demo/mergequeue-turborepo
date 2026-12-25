@@ -7746,7 +7746,7 @@ grorudite
 gormed
 glee 2
 grainways 1
-granularly
+granularly 1
 grumbletonian
 gnomish 1
 gralline
