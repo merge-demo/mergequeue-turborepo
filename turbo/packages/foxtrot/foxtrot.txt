@@ -2787,7 +2787,7 @@ flagitate 1
 flaxiest 2
 frightfully
 funli
-fumigation
+fumigation 1
 firsthand 1
 falcial
 folacins 1

@@ -11125,7 +11125,7 @@ episome
 electrolysation 1
 extipulate 2
 executing
-evacuants
+evacuants 1
 exophagous 1
 epaulet
 entity
