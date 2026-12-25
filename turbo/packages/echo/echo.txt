@@ -8605,7 +8605,7 @@ eutaxic
 equidiurnal 1
 ethnomanic
 executor
-eleutheromania
+eleutheromania 1
 equidivision 1
 epigrammatising 1
 embouchures
