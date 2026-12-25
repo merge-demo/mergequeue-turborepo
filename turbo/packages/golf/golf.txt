@@ -812,7 +812,7 @@ garrotting
 gelates
 glucosidase
 gastroenteritic 1
-galluptious
+galluptious 1
 gastrular 2
 grazer
 glaceing 2

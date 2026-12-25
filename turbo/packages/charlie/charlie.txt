@@ -28004,7 +28004,7 @@ cinnamoyl 1
 crayon
 crayoning
 crayonist
-crayonists
+crayonists 1
 chalkosideric
 citizenized
 cinnamomic
