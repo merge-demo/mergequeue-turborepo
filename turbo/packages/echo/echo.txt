@@ -13772,7 +13772,7 @@ epiplectic
 ensures
 exodontist
 ethnize
-encloak
+encloak 1
 exosperm 2
 evermo 1
 entea
