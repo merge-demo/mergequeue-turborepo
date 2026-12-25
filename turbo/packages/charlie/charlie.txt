@@ -31467,7 +31467,7 @@ contorta
 current
 celerity 1
 colorimetry
-currently
+currently 1
 camerieri
 cardicentesis
 currentness 1
