@@ -17622,7 +17622,7 @@ coccothraustine
 coccothrinax
 calabozo 1
 cocculiferous
-cost
+cost 1
 cocculus
 corrivals
 coccus 1
