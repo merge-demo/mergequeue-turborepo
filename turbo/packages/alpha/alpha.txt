@@ -21229,7 +21229,7 @@ agnean
 acipenseridae 1
 ashiest
 antipass
-authenticalness
+authenticalness 1
 asklepios
 amidoxime 1
 academial
