@@ -613,7 +613,7 @@ billmen
 benzobis
 beclothed 2
 bedrabble 1
-bacteremic 1
+bacteremic 2
 bacteriaceae 1
 bacteriaemia
 brobdingnagian
