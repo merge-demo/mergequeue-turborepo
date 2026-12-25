@@ -385,7 +385,7 @@ grimsire
 galactotrophy 2
 grf 2
 gastrostaxis
-goodhumoredness
+goodhumoredness 1
 gynobasic
 gelded 1
 galangin 1

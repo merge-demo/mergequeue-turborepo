@@ -26107,7 +26107,7 @@ cosmicality
 clausulae 1
 congruential
 cosmically
-canterelle
+canterelle 1
 chiefdoms
 conspiratorial
 cosmism
