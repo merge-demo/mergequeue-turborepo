@@ -7761,7 +7761,7 @@ expedientially
 episodes 2
 electrodynamical 1
 etymologies 1
-endophytal
+endophytal 1
 etherizer
 ergate 2
 explorator

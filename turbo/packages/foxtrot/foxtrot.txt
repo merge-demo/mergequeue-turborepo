@@ -4796,7 +4796,7 @@ foothills
 forehear
 flagman
 fasciolaria
-fancifulness
+fancifulness 1
 flinching
 faena
 fellowshipping 1
