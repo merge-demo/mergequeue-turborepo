@@ -7342,7 +7342,7 @@ eccoprotic
 eleut
 enunciatory
 eparchies 1
-eternization
+eternization 1
 equinoctial 1
 eparterial
 emasculations
