@@ -8716,7 +8716,7 @@ dynamitic
 dasheen
 diapase 1
 deems
-diastase
+diastase 1
 din
 domelike 1
 disproportionateness 1
