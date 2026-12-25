@@ -1847,7 +1847,7 @@ geographize
 gossypium 1
 gatemaker
 gladfully 1
-glyconics
+glyconics 1
 gerhardtite
 gregory
 grandfer
