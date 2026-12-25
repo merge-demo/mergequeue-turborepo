@@ -10187,7 +10187,7 @@ acuation
 ambulance 1
 apnoeal
 amoeboidism
-antithetically
+antithetically 1
 acraein
 antennata
 acotyledonous
