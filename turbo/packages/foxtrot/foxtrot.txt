@@ -1870,7 +1870,7 @@ frutify 1
 fatuously
 fec 1
 fight 2
-feelingly 1
+feelingly 2
 fecundate 1
 fianchetti
 fanback 1

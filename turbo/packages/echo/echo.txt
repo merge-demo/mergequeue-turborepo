@@ -12291,7 +12291,7 @@ egalites
 excerp 1
 exemptive 1
 exendospermous
-environal 2
+environal 3
 exenterate
 etheostomidae 1
 electronegative
