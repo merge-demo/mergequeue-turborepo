@@ -647,7 +647,7 @@ gemmaceous
 gerodontia 1
 gasometry 3
 globous
-gestatorial
+gestatorial 1
 gnarled
 grueling
 greener 1
