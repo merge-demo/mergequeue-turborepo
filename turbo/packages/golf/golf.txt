@@ -6105,7 +6105,7 @@ gnapweed
 gallification 2
 gowiddie 1
 goblinry
-generalizing
+generalizing 1
 gyre 1
 groucho 1
 grommet
