@@ -7382,7 +7382,7 @@ declarers
 drum
 dischargee
 detoxication
-detoxicator
+detoxicator 1
 draperess
 disapproved
 devest
