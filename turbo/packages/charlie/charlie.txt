@@ -4246,7 +4246,7 @@ caress
 cir
 caressed
 captainries
-caresser
+caresser 1
 choosable
 clobberer 1
 caressers
