@@ -1022,7 +1022,7 @@ bukidnon
 becompliment
 brogueful
 boohooed
-burnous
+burnous 1
 boat
 brushite
 bayamos
