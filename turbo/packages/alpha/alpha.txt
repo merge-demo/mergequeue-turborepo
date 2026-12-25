@@ -13237,7 +13237,7 @@ aecium 1
 antisilverite
 alloplasmic
 animistic
-anabatic
+anabatic 1
 accretionary
 apraxias
 animize
