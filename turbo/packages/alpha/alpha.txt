@@ -16375,7 +16375,7 @@ apathetical 1
 alkalinisation
 antler
 adherescence
-antlers
+antlers 1
 audibly
 antlid
 antre

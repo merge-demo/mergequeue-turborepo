@@ -9622,7 +9622,7 @@ cautiousness
 cryptopapist
 curtals
 cragginess 1
-coexistent
+coexistent 1
 cheerlead
 concreteness
 crystallinity
