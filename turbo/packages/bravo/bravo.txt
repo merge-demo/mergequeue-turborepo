@@ -8086,7 +8086,7 @@ binna
 biconcave
 bullescene
 blusher
-biconic
+biconic 1
 biconically
 biconnected
 boildown

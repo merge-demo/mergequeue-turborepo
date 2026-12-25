@@ -8204,7 +8204,7 @@ gweduc
 goldbug 1
 gutturalising 1
 gnosticism
-gos
+gos 1
 greater 1
 gallowsmaker
 grossers
