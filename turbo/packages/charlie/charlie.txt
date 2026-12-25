@@ -31554,7 +31554,7 @@ cyriological
 cycliae
 curt 1
 curtailed 1
-curtailedly
+curtailedly 1
 curtailing 1
 calcimines
 cursores
