@@ -2093,7 +2093,7 @@ despoilment
 decameron 1
 digraph
 decamethonium 1
-decametric
+decametric 1
 decanal
 decancellate
 dominator 1
