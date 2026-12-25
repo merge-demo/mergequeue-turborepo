@@ -12723,7 +12723,7 @@ chukka
 centerboards
 chukkar 1
 chukker
-chulha
+chulha 1
 concionary 1
 chamaesaura 1
 crippingly

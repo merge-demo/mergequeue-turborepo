@@ -3943,7 +3943,7 @@ flection 1
 fish 1
 fermentor
 fruitcakey 1
-fondlers 1
+fondlers 2
 frenziedly
 frightfulness
 foreshown 2
