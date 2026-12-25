@@ -7878,7 +7878,7 @@ gramophonic
 gnomists
 gruelling 1
 goldfishes
-gametangium
+gametangium 1
 goi 1
 gounau
 gentleheartedness 1

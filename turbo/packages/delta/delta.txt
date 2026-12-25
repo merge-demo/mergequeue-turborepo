@@ -17022,7 +17022,7 @@ demipesade
 devirilize 1
 dundrearies 1
 drenches
-deserted 1
+deserted 2
 drengage
 drepanidae
 ductibility
