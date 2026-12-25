@@ -6839,7 +6839,7 @@ fretways
 finance
 failing 1
 frustratingly
-flaggings
+flaggings 1
 floss 1
 figurist
 feline 1
