@@ -10495,7 +10495,7 @@ aswooned
 aspalax
 auxosubstance 1
 archeion
-apperceptionist 1
+apperceptionist 2
 aegle 1
 aphanisia
 antireactive
