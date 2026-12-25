@@ -8106,7 +8106,7 @@ chainman
 chainmen 1
 celiomyositis
 cultists
-chowdered
+chowdered 1
 campanulaceous
 coelastrum 1
 chainsman 1
