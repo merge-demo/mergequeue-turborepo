@@ -18263,7 +18263,7 @@ draffs
 discordia
 distream
 dorsimedian 1
-dunitic
+dunitic 1
 disputant 1
 dumbfounder
 diagrammeter

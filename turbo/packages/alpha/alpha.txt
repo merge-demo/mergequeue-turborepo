@@ -22782,7 +22782,7 @@ acromastitis
 anchoritish
 antitemperance 1
 atlantid
-asaphid
+asaphid 1
 atlantides 1
 audibility
 atlantite
