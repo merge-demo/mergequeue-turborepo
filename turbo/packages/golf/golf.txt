@@ -6710,7 +6710,7 @@ girlfriends 2
 gascheck 2
 grey 1
 grandmotherism
-ghostmonger
+ghostmonger 1
 glycogens 1
 gaolers
 glaireous

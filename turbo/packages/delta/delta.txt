@@ -4166,7 +4166,7 @@ drilled
 diddest 2
 delphinic
 defeasibleness
-delphiniums
+delphiniums 1
 dossal
 delphinoidine
 distaffs
