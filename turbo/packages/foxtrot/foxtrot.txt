@@ -11135,7 +11135,7 @@ franca 1
 fetidly
 farads
 forecarriage 2
-fauteuils
+fauteuils 1
 frequentness 1
 fedellini 1
 fruitiness
