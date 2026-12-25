@@ -6929,7 +6929,7 @@ geswarp
 gablewindowed 2
 galvanoplastical
 goof 1
-gwantus 2
+gwantus 3
 goofah 1
 gip
 guaiac 2
