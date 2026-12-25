@@ -1751,7 +1751,7 @@ filiality
 featherbird
 feoffors
 forfare
-foreshore 2
+foreshore 3
 floriferous
 fumosity
 freedman 2
