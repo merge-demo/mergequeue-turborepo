@@ -7752,7 +7752,7 @@ aldermanity
 anacrotism
 agreers
 aplustria
-avulses
+avulses 1
 amphikaryon
 aldermanship
 aldermen
