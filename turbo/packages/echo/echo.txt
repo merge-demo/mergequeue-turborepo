@@ -11785,7 +11785,7 @@ entoilment
 empoisoned
 epiphytous 1
 enrolment
-elaphrium
+elaphrium 1
 euryon
 exaudi
 embouchement 2

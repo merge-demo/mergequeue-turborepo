@@ -5896,7 +5896,7 @@ drawling 1
 disaffectedly
 deprostrate
 draughtiest
-downbeats
+downbeats 1
 disconsolate
 darcy 1
 doctorlike
