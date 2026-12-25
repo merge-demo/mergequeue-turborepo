@@ -1455,7 +1455,7 @@ emeline
 emication
 ergonomic 1
 epanorthotic 1
-emunct
+emunct 1
 exenteritis 2
 envelop
 enfarce
