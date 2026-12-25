@@ -13258,7 +13258,7 @@ ditali
 dangleberries
 dangerfully 2
 decohesion
-disposedness
+disposedness 1
 disposement
 disposers
 dislocator
