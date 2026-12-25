@@ -3632,7 +3632,7 @@ gillnets 1
 goetae 1
 gigantine 1
 ghizite
-governorships
+governorships 1
 gadgeteers 2
 glyptician 1
 gnomoniaceae
