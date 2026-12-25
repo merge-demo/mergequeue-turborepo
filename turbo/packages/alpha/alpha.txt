@@ -8081,7 +8081,7 @@ attriutively
 alrune
 americanist
 airworthy
-acidotic
+acidotic 1
 amora
 amphide
 alforja
