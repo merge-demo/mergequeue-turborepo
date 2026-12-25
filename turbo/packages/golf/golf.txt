@@ -1778,7 +1778,7 @@ guaycuruan
 germifuge
 gonorrheic
 galliambic 2
-graecizes
+graecizes 1
 goutiest 2
 gibbsite 1
 gonadial 1
