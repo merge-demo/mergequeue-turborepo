@@ -10608,7 +10608,7 @@ eucritic 1
 eudaemon 1
 eurous 1
 ecroulement
-extravasated
+extravasated 1
 ecdyson
 experience
 emblematically
