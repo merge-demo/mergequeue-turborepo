@@ -356,7 +356,7 @@ endevil
 excentral
 eyestone
 exploitive
-evangelization
+evangelization 1
 erethistic
 eeler
 enthroned 1

@@ -25349,7 +25349,7 @@ answerable 1
 agonising 1
 antinucleons
 azosulphonic
-abrotanum
+abrotanum 1
 acker 1
 azotemia
 arbiter
