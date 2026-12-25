@@ -9225,7 +9225,7 @@ fourchet
 friesic
 fruiter 1
 fayalites 2
-freckling
+freckling 1
 frangipani 1
 frizers 1
 framea
