@@ -4213,7 +4213,7 @@ debruising 1
 disyllabic
 debunker
 dunal
-deadishly
+deadishly 1
 deutomalal
 deluges 1
 doughmaking 1
