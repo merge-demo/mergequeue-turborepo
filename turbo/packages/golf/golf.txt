@@ -5871,7 +5871,7 @@ groveless
 goldarn
 gilgames
 glebe
-gewgawish
+gewgawish 1
 gripped
 grackle
 grogshops 1

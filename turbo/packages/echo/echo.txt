@@ -4233,7 +4233,7 @@ empuzzle
 eosinophilous 2
 eerie 1
 empirically
-epicurism 1
+epicurism 2
 euascomycetes
 emulant
 earwiggy
