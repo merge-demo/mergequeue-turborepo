@@ -3186,7 +3186,7 @@ baseplug 1
 basepoint
 behavers 1
 baser 1
-brazen
+brazen 1
 blanda
 besetter
 bonace
