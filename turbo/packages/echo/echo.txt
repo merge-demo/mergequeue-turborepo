@@ -1560,7 +1560,7 @@ embrasures
 eggrolls 1
 eggs
 emplastra
-enweaving
+enweaving 1
 eupeptically
 ensconces
 enervates
