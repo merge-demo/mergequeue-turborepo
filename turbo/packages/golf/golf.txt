@@ -8524,7 +8524,7 @@ gallwort
 gith
 gourmand 1
 grabbling
-geranomorph
+geranomorph 1
 gatelike 2
 geodetical 1
 glucosine 1
