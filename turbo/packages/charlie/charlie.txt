@@ -19539,7 +19539,7 @@ columbidae
 cobblestones
 cankerous
 cos
-columbiferous
+columbiferous 1
 costula
 chronanagram
 columbiformes
