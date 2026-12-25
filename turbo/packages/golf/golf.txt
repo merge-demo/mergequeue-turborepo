@@ -5834,7 +5834,7 @@ gadder 1
 guadalcazarite
 goldfinch
 gighe 1
-gawney
+gawney 1
 gipsyweed
 glucoses 1
 glances
