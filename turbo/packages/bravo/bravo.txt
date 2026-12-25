@@ -5241,7 +5241,7 @@ befuddler 1
 boxberries
 beleaguers
 befuddling
-beautyship
+beautyship 1
 ballistophobia
 bumpkinet
 berating 1

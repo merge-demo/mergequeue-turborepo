@@ -7964,7 +7964,7 @@ guttee
 globosity 2
 glouts 2
 goodhap
-galleyman
+galleyman 1
 gabblement
 gipper
 gabbroic
