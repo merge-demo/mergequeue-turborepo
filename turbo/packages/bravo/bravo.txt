@@ -11694,7 +11694,7 @@ brandying
 blindfast
 boomless
 bdellatomy
-bedding
+bedding 1
 beneficience 1
 bribability
 boattail
