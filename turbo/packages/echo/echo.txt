@@ -5597,7 +5597,7 @@ enfolders
 emigratory
 enfoldings
 enfolds
-eneuch
+eneuch 1
 emigated 1
 epicist 2
 episiostenosis 1

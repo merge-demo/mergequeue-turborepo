@@ -649,7 +649,7 @@ bacteriology
 bewelter
 breadnut 1
 becomings
-betterness
+betterness 1
 biscuitmaking
 blinds
 bacteriologists
