@@ -5265,7 +5265,7 @@ disguising 1
 defers
 dysteleology
 displant 1
-deadheadism
+deadheadism 1
 dentelure 1
 duftry
 dealable
