@@ -4475,7 +4475,7 @@ dotier
 demihagbut
 demihaque 1
 demijambe
-dottled
+dottled 1
 dukhobor
 dynastically
 demilawyer
