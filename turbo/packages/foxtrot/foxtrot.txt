@@ -1235,7 +1235,7 @@ feodatory 1
 freieslebenite 1
 funkias
 formene 1
-furbishment 1
+furbishment 2
 flagellosis 2
 fortuning 1
 foredeem 1
