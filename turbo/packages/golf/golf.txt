@@ -3519,7 +3519,7 @@ geomagnetist 2
 grugru 1
 grinded
 geo 1
-gloats
+gloats 1
 gymkhana 1
 grudgery
 ginghams 1
