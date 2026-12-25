@@ -17718,7 +17718,7 @@ dubbin
 disused 1
 demipauldron
 discriminable
-durables
+durables 1
 dedifferentiation
 decanonization 1
 dubbins 1
