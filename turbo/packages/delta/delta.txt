@@ -3844,7 +3844,7 @@ diduce
 desilicated
 deja 2
 dejection
-devested
+devested 1
 derivation 2
 drake 2
 dejeration 1
