@@ -4772,7 +4772,7 @@ asuri
 agrologically 1
 alligate
 aerifaction
-adenoses
+adenoses 1
 ahimsa
 atrichia
 apalachee
