@@ -18399,7 +18399,7 @@ duolog
 duologues
 doubtedly
 disembarkment
-demilune
+demilune 1
 demonstrable 2
 duopsonistic
 devota

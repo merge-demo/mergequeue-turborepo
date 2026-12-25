@@ -5801,7 +5801,7 @@ agathis 1
 agathist
 agathodaemonic 2
 aeropause
-ambulative
+ambulative 1
 atterminal
 agatiferous
 ahoy
