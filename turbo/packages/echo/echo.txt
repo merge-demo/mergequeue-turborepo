@@ -13387,7 +13387,7 @@ entobranchiate 1
 euscaro
 escapeway 1
 excambion
-exemplify
+exemplify 1
 epityphlon
 exposture
 epanaphoral

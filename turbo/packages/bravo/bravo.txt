@@ -11918,7 +11918,7 @@ boffins
 brackmard
 boffs 1
 bondholding
-bankmen 1
+bankmen 2
 browner
 bilio 2
 bellowers 1
