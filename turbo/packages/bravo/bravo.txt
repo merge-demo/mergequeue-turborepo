@@ -15522,7 +15522,7 @@ bans 1
 bondless 2
 bromizing
 bolshevistically
-brindlish
+brindlish 1
 bryndza
 bleaters
 buckstall
