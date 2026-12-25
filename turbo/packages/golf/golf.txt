@@ -6259,7 +6259,7 @@ granadilla 1
 gnashed
 gobinism
 gasoliers
-griece
+griece 1
 ginglymostomoid 2
 gymnasial
 glossospasm
