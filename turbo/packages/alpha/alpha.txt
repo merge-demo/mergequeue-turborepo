@@ -14441,7 +14441,7 @@ acetochloral
 angiogram
 abandonable
 amyloid
-aequiculi 1
+aequiculi 2
 anthrahydroquinone
 aarrgh
 anthramine

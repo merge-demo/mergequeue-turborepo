@@ -11265,7 +11265,7 @@ deflectometer
 discards
 dentals 1
 discarnate 2
-duskier
+duskier 1
 directories 1
 dodginess
 downsome
