@@ -2040,7 +2040,7 @@ camorrism
 corrections 1
 complementally
 cropper
-capitalizer
+capitalizer 1
 chicomecoatl 1
 cypresses
 crystalloidal 1

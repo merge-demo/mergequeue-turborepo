@@ -1759,7 +1759,7 @@ enrapturer 2
 everard 2
 extg 1
 embattle
-exhbn
+exhbn 1
 epigraphic 1
 eutony
 eyes
