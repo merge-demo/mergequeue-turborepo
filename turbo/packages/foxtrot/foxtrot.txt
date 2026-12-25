@@ -7406,7 +7406,7 @@ firecrest
 finner
 freemen 1
 forcipation 1
-flutelike 1
+flutelike 2
 forcipressure
 foy 1
 fossick 1
