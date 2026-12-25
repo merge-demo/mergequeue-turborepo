@@ -11949,7 +11949,7 @@ excise 1
 enunciable
 enlisting 1
 elsehow
-epistemophiliac
+epistemophiliac 1
 excises 2
 excystment 2
 encinal 1
