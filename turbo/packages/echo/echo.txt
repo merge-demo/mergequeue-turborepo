@@ -11714,7 +11714,7 @@ examinant
 eschewer
 enscrolled
 exceptless
-examinatory
+examinatory 1
 endochrome 1
 encumbering
 equivocacies 2
