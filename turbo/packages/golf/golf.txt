@@ -3112,7 +3112,7 @@ grees
 grips
 goan 1
 golandaas
-gooseherd 2
+gooseherd 3
 germinative 1
 geopolitical 1
 gayer 1
