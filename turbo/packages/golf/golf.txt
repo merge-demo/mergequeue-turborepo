@@ -679,7 +679,7 @@ gonitis
 giddify 1
 geoaesthesia
 gript
-gluttonousness
+gluttonousness 1
 giterne
 grapelet
 gelosine 1

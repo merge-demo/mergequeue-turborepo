@@ -9157,7 +9157,7 @@ chasmophyte
 commandeering
 constipating
 chass
-chasse 1
+chasse 2
 chassed
 chasseing
 chassepots
