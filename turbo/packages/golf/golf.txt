@@ -6283,7 +6283,7 @@ geochemists
 geophysics
 gruneritization
 gallivanters
-gebang
+gebang 1
 gobo 3
 globins
 gaybine 1

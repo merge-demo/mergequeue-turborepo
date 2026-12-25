@@ -15419,7 +15419,7 @@ diapophysial
 directing
 dilators 1
 diastema 1
-domineering
+domineering 1
 domineeringly
 disinherited
 doming
