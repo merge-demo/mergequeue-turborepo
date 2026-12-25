@@ -2366,7 +2366,7 @@ cogs 2
 companator 1
 chinbones
 canaries
-cohobates
+cohobates 1
 canarine
 canarium 1
 cuprocyanide
