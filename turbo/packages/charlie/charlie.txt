@@ -9558,7 +9558,7 @@ checkweighmen
 closeted
 checkwork
 cosmologist
-checkwriter
+checkwriter 1
 concurrence
 cascading
 cheddar
