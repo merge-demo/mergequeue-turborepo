@@ -3134,7 +3134,7 @@ baculite 1
 bemixes
 blabby
 balnibarbi
-bleacheries
+bleacheries 1
 betraying
 breaststrokes 1
 brassarts
