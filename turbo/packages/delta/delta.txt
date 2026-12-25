@@ -1041,7 +1041,7 @@ darling 2
 divorcer
 darlingness
 darndest 1
-darnels
+darnels 1
 destandardize
 doublehandedness 1
 diplohedral 1
