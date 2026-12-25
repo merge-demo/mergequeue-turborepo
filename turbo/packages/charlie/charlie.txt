@@ -8073,7 +8073,7 @@ carnifying
 circumterrestrial 1
 conjugant
 chaffwax
-chafing
+chafing 1
 chafted
 cudgeller
 chagan
