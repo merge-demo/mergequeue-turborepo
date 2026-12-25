@@ -7162,7 +7162,7 @@ enwing 1
 ecclesiasticus 1
 enamines
 eyedness 1
-elytroptosis
+elytroptosis 1
 eucharistize 2
 ecthymatous
 enwomb 1
