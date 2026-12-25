@@ -7352,7 +7352,7 @@ fetch 1
 fierding
 flirtigig
 foraramens 1
-frugs
+frugs 1
 fissirostral 1
 ferrarese
 floressence
