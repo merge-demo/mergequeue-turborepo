@@ -15889,7 +15889,7 @@ comitant
 countertrippant
 cleanly
 cleped 1
-clepsydra
+clepsydra 1
 contorniate
 clepsine
 condemnatory
