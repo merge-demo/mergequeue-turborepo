@@ -4352,7 +4352,7 @@ atelectasis
 adsmithing 2
 adelocerous 1
 aikuchi
-autotriploid
+autotriploid 1
 adsorbability 1
 archpuritan
 allocryptic

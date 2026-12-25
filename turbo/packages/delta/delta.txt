@@ -3191,7 +3191,7 @@ dissentient
 distrainor
 defendant
 decorativeness
-defenestrating
+defenestrating 1
 danae
 dayside 2
 derricking 1
