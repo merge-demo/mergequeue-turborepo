@@ -22068,7 +22068,7 @@ acclamatory
 actings
 archaicism 1
 asyngamic
-anaplasmosis
+anaplasmosis 1
 astatines
 astatize
 alejandro
