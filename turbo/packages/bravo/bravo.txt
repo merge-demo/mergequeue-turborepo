@@ -745,7 +745,7 @@ browbeaten
 blossomhead
 bloodstains 3
 brokeress 1
-binful
+binful 1
 bransles 1
 berrendo
 badger
