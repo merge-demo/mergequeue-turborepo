@@ -7291,7 +7291,7 @@ diclytra 1
 doomage 1
 disvulnerability 1
 determiner
-diameters
+diameters 1
 dreaming
 divisions
 didine
