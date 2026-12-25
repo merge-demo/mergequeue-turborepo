@@ -14522,7 +14522,7 @@ cabuja 1
 conchoidal
 cysticercerci 1
 cysticerci
-cladophyllum 1
+cladophyllum 2
 chondrule 1
 chackling
 cylindrite
