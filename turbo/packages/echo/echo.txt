@@ -12383,7 +12383,7 @@ etholide 1
 embace
 euphemia
 electrophori
-eelbob
+eelbob 1
 eryon
 etalage
 essencing
