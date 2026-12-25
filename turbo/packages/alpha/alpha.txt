@@ -12532,7 +12532,7 @@ anthracitous
 anemias
 academian 2
 adelarthrosomata 1
-anemic
+anemic 1
 anemically
 anemobiagraph
 anemochord
