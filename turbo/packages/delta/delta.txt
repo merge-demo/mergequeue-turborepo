@@ -2724,7 +2724,7 @@ dematerialization
 decorticator
 determinants 1
 dolichocephalous
-decorticosis 1
+decorticosis 2
 doddle
 disoperation
 decortization 1
