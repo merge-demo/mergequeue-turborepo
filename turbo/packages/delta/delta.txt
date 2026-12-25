@@ -11791,7 +11791,7 @@ deferrals 2
 discriminoid
 decemberly
 diacodion
-disgregate
+disgregate 1
 dyscrinism 2
 discrown
 dipchick
