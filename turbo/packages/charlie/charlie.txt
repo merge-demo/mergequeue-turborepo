@@ -3542,7 +3542,7 @@ convenably 2
 captioning
 captiousness
 captivance
-cucurbitine
+cucurbitine 1
 colostral
 captivated
 captivates
