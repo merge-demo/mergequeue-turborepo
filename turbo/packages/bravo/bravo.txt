@@ -7612,7 +7612,7 @@ brainworker
 banagos
 beweeper 1
 bugfish
-beweeps 1
+beweeps 2
 bombazette
 bombilate
 bastardize 1
