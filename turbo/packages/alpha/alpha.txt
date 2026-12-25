@@ -12780,7 +12780,7 @@ angrily
 accountants 1
 ashpit 1
 anginose
-anginous
+anginous 1
 adenectomies
 apocenter
 anasazi
