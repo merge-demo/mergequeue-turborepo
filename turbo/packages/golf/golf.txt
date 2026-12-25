@@ -3291,7 +3291,7 @@ gula 2
 gabback 1
 geneticists
 germanized 2
-germanizer
+germanizer 1
 germule
 germanness
 ganging 1
