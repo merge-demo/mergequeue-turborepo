@@ -5478,7 +5478,7 @@ filchers
 feculae 2
 floey 1
 fenderless 2
-friezy 1
+friezy 2
 fasts 1
 fullwords
 feliform 1
