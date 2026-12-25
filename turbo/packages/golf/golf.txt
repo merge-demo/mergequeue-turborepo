@@ -1006,7 +1006,7 @@ genethlialogy
 gamester 1
 geanticline 1
 garnel 1
-gubernia
+gubernia 1
 gemmed
 grumblingly
 garthman
