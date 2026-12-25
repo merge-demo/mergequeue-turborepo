@@ -9646,7 +9646,7 @@ extrapatriarchal
 enclosing
 emissaries 2
 espy 1
-espial
+espial 1
 episyllogism 1
 ensiferi 3
 electrocoagulation
