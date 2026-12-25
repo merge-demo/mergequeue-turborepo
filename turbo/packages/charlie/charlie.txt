@@ -4441,7 +4441,7 @@ canarin 1
 carl
 coprincipate
 caseates 1
-cert
+cert 1
 carli
 choruslike
 crackleware
