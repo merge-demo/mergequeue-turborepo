@@ -9510,7 +9510,7 @@ doneness
 digitigradism
 determa
 dictatorships
-digitinerved
+digitinerved 1
 depravement
 digitisation
 disemboweled

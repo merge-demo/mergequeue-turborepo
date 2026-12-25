@@ -11568,7 +11568,7 @@ fowage
 figurations
 feedback
 feodality 1
-friskful 1
+friskful 2
 fusile
 flytier
 fulgurator 1
