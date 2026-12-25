@@ -9496,7 +9496,7 @@ apses
 altern
 anagogics
 angularization
-autopathy
+autopathy 1
 advoke
 asynchronously 1
 alternamente

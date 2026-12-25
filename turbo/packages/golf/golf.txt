@@ -9425,7 +9425,7 @@ ghanaian
 gastroenterostomies 2
 greenhood 1
 garfield 1
-gastrulate
+gastrulate 1
 gibbet
 grocerly
 garad
