@@ -5589,7 +5589,7 @@ distracts
 disaugment
 discommodate 1
 dispiritedness
-depilating
+depilating 1
 depilatories 1
 deists
 discos
