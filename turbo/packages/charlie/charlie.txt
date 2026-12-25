@@ -3084,7 +3084,7 @@ capability
 crew
 charks
 capable 1
-capableness
+capableness 1
 clayoquot 1
 challengingly
 cirque
