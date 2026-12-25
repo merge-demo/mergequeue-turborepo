@@ -22461,7 +22461,7 @@ charisma
 conirostral
 conirostres 1
 cheechako
-conisance
+conisance 1
 cattery
 cinnamonroot
 coniums
