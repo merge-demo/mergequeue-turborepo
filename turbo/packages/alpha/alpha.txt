@@ -15384,7 +15384,7 @@ antilitter
 antiliturgy 1
 aspiculous
 amla
-affixt
+affixt 1
 adjutancy
 arbitrator
 atmiatrics
