@@ -5069,7 +5069,7 @@ chemoprophylaxis
 cascable
 cascadable
 cascade
-crankous
+crankous 1
 coupes 1
 crotaline 1
 cavae
