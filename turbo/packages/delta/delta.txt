@@ -12598,7 +12598,7 @@ deodorants
 decasyllable
 defoamers
 diapiric
-downmost
+downmost 1
 dragoness 1
 dechenite
 disintoxication
