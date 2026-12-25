@@ -16490,7 +16490,7 @@ burdock
 beecher
 brusker
 brushlet
-bendayed
+bendayed 1
 burrhel 1
 biscacha 1
 brushproof
