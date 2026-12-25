@@ -13549,7 +13549,7 @@ extrafloral
 exscriptural
 execrating
 extemporarily
-extravagancy
+extravagancy 1
 elflock 1
 eutaxie 1
 excitements
