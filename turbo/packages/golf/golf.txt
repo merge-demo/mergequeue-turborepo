@@ -5887,7 +5887,7 @@ giveable
 gluishness
 gashed
 germy 1
-glumes 1
+glumes 2
 gorman
 gritting 1
 gesnera
