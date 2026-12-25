@@ -9915,7 +9915,7 @@ gymnite
 giddea 4
 gulleting
 gambir
-guardable 1
+guardable 2
 gastroparalysis 1
 greening
 gathered 1
