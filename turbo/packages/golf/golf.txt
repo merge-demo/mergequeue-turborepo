@@ -5032,7 +5032,7 @@ gigas
 gynaecea
 gypper
 griffins 1
-granza 1
+granza 2
 gastroptosia 1
 glycan 2
 guilders 1
