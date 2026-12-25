@@ -1625,7 +1625,7 @@ egret
 exsanguine 1
 exportation
 emptiness
-egurgitate
+egurgitate 1
 egurgitated 1
 eheu
 explanatively

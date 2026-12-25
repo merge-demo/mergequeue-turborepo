@@ -13544,7 +13544,7 @@ alberich
 azeotropism 1
 amoebida 1
 amputated
-annotative
+annotative 1
 amaurotic
 accuses
 annotatively
