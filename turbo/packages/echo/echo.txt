@@ -12354,7 +12354,7 @@ exarchist
 endower 1
 enteromyiasis
 earshell 2
-epicleidium
+epicleidium 1
 extent
 emerod
 expoliate

@@ -15633,7 +15633,7 @@ clausule
 cheekily
 clausure
 claut
-clavacin
+clavacin 1
 centres
 claval
 clavariaceous
