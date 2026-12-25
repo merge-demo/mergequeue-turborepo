@@ -22221,7 +22221,7 @@ algologist
 aegritude 1
 apprecate 1
 atrophied
-astigmoscope
+astigmoscope 1
 astylar 1
 apostolos
 airfreighter

@@ -5280,7 +5280,7 @@ gulfier 1
 glyconic 1
 grandiloquently 1
 glenlike 1
-glycopeptide
+glycopeptide 1
 galivant
 gynecomastism
 grandevity
