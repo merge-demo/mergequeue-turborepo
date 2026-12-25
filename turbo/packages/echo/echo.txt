@@ -2653,7 +2653,7 @@ entad
 exemplarity 1
 electrosmosis
 excelling
-exegetist
+exegetist 1
 enquiries
 epispadiac
 ectocornea
