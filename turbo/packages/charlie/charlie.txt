@@ -15249,7 +15249,7 @@ chathamite
 cupmaking
 clamorousness
 corallite
-clamorsome
+clamorsome 1
 corgis 1
 clamour
 concuss
