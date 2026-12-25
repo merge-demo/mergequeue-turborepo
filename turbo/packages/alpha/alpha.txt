@@ -22930,7 +22930,7 @@ ablewhackets
 anodally
 atrenne
 adless
-anteriorly
+anteriorly 1
 azobenzoic
 appositional
 apis
