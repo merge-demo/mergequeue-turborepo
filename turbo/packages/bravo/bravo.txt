@@ -7592,7 +7592,7 @@ bonitoes
 bibacity
 blueprints
 bevomiting 1
-briefer 1
+briefer 2
 barkey
 bevvy
 bewailers
