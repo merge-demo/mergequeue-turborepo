@@ -6610,7 +6610,7 @@ dungaree
 deserts
 deserve
 dotingly 1
-depreciatoriness
+depreciatoriness 1
 disembodiments
 dustrags 1
 deserved 1
