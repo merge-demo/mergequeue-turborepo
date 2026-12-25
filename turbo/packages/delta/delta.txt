@@ -11553,7 +11553,7 @@ drees
 dispassionately
 demishirt 1
 dipt 2
-defrocks
+defrocks 1
 dosology
 deglamorize
 disconformities 1
