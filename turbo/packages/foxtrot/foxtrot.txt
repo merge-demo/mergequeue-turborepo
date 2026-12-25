@@ -1551,7 +1551,7 @@ fauterer
 fauteuil
 fussy 1
 foreteach
-farrow 1
+farrow 2
 forepayment 1
 flowcontrol 3
 fishbowl
