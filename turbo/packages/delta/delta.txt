@@ -17794,7 +17794,7 @@ domicilii 1
 dallying 2
 duckery
 duckers 2
-duces
+duces 1
 disfigurements
 deposita
 decurt
