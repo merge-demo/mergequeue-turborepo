@@ -1973,7 +1973,7 @@ gypsite
 genealogically
 greywacke
 ghostlify 2
-glairs 1
+glairs 2
 gastricism 3
 garnishments
 giga
