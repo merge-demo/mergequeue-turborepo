@@ -9834,7 +9834,7 @@ enthronising 1
 endoceras
 engin
 eligibleness 1
-enslumber 1
+enslumber 2
 esterified 2
 eclipsation
 eatage
