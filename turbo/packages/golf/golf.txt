@@ -5985,7 +5985,7 @@ gaidropsaridae
 gravelweed
 geminative 3
 guard 1
-gingerly
+gingerly 1
 goodwilly 1
 geranium 1
 gamier
