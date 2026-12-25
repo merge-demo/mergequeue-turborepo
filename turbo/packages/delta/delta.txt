@@ -5857,7 +5857,7 @@ dunniewassel
 densifier 1
 depressurize
 deaconate 1
-disentraced
+disentraced 1
 dere
 defeatee
 depreter
