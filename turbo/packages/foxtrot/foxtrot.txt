@@ -4833,7 +4833,7 @@ fustigate
 floor 1
 fickleness
 fooless
-flagstick
+flagstick 1
 flagworm
 fandangle
 feramorz
