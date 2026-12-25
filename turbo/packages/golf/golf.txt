@@ -1570,7 +1570,7 @@ globicephala 1
 gymnura
 gauntlet
 gulanganes
-galleria
+galleria 1
 gunlock
 gasterotheca
 gandermooner 1

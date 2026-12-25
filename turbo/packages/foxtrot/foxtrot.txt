@@ -4734,7 +4734,7 @@ feuillage
 flag
 fluidise
 forestalment
-flammiferous
+flammiferous 1
 flagellariaceous 1
 fleecily
 flotages
