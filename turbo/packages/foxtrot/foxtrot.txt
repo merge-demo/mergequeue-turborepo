@@ -2083,7 +2083,7 @@ floria
 foredefine 1
 fainty
 fesapo 1
-fowent
+fowent 1
 filletlike
 fear 1
 firmers 1
