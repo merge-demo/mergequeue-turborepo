@@ -27590,7 +27590,7 @@ coving
 carapus 1
 covinous
 charioteership
-conventicler
+conventicler 1
 covite
 covolume
 catchpennies
