@@ -11482,7 +11482,7 @@ bluepoint
 belzebub
 blancmange
 brawner
-blazingly
+blazingly 1
 bluesy
 bluesman
 bromisms
