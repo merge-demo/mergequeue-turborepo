@@ -14643,7 +14643,7 @@ dusk
 divulsing
 divvy
 derating
-depressing
+depressing 1
 diallel 2
 decentre 1
 decameter 1

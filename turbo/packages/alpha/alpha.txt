@@ -15144,7 +15144,7 @@ antienvironmentalists
 ataxonomic 1
 azimine
 antienzyme
-augury
+augury 1
 antiepiscopal
 arigue
 antiestablishment
