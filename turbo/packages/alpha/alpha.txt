@@ -24744,7 +24744,7 @@ approximated
 axonost 1
 auscult
 aviations
-aviatoriality
+aviatoriality 1
 aviatress 1
 azotises
 aviatrice 1
