@@ -16640,7 +16640,7 @@ abnormalism 1
 ambocoelia
 actionable
 apertometer
-aurally
+aurally 1
 apocarpies
 arcking
 adventures
