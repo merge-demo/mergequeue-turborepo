@@ -8719,7 +8719,7 @@ greenish 4
 gastrodidymus
 grisgris
 goodlihead
-gamene
+gamene 1
 gallate 1
 griming
 gonapod 2

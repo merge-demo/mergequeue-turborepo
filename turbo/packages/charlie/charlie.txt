@@ -16369,7 +16369,7 @@ clarifiable
 cephalotribe
 clitter 1
 criniparous
-conditivia
+conditivia 1
 cochleare
 cliv
 chub
