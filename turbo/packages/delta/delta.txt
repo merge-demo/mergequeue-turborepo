@@ -2505,7 +2505,7 @@ dyads
 declaratorily
 deaminate 1
 drain
-dotted
+dotted 1
 diabantite 1
 disregarder
 dimers
