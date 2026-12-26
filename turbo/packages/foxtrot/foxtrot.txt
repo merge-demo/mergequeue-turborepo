@@ -8543,7 +8543,7 @@ frameshift
 fullfil
 fissionable 1
 footlicker
-fungating
+fungating 1
 farmsteading
 forninst
 fricative
