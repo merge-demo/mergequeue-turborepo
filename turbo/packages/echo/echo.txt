@@ -8078,7 +8078,7 @@ exosporium
 extraprovincial
 epiphragm
 enlargedness
-encover
+encover 1
 extrasyphilitic 1
 extraordinaries 2
 embrowned
