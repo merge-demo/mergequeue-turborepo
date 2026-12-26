@@ -159,7 +159,7 @@ garrot 1
 geometers
 geryon
 galipot
-graniteware
+graniteware 1
 gasthauser 1
 ghettoized
 galactosyl

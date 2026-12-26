@@ -14206,7 +14206,7 @@ dithyrambic
 disunity 1
 disprofess 1
 deteriorism
-demobilizing 1
+demobilizing 2
 deeds 1
 delegation 1
 diplococci 1
