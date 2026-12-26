@@ -1369,7 +1369,7 @@ flaggish
 fanning
 fatigue 1
 fossicks
-fatiguesome 1
+fatiguesome 2
 frownless
 fishbones 1
 fulminuric
