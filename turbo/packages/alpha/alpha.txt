@@ -2277,7 +2277,7 @@ awning
 albarello 1
 aluminous
 adjectitious
-attempers 1
+attempers 2
 acidaspis
 acider
 anaphoric
