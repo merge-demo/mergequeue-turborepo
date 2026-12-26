@@ -5484,7 +5484,7 @@ depasture 2
 devolution
 depatriate
 dispergation
-doornails
+doornails 1
 deposer
 depauperize 1
 dorsal
