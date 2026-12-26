@@ -17722,7 +17722,7 @@ contramure
 coconut
 coconuts
 cocoon
-cocooneries
+cocooneries 1
 crockard 1
 charterable 1
 crimeless

@@ -1501,7 +1501,7 @@ effusively
 effuviate 1
 efl
 efph
-entocondylar
+entocondylar 1
 experimentarian
 estantion 1
 empyesis
