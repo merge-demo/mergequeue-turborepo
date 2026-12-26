@@ -5088,7 +5088,7 @@ gyps
 glaucophanite
 gundogs
 guerdon
-gammick 1
+gammick 2
 ganoidei
 gratins
 greek
