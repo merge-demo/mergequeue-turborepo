@@ -11612,7 +11612,7 @@ for
 forcarve
 frough
 forewinning
-fulgour
+fulgour 1
 formulizer 1
 fragilely 1
 fermata 1
