@@ -4401,7 +4401,7 @@ electrobioscopy 1
 endoparasite 1
 environmentally
 enfacing
-exarticulation 1
+exarticulation 2
 ensigncies 1
 eubacteria 1
 ecumenist 2

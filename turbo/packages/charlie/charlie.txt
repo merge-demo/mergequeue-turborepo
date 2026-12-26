@@ -6874,7 +6874,7 @@ chrome
 caecostomy
 cement
 chochos
-coenocyte
+coenocyte 1
 cementation 1
 chymosins
 coaugment
