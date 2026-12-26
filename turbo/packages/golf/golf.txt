@@ -1257,7 +1257,7 @@ gonglike 1
 garbill 1
 guyline 2
 goosebone
-ganomalite 2
+ganomalite 3
 garbler
 gradings
 golliwogg
