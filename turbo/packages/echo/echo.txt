@@ -12084,7 +12084,7 @@ ekphoria 1
 expostulation
 erepsin 1
 escuage
-embryectomies
+embryectomies 1
 enflames 1
 exploit 1
 editress
