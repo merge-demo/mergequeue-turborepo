@@ -1349,7 +1349,7 @@ adiaphanousness
 azote
 aug 1
 aqueducts
-accelerators
+accelerators 1
 amlet
 aumbries
 accelerometer
