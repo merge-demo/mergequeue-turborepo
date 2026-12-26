@@ -2900,7 +2900,7 @@ doggoner
 dedicators
 deaconry
 dewar 1
-ducatus
+ducatus 1
 divagation
 dechlorination
 dansk
