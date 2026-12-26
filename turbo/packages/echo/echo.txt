@@ -8007,7 +8007,7 @@ exopterygota
 exocline 1
 enigmaticalness 3
 exscript
-epifocal
+epifocal 1
 epigonal
 equitemporaneous
 ehtanethial
