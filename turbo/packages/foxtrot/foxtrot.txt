@@ -11132,7 +11132,7 @@ frostbit
 fearlessness
 fisticuffs 1
 franca 1
-fetidly
+fetidly 1
 farads
 forecarriage 2
 fauteuils

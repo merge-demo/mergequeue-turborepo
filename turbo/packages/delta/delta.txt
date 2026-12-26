@@ -743,7 +743,7 @@ dandie
 doubtless 1
 decastyle 1
 depeche
-dandier
+dandier 1
 drybrained 1
 dreaminess
 dandify
