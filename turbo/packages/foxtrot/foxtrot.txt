@@ -6623,7 +6623,7 @@ foraged
 fica
 ferbams
 finewed 1
-faence
+faence 1
 fofarraw 1
 fortifier
 faqirs 1
