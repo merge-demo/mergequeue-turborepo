@@ -2408,7 +2408,7 @@ besplash
 bardcraft
 beleve
 buckhorn
-brigandishly 2
+brigandishly 3
 bobtails
 bikinis
 bulliest
