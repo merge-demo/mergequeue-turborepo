@@ -6691,7 +6691,7 @@ bunsenite
 berigora 1
 beryl
 beryllonate
-beseemly
+beseemly 1
 boyg
 brookiest
 berimes
