@@ -5426,7 +5426,7 @@ flyblown
 forager 1
 fashion
 frolickly 1
-forseek
+forseek 1
 familist
 fitchery
 fusobteria
