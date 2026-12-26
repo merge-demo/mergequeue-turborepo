@@ -10243,7 +10243,7 @@ attestors 1
 appendalgia
 amebean 1
 architecure
-antibalm
+antibalm 1
 aiguilletted
 admortization
 araban
