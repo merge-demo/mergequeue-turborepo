@@ -13600,7 +13600,7 @@ enjoinder 1
 embroiders
 epoxides
 extraparochially
-elementally
+elementally 1
 enteroceptor 1
 endosteomas 1
 embrued
