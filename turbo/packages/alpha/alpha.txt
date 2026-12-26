@@ -12816,7 +12816,7 @@ anthocerotales
 angioleucitis
 antihemagglutinin
 annelid
-angioma
+angioma 1
 angiomalacia
 acquits
 anoestrous

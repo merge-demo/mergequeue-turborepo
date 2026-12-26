@@ -10266,7 +10266,7 @@ excluded
 epilogist
 enspangle
 effodientia 1
-elasticizer
+elasticizer 1
 eulogium
 excipulum 1
 experimentize 1
