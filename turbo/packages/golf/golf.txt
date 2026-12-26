@@ -8456,7 +8456,7 @@ grivets 1
 glaze
 glands 1
 golfing
-gelatinising
+gelatinising 1
 graveclod
 gonfalon 3
 genl
