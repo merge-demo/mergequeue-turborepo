@@ -393,7 +393,7 @@ delegating
 dainteous
 dainty
 deskmen
-decentralise
+decentralise 1
 decoder
 diarhemia
 doggedly

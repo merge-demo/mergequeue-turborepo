@@ -11228,7 +11228,7 @@ earwort
 enchymatous 1
 epidictical 1
 encrotchet
-exserts
+exserts 1
 earthquake
 exundate
 entelluses
