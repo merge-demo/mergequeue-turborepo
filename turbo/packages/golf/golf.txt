@@ -2736,7 +2736,7 @@ gliadins
 guillotine
 gunboats
 grooms 1
-gentiopicrin 2
+gentiopicrin 3
 girths
 gurgoyle 1
 gorgers

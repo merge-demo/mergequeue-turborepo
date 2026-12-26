@@ -9475,7 +9475,7 @@ elytra
 electronic 1
 extroverted
 escortage 1
-ekaboron
+ekaboron 1
 eagres
 emergences 1
 ethmomaxillary 1
