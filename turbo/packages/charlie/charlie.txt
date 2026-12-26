@@ -4164,7 +4164,7 @@ cannibal
 cardioneurosis
 cardiopath
 cardiopathic
-chloanthite
+chloanthite 1
 cardiopulmonary
 cardiorenal
 cardiorespiratory

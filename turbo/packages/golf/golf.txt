@@ -4772,7 +4772,7 @@ garookuh
 glacierist
 graphemes
 glaciers
-gymnothorax 1
+gymnothorax 2
 gladhearted
 greeted
 guardhouse
