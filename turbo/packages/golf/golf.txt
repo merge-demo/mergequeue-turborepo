@@ -737,7 +737,7 @@ gluteal
 gypsydom
 gugglet
 galvanizers 1
-gripple
+gripple 1
 goaling
 galvanizing 1
 goles 1
