@@ -611,7 +611,7 @@ falsehood
 fertility 1
 faintingly
 festschriften
-fempty
+fempty 1
 fluctiferous
 flavorless
 frighter
