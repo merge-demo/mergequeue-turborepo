@@ -5975,7 +5975,7 @@ fez 1
 floorwise
 fernland
 footlog 1
-fusty
+fusty 1
 foolscaps 1
 felspars 1
 flacon
