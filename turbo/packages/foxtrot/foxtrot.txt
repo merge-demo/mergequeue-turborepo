@@ -606,7 +606,7 @@ franklinism 1
 featherdom 1
 finders
 filippic
-fumishness
+fumishness 1
 falsehood
 fertility 1
 faintingly
