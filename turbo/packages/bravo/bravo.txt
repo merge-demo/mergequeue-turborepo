@@ -6780,7 +6780,7 @@ beround 1
 balloonfish
 bendability 1
 berreaves
-berret
+berret 1
 berrettas
 bloodred
 bhaktimarga 1
