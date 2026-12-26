@@ -1532,7 +1532,7 @@ eyeable
 excrementitious
 egg
 ethmoid
-endosternum
+endosternum 1
 exradio
 eucosmidae
 episcopised
