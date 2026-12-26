@@ -6231,7 +6231,7 @@ gobble 1
 gowpen 1
 gobbled
 gidjee 2
-gothicizer 1
+gothicizer 2
 graecian
 gyroidal 1
 grundyist
