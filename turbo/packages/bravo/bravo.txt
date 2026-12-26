@@ -6604,7 +6604,7 @@ bournous 1
 bagattino
 bladderless 1
 berchemia
-berdache 1
+berdache 2
 battuta
 brazenly
 berdash
