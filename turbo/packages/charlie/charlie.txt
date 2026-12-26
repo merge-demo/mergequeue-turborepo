@@ -14910,7 +14910,7 @@ castalio
 cytotropism
 cytovirin
 cinquain
-chattelized
+chattelized 1
 cycler 1
 cytozzoa
 coelacanthoid
