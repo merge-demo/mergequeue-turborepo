@@ -10095,7 +10095,7 @@ formalise 1
 fearfulness 2
 finfishes
 flightshot 1
-fittyfied
+fittyfied 1
 faussebrayed 1
 finalizations 1
 fennec 1
