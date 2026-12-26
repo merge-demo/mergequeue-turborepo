@@ -12160,7 +12160,7 @@ enswathing
 emblazes
 ethaldehyde
 electric 1
-exostome 1
+exostome 2
 embrittlement 1
 embergoose 1
 elytron 1

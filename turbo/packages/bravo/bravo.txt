@@ -13023,7 +13023,7 @@ bibles
 baptismally
 boraginaceous 3
 borago
-bedamn
+bedamn 1
 battle 1
 boran
 boranes 2
