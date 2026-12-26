@@ -10577,7 +10577,7 @@ dominus
 diploidize
 diag 1
 doorman 1
-diploma 2
+diploma 3
 decasyllabon 1
 dolorogenic
 domitable 1
