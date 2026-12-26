@@ -989,7 +989,7 @@ abstergent
 absterges
 antituberculin 1
 amphigastrula
-abstersiveness
+abstersiveness 1
 aggregable
 abstertion
 anthropopathic 1
