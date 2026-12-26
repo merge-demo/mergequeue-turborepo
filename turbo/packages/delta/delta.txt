@@ -16221,7 +16221,7 @@ dowitchers
 determinedness
 demagogs 1
 deuteroprism
-decanters
+decanters 1
 derange
 darneder
 defusing
