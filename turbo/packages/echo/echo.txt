@@ -12486,7 +12486,7 @@ evened 1
 exanthem
 educatory
 enneadic
-electrifying
+electrifying 1
 enomania
 escarbuncle
 erythrophyllin

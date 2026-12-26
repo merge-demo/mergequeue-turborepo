@@ -578,7 +578,7 @@ fussed
 folklorism
 forjudger
 flutey 1
-falloff
+falloff 1
 flamier 1
 frequentative
 frappe 1
