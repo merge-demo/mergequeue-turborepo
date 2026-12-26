@@ -2510,7 +2510,7 @@ ballarag
 barfish
 beetmister 2
 buckraming 1
-billbugs
+billbugs 1
 bucchero 2
 bargaining
 beechwoods
