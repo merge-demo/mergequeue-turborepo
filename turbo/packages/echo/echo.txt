@@ -7048,7 +7048,7 @@ exemptile 1
 experiencer 1
 enumeration
 elsholtzia 2
-eggroll
+eggroll 1
 elevators 2
 euphone
 efficiency
