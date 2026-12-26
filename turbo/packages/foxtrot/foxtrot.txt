@@ -921,7 +921,7 @@ fanwise 2
 fadaise 1
 fleabug 2
 fallouts 1
-ferrate 2
+ferrate 3
 farad 1
 fathead 1
 flaxdrop 1
