@@ -10223,7 +10223,7 @@ geissospermin 1
 gainsays
 glaucous
 gowpin 1
-gweduck
+gweduck 1
 gobbet 1
 gunless 1
 guillotinist
