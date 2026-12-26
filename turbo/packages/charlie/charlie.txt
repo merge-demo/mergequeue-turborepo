@@ -14164,7 +14164,7 @@ circumcincture 1
 cambyuskan 1
 circumcises
 circumcission 1
-circumcolumnar
+circumcolumnar 1
 circumcone
 coenduring
 coreplasty
