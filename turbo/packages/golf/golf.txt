@@ -512,7 +512,7 @@ geminations
 gnomes
 geomorphology
 gruffing
-graff
+graff 1
 galivants
 geneticism 1
 galloped 1
