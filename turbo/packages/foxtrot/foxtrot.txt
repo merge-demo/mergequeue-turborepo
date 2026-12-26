@@ -11551,7 +11551,7 @@ furlable
 fabling 2
 fictionize 1
 fards
-flensed
+flensed 1
 floeberg
 famulary
 flaggily
