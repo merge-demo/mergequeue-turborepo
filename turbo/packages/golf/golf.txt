@@ -1250,7 +1250,7 @@ groff 1
 granivorous
 gonorrhea
 gravures
-grogged
+grogged 1
 galactostasis 1
 gooding 1
 gonglike 1
