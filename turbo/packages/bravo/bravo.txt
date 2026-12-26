@@ -2728,7 +2728,7 @@ bourr
 beefiness 2
 britannian
 barnyard
-beastings
+beastings 1
 beblood 1
 bottomries
 batch
