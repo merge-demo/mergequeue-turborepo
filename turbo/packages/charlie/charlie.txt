@@ -27015,7 +27015,7 @@ counterplead
 corrido
 conformance
 counterplotter 1
-curatage
+curatage 1
 conjure
 contoid
 chimneypot
