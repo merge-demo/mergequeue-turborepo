@@ -10715,7 +10715,7 @@ bewash 2
 belt 1
 bouleuteria
 blearyeyedness
-bevel
+bevel 1
 blindly 2
 begarnish
 blearing
