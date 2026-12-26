@@ -1832,7 +1832,7 @@ daylilies 1
 debeige
 douzepers 1
 downwarp
-declinograph 1
+declinograph 2
 dewberry 1
 doorstead
 doughnut 1
