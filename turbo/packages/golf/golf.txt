@@ -1310,7 +1310,7 @@ gibbousness
 goodie
 gamekeeping
 ginglymoid 1
-gateward
+gateward 1
 gibbered
 groomers
 gas 2
