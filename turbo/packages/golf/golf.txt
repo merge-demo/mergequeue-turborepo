@@ -6047,7 +6047,7 @@ grume
 gnaws 2
 gramineous
 gneiss
-glengarries
+glengarries 1
 gerontoxon
 gryphosaurus 1
 gnessic
