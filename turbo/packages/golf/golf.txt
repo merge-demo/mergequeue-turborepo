@@ -10442,7 +10442,7 @@ gelees 1
 guaiacs
 gastronomically
 gummaking
-gjetost
+gjetost 1
 gallotannic
 gelatine 2
 gentleheartedly
