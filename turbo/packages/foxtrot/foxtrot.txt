@@ -2589,7 +2589,7 @@ featherlight 1
 filthy 1
 feoffed 1
 fancily
-ferromanganese 1
+ferromanganese 2
 ferrometer 2
 foller 1
 filagreed
