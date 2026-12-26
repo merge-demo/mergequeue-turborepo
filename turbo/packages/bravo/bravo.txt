@@ -9340,7 +9340,7 @@ bonavist 1
 butler
 bantamweights
 botches 1
-bipolarity
+bipolarity 1
 bipolarization
 besmear
 bloodlusting
