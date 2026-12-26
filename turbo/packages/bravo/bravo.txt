@@ -12111,7 +12111,7 @@ bokom
 bolag 1
 bosey
 bolas 1
-bedell
+bedell 1
 bartsia
 balmacaan 1
 biglenoid
