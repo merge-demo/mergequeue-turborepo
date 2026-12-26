@@ -9994,7 +9994,7 @@ drumskin
 dimplier
 deadcenter
 denudement
-dimpsy
+dimpsy 1
 dimwittedly 1
 detailer
 demist

@@ -28839,7 +28839,7 @@ creta
 counterorator 1
 chirographic
 commander
-comte
+comte 1
 cretaceously
 creach
 cretacic 1
