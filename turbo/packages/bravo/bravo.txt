@@ -11452,7 +11452,7 @@ blued
 basisolute
 baguettes
 blaseness 1
-belonosphaerite
+belonosphaerite 1
 barmkin
 bluegrass 1
 bluffy 1

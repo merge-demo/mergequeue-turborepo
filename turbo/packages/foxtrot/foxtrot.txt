@@ -5759,7 +5759,7 @@ fribble
 family
 fevertwig 2
 flambee 1
-farfugium 1
+farfugium 2
 facemaker
 fv
 forestside 1
