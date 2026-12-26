@@ -6254,7 +6254,7 @@ fertilisability
 fuliginosity 1
 fluent
 flukeworm
-follicle
+follicle 1
 ferryhouse
 falerian
 flumes 2

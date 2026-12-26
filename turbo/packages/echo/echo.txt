@@ -7812,7 +7812,7 @@ examinership
 endlessness 1
 embolismic
 ebulliency
-eccentrate
+eccentrate 1
 enterography
 epiglottitis 1
 exsiccator
