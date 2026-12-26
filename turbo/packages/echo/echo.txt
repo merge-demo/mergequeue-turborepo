@@ -9770,7 +9770,7 @@ eightballs
 earthquave 2
 eumelanin 2
 enneagon
-empoisoner
+empoisoner 1
 embitterment
 embracive
 explaining 1
