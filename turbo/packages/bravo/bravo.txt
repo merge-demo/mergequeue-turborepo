@@ -9114,7 +9114,7 @@ brickmaking 1
 bethumps
 bunching
 bearbaiting
-basking
+basking 1
 bipectinated 1
 biopotential 1
 biopsy 2
