@@ -1885,7 +1885,7 @@ foretaster 1
 fallow
 fewer 1
 flintier
-foredoom 1
+foredoom 2
 footstep
 fourdrinier 2
 farinacious
