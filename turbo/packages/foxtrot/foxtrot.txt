@@ -8468,7 +8468,7 @@ fluidal
 formylal 3
 flowchart
 fiuman 1
-fanaticising
+fanaticising 1
 forbearance
 forminate
 forming
