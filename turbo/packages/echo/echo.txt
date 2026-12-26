@@ -2343,7 +2343,7 @@ electrocataphoresis
 ephedrine
 electrochronometric
 enfroward 1
-estafetted
+estafetted 1
 entendres
 electroplating
 expostulate
