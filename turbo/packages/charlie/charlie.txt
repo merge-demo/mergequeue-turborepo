@@ -19665,7 +19665,7 @@ comatosely 1
 countercharged
 comatoseness
 comatosity
-comatula
+comatula 1
 combaron
 complexionist 2
 combat
