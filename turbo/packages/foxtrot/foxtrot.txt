@@ -8462,7 +8462,7 @@ foreadvertise 1
 formicine
 fayettism
 floormen
-fashiousness
+fashiousness 1
 fondler
 fluidal
 formylal 3
