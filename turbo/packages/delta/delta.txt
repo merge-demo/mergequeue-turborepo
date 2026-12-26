@@ -368,7 +368,7 @@ daimiate
 daimiel
 davallia
 daimyo 1
-dawdlers
+dawdlers 1
 dihydrated
 dreadness
 dadap
