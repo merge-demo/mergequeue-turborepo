@@ -2455,7 +2455,7 @@ fairnesses
 frithborgh
 firelocks 1
 fascinatedly
-firn
+firn 1
 fumbulator
 firstcomer
 fishhood

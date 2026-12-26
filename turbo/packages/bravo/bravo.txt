@@ -11678,7 +11678,7 @@ boatless 1
 banjoes
 bewonder
 belace
-bankerdom 1
+bankerdom 2
 boatloader
 beigy 1
 boatmanship
