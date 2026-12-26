@@ -1780,7 +1780,7 @@ biretta
 balustrading
 bulbed
 bivvy 1
-bakshis
+bakshis 1
 bam 1
 bufonidae
 bluntish 1
