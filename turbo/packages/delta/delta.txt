@@ -18479,7 +18479,7 @@ dupper
 dejerator
 dirca
 draggingly 1
-dendroica
+dendroica 1
 durably 1
 duologs
 dissentiently
