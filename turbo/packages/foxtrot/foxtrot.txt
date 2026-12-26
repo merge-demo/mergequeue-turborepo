@@ -10563,7 +10563,7 @@ franking
 fluky
 flatus
 furnaces 1
-fossilised 1
+fossilised 2
 featherier 1
 fieldpiece 1
 frowziest 1

@@ -1547,7 +1547,7 @@ calliopsis
 chutes 1
 callipash
 coorieing
-callipees
+callipees 1
 callipering 1
 callipers
 copopoda
