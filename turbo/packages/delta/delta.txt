@@ -9357,7 +9357,7 @@ duomo
 drunkometer
 dockages 1
 demonstrance 1
-depulse
+depulse 1
 dottels
 demasted
 deluge 2
