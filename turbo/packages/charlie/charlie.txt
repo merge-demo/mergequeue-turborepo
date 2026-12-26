@@ -3102,7 +3102,7 @@ cheesecurd
 cooperators 1
 colewort
 capacitating
-capacitations
+capacitations 1
 cresamine
 capacitative
 chorine

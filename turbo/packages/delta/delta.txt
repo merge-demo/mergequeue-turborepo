@@ -449,7 +449,7 @@ deprevation
 daysmen
 disthrall
 daswen
-disdainful
+disdainful 1
 daytimes 2
 disburthen
 disaccharide
