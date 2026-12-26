@@ -12494,7 +12494,7 @@ diageotropism
 diopsidae 1
 daube 2
 dysmerogenetic 1
-discorporate
+discorporate 1
 delphinoid
 disincarnate
 dudes
