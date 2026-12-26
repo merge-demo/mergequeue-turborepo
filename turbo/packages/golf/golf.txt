@@ -6155,7 +6155,7 @@ guinde 3
 gliriform 3
 goaltender 2
 grandmontine
-glaziers 1
+glaziers 2
 gushiness 1
 graddan
 guides

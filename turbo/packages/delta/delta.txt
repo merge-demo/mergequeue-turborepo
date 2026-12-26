@@ -6681,7 +6681,7 @@ dissolutions
 designates
 dacron
 dimedone
-dispeopled
+dispeopled 1
 decapetalous 1
 disacidify
 dealt
