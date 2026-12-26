@@ -3985,7 +3985,7 @@ forestalled 1
 friese
 flattish 1
 forfeited
-forlay 1
+forlay 2
 finical
 flunk
 ferric 1

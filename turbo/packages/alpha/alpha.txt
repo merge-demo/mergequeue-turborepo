@@ -18982,7 +18982,7 @@ alidade
 architecturalist 1
 architecture
 anticize
-architypographer 2
+architypographer 3
 astringence 1
 angiolith
 actinine
