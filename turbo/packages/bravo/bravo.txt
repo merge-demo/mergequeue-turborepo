@@ -7262,7 +7262,7 @@ bute
 brightened
 bituminised
 balearic 1
-bequirtle
+bequirtle 1
 bestrew
 bladdernut
 bestrewment

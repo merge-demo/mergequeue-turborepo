@@ -5697,7 +5697,7 @@ exameter
 exogastric
 emeu
 ectromelus 2
-evilest
+evilest 1
 eozoon 1
 excitonutrient
 engastrimythic 1
