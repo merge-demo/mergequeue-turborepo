@@ -6720,7 +6720,7 @@ allures
 ainhum
 arrivederla
 arthropleure
-amortisable
+amortisable 1
 ainoi
 aquamanalia
 appellatory

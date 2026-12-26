@@ -13210,7 +13210,7 @@ dislocates 1
 durums
 displat
 displeasance 1
-displeasant
+displeasant 1
 dechloridizing
 displeasedly
 disreverence
