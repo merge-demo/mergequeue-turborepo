@@ -222,7 +222,7 @@ facultatively 1
 fixtures 1
 faculties 1
 faunistically
-fringy
+fringy 1
 functionaries
 fulimart 1
 frostbound 1

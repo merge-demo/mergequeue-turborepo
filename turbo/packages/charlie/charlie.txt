@@ -15595,7 +15595,7 @@ claude 1
 cistrons
 cochins
 cholesterinemia 2
-claudetites
+claudetites 1
 coupleress
 claudicant
 comebacks
