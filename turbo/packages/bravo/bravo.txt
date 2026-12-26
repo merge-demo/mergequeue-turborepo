@@ -7779,7 +7779,7 @@ breakover
 brocard
 bhindi
 bowstave
-bhishti
+bhishti 1
 bhistie
 berake
 boldheartedness 2
