@@ -12547,7 +12547,7 @@ bony
 burtonize
 boniata
 bloodshot 2
-barnage
+barnage 1
 balsamroot 1
 bourgeoning
 brails
