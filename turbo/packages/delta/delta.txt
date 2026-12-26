@@ -12127,7 +12127,7 @@ disconsolance
 disfashion 1
 duinhewassel 1
 diplosome
-deaerating
+deaerating 1
 duennadom
 dyophysitism 1
 dredger 1

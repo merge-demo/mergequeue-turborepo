@@ -3766,7 +3766,7 @@ ennuied
 executive 1
 exceeding
 embruing
-enfranchises
+enfranchises 1
 edulcorate
 enamellist 2
 earlyish 1
