@@ -1036,7 +1036,7 @@ genthite 1
 germination 1
 geologer
 ginnle
-gastroenteralgia
+gastroenteralgia 1
 gloriette
 galvanoscopy 1
 geodist 2

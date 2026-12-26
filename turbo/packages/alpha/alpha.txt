@@ -8844,7 +8844,7 @@ ammonolyses 1
 adolescency 1
 anthophore
 allobrogical 1
-abidance
+abidance 1
 absorption
 atturn
 adelina
