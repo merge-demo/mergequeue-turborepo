@@ -17730,7 +17730,7 @@ bemuzzled 1
 bott
 bewinged
 beknit
-burnfire
+burnfire 1
 bashaws
 buckeens
 burnish
