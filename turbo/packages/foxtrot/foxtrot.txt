@@ -5647,7 +5647,7 @@ freckles 1
 funeration 1
 forbearant 1
 finite 2
-flancards
+flancards 1
 friended
 fuzz
 firking 2
