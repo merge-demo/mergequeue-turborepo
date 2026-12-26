@@ -1622,7 +1622,7 @@ faniente
 forehood 1
 favouring
 footroom 1
-floriage
+floriage 1
 fraters 1
 flappier
 frijol 1
