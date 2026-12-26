@@ -11094,7 +11094,7 @@ detruded 1
 disarticulator
 disasinize 1
 deliciously
-descriptors
+descriptors 1
 deaminated 1
 discographic 2
 disassent
