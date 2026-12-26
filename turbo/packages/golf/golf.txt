@@ -5011,7 +5011,7 @@ gloxinia
 gossipmonger 1
 glasshouses
 geomoroi
-gasts
+gasts 1
 glued 2
 gnarr 3
 griecep
