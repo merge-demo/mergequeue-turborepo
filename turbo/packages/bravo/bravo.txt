@@ -4427,7 +4427,7 @@ byworks 3
 backswing
 bonairness 1
 brolly
-bagne
+bagne 1
 bounties 1
 breakwater 1
 balloter
