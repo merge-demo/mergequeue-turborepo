@@ -6644,7 +6644,7 @@ garce 1
 gumboils
 gaussmeter
 gastropancreatic
-gymnoglossa
+gymnoglossa 1
 gawk
 genuflected 2
 goniatites
