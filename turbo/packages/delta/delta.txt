@@ -16446,7 +16446,7 @@ dwaible
 delirate
 diachyma
 drabbler 1
-datum
+datum 1
 difflugia 1
 doodskop
 downtimes 1

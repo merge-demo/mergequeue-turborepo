@@ -22620,7 +22620,7 @@ crumbier
 connexus 1
 cosuggestion
 curupays
-comperes
+comperes 1
 clamjamphrie 1
 chinles
 couac 1
