@@ -21549,7 +21549,7 @@ apotypic
 admonishingly
 anthroxan
 asphyxias 1
-anticlassically
+anticlassically 1
 auxoaction
 antiphase
 amarantite
