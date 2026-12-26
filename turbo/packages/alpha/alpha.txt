@@ -7042,7 +7042,7 @@ alphabetism
 ake 1
 antitubercular
 appraisingly
-akebia
+akebia 1
 actinia
 abjudicator
 aguacateca
