@@ -14412,7 +14412,7 @@ distributivity 1
 desectionalize 2
 dysentery
 dependents
-dictamnus
+dictamnus 1
 durian
 dehydrocorydaline 1
 detainable
