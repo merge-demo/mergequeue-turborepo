@@ -10347,7 +10347,7 @@ flexible
 feezing
 federalese 2
 fantasized
-frondose
+frondose 1
 focometer
 frustrated 1
 fikey

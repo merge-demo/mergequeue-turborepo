@@ -2659,7 +2659,7 @@ epispadiac
 ectocornea
 expansum
 evil 1
-exciples
+exciples 1
 embiidina
 electrostriction 1
 ejurate
