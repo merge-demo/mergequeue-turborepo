@@ -10778,7 +10778,7 @@ emoting 1
 euskera
 esterases
 eluviation
-epitactic
+epitactic 1
 engrafts 1
 embracer
 eucrystalline 1
