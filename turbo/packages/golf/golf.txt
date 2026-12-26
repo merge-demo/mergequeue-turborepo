@@ -9263,7 +9263,7 @@ grapeline
 girnel 2
 gallowglass
 gaure 1
-guttera
+guttera 1
 grudgingness 1
 ghosted 2
 glaringly
