@@ -12156,7 +12156,7 @@ drona
 demarcated
 didactician
 diasper 1
-degausser
+degausser 1
 despiciency
 demander 1
 depurates
