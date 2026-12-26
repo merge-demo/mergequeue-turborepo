@@ -803,7 +803,7 @@ gandergoose
 girllikeness 1
 gamashes 2
 grandfatherly
-goombay
+goombay 1
 glycosidase 1
 gonydeal 1
 graf
