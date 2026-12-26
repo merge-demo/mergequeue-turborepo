@@ -11240,7 +11240,7 @@ endanger
 economies 1
 emblematical 1
 ergometrine
-extramental
+extramental 1
 evanishes
 enterostenosis
 exsolved
