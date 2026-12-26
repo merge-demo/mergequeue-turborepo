@@ -4523,7 +4523,7 @@ carnate 1
 ctimo 1
 corupay 1
 cordialize
-counterassurance
+counterassurance 1
 carnationist
 carnauba
 carnaubas 1
