@@ -3682,7 +3682,7 @@ fruitwise
 futurisms 1
 firesider 1
 franchisal
-flannelboard
+flannelboard 1
 folder 1
 fillable 1
 flavorlessness 1

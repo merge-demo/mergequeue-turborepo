@@ -2447,7 +2447,7 @@ archaizing
 alone 1
 arisings 1
 acknowledged
-adoxography
+adoxography 1
 aconic
 acknowledgers
 aistopodes 1
