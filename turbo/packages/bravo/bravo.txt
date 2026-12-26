@@ -14740,7 +14740,7 @@ betrothal
 bowpots 1
 bowlings
 benumbment 2
-bratwurst
+bratwurst 1
 bibliopolic
 brauna
 burgheristh
