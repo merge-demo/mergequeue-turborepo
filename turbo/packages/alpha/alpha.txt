@@ -19882,7 +19882,7 @@ armillae 1
 atonies
 accrues
 antigone
-annist
+annist 1
 ahorse
 achaemenidian 2
 adenopharyngitis
