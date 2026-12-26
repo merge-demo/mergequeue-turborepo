@@ -9947,7 +9947,7 @@ frighting 1
 fumiduct 1
 floridness
 friedrichsdor
-flaggingly
+flaggingly 1
 flutterless
 fakeers
 fadding 1
