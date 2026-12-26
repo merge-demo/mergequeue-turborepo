@@ -9832,7 +9832,7 @@ bystreet
 bistres
 boeotarch 2
 brights
-borg
+borg 1
 bewitching
 barleymow
 bloviated
