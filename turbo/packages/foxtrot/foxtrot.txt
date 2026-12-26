@@ -2082,7 +2082,7 @@ frightened 1
 floria
 foredefine 1
 fainty
-fesapo 1
+fesapo 2
 fowent
 filletlike
 fear 1
