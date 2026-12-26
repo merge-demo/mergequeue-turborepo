@@ -9815,7 +9815,7 @@ enucleating
 evolving 1
 estampede
 estang
-ethnographist 1
+ethnographist 2
 extincteur
 econometrician
 earthdrake
