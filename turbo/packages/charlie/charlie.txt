@@ -20056,7 +20056,7 @@ commensurate
 choanoflagellate 1
 commensurateness
 curatorial
-commensurating
+commensurating 1
 cions
 codings
 commensuration
