@@ -11166,7 +11166,7 @@ devocalise
 dazingly
 dratted
 digamy
-disbelieves
+disbelieves 1
 disavowals 1
 doughfeet
 deprives

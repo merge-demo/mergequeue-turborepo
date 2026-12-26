@@ -9736,7 +9736,7 @@ alveolariform
 alveolate
 alveolation 1
 alveole
-alveolectomy 3
+alveolectomy 4
 alveoli
 alveoliform
 aduncated 1
