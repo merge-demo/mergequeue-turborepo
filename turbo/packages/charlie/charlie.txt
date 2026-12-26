@@ -15319,7 +15319,7 @@ chloropia
 clannishness
 cradlemen 1
 clansfolk
-cheki
+cheki 1
 churchgrith
 clanship
 chiricahua 1

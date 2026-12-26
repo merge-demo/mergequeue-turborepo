@@ -7504,7 +7504,7 @@ deuterium
 declaimed
 dominators
 deuterocanonical
-deuterocasease
+deuterocasease 1
 dendroeca 1
 decemplicate
 dakhma 1
