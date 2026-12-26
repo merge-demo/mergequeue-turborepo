@@ -14988,7 +14988,7 @@ choanoid
 countercondemnation
 cipollino
 circuitable
-civilizable
+civilizable 1
 civilizationally 2
 citola 1
 contemns
