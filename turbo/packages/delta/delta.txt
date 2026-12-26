@@ -17107,7 +17107,7 @@ devastative
 drierman 1
 deconcentrated
 dryfoot 2
-drift
+drift 1
 distriction 1
 diaboleptic
 detenebrate
