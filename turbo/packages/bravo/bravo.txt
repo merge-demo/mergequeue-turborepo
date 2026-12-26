@@ -4209,7 +4209,7 @@ beastling 1
 bullswool
 beastlings
 bulgy
-beastman 1
+beastman 2
 barracoutas 1
 beastship 1
 beat 1

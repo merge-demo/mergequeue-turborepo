@@ -2502,7 +2502,7 @@ decemdentate
 dipper
 dibromoacetaldehyde
 dyads
-declaratorily
+declaratorily 1
 deaminate 1
 drain
 dotted
