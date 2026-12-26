@@ -18262,7 +18262,7 @@ coffinless
 consoled
 chalcographer 2
 coffinmaking
-coffins 1
+coffins 2
 coffled
 coarbitrator
 coffling
