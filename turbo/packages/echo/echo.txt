@@ -1656,7 +1656,7 @@ ectomorphism
 emendandum
 exsecting
 enshielding 1
-exanthine
+exanthine 1
 epilemmal 1
 eidograph
 eclogues
