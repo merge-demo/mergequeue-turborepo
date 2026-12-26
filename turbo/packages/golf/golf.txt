@@ -10216,7 +10216,7 @@ guile 1
 galluses 2
 groundsel 1
 gastradenitis
-geotonus
+geotonus 1
 glamourously
 galusha 1
 geissospermin 1
