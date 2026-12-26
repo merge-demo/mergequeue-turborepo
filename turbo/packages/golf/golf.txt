@@ -5245,7 +5245,7 @@ glycide 1
 glabrous 1
 gothicness 1
 gangmaster 1
-glusid 1
+glusid 2
 glycyrrhizin
 gimps
 glycogenolytic
