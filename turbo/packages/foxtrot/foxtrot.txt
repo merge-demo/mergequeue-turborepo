@@ -4209,7 +4209,7 @@ fireflirt
 foolishest
 fluviatile 1
 fridge
-figurative
+figurative 1
 fallotomy 1
 firelight
 flab
