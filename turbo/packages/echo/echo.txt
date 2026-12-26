@@ -918,7 +918,7 @@ exarillate
 efreet
 ensisternal
 ericales 1
-equipping
+equipping 1
 endowments
 empalers
 endorsements
