@@ -5382,7 +5382,7 @@ garottes
 glyptodon 2
 glyptodontoid
 glebae
-ghostwrites 1
+ghostwrites 2
 galactophlebitis
 griphosaurus 2
 gephyrean 1
