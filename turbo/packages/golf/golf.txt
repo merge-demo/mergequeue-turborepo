@@ -9397,7 +9397,7 @@ ghastliest
 groupies 1
 ghastfully
 geminally
-gitksan
+gitksan 1
 goldtit
 ghi 1
 glorify
