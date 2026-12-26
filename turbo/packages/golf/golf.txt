@@ -8640,7 +8640,7 @@ growthless
 gerip 1
 goopy 2
 geyser 1
-glossless
+glossless 1
 gobmouthed
 gateado
 gritty 3
