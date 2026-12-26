@@ -4780,7 +4780,7 @@ geometroidea
 giggish 1
 glaciology
 guideway 1
-glissandos
+glissandos 1
 gobiesociform
 gypaetus 2
 griffinism

@@ -17181,7 +17181,7 @@ coahuiltecan 1
 cantic
 coaid
 coaita
-coak
+coak 1
 cofighter
 coakum
 cozey
