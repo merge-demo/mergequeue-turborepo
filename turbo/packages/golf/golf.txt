@@ -7100,7 +7100,7 @@ goran
 gynecoid 1
 grinderman
 gremio
-gorble 2
+gorble 3
 gorblin 1
 gorcocks
 gypsylike

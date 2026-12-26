@@ -30857,7 +30857,7 @@ culms 1
 corneocalcareous
 cranioclasm 1
 cleithrum
-copaline 1
+copaline 2
 caches 2
 corduroyed
 culot
