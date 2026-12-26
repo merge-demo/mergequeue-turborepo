@@ -14450,7 +14450,7 @@ datedness
 depreciatory 1
 douma
 demeter
-diversory
+diversory 1
 disfiguringly
 dressmaker
 dimethylamine
