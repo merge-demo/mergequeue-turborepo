@@ -5470,7 +5470,7 @@ grumblers
 grummest
 gasher 1
 gastropoda
-glossophora
+glossophora 1
 gustier
 genear
 globalizing
