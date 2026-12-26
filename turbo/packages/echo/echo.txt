@@ -3586,7 +3586,7 @@ embossed
 embossing 1
 embossman 1
 esophagoplegia
-ethide 1
+ethide 2
 enchantery
 emanent
 edifier
