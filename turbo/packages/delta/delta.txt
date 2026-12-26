@@ -11600,7 +11600,7 @@ discontinuee 1
 disprepare
 daggletail 1
 discover 2
-dieselizing
+dieselizing 1
 dreamlessness 1
 downweed
 defectionist 1
