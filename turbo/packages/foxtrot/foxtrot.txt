@@ -3312,7 +3312,7 @@ forchase
 fameworthy
 frist
 fruggan 2
-fullmouthedly
+fullmouthedly 1
 fenester 2
 fulcra
 fleshlike

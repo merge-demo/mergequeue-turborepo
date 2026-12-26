@@ -12803,7 +12803,7 @@ crithmene
 chuppah
 chickenheartedly
 chuprassy 1
-canasta
+canasta 1
 calorite 1
 commonplacer
 camellias
