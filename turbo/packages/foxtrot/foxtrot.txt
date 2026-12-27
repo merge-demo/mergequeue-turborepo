@@ -2828,7 +2828,7 @@ furunculosis 1
 flatwares
 formol
 feltyfare
-formalizable
+formalizable 1
 fisty
 finable
 foresails
