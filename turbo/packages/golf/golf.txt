@@ -4308,7 +4308,7 @@ gastrocoloptosis
 ginglymodi 2
 gozill
 gemstone 1
-galaxies 2
+galaxies 3
 gliriformia
 gravestead
 globules

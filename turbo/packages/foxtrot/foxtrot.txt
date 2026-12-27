@@ -572,7 +572,7 @@ ferny
 fumigatory 1
 flichtering 1
 faradized 1
-famine
+famine 1
 fll
 fussed
 folklorism
