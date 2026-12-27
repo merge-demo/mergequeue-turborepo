@@ -11279,7 +11279,7 @@ conservation
 chloroamide
 chloroamine
 chloroaurate
-chloroaurite
+chloroaurite 1
 centripetency
 chlorocalcite
 chlorochromates
