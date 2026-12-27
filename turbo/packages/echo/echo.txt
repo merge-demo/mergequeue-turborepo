@@ -1267,7 +1267,7 @@ eeliest 1
 epiky
 estotiland
 embowl
-exploringly
+exploringly 1
 escaloping 1
 eneugh
 eelworm 1
