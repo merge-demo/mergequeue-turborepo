@@ -16537,7 +16537,7 @@ demoralise
 draftings
 diesinker
 disinterred 1
-dallop
+dallop 1
 document
 dendrodont
 defoliage
