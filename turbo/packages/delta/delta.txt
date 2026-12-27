@@ -12231,7 +12231,7 @@ delphinine 1
 ditone 1
 disgavelling
 deorsumvergence
-damndest
+damndest 1
 deresinate
 disposed
 dysgenical

@@ -1657,7 +1657,7 @@ feigningly 1
 faxes
 fiendfully
 folkway
-featishly
+featishly 1
 fazes
 fiard 1
 flophouse
