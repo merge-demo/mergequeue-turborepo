@@ -717,7 +717,7 @@ diatom
 dyspnoeas
 danceability
 danceable
-demoniacs
+demoniacs 1
 danced
 diddled
 degasification 1
