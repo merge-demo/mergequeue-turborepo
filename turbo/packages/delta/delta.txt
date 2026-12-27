@@ -18421,7 +18421,7 @@ dupedom
 destroyer
 diphthongise
 duping
-diabolic 1
+diabolic 2
 dipsticks
 dupion 1
 disendowing 1
