@@ -12642,7 +12642,7 @@ equiaxial
 epexegeses 1
 exodic
 equipped
-encincturing
+encincturing 1
 emeralds
 essancia
 elateroid 1
