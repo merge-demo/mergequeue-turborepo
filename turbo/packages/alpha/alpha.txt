@@ -11206,7 +11206,7 @@ addictive
 analgesis
 alpinely
 adsorb 1
-amphiboles
+amphiboles 1
 affliction 1
 axometric
 agynous 1
