@@ -5119,7 +5119,7 @@ expositoriness 2
 evanishment
 endoconidia
 edificate
-epiplanktonic
+epiplanktonic 1
 encrustment 1
 elegits
 ember

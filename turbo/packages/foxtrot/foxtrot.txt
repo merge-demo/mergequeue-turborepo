@@ -7157,7 +7157,7 @@ footlights
 fratries
 farer
 frockless 1
-frisesomorum
+frisesomorum 1
 fortnight 1
 falseheartedly 1
 fustily
