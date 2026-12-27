@@ -6172,7 +6172,7 @@ geomyidae
 guahibo 3
 glyptodontidae 2
 grimacier
-goatfishes
+goatfishes 1
 gigmanic
 gilbertine
 gonystylaceous 1
