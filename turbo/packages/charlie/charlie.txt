@@ -26701,7 +26701,7 @@ counteralliance
 chiroptera
 cyanosed
 counterannouncement 1
-counterarch
+counterarch 1
 compulsative
 chende 1
 cloisters 1

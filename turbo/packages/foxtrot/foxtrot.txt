@@ -3397,7 +3397,7 @@ fodda
 fortressed
 farcie 2
 fanfaronading 1
-fungible 2
+fungible 3
 floc
 flecker
 featherlike 1
