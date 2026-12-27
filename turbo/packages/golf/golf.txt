@@ -7609,7 +7609,7 @@ gunkholing 1
 gleamiest 1
 ghoster 1
 gears 2
-glancingly
+glancingly 1
 guenons 2
 geologist 1
 guardianless 3
