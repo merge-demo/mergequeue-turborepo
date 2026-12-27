@@ -31154,7 +31154,7 @@ conscripts 2
 cupellers
 cupfulfuls
 canvassing
-cupid
+cupid 1
 cupidinous
 cupidities 1
 congealment
