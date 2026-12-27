@@ -5171,7 +5171,7 @@ fistulina
 farsakh
 flatulency 1
 flatfeet
-flatulencies
+flatulencies 1
 fictions 4
 flameflower
 feeding

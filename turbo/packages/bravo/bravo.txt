@@ -11420,7 +11420,7 @@ brimstonewort
 bons 1
 bescorches 1
 bluebill 1
-bustic
+bustic 1
 bromouracil
 berairou
 bayness 1
