@@ -133,7 +133,7 @@ anachueta
 alcarraza
 amused
 afterwitted
-amyotrophic
+amyotrophic 1
 acervuline
 amoebid
 amphibiotic
