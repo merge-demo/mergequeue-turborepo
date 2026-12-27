@@ -8740,7 +8740,7 @@ faradization 2
 floret 1
 forechurch
 flunking
-fezzy
+fezzy 1
 falcopern 1
 fetologist
 fliped 2
