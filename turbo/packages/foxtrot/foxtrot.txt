@@ -2450,7 +2450,7 @@ fornax
 ferruginated
 flowable 1
 fungal
-foliocellosis 1
+foliocellosis 2
 fairnesses
 frithborgh
 firelocks 1
