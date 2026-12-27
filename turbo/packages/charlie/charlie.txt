@@ -20536,7 +20536,7 @@ compd
 contritely
 cusparia
 carnose 1
-codon
+codon 1
 crapon 1
 commistion
 cambalo

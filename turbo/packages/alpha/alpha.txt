@@ -17070,7 +17070,7 @@ aphorism
 apodedeipna
 acrotarsium
 apodeictic
-angelolatry
+angelolatry 1
 aboideaux
 anosmic
 ailments
