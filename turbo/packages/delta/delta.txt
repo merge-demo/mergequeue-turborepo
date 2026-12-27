@@ -14584,7 +14584,7 @@ divisor
 digitalein
 deckels
 desalinize 1
-dondine
+dondine 1
 divisorial
 dreint
 dispensing
