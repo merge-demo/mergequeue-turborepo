@@ -13083,7 +13083,7 @@ echites
 eleuin
 ejectable
 expenditrix
-enfonced
+enfonced 1
 euclid
 elute
 equanimousness
