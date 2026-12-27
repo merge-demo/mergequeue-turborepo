@@ -5258,7 +5258,7 @@ gingals
 glaived
 gourds
 gigantize
-gallinaginous
+gallinaginous 1
 gonidia 1
 glomerulate 1
 galactoma
