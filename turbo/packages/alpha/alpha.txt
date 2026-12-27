@@ -5218,7 +5218,7 @@ almendron 1
 ampulated
 agrias
 ameloblastic
-artifactual
+artifactual 1
 applotment
 almsman
 affiance
