@@ -4184,7 +4184,7 @@ ferfathmur
 felonries 2
 featherstitch 1
 fluidglycerate
-foothold 1
+foothold 2
 flittermmice
 featurish 2
 froe
