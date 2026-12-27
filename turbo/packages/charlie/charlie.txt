@@ -11665,7 +11665,7 @@ chololithic
 cholones 1
 cholophaein
 coven
-cholophein
+cholophein 1
 cotemporarily
 chervils 1
 castane
