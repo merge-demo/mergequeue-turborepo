@@ -7902,7 +7902,7 @@ diminuting
 degringolade
 dewlapped 3
 deuniting 1
-dewless
+dewless 1
 daggled
 dewlike 1
 deeps
