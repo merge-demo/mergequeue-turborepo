@@ -12502,7 +12502,7 @@ erythrophage
 envisages
 epicentral 1
 embosture 1
-executrixship
+executrixship 1
 expertize
 exine 1
 exies
