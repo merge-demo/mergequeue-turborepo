@@ -10945,7 +10945,7 @@ esopus 1
 envoy
 eggy
 eupotamic
-encoignure
+encoignure 1
 equivocalness
 echiurid
 echinus 1
