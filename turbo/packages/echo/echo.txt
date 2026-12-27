@@ -12507,7 +12507,7 @@ expertize
 exine 1
 exies
 extraviolet
-entune
+entune 1
 errantia 1
 electicism
 everyway

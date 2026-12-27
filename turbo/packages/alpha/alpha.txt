@@ -3330,7 +3330,7 @@ arrestors 1
 abiogenous
 aerology
 adays 2
-adjustors 1
+adjustors 2
 agrestal
 acecaffine
 agnizing
