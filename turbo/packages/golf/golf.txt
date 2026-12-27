@@ -8158,7 +8158,7 @@ gazingstock 1
 galeodes
 grapery
 goaded
-gied 1
+gied 2
 grim 1
 gem
 grapes
