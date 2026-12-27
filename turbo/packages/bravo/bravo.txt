@@ -17536,7 +17536,7 @@ burdensome
 beslushed 2
 birettas
 bromidrosis
-burlesque
+burlesque 1
 burdigalian
 basipoditic
 blowpoint
