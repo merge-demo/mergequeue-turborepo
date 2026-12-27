@@ -9455,7 +9455,7 @@ glycose
 gladiate 1
 glossy 1
 ganser 2
-gleeishly 2
+gleeishly 3
 gauffering
 geometrician
 grilled
