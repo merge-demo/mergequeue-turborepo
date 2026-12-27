@@ -8813,7 +8813,7 @@ bulginess
 basilics 2
 binaural
 blow 1
-binbashi
+binbashi 1
 blandly
 birotatory
 bobbysoxers
