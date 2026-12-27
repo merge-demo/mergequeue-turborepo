@@ -5326,7 +5326,7 @@ foolhardier
 frower
 frock 1
 featherweight
-flayflint
+flayflint 1
 fleabag
 fusillade 3
 faintheart
