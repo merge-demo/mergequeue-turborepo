@@ -9307,7 +9307,7 @@ governability
 groper 1
 griffs
 gruf 1
-graduate
+graduate 1
 galleasses
 goliad 2
 gunnysacks 1
