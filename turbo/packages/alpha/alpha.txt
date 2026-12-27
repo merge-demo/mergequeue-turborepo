@@ -1299,7 +1299,7 @@ adephagia
 argentinize
 autodrainage
 acates 1
-acatholic
+acatholic 1
 aromatic
 aggregant
 acaudate
