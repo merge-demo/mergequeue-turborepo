@@ -3178,7 +3178,7 @@ dolichocnemic
 drunkards
 dictyosiphonaceous
 demoniac
-defenceable
+defenceable 1
 dekle 1
 doftberry
 defencive
