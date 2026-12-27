@@ -26279,7 +26279,7 @@ costipulator
 costispinal
 cylindromata 1
 costiveness 1
-changeableness
+changeableness 1
 calliper
 costlessness
 charivari
