@@ -2851,7 +2851,7 @@ gaberdine
 geog 1
 guildship 1
 gratifier 1
-guser
+guser 1
 gullish 1
 gygis
 genuflects
