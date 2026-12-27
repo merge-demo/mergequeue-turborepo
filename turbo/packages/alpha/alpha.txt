@@ -11974,7 +11974,7 @@ anew
 amenism
 aricin
 anapaite
-arterious
+arterious 1
 acquiesence
 arboreta
 athetoids
