@@ -20764,7 +20764,7 @@ artilleries
 avodire
 achillein
 apprehensiveness
-aruac 1
+aruac 2
 aplodontia
 amphicrania
 austenitic
