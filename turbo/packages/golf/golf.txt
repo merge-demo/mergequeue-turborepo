@@ -279,7 +279,7 @@ grenada 2
 gnomon
 glauconiferous
 glomeroporphyritic
-groser
+groser 1
 gigavolt 1
 gummata
 galiongee 1
