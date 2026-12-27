@@ -9241,7 +9241,7 @@ giltcup
 grapnels 1
 grockle
 goidel
-gemauve
+gemauve 1
 granitoid 2
 groenendael
 gecko

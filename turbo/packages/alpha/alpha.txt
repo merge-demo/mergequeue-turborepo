@@ -17230,7 +17230,7 @@ apopenptic
 accendibility
 anteroom 2
 apophatic
-akhrot
+akhrot 1
 anticrepuscule 1
 admonitively
 aseismicity
