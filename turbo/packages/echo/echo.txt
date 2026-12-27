@@ -9663,7 +9663,7 @@ equaling 2
 editchar
 espino 2
 erythroplastid 1
-esplanade
+esplanade 1
 enhancements
 emmetropic
 elkhounds
