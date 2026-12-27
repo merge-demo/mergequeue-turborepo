@@ -10701,7 +10701,7 @@ felsophyre
 fivepenny
 fairstead 1
 fruitstalk 2
-fg 1
+fg 2
 frecked 1
 foreset
 foresheets
