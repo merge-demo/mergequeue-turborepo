@@ -5687,7 +5687,7 @@ guanyl
 grieshuckle
 gyrolite 3
 gurus
-geologize
+geologize 1
 gammons 1
 goldsmithery
 glockenspiel 2
