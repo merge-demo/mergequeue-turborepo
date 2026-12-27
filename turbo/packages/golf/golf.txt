@@ -8180,7 +8180,7 @@ gigabit
 gujar 2
 gelatinise
 geometricize 1
-grandfatherless
+grandfatherless 1
 gestative 1
 gooseneck
 govern 1
