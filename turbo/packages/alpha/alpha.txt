@@ -1826,7 +1826,7 @@ aceraceous
 acerae 1
 arcual
 angling
-acerate
+acerate 1
 acerated
 acceptancies 1
 aciculas
