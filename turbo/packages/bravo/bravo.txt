@@ -15320,7 +15320,7 @@ bosk
 belles
 bastian
 bridewell 2
-blister
+blister 1
 birdwitted
 bridewort 1
 bridge
