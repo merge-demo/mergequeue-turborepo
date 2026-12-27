@@ -1678,7 +1678,7 @@ debonnaire
 dismissive 1
 dears
 dottard 1
-dipleiodoscope
+dipleiodoscope 1
 dupability
 disadvantage
 dignity
