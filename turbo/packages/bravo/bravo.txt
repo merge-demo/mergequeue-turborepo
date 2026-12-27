@@ -18317,7 +18317,7 @@ buttony
 bluenosed
 brink 1
 buttoning
-banked 1
+banked 2
 beths
 bioelectricities
 blennuria

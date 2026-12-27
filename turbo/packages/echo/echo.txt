@@ -6350,7 +6350,7 @@ espace
 ensheathe
 excitomotion
 eburna
-escribed
+escribed 1
 ensheathing
 eruditely 1
 endoangiitis
