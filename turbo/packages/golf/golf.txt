@@ -9396,7 +9396,7 @@ gabionage
 ghastliest
 groupies 1
 ghastfully
-geminally
+geminally 1
 gitksan
 goldtit
 ghi 1
