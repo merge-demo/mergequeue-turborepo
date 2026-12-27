@@ -2770,7 +2770,7 @@ glottochronological 1
 gristly 1
 generalidad
 gangwayed 2
-governably 1
+governably 2
 glassie
 gelee
 guttling 1

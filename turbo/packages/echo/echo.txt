@@ -8636,7 +8636,7 @@ equilibriums
 etherialization 1
 equivocates
 eunomia
-espantoon
+espantoon 1
 exship
 enchasten
 erythrogonium 1
