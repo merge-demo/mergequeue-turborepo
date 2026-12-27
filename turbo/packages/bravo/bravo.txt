@@ -13044,7 +13044,7 @@ biggin
 borborygmus 1
 bettongia
 bacteriolysis 1
-bagataway 2
+bagataway 3
 bonded
 berger 2
 bordeaux 2
