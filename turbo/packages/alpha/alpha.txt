@@ -10032,7 +10032,7 @@ albinuria 1
 amberoid 1
 ambers
 arthropodous
-acinotubular
+acinotubular 1
 aphidians 1
 acrodonts
 ambicoloration
