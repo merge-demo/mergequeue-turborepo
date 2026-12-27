@@ -8984,7 +8984,7 @@ fared 1
 faultful
 fowlings
 fluvious
-fountained
+fountained 1
 flashguns 1
 flies 1
 fundiform

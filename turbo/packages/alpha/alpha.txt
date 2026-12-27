@@ -16982,7 +16982,7 @@ ascidicolous
 alphabetization
 aventail
 aliened
-avascular
+avascular 1
 annoyously
 adorned
 americanizer 1
