@@ -4663,7 +4663,7 @@ euphoniad
 embezzled
 electrophonically
 encyclics
-extroversive
+extroversive 1
 eucrites 1
 elbowing 1
 eyeopener
