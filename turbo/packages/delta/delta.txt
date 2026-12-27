@@ -2768,7 +2768,7 @@ duodecahedral
 drypoints 1
 drivellingly
 dari
-decresc 2
+decresc 3
 desalination
 delphinus 1
 duodecahedron
