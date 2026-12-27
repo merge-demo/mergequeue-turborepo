@@ -4856,7 +4856,7 @@ banners
 beshrouded 1
 bedstraw
 bedstraws
-bedstring
+bedstring 1
 boundedly
 bigamists
 beautiless
