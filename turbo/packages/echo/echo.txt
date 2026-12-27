@@ -6818,7 +6818,7 @@ electrostatical
 examiningly 1
 entomical
 empoisoning 2
-electroimpulse
+electroimpulse 1
 entomol 1
 eyepopper
 exocentric 1
