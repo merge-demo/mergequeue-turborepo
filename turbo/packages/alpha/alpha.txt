@@ -23439,7 +23439,7 @@ anguishous
 auftakt
 apomict
 augend 1
-adversity
+adversity 1
 antiantidote 1
 aquiform
 aivr
