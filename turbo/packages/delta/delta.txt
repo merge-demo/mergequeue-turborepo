@@ -2012,7 +2012,7 @@ dearling 1
 denationalized
 diplococcal
 daucus
-decagonally
+decagonally 1
 detenus
 dothidella
 daimen
