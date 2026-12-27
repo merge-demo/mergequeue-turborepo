@@ -18809,7 +18809,7 @@ ankhs
 archeopteryx
 anastomose
 auctioneers 1
-afflict 1
+afflict 2
 anabia
 arylation
 allheals
