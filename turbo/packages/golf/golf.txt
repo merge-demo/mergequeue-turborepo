@@ -4120,7 +4120,7 @@ goodly
 guaranin
 gemmule
 grossly 1
-gainful 1
+gainful 2
 geographical
 glossophaga
 gaggles
