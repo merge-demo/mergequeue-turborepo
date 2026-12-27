@@ -2889,7 +2889,7 @@ geobotanic 1
 grievants
 gustation
 gradualism 2
-gumpheon
+gumpheon 1
 gomlah
 globulite
 glazes 1
