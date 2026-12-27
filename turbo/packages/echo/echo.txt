@@ -10423,7 +10423,7 @@ enstatitite 1
 estruation 1
 etymologization 1
 edentalous 1
-eurypteroid
+eurypteroid 1
 eviscerated
 eloinment
 embryoniferous 2
