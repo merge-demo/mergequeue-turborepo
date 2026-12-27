@@ -12029,7 +12029,7 @@ cooee
 chortosterol
 chaunters 1
 champlev 1
-choruses
+choruses 1
 confected
 chorusing
 chanceries
