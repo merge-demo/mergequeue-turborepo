@@ -6792,7 +6792,7 @@ exostema 1
 elaphine
 enrooted
 euaster
-eelware
+eelware 1
 entoil 1
 epistolographer
 eggler 1
