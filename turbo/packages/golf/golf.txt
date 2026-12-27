@@ -6526,7 +6526,7 @@ gemminess
 ganowanian
 gnatty 1
 grovelingly
-gleditsia
+gleditsia 1
 gandoura 1
 goumier 1
 gastropod 3
