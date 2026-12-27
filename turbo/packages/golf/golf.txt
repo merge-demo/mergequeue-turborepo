@@ -10123,7 +10123,7 @@ grassers
 galavanting 1
 glia
 gipsyhead 1
-guffer 1
+guffer 2
 gamasid
 guggle
 glottologic 2
