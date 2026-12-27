@@ -10950,7 +10950,7 @@ bindable
 bangers
 boxball 1
 barracker
-blooddrops
+blooddrops 1
 buttals
 blasphemy
 bevue
