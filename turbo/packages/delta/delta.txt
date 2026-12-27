@@ -18583,7 +18583,7 @@ duskingtide
 driftfishes 1
 duskishness
 deecodder
-dogtrotting
+dogtrotting 1
 didrachm
 dewool
 duskness 1
