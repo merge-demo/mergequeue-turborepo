@@ -4113,7 +4113,7 @@ fusiladed 1
 fiorite
 flamberg 1
 foreseen
-futuramic
+futuramic 1
 falsehoods 1
 forkiest 1
 faff

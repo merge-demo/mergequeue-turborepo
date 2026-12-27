@@ -5913,7 +5913,7 @@ bellowsful 1
 bargainer
 belligerently 1
 beride
-bellowslike
+bellowslike 1
 bellpull
 belltail 1
 balloons
