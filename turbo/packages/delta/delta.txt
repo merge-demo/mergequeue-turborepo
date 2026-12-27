@@ -12678,7 +12678,7 @@ diffrangibility
 disleaved
 decolorized
 disjointure
-dentalize 1
+dentalize 2
 demiheavenly 1
 dogger 1
 desexualize

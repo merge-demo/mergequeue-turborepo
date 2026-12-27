@@ -10832,7 +10832,7 @@ amlikar
 amlong
 ammelide
 apodemal
-arenaria 1
+arenaria 2
 apothecary 2
 adductor
 ammeters 1
