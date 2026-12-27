@@ -10355,7 +10355,7 @@ dagga
 dioxan
 drabbing 2
 dfault
-deejays
+deejays 1
 dioxane
 dioxanes
 demonises

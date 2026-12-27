@@ -15055,7 +15055,7 @@ auklets
 antihistamines 1
 alicoche
 aegir
-antidynastic
+antidynastic 1
 antidiphtheria
 abrocome 1
 anapsida
