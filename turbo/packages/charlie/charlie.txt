@@ -26668,7 +26668,7 @@ counteracter 1
 costrels
 chessart
 compilation
-counteraction
+counteraction 1
 counterpace
 calcaneotibial
 calamumi

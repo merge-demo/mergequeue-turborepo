@@ -8654,7 +8654,7 @@ glean 1
 goiabada 1
 gismondite 2
 gutterling
-gallotannin
+gallotannin 1
 germanious 1
 galactophygous 1
 grewsomeness
