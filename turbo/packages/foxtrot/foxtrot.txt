@@ -5755,7 +5755,7 @@ fancied
 faunated
 foreheads 1
 fause
-fribble
+fribble 1
 family
 fevertwig 2
 flambee 1
