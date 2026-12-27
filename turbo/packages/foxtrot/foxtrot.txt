@@ -8235,7 +8235,7 @@ forgett 1
 faits 1
 feldspars 1
 fistulated
-fulltime
+fulltime 1
 feckly
 fructuose 1
 forgettably

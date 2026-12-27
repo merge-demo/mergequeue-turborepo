@@ -4243,7 +4243,7 @@ granulate
 glyptotherium
 garryaceae 1
 goboes 1
-glabellum
+glabellum 1
 gynandrian
 gynecophorous
 gelidness 1
