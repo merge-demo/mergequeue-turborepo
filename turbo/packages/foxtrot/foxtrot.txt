@@ -6627,7 +6627,7 @@ faence
 fofarraw 1
 fortifier
 faqirs 1
-feted
+feted 1
 flyblow
 flores
 fogdogs 3
