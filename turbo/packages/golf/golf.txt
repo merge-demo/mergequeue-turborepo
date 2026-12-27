@@ -5928,7 +5928,7 @@ garreted 1
 gimmicked 2
 gurneys
 gresil
-glutaminic
+glutaminic 1
 galliambus
 gome
 greaten
