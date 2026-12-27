@@ -13741,7 +13741,7 @@ elfhood
 euphemised 2
 emblazoning
 extersive
-exerting
+exerting 1
 enemata
 epitrochoidal 1
 ectosphere 2
