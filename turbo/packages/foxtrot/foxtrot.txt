@@ -5696,7 +5696,7 @@ flurry
 freshness
 ferrary 2
 fetor 1
-feculent
+feculent 1
 frae
 ferulas 1
 frontis
