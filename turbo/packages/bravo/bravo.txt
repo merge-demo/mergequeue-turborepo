@@ -860,7 +860,7 @@ bonelike
 bedene 1
 bouleversement
 bergsonism
-becomingly
+becomingly 1
 boltholes
 baft 1
 bigate
