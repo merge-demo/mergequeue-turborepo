@@ -3292,7 +3292,7 @@ disregards
 definitions
 dormant
 dilatant
-deliriate
+deliriate 1
 diastem
 demitting 2
 disherit
