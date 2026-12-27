@@ -24944,7 +24944,7 @@ czaristic
 coraveca
 corbe
 corbeau
-challahs
+challahs 1
 cholagogue
 corbelled
 corbet
