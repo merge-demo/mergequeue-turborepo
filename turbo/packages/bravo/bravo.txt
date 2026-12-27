@@ -1100,7 +1100,7 @@ becense
 berkeleian
 bepraisement
 boogymen
-biogenic
+biogenic 1
 bedizenment
 baioc 1
 begattal 1
