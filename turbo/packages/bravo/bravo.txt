@@ -7563,7 +7563,7 @@ barleducs 1
 blemishment
 burses 1
 bonneted
-beverse
+beverse 1
 barbets
 bluebirds
 blastocolla
