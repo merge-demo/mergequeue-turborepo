@@ -13964,7 +13964,7 @@ dourade
 dogwatch
 diaetetae
 dystocial
-diminuted
+diminuted 1
 doolee
 diagenesis 1
 discrepance
