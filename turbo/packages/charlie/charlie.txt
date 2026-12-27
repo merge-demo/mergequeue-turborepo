@@ -13482,7 +13482,7 @@ cylindroid
 ceratites 1
 caudillos
 cylindromatous
-crosswords
+crosswords 1
 cylindrometric
 carceration
 confineable

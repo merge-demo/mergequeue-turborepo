@@ -16638,7 +16638,7 @@ breathier 1
 becrampon 1
 bowmaker 1
 blackarm 1
-beanpole 1
+beanpole 2
 bejewelled 1
 bromeliaceous 1
 brawls
