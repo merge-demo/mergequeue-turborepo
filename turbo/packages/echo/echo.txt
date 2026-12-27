@@ -8676,7 +8676,7 @@ earth
 epiglottides 1
 emendations
 equipoise 1
-endophyllous
+endophyllous 1
 erotical 1
 euphemizing 1
 epilepsy
