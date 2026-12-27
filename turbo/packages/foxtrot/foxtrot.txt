@@ -5817,7 +5817,7 @@ firepower
 fermate
 fierasfer 1
 fodders
-feelingful
+feelingful 1
 flounders
 flotas 2
 floatier
