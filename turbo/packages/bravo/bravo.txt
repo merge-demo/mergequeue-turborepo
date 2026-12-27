@@ -17814,7 +17814,7 @@ bronchoplegia
 begani 1
 bivocal
 bursarial
-butlerage
+butlerage 1
 blypes
 bursaries
 bursars
