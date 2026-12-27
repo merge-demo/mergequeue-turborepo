@@ -9826,7 +9826,7 @@ guajillo
 gallicism
 gongoresque 1
 gips
-grousy
+grousy 1
 guajiras
 guama 1
 garcinia 3
