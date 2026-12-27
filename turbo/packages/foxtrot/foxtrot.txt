@@ -10342,7 +10342,7 @@ floodlighted 2
 fluoridized
 formful
 faceman 1
-fortiori 1
+fortiori 2
 flexible
 feezing
 federalese 2
