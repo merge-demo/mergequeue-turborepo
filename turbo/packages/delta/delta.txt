@@ -5837,7 +5837,7 @@ depressibilities
 deozonization
 dewy
 denuders
-desecrator 1
+desecrator 2
 decompression 1
 dollmaking
 demagnetizer
