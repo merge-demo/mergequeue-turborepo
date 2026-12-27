@@ -4268,7 +4268,7 @@ comfiest
 carets
 careworn 2
 concorporation
-carex
+carex 1
 cottages
 carfare
 carfloat
