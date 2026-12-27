@@ -26850,7 +26850,7 @@ chilopod
 counterfeits
 counterfessed
 chymotrypsinogen
-counterfire
+counterfire 1
 counterflange
 cruzados
 counterfleury 1
