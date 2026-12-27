@@ -1931,7 +1931,7 @@ acetylizable
 aversive 1
 anamirtin 1
 acetylization
-ammonization
+ammonization 1
 airflows
 aviso 1
 acetylizer

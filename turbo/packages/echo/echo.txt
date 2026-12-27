@@ -6052,7 +6052,7 @@ enlargeable
 eigenvectors 1
 elderbrotherish 2
 echinorhinus 2
-eoanthropus
+eoanthropus 1
 enlargeableness
 enlarged
 eupepsias
