@@ -1086,7 +1086,7 @@ federates 1
 farrel 1
 figuresome
 ferrumination
-faculae
+faculae 1
 fontinalaceous
 fam
 foolhardily 1
