@@ -8703,7 +8703,7 @@ faussebraie
 featheriest
 fortunes
 faintise
-frankfort
+frankfort 1
 forbiddable 1
 flogged
 followership
