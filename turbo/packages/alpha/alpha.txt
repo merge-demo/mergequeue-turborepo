@@ -20743,7 +20743,7 @@ augmenting
 acquitment 2
 autoplagiarism
 artifactitious
-aniseroot
+aniseroot 1
 altitonant 2
 artifactually
 ascents 1
