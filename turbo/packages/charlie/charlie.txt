@@ -18382,7 +18382,7 @@ compactedness
 cognition
 conclude 1
 canmaking
-componentry
+componentry 1
 cognitional
 cognitive
 cognitively 1
