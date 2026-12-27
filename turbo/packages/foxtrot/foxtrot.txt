@@ -9307,7 +9307,7 @@ fatuitousness
 frankalmoign
 filibustrous
 fellowly 1
-futurize
+futurize 1
 fluoresces 1
 frankenstein
 franker
