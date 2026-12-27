@@ -9499,7 +9499,7 @@ flask 1
 foveate 2
 fishmeals
 fermenter 1
-freckle 1
+freckle 2
 furnace
 fieldmouse
 fruitfullness
