@@ -1249,7 +1249,7 @@ fassalite
 fastbacks
 frigor
 foreadvise
-flatdom
+flatdom 1
 faradism
 featherfoil
 futteret
