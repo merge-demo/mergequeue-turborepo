@@ -9389,7 +9389,7 @@ gunneraceae 1
 grating 2
 gamble
 gingivoglossitis 1
-gramps
+gramps 1
 gingerliness
 glycollide
 gabionage
