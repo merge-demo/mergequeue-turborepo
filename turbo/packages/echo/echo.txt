@@ -3102,7 +3102,7 @@ encrease 1
 extraparietal
 elm
 embarrassment
-enrobers
+enrobers 1
 epistolographist
 edgewise
 engrossers
