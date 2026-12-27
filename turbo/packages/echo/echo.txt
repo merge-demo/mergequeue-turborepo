@@ -9519,7 +9519,7 @@ escrow
 escrowing 2
 esculents
 ethnog
-esculin
+esculin 1
 expansively 1
 essences
 eugenesis 1

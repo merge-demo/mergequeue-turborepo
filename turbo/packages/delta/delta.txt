@@ -14689,7 +14689,7 @@ djuka
 diaskeuast
 dk
 dkg 1
-dkl
+dkl 1
 deadener
 decasemic
 deviative
