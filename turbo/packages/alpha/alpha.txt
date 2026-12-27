@@ -18744,7 +18744,7 @@ abreuvoir
 archdefender
 agenesia
 archdetective
-amputee
+amputee 1
 apurpose
 ammonobasic
 archdivine

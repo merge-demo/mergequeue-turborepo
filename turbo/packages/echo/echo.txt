@@ -7718,7 +7718,7 @@ eyedrop 1
 equalable 2
 epidermic 1
 epidermical
-enteroplasty
+enteroplasty 1
 erechtheus 1
 electropolish
 eonisms 1
