@@ -6159,7 +6159,7 @@ chancier
 calycule
 convictive
 chlorophyl 1
-crusta
+crusta 1
 casehardened
 catzerie
 caubeen

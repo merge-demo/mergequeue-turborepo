@@ -6112,7 +6112,7 @@ footblower
 fallibilism
 flouted 1
 fumarole
-fulminations
+fulminations 1
 fretish 1
 frondigerous 1
 frustration
