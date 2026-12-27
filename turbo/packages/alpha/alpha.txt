@@ -15222,7 +15222,7 @@ antiflatulent 1
 antiflux
 anticlergy 1
 antiforeignism
-atole
+atole 1
 afrown
 autometamorphosis
 antiformin
