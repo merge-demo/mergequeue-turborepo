@@ -858,7 +858,7 @@ amplectant
 accurse
 absconsa
 abscound 1
-aphakia
+aphakia 1
 arbitrarily 1
 aftercoming
 absee
