@@ -4685,7 +4685,7 @@ grandiflora
 gudemother 2
 gainstand 1
 garua
-greenbottle 1
+greenbottle 2
 galactite 1
 glick
 genethliatic
