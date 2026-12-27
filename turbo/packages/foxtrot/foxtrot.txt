@@ -4804,7 +4804,7 @@ findon 1
 falsen 1
 forties 1
 footbath
-frostbiter
+frostbiter 1
 foggy
 fibrinuria
 fumish 2
