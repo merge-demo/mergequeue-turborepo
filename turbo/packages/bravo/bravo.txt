@@ -773,7 +773,7 @@ bandsawing
 badges
 badging 1
 buddhism
-banksman
+banksman 1
 begabled 1
 bifrost
 badiaga
