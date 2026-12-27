@@ -13754,7 +13754,7 @@ enantiopathic
 euphorbia
 ententophil
 ectoenzym
-ergal
+ergal 1
 enzyme
 extinguisher 3
 entoptically
