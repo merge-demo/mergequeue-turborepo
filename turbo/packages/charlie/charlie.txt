@@ -7845,7 +7845,7 @@ clinician
 cession
 clapotis 1
 cessionaire 1
-castaway
+castaway 1
 cessor
 cesspit 1
 cesspits
