@@ -9729,7 +9729,7 @@ fraicheur
 folklorists
 frenzy 3
 foredays
-fabrics 1
+fabrics 2
 figurability
 fridges 1
 frequenters 1

@@ -2727,7 +2727,7 @@ dolichocephalous
 decorticosis 1
 doddle
 disoperation
-decortization 1
+decortization 2
 decorum
 dactylorhiza
 diamber
