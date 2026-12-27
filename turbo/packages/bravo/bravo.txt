@@ -5890,7 +5890,7 @@ bengaline
 bellyful
 boor
 beadier
-barbermonger 1
+barbermonger 2
 blacklisted
 boozily
 bellyland
