@@ -27434,7 +27434,7 @@ chlorosulphonic
 curupira 1
 cousinries
 chert
-cousinship
+cousinship 1
 centricalness
 choledochoduodenostomy
 crank 1

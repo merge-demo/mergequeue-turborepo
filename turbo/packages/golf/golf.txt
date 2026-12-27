@@ -379,7 +379,7 @@ graphium
 gangrenous
 gunsmith
 goniometrical 1
-guyer
+guyer 1
 galactosis
 grimsire
 galactotrophy 2
