@@ -670,7 +670,7 @@ ephraimitic
 epilogate 2
 embowment 1
 entourage
-eubasidii
+eubasidii 1
 elmiest
 enhance 1
 envier
