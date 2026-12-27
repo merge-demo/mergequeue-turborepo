@@ -4949,7 +4949,7 @@ dramaturgical 1
 dename
 denaries
 denarinarii 1
-deluder
+deluder 1
 dropshots 1
 denaro
 dawdy
