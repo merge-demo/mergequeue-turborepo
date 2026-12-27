@@ -4252,7 +4252,7 @@ elegancy
 eumeristic 2
 expolish
 expendible
-endoglobular
+endoglobular 1
 expressways 1
 equidiagonal
 escutcheons
