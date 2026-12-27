@@ -7702,7 +7702,7 @@ cerotin 1
 chorogi
 cerotypes
 confirmedly 1
-cerous
+cerous 1
 cerrial
 cecidology
 certain
