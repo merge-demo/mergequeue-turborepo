@@ -2065,7 +2065,7 @@ dendrography
 demonologies
 digressingly 1
 decaliters
-dichopodial
+dichopodial 1
 decalitre
 dunlop 1
 dinornithid
