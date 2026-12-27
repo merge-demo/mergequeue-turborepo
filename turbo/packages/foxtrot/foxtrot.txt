@@ -8147,7 +8147,7 @@ fruitfullest 1
 fishpond 1
 forgrown 1
 ferula
-fantastry
+fantastry 1
 feverberries 1
 frouze
 formicinae 1
