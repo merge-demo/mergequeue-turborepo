@@ -1159,7 +1159,7 @@ entrochite 1
 edplot
 emplore
 eosinophilic 1
-edrioasteroidea
+edrioasteroidea 1
 epipany
 electrotyped
 erthling 1

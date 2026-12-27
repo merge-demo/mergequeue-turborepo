@@ -9495,7 +9495,7 @@ grouser
 gorgeted 2
 gyred
 grimp 1
-giftbook
+giftbook 1
 gymnosporous
 granting
 guiltiness 1
