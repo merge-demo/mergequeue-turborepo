@@ -3655,7 +3655,7 @@ garrisonism
 gallinae 1
 gnathite 1
 goalmouth
-geophagia 1
+geophagia 2
 gherkins
 gyrencephalic
 ghostier 1
