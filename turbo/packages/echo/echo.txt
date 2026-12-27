@@ -13695,7 +13695,7 @@ extratheistic 1
 equalizes
 externalistic
 euphorbium
-externalities
+externalities 1
 externalization 1
 eupractic
 ecumenicity
