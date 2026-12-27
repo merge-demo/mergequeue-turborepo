@@ -524,7 +524,7 @@ fermentive
 fusarole
 forgivableness
 forepaled
-fetterless
+fetterless 1
 frontbencher
 fustigating 1
 falcon 1

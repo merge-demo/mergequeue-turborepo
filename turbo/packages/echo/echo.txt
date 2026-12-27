@@ -427,7 +427,7 @@ extravagate
 ernest
 ecballium
 expugnable 1
-ecbole
+ecbole 1
 explained
 ellipsone
 enemyship
