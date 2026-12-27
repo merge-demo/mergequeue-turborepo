@@ -863,7 +863,7 @@ eigenfunction 1
 erythrocytolysin 2
 electrocution
 endophyte 1
-entailed
+entailed 1
 ectomorph
 exemptionist
 euxanthic 3
