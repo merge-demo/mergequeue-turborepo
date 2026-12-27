@@ -18792,7 +18792,7 @@ commend
 contemplated
 colessor
 colessors
-compliers
+compliers 1
 colet
 cobego
 coleur 1
