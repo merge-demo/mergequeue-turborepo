@@ -9141,7 +9141,7 @@ grypotherium
 gooral
 gliss 1
 greenstick
-glavering
+glavering 1
 glaucomas 1
 gastrodiaphanoscopy
 gradine 2
