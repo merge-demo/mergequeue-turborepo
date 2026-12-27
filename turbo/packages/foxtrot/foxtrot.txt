@@ -5106,7 +5106,7 @@ forbidding 1
 forthy 1
 fireweed 1
 fishiest
-fainness
+fainness 1
 flashgun 1
 fifteenth 1
 factitive
