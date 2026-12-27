@@ -3579,7 +3579,7 @@ ectoglia 1
 encyclical
 electrometallurgist
 embosoming 1
-euchlaena
+euchlaena 1
 emancipative
 encraal
 embossed
