@@ -450,7 +450,7 @@ daysmen
 disthrall
 daswen
 disdainful
-daytimes 2
+daytimes 3
 disburthen
 disaccharide
 daywrit
