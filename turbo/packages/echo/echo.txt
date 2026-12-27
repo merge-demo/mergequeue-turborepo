@@ -2783,7 +2783,7 @@ epimerize
 estrangements
 elementalize
 ephori 2
-elementaloid 1
+elementaloid 2
 essang
 encoronate
 eluded

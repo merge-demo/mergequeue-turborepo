@@ -11130,7 +11130,7 @@ fundatrices 1
 frizzed
 frostbit
 fearlessness
-fisticuffs 1
+fisticuffs 2
 franca 1
 fetidly
 farads
