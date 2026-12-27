@@ -17743,7 +17743,7 @@ ambilaterality
 ambosexous
 archdespot 2
 applications
-anecdotalist
+anecdotalist 1
 appositely 1
 applicative
 ammunition
