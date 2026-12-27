@@ -3537,7 +3537,7 @@ fetchers
 flaggelating
 filaments
 fistule
-flexibility 2
+flexibility 3
 formularise 1
 fabaceae
 filarian

@@ -4692,7 +4692,7 @@ compatibles
 croc
 cyathi
 costalgia 1
-chapmen
+chapmen 1
 chugalugging
 carpetbaggism
 commuter 1
