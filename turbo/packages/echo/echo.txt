@@ -4342,7 +4342,7 @@ endoute 1
 economize
 enterointestinal
 exceeders
-exothermous
+exothermous 1
 enamour
 enamouredness
 expostulator
