@@ -2506,7 +2506,7 @@ anadicrotism 2
 apogean
 accuser 1
 attemperance
-alexin
+alexin 1
 alabastrons 1
 amoebicidal
 acolyth
