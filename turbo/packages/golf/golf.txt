@@ -5905,7 +5905,7 @@ gauzier
 grayhair
 gutless
 grayness
-goss
+goss 1
 glumosity
 gondang 2
 gonopodia
