@@ -2602,7 +2602,7 @@ doedicurus
 deforce
 dispose
 decolors
-duopsonies
+duopsonies 1
 daedalean 1
 denunciated
 dogmatism
