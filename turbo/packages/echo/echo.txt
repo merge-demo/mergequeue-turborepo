@@ -389,7 +389,7 @@ exalte
 estrepement
 ensear
 emeries
-egoists
+egoists 1
 eriphyle
 equivocator
 ebonized
