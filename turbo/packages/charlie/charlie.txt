@@ -17228,7 +17228,7 @@ coalify
 caperer
 coalification
 cephalostyle
-clinopinacoidal
+clinopinacoidal 1
 coalifies
 coalifying
 coalite
