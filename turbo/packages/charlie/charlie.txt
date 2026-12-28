@@ -23740,7 +23740,7 @@ cataphoretically
 canulate
 cherogril
 carbonometry
-carburize
+carburize 1
 contrapolarization
 cytopenia
 contrapose
