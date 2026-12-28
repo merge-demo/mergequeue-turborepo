@@ -4188,7 +4188,7 @@ gasteralgia
 garrisoning 1
 gilty
 gluttonise 1
-gynantherous
+gynantherous 1
 gonadectomized
 goliath
 gomavel 2

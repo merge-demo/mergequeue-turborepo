@@ -31099,7 +31099,7 @@ cundeamor
 cundum
 cundums
 cundurango
-cuneal
+cuneal 1
 cuneately
 cuneatic
 cuneiform
