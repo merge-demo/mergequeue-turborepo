@@ -7363,7 +7363,7 @@ detonize
 diverse 1
 detour
 duncifying 1
-dezinc
+dezinc 1
 detectability
 detouring 1
 deliriums
