@@ -9532,7 +9532,7 @@ ellops
 enantiotropy
 esemplasy 1
 extremities
-educationese 1
+educationese 2
 ea 2
 earthworm
 enteradenology 1
