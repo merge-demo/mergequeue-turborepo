@@ -6803,7 +6803,7 @@ berrichonne 1
 bandleader
 bosquet
 bridgebuilding 1
-berrier
+berrier 1
 berries
 bitterbur
 beaut

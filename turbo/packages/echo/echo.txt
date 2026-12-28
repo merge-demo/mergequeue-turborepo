@@ -12665,7 +12665,7 @@ enterogram
 effusion
 exognathite 1
 expunges
-exornate
+exornate 1
 elixed 2
 exogenetic 1
 enkolpion
