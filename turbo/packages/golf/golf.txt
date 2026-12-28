@@ -3514,7 +3514,7 @@ goth
 gangues 2
 garmentworker
 ganglions 1
-gymnorhina 1
+gymnorhina 2
 geomagnetist 2
 grugru 1
 grinded
