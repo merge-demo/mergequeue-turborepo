@@ -11507,7 +11507,7 @@ bedmates
 bluetop
 berths 1
 berascaled
-burgware
+burgware 1
 bravos
 bundlers 1
 bandsmen
