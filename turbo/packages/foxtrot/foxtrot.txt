@@ -2021,7 +2021,7 @@ forbit 1
 fieldwards
 fathomage
 fradicin
-frogger
+frogger 1
 fantasticly
 faineant 1
 feigners
