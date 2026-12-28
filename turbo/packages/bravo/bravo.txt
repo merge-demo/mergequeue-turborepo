@@ -5390,7 +5390,7 @@ buyable
 bromobenzene
 barodynamic 1
 barbarisation 2
-burly 1
+burly 2
 broomshank
 birne 1
 begrett
