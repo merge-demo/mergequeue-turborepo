@@ -6184,7 +6184,7 @@ guildic 1
 gamopetalae
 galactophagist
 glucosamine
-goaty
+goaty 1
 glorifies 1
 glissade
 gonfalons
