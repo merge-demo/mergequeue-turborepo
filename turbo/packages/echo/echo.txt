@@ -13679,7 +13679,7 @@ endorsors
 erratum
 epistolizable
 exteriorness
-espec
+espec 1
 emotionlessness
 etiotropic 1
 eurygnathic 2

@@ -9926,7 +9926,7 @@ gingras 2
 gestatorium
 galerite 1
 geogenetic
-ghatwal 2
+ghatwal 3
 glozer 1
 guardianship
 garb
