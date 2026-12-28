@@ -10183,7 +10183,7 @@ chiao 1
 capsicum 1
 chiapanec
 chiapanecan
-chlorochrous
+chlorochrous 1
 compurgatory
 carriwitchet
 carps
