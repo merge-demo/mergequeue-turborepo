@@ -1696,7 +1696,7 @@ calorification
 cardiograph
 calappa
 curelessly
-calorifics
+calorifics 1
 caricography
 ceraunia
 calorifier

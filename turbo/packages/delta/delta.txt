@@ -12976,7 +12976,7 @@ distinctio
 disordinance
 disordinate
 devastator
-dysorexia
+dysorexia 1
 dusack
 disaproned 1
 disorganise
