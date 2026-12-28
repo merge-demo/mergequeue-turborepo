@@ -8268,7 +8268,7 @@ enlaurel 1
 epitheliomatous 1
 epitaphian
 ejection
-expensively
+expensively 1
 ectoplasmic
 ellagate
 exemplification 1
