@@ -372,7 +372,7 @@ grade 1
 gilet
 gildedness
 gley
-graphed
+graphed 1
 glaciologists
 gasogenic 1
 graphium
