@@ -13859,7 +13859,7 @@ begins 1
 bighearted 2
 bagreef 1
 bergsonian 1
-baptizes
+baptizes 1
 belittles
 broadtail
 burkite
