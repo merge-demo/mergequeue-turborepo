@@ -10543,7 +10543,7 @@ aliofar
 amide
 amidide
 adscript
-amidins
+amidins 1
 anneal 1
 arret 1
 amidism
