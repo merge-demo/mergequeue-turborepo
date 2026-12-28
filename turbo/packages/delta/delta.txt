@@ -6946,7 +6946,7 @@ despoiled
 destroyers 1
 despoiler
 docketing
-disabilities
+disabilities 1
 despoilers
 decongest
 decamps
