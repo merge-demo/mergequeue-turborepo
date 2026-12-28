@@ -2651,7 +2651,7 @@ constitutively
 cangler
 coverlids 1
 chonolith
-cangues 1
+cangues 2
 cooptation
 canichanan
 canicola
