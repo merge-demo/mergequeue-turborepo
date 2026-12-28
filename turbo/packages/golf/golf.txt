@@ -9156,7 +9156,7 @@ galvanometer 1
 greenwich 1
 gynarchies
 galvanization
-generalizes
+generalizes 1
 groves
 goffered 2
 giggling
