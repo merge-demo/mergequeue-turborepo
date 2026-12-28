@@ -3584,7 +3584,7 @@ filers 1
 fructification 2
 felinity
 featherback 1
-floorway
+floorway 1
 files 1
 fiddle
 filesniff 1
