@@ -2611,7 +2611,7 @@ dumpcarts
 dinglebird
 demarcators
 dunlin
-decreers
+decreers 1
 decolours
 decommission 1
 decommissioned

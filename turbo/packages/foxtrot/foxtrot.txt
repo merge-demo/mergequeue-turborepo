@@ -10548,7 +10548,7 @@ fatlike
 faciend
 freq
 frowsily 1
-footslogging
+footslogging 1
 fiery
 famishment
 fixable 1
