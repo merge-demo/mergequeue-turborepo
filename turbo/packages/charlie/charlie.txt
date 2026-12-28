@@ -25626,7 +25626,7 @@ creeshy
 coeternity
 cecity
 corpsy
-cleverness
+cleverness 1
 corpsman
 corpulences
 coprah
