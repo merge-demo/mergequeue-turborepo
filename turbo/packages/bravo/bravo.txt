@@ -17807,7 +17807,7 @@ bursae
 bursary 1
 bassine
 bandyman
-backstroked 1
+backstroked 2
 bacterizing
 brave
 bronchoplegia
