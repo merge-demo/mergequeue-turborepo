@@ -12622,7 +12622,7 @@ erasmian
 eagless
 effray
 encirclement 2
-excoriate 1
+excoriate 2
 expostulates
 ecclesiasticalness 1
 exoculation
