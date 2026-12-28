@@ -16799,7 +16799,7 @@ aphorizes 1
 ancienter
 approve
 anlet
-auxiliary
+auxiliary 1
 ambrosiac
 aphra 1
 aphrodesiac
