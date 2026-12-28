@@ -11486,7 +11486,7 @@ formular 1
 fuzzle 1
 foothill
 fisticuffery
-foredescribe 1
+foredescribe 2
 farms 1
 facilities 1
 figural 1
