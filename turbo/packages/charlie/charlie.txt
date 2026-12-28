@@ -20496,7 +20496,7 @@ compartmented 1
 cracinae
 centenionalis 2
 corundum
-composition 1
+composition 2
 chamaeleon
 compartments 1
 chapin
