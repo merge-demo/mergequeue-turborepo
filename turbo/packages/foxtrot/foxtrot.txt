@@ -1771,7 +1771,7 @@ forejudgment 1
 feldspathoidal 1
 forehent
 fashioning
-fusels 1
+fusels 2
 fusobacterium
 fireworms 1
 fedn 2
