@@ -17892,7 +17892,7 @@ apprense
 acetylenic
 archocystosyrinx
 apprenticehood
-arenose
+arenose 1
 athrepsia
 anoxemic
 astipulation
