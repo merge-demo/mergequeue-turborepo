@@ -17770,7 +17770,7 @@ blepharoadenoma
 breedings
 burping
 bacchical
-burps
+burps 1
 burrbark
 bedrolls
 burrers 1
