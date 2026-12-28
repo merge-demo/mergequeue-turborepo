@@ -9851,7 +9851,7 @@ disangularize 1
 dimer 1
 decadency
 deludable
-deboner 1
+deboner 2
 decolonising 1
 daturic 1
 deuteronomist 2
