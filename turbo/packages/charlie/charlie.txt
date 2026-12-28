@@ -8323,7 +8323,7 @@ chalons
 coronograph
 chalot
 chaloupe
-cowpunch
+cowpunch 1
 chaluka 1
 catacrotic 1
 chalumeau

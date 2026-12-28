@@ -2246,7 +2246,7 @@ decemplex
 dissocialize 1
 doused 2
 decemstriate
-dowsers
+dowsers 1
 disceptator
 dithioglycol
 decemuiri
