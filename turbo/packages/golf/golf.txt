@@ -4396,7 +4396,7 @@ giobertite 1
 garnishing 1
 grainsickness
 gosplan
-gallet
+gallet 1
 gonadotropic
 gammelost
 gargoyle

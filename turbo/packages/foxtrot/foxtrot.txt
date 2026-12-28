@@ -8631,7 +8631,7 @@ funariaceous
 flexuous
 floured
 ferroprint
-forth
+forth 1
 federalised
 freesia 2
 flatfooted 1
