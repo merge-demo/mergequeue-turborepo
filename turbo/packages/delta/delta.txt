@@ -15953,7 +15953,7 @@ dauntlessness
 denaturational 2
 desuete 1
 dendrobatinae
-deviant
+deviant 1
 dissonancies
 dotiest
 desponding
