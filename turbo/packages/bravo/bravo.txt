@@ -5221,7 +5221,7 @@ basihyoid 1
 blastodisk
 bypasser
 bachelry
-beleed
+beleed 1
 behoove 1
 besmircher
 blennocele
