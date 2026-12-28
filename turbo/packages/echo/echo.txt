@@ -8171,7 +8171,7 @@ excorticate
 electrolysis
 extracollegiate
 exulting
-entomophthoraceae
+entomophthoraceae 1
 elicited
 eons
 epitendineum
