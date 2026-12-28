@@ -11635,7 +11635,7 @@ friendship
 foliaceous
 fetlow
 frizzled
-fineness 1
+fineness 2
 fructoses
 frized
 feists 1
