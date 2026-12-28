@@ -5621,7 +5621,7 @@ gastrosoph
 glycines
 gatemen
 gant 2
-gothites
+gothites 1
 grizzler
 grenat 1
 gaultheria
