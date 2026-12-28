@@ -14242,7 +14242,7 @@ dynamoelectric 1
 donatism 1
 dangerous
 definement 1
-dur
+dur 1
 diswere
 decurions
 disemploys
