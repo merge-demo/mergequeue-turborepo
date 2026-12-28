@@ -6210,7 +6210,7 @@ farmtown 1
 fizzles
 fluidic
 friendlike 1
-frankeniaceous
+frankeniaceous 1
 fecit 1
 flamefish
 fluidified 3
