@@ -19975,7 +19975,7 @@ aryballos
 azlons
 abdat
 armplate
-agamas
+agamas 1
 angkhak
 aborsement
 afterclap 1
