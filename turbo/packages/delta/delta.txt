@@ -10178,7 +10178,7 @@ dopplerite
 dinitrocellulose
 dink
 distractile
-dinka
+dinka 1
 decatizing
 delitescency 2
 despise
