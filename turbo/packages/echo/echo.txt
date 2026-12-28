@@ -11653,7 +11653,7 @@ eyeball
 erept
 epulones
 exogenism
-electrotactic
+electrotactic 1
 eadish 1
 exaggerate
 electrize 1
