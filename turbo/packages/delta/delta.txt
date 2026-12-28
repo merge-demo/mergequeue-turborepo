@@ -6361,7 +6361,7 @@ derriere
 deprovincialize 1
 dactyli
 duster
-discriminatory
+discriminatory 1
 decree
 drung
 decenter
