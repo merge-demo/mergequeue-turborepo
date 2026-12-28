@@ -10547,7 +10547,7 @@ gambetta
 guayules 2
 grandmaster
 goustie
-gatepost
+gatepost 1
 glyphs 1
 guanays 1
 gunmaking 2
