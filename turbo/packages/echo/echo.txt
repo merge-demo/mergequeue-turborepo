@@ -1216,7 +1216,7 @@ epimeric
 encyclopedically
 eductors 1
 enterodelous
-eardrop
+eardrop 1
 excursionists
 epitrite
 edwardean

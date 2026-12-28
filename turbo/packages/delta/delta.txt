@@ -11079,7 +11079,7 @@ defector
 disarray 1
 dictatorial
 downflow
-disarrays 1
+disarrays 2
 disarranges 2
 do
 discernibility 1
