@@ -16116,7 +16116,7 @@ defectology 2
 dispurse 1
 designators 1
 doulocracy 1
-doum
+doum 1
 didynamy 1
 discrowned
 disharmonise 1
