@@ -6560,7 +6560,7 @@ forestaffs
 flirtier
 forecondemn
 fogey 1
-foulbrood 1
+foulbrood 2
 focalizes
 forwrap
 forgave
