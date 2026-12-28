@@ -5539,7 +5539,7 @@ gownlet
 glottogonist 1
 gervais
 gurges
-garuda
+garuda 1
 gadinic 1
 gametal 2
 ginks 1

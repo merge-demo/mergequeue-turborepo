@@ -6494,7 +6494,7 @@ farfal 1
 formative
 flagrate
 fluttering
-forswears 2
+forswears 3
 feedboard 1
 feminin
 flutterment
