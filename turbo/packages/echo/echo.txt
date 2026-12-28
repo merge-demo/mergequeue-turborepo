@@ -4930,7 +4930,7 @@ ectocoelic
 eyelight
 emporetic 3
 emulsifiers 1
-earnestful
+earnestful 1
 eyries 1
 ephemerally 1
 endearedness
