@@ -10596,7 +10596,7 @@ contract
 conservatoire 1
 cosmopolis 1
 campanology 1
-colleterium
+colleterium 1
 chilomastix
 chylomicron
 chylopericardium
