@@ -6177,7 +6177,7 @@ dermatotropic 2
 decalcifying
 diaphragmatically 1
 desiccator
-dizaine
+dizaine 1
 dermatatrophia
 daphnite 1
 dammer
