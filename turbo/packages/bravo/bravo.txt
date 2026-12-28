@@ -12358,7 +12358,7 @@ bementite
 beeregar 1
 bantered
 bombycine
-bagpiper
+bagpiper 1
 blacky
 bombilla
 bluefins
