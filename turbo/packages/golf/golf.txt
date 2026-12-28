@@ -530,7 +530,7 @@ groutier 1
 gavialis 1
 guzzles 2
 galleins
-gomphocarpus
+gomphocarpus 1
 gnetaceous 1
 galler 1
 glycyrize 1
