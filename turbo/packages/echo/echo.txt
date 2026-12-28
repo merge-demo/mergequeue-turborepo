@@ -12315,7 +12315,7 @@ enhydrous
 etymologicon 1
 equivalencies 1
 exercitation
-elecampane 1
+elecampane 2
 effortless
 equilin 1
 elvanitic
