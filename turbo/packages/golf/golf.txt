@@ -10446,7 +10446,7 @@ gjetost
 gallotannic
 gelatine 2
 gentleheartedly
-gundalow
+gundalow 1
 greetings
 grakle
 gummatous 3
