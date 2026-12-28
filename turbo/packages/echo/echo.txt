@@ -5731,7 +5731,7 @@ embrace 1
 eau 1
 educabilia
 etherolate
-emerald
+emerald 1
 evince 1
 engirdle 1
 ebullient
