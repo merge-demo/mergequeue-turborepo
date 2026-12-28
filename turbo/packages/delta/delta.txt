@@ -139,7 +139,7 @@ dimercurion 1
 deprivations
 depasturable
 drugstore
-doltishly
+doltishly 1
 dareall
 dadoes
 deiparous

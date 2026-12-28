@@ -1419,7 +1419,7 @@ entodermal
 epipodialia
 entoretina
 erythrocytolytic
-espoused
+espoused 1
 expenditure 2
 ethnicon
 exaggeratory
