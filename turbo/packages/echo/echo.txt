@@ -7701,7 +7701,7 @@ emulsified
 elds 1
 exultantly
 ethylating
-euphonising
+euphonising 1
 embreathe
 equidensity
 ephebic
