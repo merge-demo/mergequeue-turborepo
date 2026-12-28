@@ -5945,7 +5945,7 @@ foisons
 fortifiable 1
 fantaisie 1
 fisk 1
-filleter
+filleter 1
 fets
 fanwright 1
 fomites
