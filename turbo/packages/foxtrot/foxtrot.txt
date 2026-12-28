@@ -1868,7 +1868,7 @@ fiances
 flabellation
 frutify 1
 fatuously
-fec 1
+fec 2
 fight 2
 feelingly 1
 fecundate 1
