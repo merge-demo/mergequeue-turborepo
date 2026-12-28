@@ -5425,7 +5425,7 @@ fleecy 2
 flyblown
 forager 1
 fashion
-frolickly 1
+frolickly 2
 forseek
 familist
 fitchery
