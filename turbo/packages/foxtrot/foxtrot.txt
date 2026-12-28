@@ -5065,7 +5065,7 @@ fiord 1
 fessely
 flumps
 flamelet
-fun
+fun 1
 fuligo
 fundless
 fumettes
