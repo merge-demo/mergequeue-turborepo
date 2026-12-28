@@ -3471,7 +3471,7 @@ elaeothesium
 endnote
 enginemen
 excusative 1
-epistemologist
+epistemologist 1
 evinces
 eductive 1
 ethnol
