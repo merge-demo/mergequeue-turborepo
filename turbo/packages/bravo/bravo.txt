@@ -14729,7 +14729,7 @@ blender
 buboed
 bounder
 bridemaiden
-bronzify
+bronzify 1
 bucked 2
 bratticing
 beggarweed 1
