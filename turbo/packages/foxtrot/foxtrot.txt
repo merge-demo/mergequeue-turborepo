@@ -10460,7 +10460,7 @@ frontotemporal 1
 forestian 1
 fluxional
 frontspieces
-fwd
+fwd 1
 fisted
 feeblish 1
 frontstall

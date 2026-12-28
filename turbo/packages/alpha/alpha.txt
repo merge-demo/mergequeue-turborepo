@@ -24671,7 +24671,7 @@ autostylic
 averagely 1
 averageness
 averaging
-ackeys
+ackeys 1
 adenemphractic
 accordant
 averment
