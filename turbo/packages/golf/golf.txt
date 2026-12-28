@@ -2842,7 +2842,7 @@ geogenous
 gater 1
 goutweed
 genua 1
-graafian
+graafian 1
 gruel
 geatas 1
 genioglossus 1
