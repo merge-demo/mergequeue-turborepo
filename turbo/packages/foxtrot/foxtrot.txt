@@ -1250,7 +1250,7 @@ fastbacks
 frigor
 foreadvise
 flatdom
-faradism
+faradism 1
 featherfoil
 futteret
 fama 1
