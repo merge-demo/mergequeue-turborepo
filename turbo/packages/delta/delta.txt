@@ -9533,7 +9533,7 @@ decken
 duellos
 diglots
 differentiation
-disenchantment
+disenchantment 1
 diglottist
 duumvir
 diallists

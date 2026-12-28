@@ -3482,7 +3482,7 @@ cabalistical
 capsizes
 clanger
 capsizing
-capernaitish
+capernaitish 1
 calculatedly
 capsomere 1
 capstans
