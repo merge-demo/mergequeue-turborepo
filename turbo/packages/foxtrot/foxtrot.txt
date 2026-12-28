@@ -3832,7 +3832,7 @@ fineless
 fract
 fiberglas
 formicary
-fiberscope 1
+fiberscope 2
 filiopietistic 1
 forgiveable 1
 fungistat 1
