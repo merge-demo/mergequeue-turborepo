@@ -23062,7 +23062,7 @@ attain
 arkosic
 ataxics
 antiquarians 1
-acholic
+acholic 1
 attainders
 asfast
 attainment

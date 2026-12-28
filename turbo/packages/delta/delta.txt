@@ -12548,7 +12548,7 @@ depend 1
 defies
 divertible 1
 disingenuousness
-doublehung
+doublehung 1
 dicaryophase 1
 djakarta 1
 disinheritable 1
