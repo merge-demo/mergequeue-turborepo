@@ -10328,7 +10328,7 @@ gladiest
 geullah
 gabari
 gravemaster
-geogonical
+geogonical 1
 grammaticism 1
 greenwax 2
 gelatinigerous
