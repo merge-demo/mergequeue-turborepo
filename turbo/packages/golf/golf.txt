@@ -10750,7 +10750,7 @@ gouge 2
 gerodontics
 germinator 1
 grandisonian 1
-gerald 1
+gerald 2
 gut
 grasswards 2
 glycerins 2

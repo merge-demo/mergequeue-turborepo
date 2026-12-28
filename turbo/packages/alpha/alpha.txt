@@ -10492,7 +10492,7 @@ amiability
 amiableness
 antiautolysin
 aswooned
-aspalax
+aspalax 1
 auxosubstance 1
 archeion
 apperceptionist 1
