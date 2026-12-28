@@ -4122,7 +4122,7 @@ gemmule
 grossly 1
 gainful 1
 geographical
-glossophaga
+glossophaga 1
 gaggles
 gainfully
 gauds 1
