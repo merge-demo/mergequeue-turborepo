@@ -679,7 +679,7 @@ egressor
 eclogite
 eclosion 1
 eclosions
-ethel
+ethel 1
 engaging 1
 excursionism 2
 enumerative 3

@@ -27611,7 +27611,7 @@ chionophobia 2
 chuffiest
 camphene
 coecum
-cowardly
+cowardly 1
 choloidinic 1
 culp
 cowardness 1
