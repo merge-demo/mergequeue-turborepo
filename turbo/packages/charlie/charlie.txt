@@ -20636,7 +20636,7 @@ collectarium
 clanjamfrie
 compitalia
 coregonine
-clastic
+clastic 1
 complacence 1
 chlorella
 complacency

@@ -7749,7 +7749,7 @@ feaze 1
 frithbot
 flyblew 1
 flickery 1
-faint
+faint 1
 forgathering
 finning
 fluorescein
