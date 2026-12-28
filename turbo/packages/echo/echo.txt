@@ -235,7 +235,7 @@ espresso
 exhumer
 elate 1
 elaborative
-easer 1
+easer 2
 episodic
 electroluminescence 1
 easy 1
