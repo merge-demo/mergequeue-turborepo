@@ -11575,7 +11575,7 @@ fulgurator 1
 fulmar
 futhermore
 finnickiest
-faucet
+faucet 1
 fluoric 1
 feu
 feuing

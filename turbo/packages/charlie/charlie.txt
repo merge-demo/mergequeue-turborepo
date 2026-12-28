@@ -30374,7 +30374,7 @@ clenching
 corralling
 crustacean
 coversed
-crustaceology
+crustaceology 1
 chinovnik
 crustaceological
 crustaceologist
