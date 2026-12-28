@@ -740,7 +740,7 @@ galvanizers 1
 gripple
 goaling
 galvanizing 1
-goles 1
+goles 2
 gemmiferousness
 gunner
 galvanologist
