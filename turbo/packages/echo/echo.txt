@@ -3996,7 +3996,7 @@ extemporizes
 etrurian
 empyema
 eupatorin
-eyestalks
+eyestalks 1
 empearl
 electroretinography 1
 exultancy
