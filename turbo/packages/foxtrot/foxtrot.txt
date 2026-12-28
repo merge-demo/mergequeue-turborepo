@@ -2525,7 +2525,7 @@ fanam
 feeler
 frugivorous 1
 fibromembranous
-filamentule 1
+filamentule 2
 freet
 freebee
 freeboot
