@@ -3685,7 +3685,7 @@ gnoses
 gerara
 ghostwriter 2
 glarier
-gnatoo
+gnatoo 1
 ghostwriters
 grimm
 gallirallus 1
