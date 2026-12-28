@@ -18864,7 +18864,7 @@ aoristically
 archhypocrisy 1
 archhypocrite
 appointe
-archdeaconess
+archdeaconess 1
 alamire
 alloplasty
 amis
