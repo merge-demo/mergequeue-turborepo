@@ -2257,7 +2257,7 @@ fenchene 1
 favn
 feluccas
 floralize
-fastigated 1
+fastigated 2
 ficoid 1
 facaded 1
 filiety
