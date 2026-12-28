@@ -10948,7 +10948,7 @@ alf
 affronter
 allamoth
 antiphilosophy 1
-amerindic
+amerindic 1
 allegorical
 amniocentesis
 amniochorial
