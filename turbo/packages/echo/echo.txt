@@ -1658,7 +1658,7 @@ exsecting
 enshielding 1
 exanthine
 epilemmal 1
-eidograph
+eidograph 1
 eclogues
 eases
 eligent 2
