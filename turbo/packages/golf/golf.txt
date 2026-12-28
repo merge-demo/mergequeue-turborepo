@@ -5593,7 +5593,7 @@ germanics 1
 gubernacular
 geyserine
 gastralgic 1
-gobbling 1
+gobbling 2
 growsome
 grubbiest 1
 gapy
