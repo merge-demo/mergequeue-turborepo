@@ -18560,7 +18560,7 @@ durrin 1
 dig
 durrs
 durukuli
-disanimated 2
+disanimated 3
 dyslexic
 defortify 2
 decentration
