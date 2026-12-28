@@ -816,7 +816,7 @@ galluptious
 gastrular 2
 grazer
 glaceing 2
-gonia
+gonia 1
 goldbeater
 gambe
 gourmanderie 1
