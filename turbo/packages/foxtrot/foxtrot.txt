@@ -3085,7 +3085,7 @@ fogbank 1
 fairylike
 fountainheads
 fibrocement
-frenzies
+frenzies 1
 fieulamort
 formulas 1
 forhoo

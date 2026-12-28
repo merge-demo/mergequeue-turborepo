@@ -6125,7 +6125,7 @@ embelia
 ereptic
 espringal
 enlodge
-episkotister
+episkotister 1
 estuary
 enforced 3
 epiphanise 1
