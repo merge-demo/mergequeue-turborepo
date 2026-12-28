@@ -1061,7 +1061,7 @@ enshrouded
 edgrow
 equiparate
 enormous
-ead
+ead 1
 ensanguining
 edhs
 esculic
