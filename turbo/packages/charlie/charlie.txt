@@ -7522,7 +7522,7 @@ counterdike 1
 cysticarpium
 centrifugalizing
 carrus
-collative
+collative 1
 changeability 1
 cothy 1
 cervices
