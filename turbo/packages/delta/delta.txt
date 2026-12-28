@@ -3310,7 +3310,7 @@ definitor
 desulphurized 1
 dogmouth
 dentils
-doles
+doles 1
 dictative
 defis
 deflagrable 1
