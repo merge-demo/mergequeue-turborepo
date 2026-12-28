@@ -11059,7 +11059,7 @@ fumuli 1
 fungated
 fascias
 funambulator 1
-feels
+feels 1
 faon
 faunological
 fellatrices

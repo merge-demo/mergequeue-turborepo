@@ -5935,7 +5935,7 @@ balayeuse
 belomancy
 belonephobia 1
 belonger
-bagonet
+bagonet 1
 biased 1
 bronchophonic
 bared
