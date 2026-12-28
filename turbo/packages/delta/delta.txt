@@ -3270,7 +3270,7 @@ defines
 dispensatively
 demount
 deionizes
-donated
+donated 1
 definiens
 diapnoe
 derencephalocele 2

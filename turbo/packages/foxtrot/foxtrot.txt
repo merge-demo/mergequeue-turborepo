@@ -9908,7 +9908,7 @@ fines
 forgemen
 foveae
 fogeater
-fevercup 1
+fevercup 2
 fermentate
 fenestrone 1
 fungistatic
