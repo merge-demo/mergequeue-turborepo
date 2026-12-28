@@ -2042,7 +2042,7 @@ bucksaws
 beamage 1
 bronzer 1
 baptanodon
-benefitted 1
+benefitted 2
 banjorine
 banjuke
 bv
