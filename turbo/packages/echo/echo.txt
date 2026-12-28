@@ -5747,7 +5747,7 @@ eyeglance
 eluent
 extraverted
 extemporised 1
-endofaradism
+endofaradism 1
 enolases 1
 ethicize
 enteroanastomosis 2
