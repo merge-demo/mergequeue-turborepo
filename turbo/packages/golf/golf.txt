@@ -10654,7 +10654,7 @@ gasolines 2
 gametogony 1
 gladius 1
 goatsbane 1
-galp
+galp 1
 gazaboes 1
 glaiketness
 genuflexion

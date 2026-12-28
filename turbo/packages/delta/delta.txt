@@ -18537,7 +18537,7 @@ durians
 differ
 duricrust 1
 duridine 1
-durity
+durity 1
 dekalitre
 durmast 1
 dirging 2
