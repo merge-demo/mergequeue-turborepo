@@ -849,7 +849,7 @@ flummox
 fannia 1
 forbecause
 fanon
-fronted
+fronted 1
 fingermark
 finestill 1
 fluidizing
