@@ -7300,7 +7300,7 @@ extraconstitutional 1
 earwig
 electro 1
 epochism
-escalier
+escalier 1
 exception
 epalpebrate
 eurypylous 1
