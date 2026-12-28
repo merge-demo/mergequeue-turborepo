@@ -15261,7 +15261,7 @@ clamourist
 coadmired
 cellaret 1
 congous
-clamourous
+clamourous 1
 checkrow
 clamoursome
 clamped
