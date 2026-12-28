@@ -5294,7 +5294,7 @@ effector
 endorsees
 extemporize 1
 epicoracoidal
-eustachium
+eustachium 1
 enravishes
 earthliest 1
 externes 1
