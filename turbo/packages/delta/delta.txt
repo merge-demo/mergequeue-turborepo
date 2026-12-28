@@ -11443,7 +11443,7 @@ dilatingly
 demythologising 1
 deigned
 discography
-digredience
+digredience 1
 dekaliter 2
 dishier
 diplodia

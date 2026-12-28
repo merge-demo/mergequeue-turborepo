@@ -3920,7 +3920,7 @@ basifacial
 bawra
 bawsint
 brutalness 1
-bawsunt
+bawsunt 1
 blamelessness
 beechnuts
 bhil
