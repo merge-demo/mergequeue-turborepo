@@ -10585,7 +10585,7 @@ euclidian 2
 epicoeliac 1
 exhalant
 eucone
-electrotechnic
+electrotechnic 1
 ecstasis
 expensing
 englobing 1
