@@ -232,7 +232,7 @@ gags 1
 gonoecium
 greatens
 gradefinder
-gratiano
+gratiano 1
 gaiassa
 gelasimus
 guidman 1
