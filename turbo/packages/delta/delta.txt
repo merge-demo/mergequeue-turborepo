@@ -699,7 +699,7 @@ dylan
 dibromid
 dashing 2
 delinquently
-dyscrasic
+dyscrasic 1
 dusio
 drynesses
 danaine 1
