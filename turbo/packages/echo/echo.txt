@@ -11671,7 +11671,7 @@ erythrogenic
 estragons
 ecphasis 1
 edulcorative
-exaggeratively
+exaggeratively 1
 exagitate
 effluence 1
 electromer 1
