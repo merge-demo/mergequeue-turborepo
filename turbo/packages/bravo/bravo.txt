@@ -6088,7 +6088,7 @@ bemuddles
 bemuddling 1
 bemurmur
 bondwoman 1
-butyral
+butyral 1
 botaniser
 bemurmure
 bemurmuring
