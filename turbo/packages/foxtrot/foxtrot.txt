@@ -1368,7 +1368,7 @@ fidac 3
 flaggish
 fanning
 fatigue 1
-fossicks
+fossicks 1
 fatiguesome 1
 frownless
 fishbones 1
