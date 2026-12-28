@@ -2526,7 +2526,7 @@ beet
 bargellos
 beswinge
 begroans
-barger 1
+barger 2
 bardash
 bractea
 borscht 1
