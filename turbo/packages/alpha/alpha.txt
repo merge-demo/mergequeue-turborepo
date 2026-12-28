@@ -12115,7 +12115,7 @@ amblyopsis 1
 autostability
 aerogen
 anhalamine 1
-airspeed
+airspeed 1
 anastasimon 1
 anastasius 1
 architeuthis

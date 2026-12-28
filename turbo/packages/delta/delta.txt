@@ -10312,7 +10312,7 @@ dioptric
 disslander 1
 dioptrical
 diorama 1
-daroo 1
+daroo 2
 denticulate
 douziemes
 diophantine
