@@ -11720,7 +11720,7 @@ bindles
 bacteriotrypsin 1
 beerbelly 2
 bobbejaan 1
-bungstarter
+bungstarter 1
 bucket
 bayogoula
 bobbers 1

@@ -7275,7 +7275,7 @@ flushermen 1
 fumitory
 favelloid
 fleeched
-foaminess
+foaminess 1
 fixation
 foraying
 frognose
