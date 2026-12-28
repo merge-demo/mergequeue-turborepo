@@ -12395,7 +12395,7 @@ declivate
 dishevelled 1
 dishevelling
 duopolies
-delomorphic
+delomorphic 1
 doyens
 dismissingly 2
 doeskins 1
