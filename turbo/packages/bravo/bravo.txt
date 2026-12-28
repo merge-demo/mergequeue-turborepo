@@ -12510,7 +12510,7 @@ bellyflaught
 barcarolle 1
 biennially
 brakier 1
-bloomerism
+bloomerism 1
 bonelessly
 bonelet 3
 brouhahas
