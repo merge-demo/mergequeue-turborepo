@@ -164,7 +164,7 @@ escallop
 enticed
 exonym
 echinostome
-echidna 1
+echidna 2
 engelmanni
 exacts
 ejidal
