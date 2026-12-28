@@ -18820,7 +18820,7 @@ antideflation
 archeries
 acoustically 1
 armida
-abjuring
+abjuring 1
 allomerization
 agoniatite
 archers
