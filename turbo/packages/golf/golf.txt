@@ -4971,7 +4971,7 @@ geosynclinal
 glaum
 gilliflirt
 gamekeepers
-glariness 1
+glariness 2
 gregarinae 2
 gills 1
 gatch 1

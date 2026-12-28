@@ -24772,7 +24772,7 @@ crenature 1
 civilises 2
 cueman
 candlewick
-cops
+cops 1
 catocathartic
 copses
 classicized
