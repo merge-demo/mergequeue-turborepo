@@ -10735,7 +10735,7 @@ fingerwise 1
 flavedo
 frutescence
 fetter
-forbare
+forbare 1
 forecount
 forbore 1
 frumpishly

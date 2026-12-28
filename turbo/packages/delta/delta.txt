@@ -5665,7 +5665,7 @@ deconsider
 depoh 1
 decd 1
 depolarise
-dehumidify
+dehumidify 1
 dernly
 depolarize
 disuniters
