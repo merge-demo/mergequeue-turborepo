@@ -4567,7 +4567,7 @@ antas
 advisableness 1
 amidon
 anicca
-adiaphorism
+adiaphorism 1
 advisal
 autohypnotism
 antheridial

@@ -4898,7 +4898,7 @@ forged 1
 flambeau 1
 foamier 2
 fossilist
-finisher 2
+finisher 3
 flatterer 1
 floreat
 faddism 2
