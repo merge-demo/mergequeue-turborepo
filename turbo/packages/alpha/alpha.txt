@@ -1031,7 +1031,7 @@ abstricting
 abstrusest 1
 avulsing
 antiwit
-abstrusity
+abstrusity 1
 abstrusities
 angiocarpy
 aphlaston
