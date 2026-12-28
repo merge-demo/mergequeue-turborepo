@@ -13739,7 +13739,7 @@ cascavel
 creationist 1
 codification
 cogences
-chroniclers
+chroniclers 1
 cantons
 crestfallen 2
 carrageen
