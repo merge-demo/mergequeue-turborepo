@@ -19716,7 +19716,7 @@ abricot
 aristology
 anamite
 anglesmith
-acrostichal 1
+acrostichal 2
 aristologist 1
 aristophanic
 arteriorrhexis
