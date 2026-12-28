@@ -5918,7 +5918,7 @@ freakiness
 foggers 1
 foreshadowing 1
 falstaffian
-flashtubes
+flashtubes 1
 flatwash 1
 foreworld 1
 floodgates 4
