@@ -4442,7 +4442,7 @@ briskness
 bakeboard 2
 bonzian
 bepress 1
-barrable 1
+barrable 2
 beadworks
 booleans
 bouquiniste
