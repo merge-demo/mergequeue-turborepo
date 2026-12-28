@@ -11625,7 +11625,7 @@ drachms
 damsite
 denser 2
 discursative 1
-discommune 1
+discommune 2
 denominates
 disburgeon
 disappointer
