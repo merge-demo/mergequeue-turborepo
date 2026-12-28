@@ -7817,7 +7817,7 @@ atrickle
 anglicism
 akebi
 aldrovanda 1
-achromaturia
+achromaturia 1
 adequative 1
 alchemically
 acrylyl
