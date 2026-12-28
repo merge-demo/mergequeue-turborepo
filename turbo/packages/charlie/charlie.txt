@@ -6030,7 +6030,7 @@ continuos
 cyclicity
 catiline
 cating
-cativo
+cativo 1
 cheapo
 catkin
 calliphorine
