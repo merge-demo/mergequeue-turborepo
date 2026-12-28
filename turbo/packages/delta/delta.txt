@@ -14407,7 +14407,7 @@ doley
 degases
 demicadence
 divans
-debatably
+debatably 1
 distributivity 1
 desectionalize 2
 dysentery
