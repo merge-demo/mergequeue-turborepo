@@ -11219,7 +11219,7 @@ devitrifiable
 dysbulic
 damnatory
 dunnaging 1
-disburdenment
+disburdenment 1
 disgage 1
 delouses
 donnybrooks
