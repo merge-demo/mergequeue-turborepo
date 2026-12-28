@@ -14176,7 +14176,7 @@ belemnitidae 1
 breviature 1
 brachium 1
 brattiness
-buriable
+buriable 1
 brachyuran
 bollox
 bezant
