@@ -4392,7 +4392,7 @@ fealties 1
 fishes
 filibranchiate
 fiancees 1
-feirie
+feirie 1
 franchise
 fleta
 fishfinger 1
