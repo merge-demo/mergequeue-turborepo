@@ -10296,7 +10296,7 @@ fibrinolysin
 fornent 1
 falernian
 folkmot
-faultless 1
+faultless 2
 fromenty
 fusilladed 3
 fromenties 1

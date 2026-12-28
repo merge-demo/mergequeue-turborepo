@@ -18616,7 +18616,7 @@ assiduousness 1
 anhematosis
 arch
 anteriorness
-arolium
+arolium 1
 antiarrhythmic 1
 archaeocyathidae
 automate
