@@ -13920,7 +13920,7 @@ cinquefoil
 corporature
 cinquefoils
 cacographer 1
-cinquepace
+cinquepace 1
 cinter
 ceratopsid
 cynthiidae
