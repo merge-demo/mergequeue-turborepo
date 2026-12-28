@@ -5624,7 +5624,7 @@ gant 2
 gothites
 grizzler
 grenat 1
-gaultheria
+gaultheria 1
 guitarlike 1
 gaudies
 galvanographic 1
