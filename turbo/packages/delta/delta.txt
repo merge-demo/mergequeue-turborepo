@@ -6058,7 +6058,7 @@ dimission 1
 durgen
 dissolvable
 deckedout
-derated
+derated 1
 diphtheroid
 dijudicant
 disilane

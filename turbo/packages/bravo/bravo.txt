@@ -552,7 +552,7 @@ baufrey
 belch
 burnooses 1
 butyl
-bernard
+bernard 1
 blit
 backwardness 1
 belgium
