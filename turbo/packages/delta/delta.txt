@@ -8234,7 +8234,7 @@ diagnosticate 1
 denitrating 1
 dendrophilous
 divergency
-dinotherium
+dinotherium 1
 dehortatory
 demegoric
 diiodid
