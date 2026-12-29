@@ -5438,7 +5438,7 @@ elaboratory
 equilaterally
 epigynies
 endocrin
-encuirassed
+encuirassed 1
 exaggerations
 evulsion
 emydosauria 2
