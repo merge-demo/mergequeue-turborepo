@@ -523,7 +523,7 @@ dalmatic 1
 dalt
 dawen
 dalton 1
-denomination
+denomination 1
 dermaskeleton
 darn 1
 dama
