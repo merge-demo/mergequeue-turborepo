@@ -10370,7 +10370,7 @@ chieftainry
 chalcosiderite
 chieftainries
 concludendi
-chirring
+chirring 1
 cephalocyst 1
 chivalric
 countertendencies
