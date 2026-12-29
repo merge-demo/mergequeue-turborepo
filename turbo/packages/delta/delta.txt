@@ -14454,7 +14454,7 @@ diversory
 disfiguringly
 dressmaker
 dimethylamine
-divert
+divert 1
 dioptrometer 1
 dasyphyllous
 disraeli
