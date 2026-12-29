@@ -7753,7 +7753,7 @@ detailism
 diglyph 2
 devisor
 decrier 1
-dowie
+dowie 1
 devitalizes 1
 decime 1
 drawler
