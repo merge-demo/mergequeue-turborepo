@@ -8434,7 +8434,7 @@ brachygraphic
 baronetized 1
 byhand 1
 bicarpellate
-bija
+bija 1
 bijasal 1
 bijou
 bhandar
