@@ -24100,7 +24100,7 @@ chirping
 croatian
 cricothyroid
 catoptrics 1
-chomper
+chomper 1
 chylocele
 converters 3
 convertibility
