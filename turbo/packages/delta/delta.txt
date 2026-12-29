@@ -11240,7 +11240,7 @@ dyspathy 1
 duncishly
 dystrophy
 disbursing
-depolymerized 1
+depolymerized 2
 discommendableness
 discamp
 drawstring
