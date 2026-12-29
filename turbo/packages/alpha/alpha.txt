@@ -20695,7 +20695,7 @@ acetometer
 ayurvedas 1
 axiolitic
 aphidid
-articulacy
+articulacy 1
 acumens
 aleuroscope
 anoa
