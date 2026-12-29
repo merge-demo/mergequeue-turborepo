@@ -9306,7 +9306,7 @@ electroreceptive
 entomolegist
 erthen
 estoil
-ekistic
+ekistic 1
 enkennel 1
 erthly
 estriate 1
