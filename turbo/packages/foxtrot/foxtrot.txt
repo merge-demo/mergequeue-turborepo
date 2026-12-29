@@ -4508,7 +4508,7 @@ frangulinic
 favissa
 forestalling
 farmlands
-feer 1
+feer 2
 forheed
 foreigner
 forslake 2
