@@ -10636,7 +10636,7 @@ flative 1
 forseen 1
 fractile 1
 ferity
-franc
+franc 1
 frontalis
 fondak 1
 forswearing 1
