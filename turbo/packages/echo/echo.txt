@@ -9264,7 +9264,7 @@ erratas
 erratic
 erratically
 estancieros 1
-enantiomorphic 1
+enantiomorphic 2
 elite 1
 ethylhydrocupreine
 eulogist
