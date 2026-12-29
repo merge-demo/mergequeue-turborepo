@@ -1294,7 +1294,7 @@ diastaltic
 daubreite
 degaussing
 dobsons
-dinitro
+dinitro 1
 densified
 dryermen
 denunciatively
