@@ -322,7 +322,7 @@ fessed
 fustoc 1
 fittage
 fewnesses
-fornicatory
+fornicatory 1
 fplot
 froghood
 fluxionary

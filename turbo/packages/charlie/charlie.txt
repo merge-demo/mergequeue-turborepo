@@ -1882,7 +1882,7 @@ cologne
 calandria
 calicoed
 cordwains
-chickling
+chickling 1
 conjugative
 candour 1
 civvies 1
