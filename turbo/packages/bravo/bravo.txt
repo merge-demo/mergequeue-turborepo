@@ -1262,7 +1262,7 @@ blindedly
 bequeaths
 barrowful 1
 bulleting
-berascals
+berascals 1
 bendy 1
 barleys 1
 bottomer
