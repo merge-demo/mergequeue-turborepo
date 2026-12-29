@@ -3885,7 +3885,7 @@ epithelilia 1
 emigrating
 excogitating
 epidotic 1
-enculturated
+enculturated 1
 enfeebled
 eclipsis 1
 executers

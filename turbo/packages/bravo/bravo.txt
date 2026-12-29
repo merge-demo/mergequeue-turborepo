@@ -10169,7 +10169,7 @@ blackballs 1
 byss
 bielorouss
 brogh
-blat
+blat 1
 beshriek
 blackband
 blackberrylike
