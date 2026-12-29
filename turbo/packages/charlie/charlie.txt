@@ -4882,7 +4882,7 @@ corallinaceae 1
 carageen
 carses
 cogitable
-carsick
+carsick 1
 carsickness
 caviteno
 ceilinged

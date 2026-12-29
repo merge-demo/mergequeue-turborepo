@@ -3980,7 +3980,7 @@ batrachospermum
 barbeiro 1
 beaminess 2
 brocatel
-barhal
+barhal 1
 bastardizations
 borborygm 1
 beachcombers 1
