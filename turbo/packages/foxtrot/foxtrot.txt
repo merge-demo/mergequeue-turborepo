@@ -10198,7 +10198,7 @@ foxchop 1
 fetologies 1
 finites
 famines
-fending
+fending 1
 foggages 1
 faros
 flaskful
