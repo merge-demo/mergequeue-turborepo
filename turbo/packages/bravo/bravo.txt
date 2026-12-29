@@ -2165,7 +2165,7 @@ bewield
 blandfordia 1
 backup
 bugling
-blahlaut 1
+blahlaut 2
 baptisias
 bricksetter
 burnishes
