@@ -15807,7 +15807,7 @@ brogueries
 beneficence
 becaps 1
 bedecks
-beauing
+beauing 1
 bitterroot 2
 billethead
 backstrokes
