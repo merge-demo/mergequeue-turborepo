@@ -8753,7 +8753,7 @@ frontosphenoidal 2
 fulfills
 flancard
 foxie
-fixedly
+fixedly 1
 firebombing 2
 forgers 1
 foreprise
