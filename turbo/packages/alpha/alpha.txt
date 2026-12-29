@@ -2036,7 +2036,7 @@ afrikander
 acharnement
 achatina 1
 achatinidae
-absorbing
+absorbing 1
 ache
 alkalinising 1
 artemisin
