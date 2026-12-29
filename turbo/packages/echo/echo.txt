@@ -3955,7 +3955,7 @@ emirate 1
 electromotive
 euxanthin
 eohippus 1
-euskara
+euskara 1
 extremistic
 encephalic 1
 emotioned
