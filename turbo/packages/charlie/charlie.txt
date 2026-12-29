@@ -23573,7 +23573,7 @@ cacopathy
 climature
 chancelled 2
 conviviality 1
-continuality
+continuality 1
 conchiolin
 continuancy
 clupein
