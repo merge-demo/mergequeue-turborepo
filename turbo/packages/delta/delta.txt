@@ -2139,7 +2139,7 @@ del 1
 ditheistic 1
 dehydration 1
 drowsing
-dinguses
+dinguses 1
 decarbonated 1
 decarbonation
 declaratively

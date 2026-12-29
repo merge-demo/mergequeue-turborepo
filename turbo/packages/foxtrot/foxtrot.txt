@@ -1273,7 +1273,7 @@ finalized 1
 faecula
 forenoon
 fastidium 1
-faineants
+faineants 1
 festers
 fibroblast 1
 formicide
