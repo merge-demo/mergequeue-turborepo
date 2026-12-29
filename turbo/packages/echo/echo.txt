@@ -12278,7 +12278,7 @@ exemplificator 1
 egypt
 exemplified
 ergasia
-extradites
+extradites 1
 epibolic 2
 exsequatur
 exempted 2
