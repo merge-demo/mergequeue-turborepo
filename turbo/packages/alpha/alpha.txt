@@ -4032,7 +4032,7 @@ anastomus
 administrates
 antihemolytic
 administrative
-affixion 1
+affixion 2
 administratively
 administratrices
 antiarin 1
