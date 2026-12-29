@@ -9964,7 +9964,7 @@ adminiculate 1
 abducens
 anticlastic 1
 auricled
-amativeness
+amativeness 1
 arcing
 artificious
 avoue
