@@ -1123,7 +1123,7 @@ endere
 editorialization
 elsa 1
 extricates 1
-electralize
+electralize 1
 ecphory
 expunction
 enclosed 1

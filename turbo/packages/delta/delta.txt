@@ -4111,7 +4111,7 @@ damner
 desipience
 durneder 1
 dunstable 1
-discolorization
+discolorization 1
 dicyanogen
 duodena
 desynapsis
