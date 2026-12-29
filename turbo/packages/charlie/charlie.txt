@@ -13984,7 +13984,7 @@ cypressed
 creepers 1
 coonskins
 cratemaking
-cervicovaginal 1
+cervicovaginal 2
 cyprid
 cyprididae 1
 cypridina
