@@ -6439,7 +6439,7 @@ guanare
 gump 1
 gangrenate 1
 gapeworms
-gurry
+gurry 1
 glycols
 glabrate
 grit 1
