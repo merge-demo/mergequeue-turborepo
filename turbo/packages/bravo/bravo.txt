@@ -15432,7 +15432,7 @@ brightish
 bottomers
 bebelted
 bescoundrel
-banged
+banged 1
 bandannaed
 bertha 1
 boloing 1
