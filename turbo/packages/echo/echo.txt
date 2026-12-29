@@ -5018,7 +5018,7 @@ evangelistics
 endgate
 enneads 2
 exurbanite
-extorsively
+extorsively 1
 emplane
 eumitotic
 echinocereus
