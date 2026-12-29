@@ -16822,7 +16822,7 @@ clubbist
 chopas 1
 clubdom
 clubfist
-clubfisted
+clubfisted 1
 cenotaph
 clubfoot
 clubfooted
