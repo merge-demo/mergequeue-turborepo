@@ -2096,7 +2096,7 @@ enclosable
 enisle
 enterolysis
 elasmothere 1
-empyocele
+empyocele 1
 euphoniously 1
 ebullioscope
 emulge
