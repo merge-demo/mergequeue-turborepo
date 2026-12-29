@@ -6711,7 +6711,7 @@ fingerspin 1
 feedwater
 franciscan
 fleece
-feering
+feering 1
 foresworn 1
 foiter
 frayed 1
