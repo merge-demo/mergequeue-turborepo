@@ -7187,7 +7187,7 @@ centriscoid
 cappadine 1
 centriscus
 centrism
-clark
+clark 1
 cinemascope
 comite
 crispen 1

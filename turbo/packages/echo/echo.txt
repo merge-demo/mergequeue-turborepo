@@ -12830,7 +12830,7 @@ excusefully 1
 emboldener
 evangelicity
 ensepulchered
-edgeways 1
+edgeways 2
 excavation
 eucaines
 empacket
