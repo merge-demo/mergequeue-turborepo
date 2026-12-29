@@ -8494,7 +8494,7 @@ alkanets
 antinomy 2
 amebocyte
 acanthosis 1
-alkapton
+alkapton 1
 anorganology 1
 alkaptone 1
 ascent
