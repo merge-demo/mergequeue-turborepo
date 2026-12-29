@@ -5085,7 +5085,7 @@ forvay
 funorin 1
 fiendliest
 foursquarely
-forelay
+forelay 1
 felicitator
 flinches
 forewent

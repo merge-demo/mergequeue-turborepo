@@ -6681,7 +6681,7 @@ earlish 1
 epee 1
 expertising 2
 entosclerite
-eulogiser 2
+eulogiser 3
 extroverts
 ecrevisse 2
 epulis
