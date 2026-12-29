@@ -10544,7 +10544,7 @@ firemen
 frowl
 fierily
 frowners
-fatlike
+fatlike 1
 faciend
 freq
 frowsily 1
