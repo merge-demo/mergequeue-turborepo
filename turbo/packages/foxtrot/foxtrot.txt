@@ -5399,7 +5399,7 @@ fennel
 friending 1
 frigefact
 futurity
-fleabiting 1
+fleabiting 2
 foxfinger
 freed
 fetis
