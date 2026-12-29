@@ -3103,7 +3103,7 @@ gymnasisia 2
 gelatinity
 grassie
 gumdrops
-gomuti
+gomuti 1
 gymnocidium
 gastful 1
 guffaws

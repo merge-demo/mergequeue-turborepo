@@ -10511,7 +10511,7 @@ floggable 1
 felsosphaerite 2
 frostroot 1
 floe
-freshment
+freshment 1
 frillery
 favouringly
 frot
