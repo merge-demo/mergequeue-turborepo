@@ -4623,7 +4623,7 @@ brittler
 borborus
 bedaubing 1
 beltlines 1
-bloodstone 1
+bloodstone 2
 belial 1
 biddelian
 beats

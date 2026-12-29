@@ -9147,7 +9147,7 @@ erliche
 etiolating
 eldern
 episplenitis 2
-exumbrella
+exumbrella 1
 esrog 1
 ermanrich
 endotheca
