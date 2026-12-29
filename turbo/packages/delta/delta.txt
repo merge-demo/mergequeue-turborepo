@@ -12352,7 +12352,7 @@ dishcloths
 disparkle
 distraint
 dupable
-dishclout
+dishclout 1
 disassembly
 disheartenedly 1
 doubles
