@@ -2691,7 +2691,7 @@ feigher 1
 flaggella 1
 factorization 2
 fouette
-fervor 1
+fervor 2
 flanks 2
 flamenco
 frondous
