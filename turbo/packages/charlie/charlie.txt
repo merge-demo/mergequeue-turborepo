@@ -15811,7 +15811,7 @@ coassumes
 cocuiza
 cledgy 1
 calibrator
-currishness
+currishness 1
 cleech
 cuadra 1
 circumscrive
