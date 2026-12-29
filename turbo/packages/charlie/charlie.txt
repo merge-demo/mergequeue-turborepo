@@ -23268,7 +23268,7 @@ counteractor
 coplotted
 corncockle 1
 cavaliere 1
-cockadoodledoo
+cockadoodledoo 1
 consubstantiate 2
 consubstantiated
 cycadales
