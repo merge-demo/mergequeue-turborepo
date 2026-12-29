@@ -8547,7 +8547,7 @@ diaphone 1
 discontiguous
 diaphones
 demilitarising
-dexterously
+dexterously 1
 drys
 deflex
 diaphony

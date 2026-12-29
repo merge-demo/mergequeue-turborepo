@@ -2644,7 +2644,7 @@ fifty 2
 frostbow 1
 fetish
 flashy 1
-frump
+frump 1
 ferter
 feod
 forwearying
