@@ -9178,7 +9178,7 @@ gibberosity 1
 grippleness 2
 grazier
 gryllotalpa
-griqualander
+griqualander 1
 geminis
 gleaning
 glouting 1
