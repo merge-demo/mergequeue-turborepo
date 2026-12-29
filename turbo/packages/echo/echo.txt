@@ -5275,7 +5275,7 @@ electrobiological 2
 esterellite 2
 efik 1
 etherealising
-enchest
+enchest 1
 emulsionize 1
 engrafting 1
 ecmnesia

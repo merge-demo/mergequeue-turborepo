@@ -1456,7 +1456,7 @@ griffinish
 glamouring
 generated
 gasalier 1
-gaoler
+gaoler 1
 gowks 1
 gamma
 gerousia 3
