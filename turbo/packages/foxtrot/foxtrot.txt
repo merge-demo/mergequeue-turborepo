@@ -5914,7 +5914,7 @@ flowerpots
 fetlocked
 flooder
 fowlpoxes 2
-freakiness
+freakiness 1
 foggers 1
 foreshadowing 1
 falstaffian
