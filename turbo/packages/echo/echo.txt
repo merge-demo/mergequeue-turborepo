@@ -11349,7 +11349,7 @@ eathly
 epicureans
 evenness
 exalters 1
-expensefulness
+expensefulness 1
 eccyesis
 exaristate
 embolism
