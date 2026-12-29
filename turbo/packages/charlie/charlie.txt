@@ -14338,7 +14338,7 @@ cliquishly 1
 circumvallating
 corkwoods
 crepitant
-circumvallation
+circumvallation 1
 circumventing
 circumventions
 camphor
