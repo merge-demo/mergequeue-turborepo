@@ -1331,7 +1331,7 @@ flookan 1
 flout 1
 functionality
 fabulize
-fineleaf
+fineleaf 1
 fyttes
 famose 2
 frescoer

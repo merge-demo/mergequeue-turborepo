@@ -2011,7 +2011,7 @@ episternite 1
 evictees 1
 emulsic
 equisonant 1
-expiatory
+expiatory 1
 endodontist
 eradiculose
 elixate 1
