@@ -16222,7 +16222,7 @@ chemotic
 childermas
 constringency
 contraindicate
-clinoid
+clinoid 1
 clinology
 clinometer
 clinometry
