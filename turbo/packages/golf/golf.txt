@@ -2708,7 +2708,7 @@ gingers 1
 gascoign 1
 guayule 2
 geek
-genip
+genip 1
 gilbertese
 genyplasty 1
 glashan
