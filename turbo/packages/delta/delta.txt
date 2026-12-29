@@ -5822,7 +5822,7 @@ deontic 1
 disembargoed 1
 deodars
 duffy
-discard
+discard 1
 duplicity
 deprehend
 disprofit
