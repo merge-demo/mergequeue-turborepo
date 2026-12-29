@@ -10077,7 +10077,7 @@ forleit
 flannelmouthed 1
 forwardness 3
 fiercly
-footnotes
+footnotes 1
 flammability
 fellowed
 flyings
