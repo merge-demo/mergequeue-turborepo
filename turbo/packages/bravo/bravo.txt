@@ -15467,7 +15467,7 @@ bludgeoner
 bota
 bifurcations
 battledoring 1
-brilliancies
+brilliancies 1
 bagged
 brutally
 brilliandeer

@@ -18572,7 +18572,7 @@ amazeful
 arboured
 abbate
 aedoeology
-amaga
+amaga 1
 achaemenid 2
 aelodicon
 anthrone
