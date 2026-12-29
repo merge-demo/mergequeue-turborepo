@@ -969,7 +969,7 @@ flenched
 facetiousness
 fluorids
 fnese
-frape
+frape 1
 fastigiums 2
 forkers 1
 formalizer 1
