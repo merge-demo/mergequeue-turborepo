@@ -8631,7 +8631,7 @@ chanters
 cutters 1
 chantership 1
 chanteur
-chanteuse
+chanteuse 1
 cisrhenane
 chanticleer
 chanticleers
