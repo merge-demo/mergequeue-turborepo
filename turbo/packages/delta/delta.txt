@@ -17677,7 +17677,7 @@ dimerisms 1
 deconcentrate
 dualizes
 demarcate
-dualmutef
+dualmutef 1
 disparaged
 disrespectability 2
 dense
