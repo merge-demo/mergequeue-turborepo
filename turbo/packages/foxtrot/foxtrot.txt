@@ -33,7 +33,7 @@ fabricates
 fabricator 1
 formularize 1
 flintless
-furies
+furies 1
 fervently
 finically 2
 fellfare 1
