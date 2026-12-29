@@ -20979,7 +20979,7 @@ ascarids
 adjectivism 1
 alpinist
 agog 1
-austenite
+austenite 1
 ascelli
 ascellus
 ascend

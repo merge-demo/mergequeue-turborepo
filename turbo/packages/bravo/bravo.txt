@@ -7949,7 +7949,7 @@ blanketry
 bibliophagous
 budgetary
 boscages
-befuddlement
+befuddlement 1
 beetleheadedness 1
 bongoists
 bluntishness
