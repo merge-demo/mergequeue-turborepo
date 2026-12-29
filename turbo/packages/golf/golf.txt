@@ -2350,7 +2350,7 @@ galopin 1
 geldings 1
 garlandage 2
 gelated
-gorgets
+gorgets 1
 gustfulness
 gymnics
 glassy
