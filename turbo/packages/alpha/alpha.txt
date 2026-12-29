@@ -2037,7 +2037,7 @@ acharnement
 achatina 1
 achatinidae
 absorbing
-ache
+ache 1
 alkalinising 1
 artemisin
 affiliation 1
