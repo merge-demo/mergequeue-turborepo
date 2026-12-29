@@ -27953,7 +27953,7 @@ clinoclase
 cradles
 cradlesongs 1
 cradling
-cryesthesia
+cryesthesia 1
 craft 1
 craftiest
 calycanthus
