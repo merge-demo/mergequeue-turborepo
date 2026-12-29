@@ -21306,7 +21306,7 @@ aquocapsulitis
 asiderite
 asides 1
 assent 1
-acinacifolious
+acinacifolious 1
 acroscleriasis
 alpheratz 1
 averaged

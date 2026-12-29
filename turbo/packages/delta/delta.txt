@@ -4820,7 +4820,7 @@ diluting 1
 deigns 1
 diminuendo
 demonologer
-demonology
+demonology 1
 demonologically
 disluster
 densitometers 1
