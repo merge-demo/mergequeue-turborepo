@@ -8449,7 +8449,7 @@ frow
 figment
 forked 1
 formica 1
-foolishly
+foolishly 1
 fasciculate
 fitty
 formicate

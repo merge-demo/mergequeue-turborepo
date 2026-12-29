@@ -3627,7 +3627,7 @@ amafingo
 agrimotor 1
 amerindian
 adenographical 1
-adenohypersthenia
+adenohypersthenia 1
 atry
 archecentric
 atwirl
