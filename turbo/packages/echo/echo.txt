@@ -8339,7 +8339,7 @@ excurvature
 epithets
 eurasia
 enterocolostomy 1
-exuvial
+exuvial 1
 eyetooth
 enthrallments 1
 ebonised
