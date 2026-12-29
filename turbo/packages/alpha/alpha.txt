@@ -13055,7 +13055,7 @@ anhelose
 amici
 anhemitonic
 aborting
-amulla
+amulla 1
 anhyd
 allodially
 anemosis
