@@ -1463,7 +1463,7 @@ gerousia 3
 gove 2
 gynocardia
 gradualness 1
-gasboat
+gasboat 1
 giddiness
 gaselier 1
 golet
