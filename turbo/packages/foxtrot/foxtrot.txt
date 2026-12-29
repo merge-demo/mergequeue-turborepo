@@ -6531,7 +6531,7 @@ falconiform
 franseria 1
 flunkeyism
 feltness 1
-frounce
+frounce 1
 flammulation 1
 flexile 1
 forthcomer
