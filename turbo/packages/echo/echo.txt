@@ -13184,7 +13184,7 @@ episcotister
 excubitorium
 embroil
 enties
-expiation
+expiation 1
 ensilate
 expiational 1
 expirate
