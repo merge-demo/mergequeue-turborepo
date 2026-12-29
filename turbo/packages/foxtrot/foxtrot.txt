@@ -9452,7 +9452,7 @@ floodwater
 ffa
 frauleins
 formaliter
-fissiparousness
+fissiparousness 1
 flatbottom
 fosterlings
 floatman
