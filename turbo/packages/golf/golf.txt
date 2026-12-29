@@ -4163,7 +4163,7 @@ ghibelline
 gynaecium
 gunned 1
 grovel 1
-gois 1
+gois 2
 gaetuli
 gyromagnetic
 galvanomagnetism 1

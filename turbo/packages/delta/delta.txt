@@ -16910,7 +16910,7 @@ dichromate 1
 damewort
 displacing 1
 deemphasis
-dreamiest
+dreamiest 1
 dreamless 1
 diluviums
 dreamlikeness
