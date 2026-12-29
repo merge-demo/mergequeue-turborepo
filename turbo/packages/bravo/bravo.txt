@@ -6515,7 +6515,7 @@ blasia 1
 blockbusters
 beggarwoman 1
 bepen
-beleaguer
+beleaguer 1
 backdown 2
 bepepper 1
 ballat
