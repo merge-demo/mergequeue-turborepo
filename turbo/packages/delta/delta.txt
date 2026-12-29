@@ -13343,7 +13343,7 @@ disputacity
 dahabiehs
 diogenes
 disfen 1
-delayers
+delayers 1
 dazing
 defender
 display 1

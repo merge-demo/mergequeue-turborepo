@@ -9885,7 +9885,7 @@ fungicolous
 forgiven 1
 furnishings 1
 fjerding
-forcelessness
+forcelessness 1
 freckled 2
 flintstone
 flitching
