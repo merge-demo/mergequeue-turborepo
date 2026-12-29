@@ -7090,7 +7090,7 @@ empanelled 1
 envelope
 exurbanites
 extortion
-effusely
+effusely 1
 extemporaneously
 endpaper 1
 envelops 1
