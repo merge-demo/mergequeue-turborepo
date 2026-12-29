@@ -3481,7 +3481,7 @@ ficins 1
 fordays
 fuzil 1
 floorhead 1
-formuliser 1
+formuliser 2
 forjaskit
 forpined 3
 finnic
