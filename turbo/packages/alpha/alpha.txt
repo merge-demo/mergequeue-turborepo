@@ -12174,7 +12174,7 @@ arterioverter 1
 assentator 2
 acedia
 anatomicopathologic
-arteriofibrosis
+arteriofibrosis 1
 anatomiser 2
 antoecians
 anatomize
