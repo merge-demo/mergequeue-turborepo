@@ -539,7 +539,7 @@ grandsirs 1
 germanium
 galvanotonic
 gurian 1
-gallera
+gallera 1
 glossodynamometer
 gesneriaceae
 gogo
