@@ -5765,7 +5765,7 @@ fv
 forestside 1
 forepromised 1
 fussiest 1
-forebear
+forebear 1
 fossiliferous
 fructicultural 1
 fumeroot
