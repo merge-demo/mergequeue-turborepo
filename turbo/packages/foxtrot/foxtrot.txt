@@ -7506,7 +7506,7 @@ fasciation
 foreboder
 fuzils
 flattops 1
-foretake
+foretake 1
 fructokinase
 formers
 falconries 1
