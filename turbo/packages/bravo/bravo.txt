@@ -4810,7 +4810,7 @@ blast
 bed
 bedribble
 burglarizes 2
-bibracteate
+bibracteate 1
 billfold 2
 barbarize
 benet
