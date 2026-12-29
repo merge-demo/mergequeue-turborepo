@@ -2921,7 +2921,7 @@ fevered
 foliate
 flitchen 1
 franklinian
-feveret 2
+feveret 3
 forefending 1
 forefault
 forworden 1
