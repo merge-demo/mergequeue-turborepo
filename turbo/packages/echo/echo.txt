@@ -6672,7 +6672,7 @@ enspirit
 esteriferous
 ecosystems
 enterozoon
-enterprise
+enterprise 1
 exploitations
 elongations 1
 enterprize 1
