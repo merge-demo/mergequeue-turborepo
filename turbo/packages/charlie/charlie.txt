@@ -937,7 +937,7 @@ chazzanut
 cakravartin
 calaba
 crawfoot
-calabari
+calabari 1
 cornices 1
 collared
 colpotomy

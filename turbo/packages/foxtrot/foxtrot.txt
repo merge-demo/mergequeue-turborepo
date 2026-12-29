@@ -2081,7 +2081,7 @@ fudger 1
 frightened 1
 floria
 foredefine 1
-fainty
+fainty 1
 fesapo 1
 fowent
 filletlike
