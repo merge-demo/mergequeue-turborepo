@@ -25714,7 +25714,7 @@ crepitate
 circumrotating 1
 corresponded
 correspondence
-correspondences
+correspondences 1
 correspondency
 correspondent 1
 composedness
