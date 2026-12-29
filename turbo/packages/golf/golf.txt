@@ -5904,7 +5904,7 @@ gibbers 1
 gauzier
 grayhair
 gutless
-grayness
+grayness 1
 goss
 glumosity
 gondang 2
