@@ -2988,7 +2988,7 @@ gastrostomy 1
 gozell
 gendered
 galatine
-ghetti 1
+ghetti 2
 galvanocauteries
 gentlefolk 1
 gambusia 2
