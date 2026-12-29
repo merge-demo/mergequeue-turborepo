@@ -19527,7 +19527,7 @@ cannelated
 columban
 czar
 chlorazide 1
-capabilities
+capabilities 1
 columbaria
 columbaries 1
 clours
