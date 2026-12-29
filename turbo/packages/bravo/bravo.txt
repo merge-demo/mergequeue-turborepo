@@ -15725,7 +15725,7 @@ barbering
 battarism 1
 brunonia
 broadlooms
-bourrides
+bourrides 1
 bedouse
 barbarously
 binuclear

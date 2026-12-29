@@ -10140,7 +10140,7 @@ glareless
 greenier 1
 grouping
 grudges
-granophyric 1
+granophyric 2
 gideonite
 gymslip
 gasohol 1
