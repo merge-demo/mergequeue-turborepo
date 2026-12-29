@@ -8815,7 +8815,7 @@ entomostracous
 erat
 ethoxy 2
 ethnobotanist
-effleurage
+effleurage 1
 erd
 erechtheum
 erechtites

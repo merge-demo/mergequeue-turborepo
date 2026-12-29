@@ -6620,7 +6620,7 @@ felonous 1
 figurism
 foeti 2
 foraged
-fica
+fica 1
 ferbams
 finewed 1
 faence
