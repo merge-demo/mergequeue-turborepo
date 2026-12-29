@@ -10177,7 +10177,7 @@ fishyback
 farse 1
 fantad
 forfault 1
-fragmentise
+fragmentise 1
 fractionalism
 frisked
 forebears 1

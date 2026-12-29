@@ -12447,7 +12447,7 @@ exaltations 1
 exhumate
 egoisms
 elusoriness
-echoic
+echoic 1
 esquire
 evacuative
 eighteen
