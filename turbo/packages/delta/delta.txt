@@ -2834,7 +2834,7 @@ dolomitised
 diskos
 discretively
 disposure 1
-dangle
+dangle 1
 diaskeuasis
 disjointedness
 doveling
