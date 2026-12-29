@@ -9975,7 +9975,7 @@ fluocerine 1
 forthfigured
 facias
 fragment 1
-formularizer
+formularizer 1
 forcers
 frigolabile 1
 fumigate
