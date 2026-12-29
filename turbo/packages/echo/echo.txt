@@ -13492,7 +13492,7 @@ enterparlance
 epidural
 episiorrhagia 1
 exsect 1
-exsanguinating
+exsanguinating 1
 exposing
 ephererist
 extravagancies
