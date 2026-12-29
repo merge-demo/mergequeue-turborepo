@@ -22762,7 +22762,7 @@ cloison 1
 caligraphy 1
 conscience 1
 canalete
-canoeiro
+canoeiro 1
 condivision 1
 cydippid
 consciencelessly
