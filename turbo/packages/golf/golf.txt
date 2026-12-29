@@ -5271,7 +5271,7 @@ geometricist
 generalised 2
 glaucus
 grammatology
-granitite
+granitite 1
 girsle 1
 guanidine 1
 glegly
