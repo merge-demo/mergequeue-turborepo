@@ -2553,7 +2553,7 @@ bemused
 burmite 1
 brillolette
 butcherous
-boche
+boche 1
 barid
 bronchostenosis 1
 bereaving
