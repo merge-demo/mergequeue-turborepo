@@ -12368,7 +12368,7 @@ depresses
 dishellenize
 disembodies
 deigning
-dantist
+dantist 1
 decomposing 3
 disconnective
 degrade 1
