@@ -1287,7 +1287,7 @@ fleys 3
 fertileness
 fastingly 1
 faradocontractility
-fastish
+fastish 1
 fuscescent
 fastnacht
 fastnesses 2
