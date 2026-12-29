@@ -15679,7 +15679,7 @@ clavicotomy 1
 clavicular
 clavicularium
 claviculate
-chrysohermidin
+chrysohermidin 1
 chirotype
 clima
 chrysograph 1
