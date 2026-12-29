@@ -4769,7 +4769,7 @@ elucubration
 elator 1
 enclosures
 erethic
-eguttulate
+eguttulate 1
 enterotomy
 epiopticon 1
 excusatory 1
