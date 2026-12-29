@@ -2265,7 +2265,7 @@ florentinism
 fimble 2
 flatulence
 firebombed
-forshape
+forshape 1
 flavones 1
 finlandization 3
 filamentiferous
