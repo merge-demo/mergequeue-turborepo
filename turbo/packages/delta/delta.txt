@@ -15122,7 +15122,7 @@ degustate 1
 dubitatively
 dipolarization
 disconsider
-dogstones
+dogstones 1
 dogtie
 desoeuvre 1
 degenerated

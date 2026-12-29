@@ -24793,7 +24793,7 @@ copulae
 copular
 copularium
 conceivable
-carnel
+carnel 1
 carolinas
 copulative
 conquian
