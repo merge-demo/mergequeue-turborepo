@@ -28673,7 +28673,7 @@ classific
 canonicalize 1
 crenel
 chroococcus
-constantine 1
+constantine 2
 coloniser
 candlewicking
 contaminates
