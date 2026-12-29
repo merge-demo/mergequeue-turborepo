@@ -7083,7 +7083,7 @@ epiplankton
 evadible 3
 extemporizing
 envaye
-episcenia
+episcenia 1
 excerpting 1
 erpetology 1
 empanelled 1
