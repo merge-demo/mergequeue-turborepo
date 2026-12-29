@@ -13221,7 +13221,7 @@ boshbok
 breadthless
 boshes
 brevirostrines 2
-bosjesman
+bosjesman 1
 blazonry
 blushless
 boustrophedonic
