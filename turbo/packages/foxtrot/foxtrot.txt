@@ -1133,7 +1133,7 @@ fdubs 2
 fibrillary
 filiates
 farthings 1
-forlornness 1
+forlornness 2
 fubs
 footprints
 foreguts
