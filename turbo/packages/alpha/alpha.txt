@@ -21015,7 +21015,7 @@ ascertainably 1
 ascertaining
 ametoecious
 ascertains
-ascendant
+ascendant 1
 arthropterous
 ascescency
 ascescent

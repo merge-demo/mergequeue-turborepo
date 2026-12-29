@@ -9527,7 +9527,7 @@ bioinstrumentation
 bathymeter
 basaltine 1
 bemedaled
-bashes 1
+bashes 2
 birma
 busted
 biggins
