@@ -13309,7 +13309,7 @@ amtrak
 aortopathy
 anisognathism
 anisoiconia 2
-amphodelite
+amphodelite 1
 alcoholometry
 archiater 1
 abstemiously
