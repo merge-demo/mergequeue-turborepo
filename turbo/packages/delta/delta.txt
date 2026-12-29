@@ -15474,7 +15474,7 @@ dowsed 1
 daishiki
 defibrillate
 deduit 1
-dogless
+dogless 1
 donat
 donatee
 define
