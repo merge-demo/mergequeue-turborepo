@@ -14303,7 +14303,7 @@ depaganize 1
 dithyrambs
 dithyrambus 2
 dominicker 1
-denotationally
+denotationally 1
 dytiscid
 daubier 1
 dytiscus
