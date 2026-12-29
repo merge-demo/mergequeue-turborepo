@@ -916,7 +916,7 @@ exculpatory
 extravagated
 exarillate
 efreet
-ensisternal
+ensisternal 1
 ericales 1
 equipping
 endowments
