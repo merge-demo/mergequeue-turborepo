@@ -14940,7 +14940,7 @@ bitthead
 burgh 1
 breaster
 breastfast 1
-bura
+bura 1
 bearing
 balantidium 2
 breastheight
