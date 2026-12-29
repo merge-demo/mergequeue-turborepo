@@ -2065,7 +2065,7 @@ embalm 1
 enterocinesia
 elaphurus
 enology 1
-expedites
+expedites 1
 enjoyers
 empight
 encumberer

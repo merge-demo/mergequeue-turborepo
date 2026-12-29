@@ -3081,7 +3081,7 @@ dislade
 defamed
 dilogical
 duxes 1
-disestablisher
+disestablisher 1
 disbodied 1
 demihuman 1
 defamy 1
