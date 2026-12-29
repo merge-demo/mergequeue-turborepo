@@ -1475,7 +1475,7 @@ faubourgs
 frightful 1
 focussing
 fistulose
-forestial
+forestial 1
 featly 2
 faultfind 1
 fasciculite
