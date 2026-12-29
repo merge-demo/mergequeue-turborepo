@@ -1934,7 +1934,7 @@ denudated
 debtless
 dwines
 dominoes
-disobeys
+disobeys 1
 dreader 1
 depressant
 dobla
