@@ -1159,7 +1159,7 @@ grouses
 gery 1
 goninidia 1
 gastrogastrotomy 1
-genin
+genin 1
 gassier 1
 genio
 groundwood
