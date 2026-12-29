@@ -10572,7 +10572,7 @@ documented
 discrediting
 decoctible 1
 diploidic
-dunderbolt
+dunderbolt 1
 dominus
 diploidize
 diag 1
