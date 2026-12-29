@@ -1030,7 +1030,7 @@ brigand
 birlie 1
 bourdon
 biotope
-bipalium
+bipalium 1
 blinger 1
 baycuru
 bearwoods
