@@ -5995,7 +5995,7 @@ gulllike 3
 greking
 gonoblastidium
 groomlet 2
-gnashingly
+gnashingly 1
 girr
 gluma 3
 graymalkin
