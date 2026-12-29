@@ -9358,7 +9358,7 @@ chomp
 chiot 1
 chavicol
 cautelousness
-cowedly
+cowedly 1
 chaw
 chawbacon 1
 chawbuck
