@@ -7856,7 +7856,7 @@ epigamic
 ephod
 enterolith
 elbowed 1
-elbower 1
+elbower 2
 epigrammatizing 1
 endaortitis 1
 endonuclease
