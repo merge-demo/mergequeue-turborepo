@@ -1983,7 +1983,7 @@ decadary
 dimethylcarbinol 1
 depaysee
 demagnify
-dynapolis
+dynapolis 1
 documentalist
 denehole 1
 dentello
