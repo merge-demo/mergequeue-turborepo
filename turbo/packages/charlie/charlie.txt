@@ -1204,7 +1204,7 @@ caldrons
 charry
 calean
 cystorrhea
-calebite
+calebite 1
 calebites 1
 cichar
 coprophilia
