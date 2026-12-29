@@ -5259,7 +5259,7 @@ glaived
 gourds
 gigantize
 gallinaginous
-gonidia 1
+gonidia 2
 glomerulate 1
 galactoma
 gabionade 1

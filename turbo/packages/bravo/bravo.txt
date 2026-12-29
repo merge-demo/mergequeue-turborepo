@@ -5992,7 +5992,7 @@ bedroom 1
 bufagin
 bangalay
 bedsick
-bude
+bude 1
 benumbing
 battiness
 backrest
