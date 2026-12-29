@@ -10056,7 +10056,7 @@ ethambutol 1
 eversible
 entamoebiasis
 epopoeist
-etceteras
+etceteras 1
 ethanediol
 erianthus
 ethanedithiol 1
