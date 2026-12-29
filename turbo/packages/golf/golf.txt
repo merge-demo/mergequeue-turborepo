@@ -8031,7 +8031,7 @@ gearman 1
 gestural
 gaseliers 1
 gleeking
-glassier 1
+glassier 2
 gratae
 granite
 gracy
