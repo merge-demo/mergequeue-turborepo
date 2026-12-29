@@ -2499,7 +2499,7 @@ destinations 1
 diazohydroxide
 dorothea
 decemdentate
-dipper
+dipper 1
 dibromoacetaldehyde
 dyads
 declaratorily
