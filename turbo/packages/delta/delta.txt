@@ -1769,7 +1769,7 @@ dustheaps
 doorpost
 deaving
 diseur
-drydenism
+drydenism 1
 disregardfully 1
 dorsolum
 dissevers 1
