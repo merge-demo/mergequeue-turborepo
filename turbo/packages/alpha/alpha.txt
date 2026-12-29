@@ -9648,7 +9648,7 @@ atonalist
 abridges
 aluminate
 archicontinent
-absfarad
+absfarad 1
 anthecology
 abacaxi
 appall
