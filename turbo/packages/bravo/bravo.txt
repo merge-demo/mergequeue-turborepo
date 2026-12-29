@@ -10112,7 +10112,7 @@ bizarreness
 blacklisting
 boudoiresque 1
 baseband 1
-bizel
+bizel 1
 bizonal 2
 bioseston
 brings

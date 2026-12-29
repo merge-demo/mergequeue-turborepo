@@ -5891,7 +5891,7 @@ ferruginate
 fusibility 1
 flocs 1
 facilely
-folliculosis 1
+folliculosis 2
 frostbites 1
 flogs 1
 fermis
