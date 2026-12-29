@@ -12355,7 +12355,7 @@ endower 1
 enteromyiasis
 earshell 2
 epicleidium
-extent
+extent 1
 emerod
 expoliate
 extradictionary
