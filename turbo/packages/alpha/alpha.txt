@@ -2028,7 +2028,7 @@ apperceptively
 adstringe 1
 achape
 acharya
-apatheia
+apatheia 1
 antimatrimonialist
 alopiidae
 acharne
