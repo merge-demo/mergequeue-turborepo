@@ -22451,7 +22451,7 @@ anodynic
 astronomy
 analgen 1
 aphototropism
-astronomical
+astronomical 1
 ajenjo
 acylate
 alcantara
