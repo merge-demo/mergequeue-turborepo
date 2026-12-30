@@ -16286,7 +16286,7 @@ downiness 1
 downingia
 digestif 1
 diabrosis
-degenerescent
+degenerescent 1
 discoloring 1
 downlink 2
 desertion
