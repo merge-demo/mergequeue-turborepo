@@ -1980,7 +1980,7 @@ giga
 gnomonical 1
 gimbal
 geology 1
-geranic
+geranic 1
 goring
 grubroot 1
 grusian 1
