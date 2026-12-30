@@ -8077,7 +8077,7 @@ bumping 1
 barocco
 bodle
 bleakish
-babble
+babble 1
 bicolorous 1
 betrayal
 bicolors
