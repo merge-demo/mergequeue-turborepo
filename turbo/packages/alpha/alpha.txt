@@ -17125,7 +17125,7 @@ anaphrodisiac
 achiever 1
 avocets
 anisochromia
-apogeotropism
+apogeotropism 1
 apogon
 afterfuture 1
 apogonid
