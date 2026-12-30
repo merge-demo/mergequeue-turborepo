@@ -2157,7 +2157,7 @@ effloresces 1
 extrapolar 1
 explanative
 externalism
-evangelizer
+evangelizer 1
 electioneering 1
 extrovertively
 ethoxycaffeine

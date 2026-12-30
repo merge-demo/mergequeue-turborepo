@@ -447,7 +447,7 @@ gair 1
 guests
 glucic
 gemsbucks
-gamosepalous 1
+gamosepalous 2
 gardenable
 grapefruits 1
 generalship
