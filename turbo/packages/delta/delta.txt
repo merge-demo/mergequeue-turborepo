@@ -11378,7 +11378,7 @@ depopulator
 disyllabism
 diphosphothiamine
 desktop
-discontentedly
+discontentedly 1
 deadbeats 1
 doctrinize
 dowagers

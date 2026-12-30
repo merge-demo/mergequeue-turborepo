@@ -7787,7 +7787,7 @@ forenote
 fastness
 feltyflier
 fleamy
-fashionableness
+fashionableness 1
 felonwood 1
 fowlerite
 fritterers 1
