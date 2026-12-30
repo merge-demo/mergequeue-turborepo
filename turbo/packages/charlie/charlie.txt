@@ -19118,7 +19118,7 @@ crushproof 1
 collodionization 1
 collogen
 chouses
-cataract
+cataract 1
 chaetopoda
 cougher
 cinenchym
