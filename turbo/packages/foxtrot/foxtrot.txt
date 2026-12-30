@@ -1252,7 +1252,7 @@ foreadvise
 flatdom
 faradism
 featherfoil
-futteret
+futteret 1
 fama 1
 favella
 forevouch 1
