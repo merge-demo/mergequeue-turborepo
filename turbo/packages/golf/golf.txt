@@ -2752,7 +2752,7 @@ grover 2
 gekkonidae 1
 glaister
 girling
-gelating
+gelating 1
 groutite
 gentiana
 gastrotympanites 1
