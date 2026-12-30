@@ -233,7 +233,7 @@ expected
 eumerism
 espresso
 exhumer
-elate 1
+elate 2
 elaborative
 easer 1
 episodic
