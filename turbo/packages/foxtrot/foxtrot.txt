@@ -11629,7 +11629,7 @@ fylgja
 fosite 1
 funestal
 forehew 1
-fustigatory 1
+fustigatory 2
 fumy
 friendship
 foliaceous

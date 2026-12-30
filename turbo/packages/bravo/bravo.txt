@@ -14755,7 +14755,7 @@ bowdlerize
 brauronian
 bocaccio
 bronchophthisis
-blastostyle
+blastostyle 1
 bennet 1
 betelnut
 brazened
