@@ -13218,7 +13218,7 @@ ephydra
 expiscation
 ekphorias 1
 explainable 2
-expropriated
+expropriated 1
 explainableness 1
 eductor
 epiphytism
