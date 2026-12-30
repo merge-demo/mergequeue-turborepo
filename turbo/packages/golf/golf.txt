@@ -4279,7 +4279,7 @@ garrulity
 gingerline 1
 glomerular
 gingerness 1
-guestimated
+guestimated 1
 greing 2
 griping 3
 gouging 3
