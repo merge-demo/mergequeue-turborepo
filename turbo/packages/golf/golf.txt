@@ -10597,7 +10597,7 @@ glossmeter
 gadidae 1
 gourmetism 2
 gillion
-glandaceous
+glandaceous 1
 gowned
 goldsmith
 glossologist 1
