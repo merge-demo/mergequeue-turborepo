@@ -18312,7 +18312,7 @@ araca
 acridine
 absinthism 1
 apostatising 1
-austenitize
+austenitize 1
 aracana 1
 aracanga
 antefebrile

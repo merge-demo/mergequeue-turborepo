@@ -10159,7 +10159,7 @@ demirevetment
 disallowing
 distillation 1
 dinging
-dingleberry
+dingleberry 1
 dreidl
 denuclearize
 dingman
