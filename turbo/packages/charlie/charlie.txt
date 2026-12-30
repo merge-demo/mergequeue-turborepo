@@ -27963,7 +27963,7 @@ craftless
 croucher
 charactonym
 craftsmanship
-craftsmaster
+craftsmaster 1
 craftspeople
 concubinaries
 cheeriness
