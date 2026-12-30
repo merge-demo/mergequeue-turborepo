@@ -9487,7 +9487,7 @@ finiglacial
 fiador
 flavonol
 furcilia
-flitches
+flitches 1
 farcinoma 1
 fricatrice 1
 flawn
