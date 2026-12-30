@@ -7135,7 +7135,7 @@ becalmed
 boyos
 bawdiness 2
 bespell 1
-bespelled 1
+bespelled 2
 bespend
 bespew
 boucherism

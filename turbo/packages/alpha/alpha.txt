@@ -22960,7 +22960,7 @@ assimilation
 antigovernment
 atriums 1
 analepsy
-aegises
+aegises 1
 aeolism 1
 atroceruleous
 afgod
