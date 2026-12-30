@@ -9987,7 +9987,7 @@ fibroid
 feracity 1
 firelike 1
 frigotherapy 1
-facial
+facial 1
 fencings
 fliest
 fairness
