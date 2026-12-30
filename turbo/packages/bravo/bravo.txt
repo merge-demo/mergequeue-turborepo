@@ -11352,7 +11352,7 @@ bleachability 1
 barograms
 boneyard 1
 biologism
-bipunctate 2
+bipunctate 3
 blowse 1
 bargeman
 barse
