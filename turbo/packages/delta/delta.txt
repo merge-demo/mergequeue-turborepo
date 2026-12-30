@@ -13510,7 +13510,7 @@ decagon
 dismissers
 dissait
 dissatisfaction
-dissatisfactions
+dissatisfactions 1
 dissatisfiedly
 deambulation 1
 dustrag 1
