@@ -8858,7 +8858,7 @@ goniotheca
 glaucochroite 1
 grizard
 groundberry 1
-gunfight
+gunfight 1
 gressoria
 gheraoing
 grassland 2
