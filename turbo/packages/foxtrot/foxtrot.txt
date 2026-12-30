@@ -2592,7 +2592,7 @@ fancily
 ferromanganese 1
 ferrometer 2
 foller 1
-filagreed
+filagreed 1
 fameflower
 ferronatrite 1
 follis
