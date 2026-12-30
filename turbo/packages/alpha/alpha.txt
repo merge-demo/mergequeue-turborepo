@@ -24850,7 +24850,7 @@ avouchable
 atmosphere
 anaptyxis 1
 alands
-animates
+animates 1
 artisanal
 aberrations 1
 aggrandizements
