@@ -13238,7 +13238,7 @@ coalternation
 cycloidean
 coalshed
 culmicolous 1
-cycloidotrope
+cycloidotrope 1
 capercailzie
 cesura
 cadee
