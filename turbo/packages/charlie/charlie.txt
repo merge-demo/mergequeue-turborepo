@@ -8981,7 +8981,7 @@ columboid
 caridoid
 cloaks
 charking
-chiels
+chiels 1
 charlady
 charladies
 criterions
