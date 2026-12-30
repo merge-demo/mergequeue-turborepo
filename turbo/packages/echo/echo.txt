@@ -3001,7 +3001,7 @@ eleatic
 eleoblast
 expositing 1
 evaluate
-extine
+extine 1
 efflorescence 1
 evocative
 extern 2
