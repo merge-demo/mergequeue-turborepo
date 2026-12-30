@@ -9030,7 +9030,7 @@ furcellaria 1
 frication
 figging
 farmerlike 1
-foundryman
+foundryman 1
 fibrinolytic
 farcied
 famed
