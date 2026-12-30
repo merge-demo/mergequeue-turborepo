@@ -10554,7 +10554,7 @@ gunmaking 2
 gaun
 gerbo 1
 gesneraceae 1
-gallivanter
+gallivanter 1
 grasset
 glassworker
 gunmetal 1
