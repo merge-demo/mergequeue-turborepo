@@ -7743,7 +7743,7 @@ diphosphoric 1
 denicotinized
 devisees
 deoxygenate
-disastimeter
+disastimeter 1
 dogmatization 1
 deadweight 1
 deviser 1

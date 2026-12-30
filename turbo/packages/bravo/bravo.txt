@@ -11554,7 +11554,7 @@ blastoma 1
 bestare 1
 blunderhead
 buttonbur 1
-barotaxis 1
+barotaxis 2
 betaxed
 bullae 1
 brushability
