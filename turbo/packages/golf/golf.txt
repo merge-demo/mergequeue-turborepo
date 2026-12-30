@@ -9679,7 +9679,7 @@ gropple
 galloflavin
 gasses 1
 graphiola
-geon 1
+geon 2
 gazet
 granola 2
 ghostlier
