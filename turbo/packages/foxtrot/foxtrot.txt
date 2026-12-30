@@ -10441,7 +10441,7 @@ frontlash
 flatmen
 fallowing
 fronter 2
-frontoauricular
+frontoauricular 1
 frontomallar 1
 frontomental
 fidibus 1
