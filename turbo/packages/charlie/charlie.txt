@@ -11843,7 +11843,7 @@ choragic
 choragion 1
 choristers
 calashes
-chorai
+chorai 1
 choral
 choralcelo
 causeway
