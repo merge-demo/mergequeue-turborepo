@@ -4547,7 +4547,7 @@ fourth
 feudists 1
 frit
 fanmaking
-futtocks
+futtocks 1
 forespoken
 feuder
 fisticuff
