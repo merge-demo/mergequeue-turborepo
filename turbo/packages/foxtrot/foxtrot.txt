@@ -6275,7 +6275,7 @@ facadal 2
 floreted
 flunkey 3
 frilal 1
-filamentose
+filamentose 1
 fumatories
 fissipeda
 fluidity
