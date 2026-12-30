@@ -4290,7 +4290,7 @@ ectogenous
 engs
 enhydra
 ethnobiological
-equiponderate
+equiponderate 1
 excerpts 1
 effectible 1
 edifyingly
