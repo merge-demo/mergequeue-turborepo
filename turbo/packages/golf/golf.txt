@@ -9972,7 +9972,7 @@ guillevat 1
 gadling
 gubbins
 girondism 1
-geoethnic
+geoethnic 1
 galictis
 gubernative
 ginglymodian

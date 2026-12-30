@@ -13676,7 +13676,7 @@ dognapper
 disjoins 1
 doucin 1
 dissymmetric 1
-degender
+degender 1
 disturbances
 delectability 2
 dissymmetrically
