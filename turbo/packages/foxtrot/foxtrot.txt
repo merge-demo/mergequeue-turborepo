@@ -11485,7 +11485,7 @@ froggery
 formular 1
 fuzzle 1
 foothill
-fisticuffery
+fisticuffery 1
 foredescribe 1
 farms 1
 facilities 1
