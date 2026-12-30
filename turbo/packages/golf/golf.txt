@@ -3147,7 +3147,7 @@ glowered
 ginnings
 graduating
 gelechiidae
-gordonia
+gordonia 1
 gelasian 2
 germanophobe
 ghostship
