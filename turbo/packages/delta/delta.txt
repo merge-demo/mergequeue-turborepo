@@ -12014,7 +12014,7 @@ diadelphic
 durdum
 disengaged 1
 defiable
-disenjoyment
+disenjoyment 1
 discourteous
 diaspidinae
 deciduousness
