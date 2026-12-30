@@ -7069,7 +7069,7 @@ flagger
 footstick
 figurant 1
 fractionator
-fripper 1
+fripper 2
 fibromyositis
 flaker
 fiddleback

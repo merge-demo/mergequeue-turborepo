@@ -5825,7 +5825,7 @@ duffy
 discard
 duplicity
 deprehend
-disprofit
+disprofit 1
 damsel 2
 diploptera
 dyscrasy 1
