@@ -1102,7 +1102,7 @@ edwina
 epeisodion
 equidistantly
 esterification
-elatrometer
+elatrometer 1
 equipartition 1
 electrotypes
 epicaridea
