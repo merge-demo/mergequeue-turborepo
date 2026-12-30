@@ -9340,7 +9340,7 @@ dewax
 downhill
 diplopia
 differently 1
-dinarchies
+dinarchies 1
 differer
 differs 1
 dextrorsely

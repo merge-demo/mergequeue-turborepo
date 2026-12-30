@@ -17736,7 +17736,7 @@ androgonia
 applicableness
 asilid
 agamist
-aristarchian
+aristarchian 1
 askable
 amylogenesis
 ambilaterality
