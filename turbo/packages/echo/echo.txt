@@ -4499,7 +4499,7 @@ entosthoblast
 euchysiderite
 esthesiophysiology
 elsewhat 1
-enforcing
+enforcing 1
 exterminator
 encephalomas
 escudo 1
