@@ -8422,7 +8422,7 @@ goldbricks 1
 glaciarium
 goonch 1
 glossograph
-grenatite 1
+grenatite 2
 guaguanche
 gnathopodous 1
 guinea
