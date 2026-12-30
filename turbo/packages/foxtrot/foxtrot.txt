@@ -6315,7 +6315,7 @@ feminality
 flang 1
 fluoran
 fennish
-fluorane
+fluorane 1
 foremost 1
 feuded
 foreacquaint 1
