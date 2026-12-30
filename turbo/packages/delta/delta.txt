@@ -380,7 +380,7 @@ defension
 deployable
 diphtheria
 didunculus
-disembargoing
+disembargoing 1
 dimmet
 ditches
 deek 1
