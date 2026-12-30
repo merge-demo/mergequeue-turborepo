@@ -6831,7 +6831,7 @@ flasks
 friability
 flourished
 flioma
-folky 1
+folky 2
 fibromyxosarcoma 2
 fidejussory
 footings 2
