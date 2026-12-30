@@ -2921,7 +2921,7 @@ beclatter 1
 bestride
 boxlike
 braked
-badinage
+badinage 1
 barrater
 barratries
 blabbermouth 1
