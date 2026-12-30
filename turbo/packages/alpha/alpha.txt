@@ -6553,7 +6553,7 @@ antimetathesis
 auksinu
 awk
 abjunctive
-aidful
+aidful 1
 aiding 1
 adenanthera
 atlantoodontoid 1
