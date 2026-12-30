@@ -15944,7 +15944,7 @@ anticreational
 anacreontic 1
 aceanthrenequinone
 abundantia
-anaplasmoses
+anaplasmoses 1
 antiqueness
 antiques
 admittible
