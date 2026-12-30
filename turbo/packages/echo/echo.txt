@@ -4323,7 +4323,7 @@ entrenches
 esture
 elytroclasia 1
 expulsive 1
-enrolling
+enrolling 1
 expansibleness
 enactor
 epigrammatize
