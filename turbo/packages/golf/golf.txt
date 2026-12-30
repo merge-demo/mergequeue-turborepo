@@ -3725,7 +3725,7 @@ goggle
 grumpishness
 greycoat 1
 giants 1
-ghoulishness 1
+ghoulishness 2
 glossology
 gouges
 giantship 1
