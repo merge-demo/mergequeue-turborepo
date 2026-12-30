@@ -6277,7 +6277,7 @@ flunkey 3
 frilal 1
 filamentose
 fumatories
-fissipeda
+fissipeda 1
 fluidity
 fuzzy
 flack
