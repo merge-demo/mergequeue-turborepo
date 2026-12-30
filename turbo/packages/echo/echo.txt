@@ -9750,7 +9750,7 @@ eddo
 enneahedron
 emarcid 1
 euhedral 1
-emblematicize
+emblematicize 1
 ectogenesis 2
 enrobing
 exfoliatory 1
