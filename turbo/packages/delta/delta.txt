@@ -4483,7 +4483,7 @@ diwans
 demilitarisation 1
 declaratory 1
 demilitarised
-dehydrogenase
+dehydrogenase 1
 dibranchiate
 demilitarized
 dentaliidae
