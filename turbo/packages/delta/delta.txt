@@ -7801,7 +7801,7 @@ desmarestia 1
 devolving
 dramatisable 2
 devon 1
-diuretical
+diuretical 1
 devons 1
 desirability
 devoration
