@@ -15631,7 +15631,7 @@ chiasmodontid 1
 cirrigrade 1
 clausule
 cheekily
-clausure
+clausure 1
 claut
 clavacin
 centres
