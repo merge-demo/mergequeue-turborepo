@@ -4556,7 +4556,7 @@ familiarness
 fibrinolysis 1
 fratricide
 fainaigued
-fisting
+fisting 1
 faithfulness
 flattest
 frictionize
