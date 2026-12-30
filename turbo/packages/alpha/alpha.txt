@@ -8632,7 +8632,7 @@ aegean 1
 anta
 allegiance
 allegiancy
-admonitor 1
+admonitor 2
 apodeipna
 apoharmine
 aqueduct
