@@ -5158,7 +5158,7 @@ frankfurter 1
 flavanone
 fudge
 formicidae
-funambulism
+funambulism 1
 flatness 1
 factored
 fadged 1

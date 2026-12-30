@@ -6855,7 +6855,7 @@ desoxalic
 dichromasy 1
 decanter
 dialled
-despair
+despair 1
 delirous
 drunken
 dyadics
