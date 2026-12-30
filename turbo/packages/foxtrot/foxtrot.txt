@@ -8374,7 +8374,7 @@ filcher 1
 foamed 2
 futhark
 frivol 1
-fluoroscopes
+fluoroscopes 1
 fullerboard 1
 felloe 1
 folksy
