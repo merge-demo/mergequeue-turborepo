@@ -7460,7 +7460,7 @@ deturpate
 demurity 1
 dopster
 downtowner 1
-deuced
+deuced 1
 dizenment
 deuces
 densimetric 1
