@@ -7335,7 +7335,7 @@ barnstormers
 boweryish
 beachlamar
 bellweed 1
-bete
+bete 1
 bemurmured 1
 brownian
 buccolingual
