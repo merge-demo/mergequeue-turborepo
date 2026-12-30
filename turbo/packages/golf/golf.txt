@@ -10400,7 +10400,7 @@ gayish
 greypate 1
 generalisable 2
 gangwayman
-graciousness
+graciousness 1
 glassing
 gambeson 1
 greenstuff 1
