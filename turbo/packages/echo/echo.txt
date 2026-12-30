@@ -5011,7 +5011,7 @@ epithelioblastoma
 effectress
 endogastric
 emblazonment
-enders
+enders 1
 estampie 1
 expelled 2
 evangelistics
