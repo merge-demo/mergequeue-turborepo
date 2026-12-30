@@ -15181,7 +15181,7 @@ dialectalize
 dhurra
 doli
 disulphide
-dolcemente
+dolcemente 1
 dolci 2
 dolciano
 dardaol
