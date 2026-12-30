@@ -1874,7 +1874,7 @@ disseisor
 debonairness 1
 deboned
 dioxin 1
-debones
+debones 1
 daemonies 1
 deafening
 dobies 1

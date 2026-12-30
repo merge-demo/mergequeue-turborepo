@@ -8965,7 +8965,7 @@ emitter 2
 extraspherical
 evenings
 encephalin
-eleaticism
+eleaticism 1
 endopleurite
 erratics 1
 erythrocytes
