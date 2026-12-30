@@ -25831,7 +25831,7 @@ corrup
 carolinian
 chelinga
 compellative 1
-corruptedness
+corruptedness 1
 cardiographs
 convolutive
 curted

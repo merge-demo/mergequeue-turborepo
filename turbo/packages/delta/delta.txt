@@ -11883,7 +11883,7 @@ dishonorableness
 disdiapason
 delegatus 1
 distinguished
-dalliance
+dalliance 1
 dedifferentiated
 dropsical
 defrosters 1
