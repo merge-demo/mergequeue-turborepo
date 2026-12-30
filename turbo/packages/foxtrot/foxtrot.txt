@@ -11293,7 +11293,7 @@ furlane 3
 friskets
 fluellen 2
 furbish 1
-functionalizing
+functionalizing 1
 firstborn
 flaxwife 1
 frigorify

@@ -5368,7 +5368,7 @@ endothecial
 equator
 elaterids
 egers
-emeroid
+emeroid 1
 elateridae 2
 encorbellment
 elamitic 1
