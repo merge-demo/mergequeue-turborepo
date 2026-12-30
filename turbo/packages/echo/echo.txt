@@ -7440,7 +7440,7 @@ emphatical
 encyclicals 1
 ephelcystic 1
 eunuchizing
-expenses
+expenses 1
 extinguishant
 ephemeralities
 effluvial
