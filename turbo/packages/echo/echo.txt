@@ -12352,7 +12352,7 @@ excrescencies 1
 exflect
 exarchist
 endower 1
-enteromyiasis
+enteromyiasis 1
 earshell 2
 epicleidium
 extent

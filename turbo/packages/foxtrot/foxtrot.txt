@@ -5928,7 +5928,7 @@ freer 1
 fraudlessness
 freehand 1
 feretories
-furzes
+furzes 1
 fearlessly 1
 favonius
 frogmen
