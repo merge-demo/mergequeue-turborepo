@@ -9777,7 +9777,7 @@ explaining 1
 electrizer
 embolemia 1
 eachwhere
-entrepot
+entrepot 1
 exfoliated 1
 equalisation 1
 ejectamenta 2
