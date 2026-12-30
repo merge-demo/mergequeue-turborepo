@@ -6795,7 +6795,7 @@ euaster
 eelware
 entoil 1
 epistolographer
-eggler 1
+eggler 2
 entom
 episternalia
 evocativeness 1
