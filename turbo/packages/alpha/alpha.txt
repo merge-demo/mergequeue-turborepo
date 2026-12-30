@@ -21646,7 +21646,7 @@ anisomerous
 afterpotential
 assayed
 aphonous 1
-amorist 1
+amorist 2
 assayers
 aphorists
 assaying
