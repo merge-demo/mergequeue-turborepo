@@ -940,7 +940,7 @@ entada 2
 ecttypal
 equates 1
 emanatory
-exeresis
+exeresis 1
 ecuadorian
 ecumenacy
 engraffing 1

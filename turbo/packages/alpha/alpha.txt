@@ -45,7 +45,7 @@ aquanaut
 autopsist
 accessorily 1
 absorbancy
-aristodemocracy
+aristodemocracy 1
 aquativeness
 astrakhan
 alcyone 1
