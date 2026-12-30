@@ -8262,7 +8262,7 @@ globule
 graping
 grappa
 gruff 1
-gentians
+gentians 1
 grapples 1
 grappling
 graptolitha
