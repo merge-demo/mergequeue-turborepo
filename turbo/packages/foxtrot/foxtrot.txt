@@ -1159,7 +1159,7 @@ fatally
 feebleminded 1
 feller
 figeaters
-flyblows
+flyblows 1
 footy 1
 farthingdeal 1
 funerally
