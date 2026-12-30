@@ -5778,7 +5778,7 @@ dewaxing
 dicrostonyx
 deadtongue
 dags 1
-dermatocoptic
+dermatocoptic 1
 deprecable
 deprecating
 doorbrand

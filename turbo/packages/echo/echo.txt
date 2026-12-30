@@ -6972,7 +6972,7 @@ enfuddle
 eager 1
 entreats 1
 esophagopathy 1
-entrec
+entrec 1
 escalin
 exiting
 effecting
