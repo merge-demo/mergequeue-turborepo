@@ -8033,7 +8033,7 @@ forepost 1
 fessing
 falbala
 forestral
-foolfishes 1
+foolfishes 2
 forestries
 frigidoreceptor
 firebrats
