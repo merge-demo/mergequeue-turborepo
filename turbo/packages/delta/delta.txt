@@ -8348,7 +8348,7 @@ descensional
 dialypetalous
 diplumbic
 dichotomization
-dialysability
+dialysability 1
 diastolic
 dimerizing 1
 dermamycosis
