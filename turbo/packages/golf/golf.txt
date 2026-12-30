@@ -184,7 +184,7 @@ glamour
 greyhen
 groggily 2
 goliathize 1
-goniometry
+goniometry 1
 gluteoperineal 1
 guesting 2
 gradgrind 2

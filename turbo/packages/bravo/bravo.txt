@@ -10635,7 +10635,7 @@ blatta 1
 blackbreast
 biostrome
 boltheader
-bachelorship
+bachelorship 1
 bespake 1
 buduma
 blattid
