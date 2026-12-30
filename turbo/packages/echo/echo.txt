@@ -10468,7 +10468,7 @@ edestosaurus 2
 etiquettical
 etna
 effortful
-etoile
+etoile 1
 etrenne
 exsurgent
 event
