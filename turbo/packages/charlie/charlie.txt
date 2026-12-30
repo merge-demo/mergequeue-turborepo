@@ -20458,7 +20458,7 @@ comparably 1
 cionotome
 comparascope
 coorie 1
-comparate
+comparate 1
 comparatist
 crotchets
 comparatival
