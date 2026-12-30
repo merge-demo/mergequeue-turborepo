@@ -14482,7 +14482,7 @@ divertimenti 1
 divertimento 1
 denarcotize
 drunkensome
-disobedient
+disobedient 1
 dehydrogenated
 drainages
 divertingness
