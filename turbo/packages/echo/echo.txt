@@ -6029,7 +6029,7 @@ enterospasm
 empaler 1
 eyrie
 estoque 1
-expromissor 1
+expromissor 2
 endosarcs
 expire
 epiglottises
