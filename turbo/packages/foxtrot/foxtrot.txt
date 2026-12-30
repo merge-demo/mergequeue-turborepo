@@ -6471,7 +6471,7 @@ fused 1
 forspread
 furcular
 foldskirt
-fortifying
+fortifying 1
 flexuousness 1
 floggingly 1
 fierabras 2
