@@ -3548,7 +3548,7 @@ forechoice
 firmed 1
 flagellative 1
 funding
-forboding 1
+forboding 2
 forequarters
 fairylands 2
 fulgence

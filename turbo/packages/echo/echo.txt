@@ -10087,7 +10087,7 @@ ethenes
 ethenoid
 ethenol 1
 eyecups
-ebb
+ebb 1
 erythrosin 1
 eidouranion
 enrichers 1
