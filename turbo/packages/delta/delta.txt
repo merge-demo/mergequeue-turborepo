@@ -11806,7 +11806,7 @@ discruciate
 dived
 dislimning
 damascenine
-devonport
+devonport 1
 dujan
 detoxicate
 doylies
