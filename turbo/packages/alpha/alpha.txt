@@ -8355,7 +8355,7 @@ alabandite
 automatical
 amphiphithyra
 antistrophon
-affectum
+affectum 1
 accidentalist
 alimony
 abrenunciate
