@@ -10719,7 +10719,7 @@ gassers 1
 gaddi
 gustard
 guergal 1
-glistering
+glistering 1
 gaplessness
 gustatorial
 groupie

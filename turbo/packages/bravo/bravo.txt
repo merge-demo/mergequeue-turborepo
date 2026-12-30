@@ -11395,7 +11395,7 @@ bludgeons
 bludger 1
 besoothe 1
 bambusa
-bescatter
+bescatter 1
 bewitchedness 1
 benmost
 bendingly
