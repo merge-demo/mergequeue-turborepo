@@ -12190,7 +12190,7 @@ chrysocracy
 caddice 1
 crotalaria 1
 chrysology
-carapa
+carapa 1
 cupbearers
 chrysome
 chrysomyia
