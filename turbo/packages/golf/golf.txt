@@ -9967,7 +9967,7 @@ glossematics
 guaza
 glycerinated
 gendarmerie 1
-glycolide
+glycolide 1
 guillevat 1
 gadling
 gubbins
