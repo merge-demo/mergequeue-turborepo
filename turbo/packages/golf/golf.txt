@@ -3449,7 +3449,7 @@ gastrologer 2
 genoa
 gallanting
 gallophobia
-gallous
+gallous 1
 gentling 2
 griefful 1
 glutaraldehyde 1
