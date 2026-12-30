@@ -8491,7 +8491,7 @@ forespecified 1
 falsie
 flatwise 1
 foramen 1
-forinsec
+forinsec 1
 fream
 fraxetin
 futuristically

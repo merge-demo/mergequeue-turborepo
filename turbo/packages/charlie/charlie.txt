@@ -30036,7 +30036,7 @@ crouperbush
 compulsions 1
 cuggermugger
 clearstarch
-chromo 1
+chromo 2
 capriciously
 challengeable
 casualties
