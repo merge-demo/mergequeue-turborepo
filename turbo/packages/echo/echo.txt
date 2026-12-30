@@ -8925,7 +8925,7 @@ errhine 1
 eudaemonist
 exoskeletal 1
 eteoclus
-endosmotically 1
+endosmotically 2
 epicanthi
 exteroceptive 1
 etymological

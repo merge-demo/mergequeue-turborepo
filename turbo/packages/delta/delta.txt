@@ -13818,7 +13818,7 @@ duhat
 dignifies
 dilemmatically
 dissunder
-deflexible 1
+deflexible 2
 deerskin
 dialogistically
 demurral
