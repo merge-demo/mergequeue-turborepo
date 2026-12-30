@@ -2737,7 +2737,7 @@ any
 ambosexual 1
 ancistrodon
 archives
-acroamatic
+acroamatic 1
 acroamatical
 ammonation
 apodous
