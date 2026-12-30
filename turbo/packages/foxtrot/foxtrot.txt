@@ -6037,7 +6037,7 @@ fraternate
 flocculating 2
 frayn
 floridity 2
-floriscope 1
+floriscope 2
 fetterbush
 faba 2
 filmgoing 1
