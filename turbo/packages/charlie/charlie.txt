@@ -13613,7 +13613,7 @@ chiropraxis
 cocuisa
 chuffed
 claimable
-cyclopism
+cyclopism 1
 coincidental
 cymosely
 cervine
