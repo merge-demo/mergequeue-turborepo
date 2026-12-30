@@ -11971,7 +11971,7 @@ escapes
 eastbound
 eulogists
 enveloped
-excited
+excited 1
 excitedly 1
 eulytin 1
 empeine

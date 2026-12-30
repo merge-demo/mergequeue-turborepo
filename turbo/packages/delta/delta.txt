@@ -13187,7 +13187,7 @@ daughtership
 detonable 2
 dyssystole
 dispiteousness 1
-decomposed
+decomposed 1
 diuturnal 1
 disgruntles 1
 displaceability
