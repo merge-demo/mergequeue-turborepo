@@ -4758,7 +4758,7 @@ exploratory
 extracardial
 encloister 2
 easternizing 2
-extend
+extend 1
 endosporously
 emeried
 epencephalon 1
