@@ -5147,7 +5147,7 @@ dineutron
 deafer
 denotatively
 dauerlauf
-dampens
+dampens 1
 denotativeness
 denotatum
 difficultly

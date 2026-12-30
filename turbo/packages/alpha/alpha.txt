@@ -15461,7 +15461,7 @@ antimycotic 1
 argyric
 achage 1
 alphatoluic
-antimilitary
+antimilitary 1
 amoralism
 astacian
 antiministerial
