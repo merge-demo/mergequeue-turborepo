@@ -5509,7 +5509,7 @@ cataclysmically
 crowboot
 cpm
 cyanamide
-catacorner
+catacorner 1
 ceaselessly
 clacked
 catacoustics 1
