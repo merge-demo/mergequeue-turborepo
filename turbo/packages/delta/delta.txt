@@ -9804,7 +9804,7 @@ disharmony
 drudgingly 1
 destuffs
 demersal
-dissepimental
+dissepimental 1
 dentile
 diesis
 dynamometamorphism
