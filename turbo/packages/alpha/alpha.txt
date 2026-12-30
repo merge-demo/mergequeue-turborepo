@@ -14845,7 +14845,7 @@ alife
 ambrosias 1
 anticyclical
 apocodeine
-amorously
+amorously 1
 anticyclogenesis
 anticyclolysis
 aliquant
