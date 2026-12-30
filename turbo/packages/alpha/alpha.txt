@@ -2842,7 +2842,7 @@ actuals
 adinida
 adipofibroma
 acromphalus
-acronic
+acronic 1
 acronically
 acronych 1
 armamentaria
