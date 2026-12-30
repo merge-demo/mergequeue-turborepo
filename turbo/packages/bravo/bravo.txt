@@ -3056,7 +3056,7 @@ bourkha
 beigel 1
 belee 1
 beckons
-brimmers 1
+brimmers 2
 brushpopper
 biter
 beachhead

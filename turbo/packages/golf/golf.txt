@@ -2019,7 +2019,7 @@ generalness 2
 gambogic
 gums 1
 gauzewing
-gigglingly
+gigglingly 1
 gomorrah 1
 galactia 2
 grithman
