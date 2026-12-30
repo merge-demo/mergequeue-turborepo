@@ -57,7 +57,7 @@ excuss 1
 estuarine
 earlier 1
 expedited
-elf
+elf 1
 empaneling
 earliest 2
 enfilading 1
