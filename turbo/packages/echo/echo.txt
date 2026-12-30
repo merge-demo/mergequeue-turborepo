@@ -307,7 +307,7 @@ ebon 1
 embrew
 eradicate
 esotericism
-euphoniousness
+euphoniousness 1
 extrema
 eirenarch 1
 excitement

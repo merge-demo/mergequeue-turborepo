@@ -2219,7 +2219,7 @@ drch 1
 dartre 1
 deradelphus
 dishelm
-dedan
+dedan 1
 deceitfulness
 debase 1
 dinoflagellatae
