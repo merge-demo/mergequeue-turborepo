@@ -5235,7 +5235,7 @@ demivolte 1
 decorators
 discomposing
 dentate 2
-disrange 1
+disrange 2
 dentatoangulate
 droud
 ducks 1
