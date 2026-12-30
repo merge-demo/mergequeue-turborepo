@@ -7074,7 +7074,7 @@ fibromyositis
 flaker
 fiddleback
 fusel
-foreallege
+foreallege 1
 fregatae 1
 footage
 fibrillae
