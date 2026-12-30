@@ -5685,7 +5685,7 @@ descriptor 1
 decasualizing 1
 depolymerize
 deadpay
-davened
+davened 1
 depolished
 deaconed
 depoliticized
