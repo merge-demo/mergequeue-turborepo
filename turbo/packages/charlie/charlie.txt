@@ -7595,7 +7595,7 @@ ceresin 1
 chaetotaxy
 cevadilline
 cerebrospinant
-cerebrosuria 1
+cerebrosuria 2
 cerebrovascular
 coreveller
 collarets
