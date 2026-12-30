@@ -840,7 +840,7 @@ granose
 gnarring
 gramp
 gramary 2
-gamblesomeness
+gamblesomeness 1
 greenback
 genseng
 gambogian 1
