@@ -11503,7 +11503,7 @@ bejade
 bulbul
 beltmen
 bluetongue 4
-bedmates
+bedmates 1
 bluetop
 berths 1
 berascaled
