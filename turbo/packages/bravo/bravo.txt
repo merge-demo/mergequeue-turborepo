@@ -15142,7 +15142,7 @@ bloodies 1
 breviloquent
 bushhammer
 beemaster 1
-breviradiate
+breviradiate 1
 blithely
 bugeyed 2
 brevit
