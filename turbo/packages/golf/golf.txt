@@ -2692,7 +2692,7 @@ geoteuthis
 gelling 1
 genitocrural
 grout
-gallooned
+gallooned 1
 gripingly 1
 gluteus
 gelidium 1

@@ -2842,7 +2842,7 @@ eosins 1
 europhium
 elephantoid 1
 elephantoidal
-enantiopathy
+enantiopathy 1
 equilocation
 epididymodeferentectomy 1
 estrays
