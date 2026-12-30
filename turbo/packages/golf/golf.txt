@@ -7751,7 +7751,7 @@ grumbletonian
 gnomish 1
 gralline
 gadman
-gray
+gray 1
 getaway
 greasily 1
 goosishly
