@@ -389,7 +389,7 @@ faceoff
 fancifully
 fairground
 fairy
-foresettle
+foresettle 1
 fractured
 fructuous
 failings 2
