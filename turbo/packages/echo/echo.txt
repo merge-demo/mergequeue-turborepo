@@ -10974,7 +10974,7 @@ electrokinematics
 excavates
 epibaterium 1
 eurybenthic
-endeared 1
+endeared 2
 etacist 1
 endears 2
 eusynchite
