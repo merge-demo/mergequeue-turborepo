@@ -10196,7 +10196,7 @@ emmarbled
 electrotelegraphic 1
 externals 1
 escargotieres
-exuberating
+exuberating 1
 esperantic
 esophagomycosis 1
 envenomation
