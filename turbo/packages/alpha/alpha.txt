@@ -2975,7 +2975,7 @@ axtree 1
 aulostomi 1
 actiniomorpha 1
 addisoniana
-actinisms
+actinisms 1
 arginine
 anopias
 actiniums 1
