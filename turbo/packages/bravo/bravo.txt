@@ -9315,7 +9315,7 @@ brrr 1
 bipyridyl 1
 birgand
 bougainvillia
-biangulated
+biangulated 1
 bacterioidal
 bedouinism
 bothersomeness
