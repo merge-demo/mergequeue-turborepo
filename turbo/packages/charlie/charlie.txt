@@ -22720,7 +22720,7 @@ conoscopic
 conplane 2
 centuriation 1
 counterevidence
-cryosphere 1
+cryosphere 2
 conquerer 1
 conquerers
 conqueress
