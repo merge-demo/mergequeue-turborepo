@@ -10670,7 +10670,7 @@ gambol
 grove
 glyphographic 1
 generalty 1
-glycerols 1
+glycerols 2
 gurnard 1
 gib
 glaucomatous
