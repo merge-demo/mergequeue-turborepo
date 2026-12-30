@@ -9107,7 +9107,7 @@ alloxans 1
 arsenicalism
 alloxantin
 alloxuraemia
-alloxuremia 1
+alloxuremia 2
 alphyl
 amidoacetal
 anaeroplastic
