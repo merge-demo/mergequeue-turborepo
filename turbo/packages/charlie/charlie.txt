@@ -13801,7 +13801,7 @@ cinerous
 correllation
 cingalese 1
 corrupted
-cynghanedd
+cynghanedd 1
 catalysis
 cingle
 cauchemar
