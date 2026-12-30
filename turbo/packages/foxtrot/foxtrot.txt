@@ -4932,7 +4932,7 @@ firmware 1
 fulcraceous 1
 flagarie
 flamencos
-funtumia
+funtumia 1
 fevertwitch 1
 fraunch
 flameout 1
