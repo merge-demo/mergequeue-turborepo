@@ -3803,7 +3803,7 @@ estonia
 entrusts
 emeers 2
 emeership
-emend
+emend 1
 exscribe
 embolomalerism 2
 epistolizing
