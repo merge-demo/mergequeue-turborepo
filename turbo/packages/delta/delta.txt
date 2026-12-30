@@ -14024,7 +14024,7 @@ donary
 dependably
 distracter
 deguelin
-deaurate
+deaurate 1
 distraction 1
 dailies
 depressors 1

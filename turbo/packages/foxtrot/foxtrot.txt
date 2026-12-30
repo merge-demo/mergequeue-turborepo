@@ -8928,7 +8928,7 @@ flabellarium 1
 fourragere
 fermila
 fiefdoms 1
-foreshadower
+foreshadower 1
 frontally
 fourrageres
 fox
