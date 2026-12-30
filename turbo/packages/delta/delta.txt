@@ -4927,7 +4927,7 @@ dacoited 1
 demultiplexers 1
 disroot
 desexing
-dethronable
+dethronable 1
 deposed
 dinamode 2
 decussion
