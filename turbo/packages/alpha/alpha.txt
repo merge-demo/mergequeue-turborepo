@@ -847,7 +847,7 @@ anam
 athrogenic
 avilement
 absconce
-abscond
+abscond 1
 absconded
 apperceptive
 absconder

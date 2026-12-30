@@ -8162,7 +8162,7 @@ forewings
 fichus
 frenate 1
 furtherances 1
-faldetta
+faldetta 1
 fribblery 2
 florilegia
 foothils
