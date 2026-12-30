@@ -2201,7 +2201,7 @@ eggwhisk 3
 electrics 1
 electrographic 1
 exedrae
-esthesia
+esthesia 1
 epistome 1
 esophagoplication
 entailing
