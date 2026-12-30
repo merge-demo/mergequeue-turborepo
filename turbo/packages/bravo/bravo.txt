@@ -13304,7 +13304,7 @@ bilboquet 1
 berakes
 birdmen
 blennies 1
-botanic
+botanic 1
 bobbery
 backlet
 botanica

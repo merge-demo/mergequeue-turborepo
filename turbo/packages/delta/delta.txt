@@ -13174,7 +13174,7 @@ demonophobia 2
 desiccations
 disguisement
 didoes
-directiveness
+directiveness 1
 dockage
 dysphonia
 diabolonian
