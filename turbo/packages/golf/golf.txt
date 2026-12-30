@@ -9052,7 +9052,7 @@ gilberts
 gladiatorism
 goatherds
 glads 1
-gappy
+gappy 1
 grugous 1
 galactidrosis 1
 giraffa

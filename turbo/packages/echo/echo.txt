@@ -4990,7 +4990,7 @@ endemicity
 epichirema
 endemism
 etta 1
-eco 1
+eco 2
 eightscore 1
 endenization
 excusator
