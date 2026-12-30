@@ -18930,7 +18930,7 @@ archimycetes
 abrogation
 almacigo 1
 angiocardiographic 1
-archimime
+archimime 1
 allopathetically
 alarmism
 actinomycetales
