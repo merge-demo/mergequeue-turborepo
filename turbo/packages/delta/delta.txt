@@ -4439,7 +4439,7 @@ divulse
 demicircular 1
 divulsor
 drowningly 1
-defence
+defence 1
 deceptions
 demicuirass
 doxologies
