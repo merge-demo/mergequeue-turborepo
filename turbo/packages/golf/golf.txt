@@ -3339,7 +3339,7 @@ gymnurine 2
 gneu 2
 gadbush
 gigantosaurus
-gonfanons
+gonfanons 1
 gluside
 gibbar 1
 germinations
