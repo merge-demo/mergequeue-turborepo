@@ -3850,7 +3850,7 @@ boreas
 burgeoning
 baulked 1
 bearbane
-behight
+behight 1
 broccoli
 boarfishes
 bhoy
