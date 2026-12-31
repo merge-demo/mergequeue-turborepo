@@ -1023,7 +1023,7 @@ cydonia
 calastic
 calathi
 calathidia
-chamberlainship 1
+chamberlainship 2
 calathiform
 calathiscus 1
 cognise
