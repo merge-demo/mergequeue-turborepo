@@ -1935,7 +1935,7 @@ ejected 3
 epitasis
 eupatorine 1
 epinette
-empathically
+empathically 1
 enthelmintha
 endict
 elementalist 1
