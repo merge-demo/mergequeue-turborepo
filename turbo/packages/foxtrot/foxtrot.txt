@@ -2376,7 +2376,7 @@ friendlier 2
 frondage 1
 feriation
 falsedad
-frilliness
+frilliness 1
 flinting
 flexors 2
 fricandeau
