@@ -8854,7 +8854,7 @@ gremlins 1
 grenadierial
 gloriam
 gratuitously
-goniotheca
+goniotheca 1
 glaucochroite 1
 grizard
 groundberry 1
