@@ -5927,7 +5927,7 @@ elysia 1
 espalier
 effluviography
 educatee
-enjoyably
+enjoyably 1
 enhypostasia
 estmark
 electrotheraputically 1
