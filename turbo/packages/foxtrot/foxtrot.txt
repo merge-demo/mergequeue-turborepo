@@ -2129,7 +2129,7 @@ forloin 2
 foddered 1
 fellatrice 1
 fluoresage 1
-frigate 1
+frigate 2
 fletch
 faujdar 1
 fldxt 2
