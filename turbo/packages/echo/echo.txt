@@ -4896,7 +4896,7 @@ encumbrance
 english
 erythroneocytosis
 encumbrous
-evolves
+evolves 1
 eyednesses
 errancy
 enterocoelic 1
