@@ -11355,7 +11355,7 @@ fibroma
 footsores
 fluoroid
 fustinella 1
-forewind 1
+forewind 2
 fraxinus 1
 firepans 1
 feuds
