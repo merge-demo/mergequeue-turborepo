@@ -17168,7 +17168,7 @@ damselfly 1
 dossers
 dromedaries
 diaphaneity 1
-diswont
+diswont 1
 dispositor
 drinks
 dynamics
