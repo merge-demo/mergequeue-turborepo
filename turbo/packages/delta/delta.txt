@@ -3367,7 +3367,7 @@ dimethylhydrazine
 downrightness 2
 dudgeon
 dodoism 1
-dissatisfy
+dissatisfy 1
 dowly
 deflocculate
 deflocculating
