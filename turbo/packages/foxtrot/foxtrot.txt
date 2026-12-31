@@ -7463,7 +7463,7 @@ fleetest
 faultily
 fergus 1
 fellatah
-foisting 2
+foisting 3
 floppily 3
 fastly
 fullface 2

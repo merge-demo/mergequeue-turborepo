@@ -2047,7 +2047,7 @@ gibbous
 gerocomia
 gavelocks
 gattine
-gasometrically 1
+gasometrically 2
 goaf
 gallied 1
 glime
