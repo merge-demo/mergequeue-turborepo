@@ -254,7 +254,7 @@ foetors 1
 faders
 firedamp 2
 fadge 2
-furfuramide
+furfuramide 1
 furniment
 fermery 2
 frau 1

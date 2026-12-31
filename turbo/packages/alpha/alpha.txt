@@ -17417,7 +17417,7 @@ archdioceses 1
 arbitrement
 applot
 airship
-adiate
+adiate 1
 antiarchi
 apothegmatist
 acy
