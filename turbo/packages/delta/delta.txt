@@ -18449,7 +18449,7 @@ demerge 1
 distrusts
 diddler
 duplicious 2
-danner
+danner 1
 duplicitously
 disprizing
 dol 2
