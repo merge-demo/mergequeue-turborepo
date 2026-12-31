@@ -13493,7 +13493,7 @@ epidural
 episiorrhagia 1
 exsect 1
 exsanguinating
-exposing
+exposing 1
 ephererist
 extravagancies
 ethmoidal
