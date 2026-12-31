@@ -20817,7 +20817,7 @@ ararobas 1
 antiposition
 aphidius
 artocarpeous
-artocarpous
+artocarpous 1
 artolater
 aliner
 abraid
