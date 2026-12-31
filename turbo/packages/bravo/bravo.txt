@@ -11555,7 +11555,7 @@ bestare 1
 blunderhead
 buttonbur 1
 barotaxis 1
-betaxed
+betaxed 1
 bullae 1
 brushability
 bemurmurs 1

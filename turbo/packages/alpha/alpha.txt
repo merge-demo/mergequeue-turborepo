@@ -10923,7 +10923,7 @@ argolian
 ammono
 ammonoidea 1
 ammonoidean
-alogy
+alogy 1
 anaglyphy
 ammonoids
 ammonolitic
