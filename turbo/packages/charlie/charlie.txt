@@ -22639,7 +22639,7 @@ crevice
 connived
 chromochalcography
 connives
-clonked
+clonked 1
 captance
 connivingly
 connochaetes

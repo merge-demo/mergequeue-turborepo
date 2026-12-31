@@ -5049,7 +5049,7 @@ ablush
 aerotechnical
 alchera 2
 aerotherapeutics 1
-amphidiploidy 1
+amphidiploidy 2
 attainting
 aerotherapy 3
 ash
