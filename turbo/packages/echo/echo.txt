@@ -3804,7 +3804,7 @@ entrusts
 emeers 2
 emeership
 emend
-exscribe
+exscribe 1
 embolomalerism 2
 epistolizing
 eglandulose 1
