@@ -3037,7 +3037,7 @@ eggfish
 elixir
 enwall
 ecblastesis
-exhortatory
+exhortatory 1
 exacerbated 1
 elixiviate
 excerptor
