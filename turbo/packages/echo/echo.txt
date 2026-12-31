@@ -5711,7 +5711,7 @@ electrorefining 1
 ergotaminine
 engilding 1
 empirism 1
-engram
+engram 1
 erupts
 exceptionality
 exophthalmic

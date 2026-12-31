@@ -15042,7 +15042,7 @@ basenji
 balefully
 barelegged
 breechcloths 1
-biosatellite
+biosatellite 1
 benzdiazine 1
 begift
 barraters
