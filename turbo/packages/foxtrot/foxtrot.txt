@@ -10474,7 +10474,7 @@ frontwards
 fragrant 1
 fermatian
 fungitoxic 1
-factionalist 1
+factionalist 2
 fribblers 2
 ferruling 1
 farrant
