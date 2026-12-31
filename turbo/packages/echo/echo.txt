@@ -8246,7 +8246,7 @@ epigenist
 exulcerate
 eleostearate 2
 epistlers
-epistolarian
+epistolarian 1
 elderhood 1
 ethylin 1
 escribe 1
