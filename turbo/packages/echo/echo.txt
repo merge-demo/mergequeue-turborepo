@@ -4011,7 +4011,7 @@ estrapade
 enage
 extirpated
 empexa
-emphasize
+emphasize 1
 emphasized 1
 embargos 1
 exogens
