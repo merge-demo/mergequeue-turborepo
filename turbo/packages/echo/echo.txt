@@ -1756,7 +1756,7 @@ encysts
 enswathe
 eyepiece 1
 enrapturer 2
-everard 2
+everard 3
 extg 1
 embattle
 exhbn
