@@ -17995,7 +17995,7 @@ coeloplanula
 chartreuse
 coelospermous
 cryptocephala 1
-corteise
+corteise 1
 coelozoic
 collin
 coinherent
