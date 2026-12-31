@@ -3224,7 +3224,7 @@ deblocked
 daughterliness
 dockhead 1
 domesticate 1
-defiber
+defiber 1
 deionized 1
 dominie
 departs

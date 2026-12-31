@@ -4649,7 +4649,7 @@ eustachian
 eristalis 1
 enterobacterium
 epidermophyton
-enchorial
+enchorial 1
 echinoderm
 eremiteship
 enchoric 1
