@@ -12122,7 +12122,7 @@ architeuthis
 anastate
 anastatus
 anastigmat 2
-anastigmatic 2
+anastigmatic 3
 alvah 3
 alichel
 afterbreast 1
