@@ -7645,7 +7645,7 @@ fixedness
 flinchingly
 franchised 1
 flustrate 1
-flourishment
+flourishment 1
 foziest 1
 fruition
 foreturn 2
