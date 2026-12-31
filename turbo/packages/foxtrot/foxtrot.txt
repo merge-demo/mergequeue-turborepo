@@ -10464,7 +10464,7 @@ fwd
 fisted
 feeblish 1
 frontstall
-forstall 2
+forstall 3
 frizes 1
 fellah
 ferocity
