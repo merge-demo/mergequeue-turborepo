@@ -5195,7 +5195,7 @@ flossies 2
 formularist
 fidel 1
 foliaging 1
-foxiness
+foxiness 1
 frontierlike
 frivolers 1
 foreclaw
