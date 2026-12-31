@@ -16794,7 +16794,7 @@ clownage
 chromammine
 clownery
 capitative
-clowneries
+clowneries 1
 clownheal
 clownship
 crinkle
