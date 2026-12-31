@@ -7941,7 +7941,7 @@ felicitousness 2
 flaunty
 fourscorth 1
 fordone 1
-forget
+forget 1
 funnelwise
 familiarised
 forepleasure 1
