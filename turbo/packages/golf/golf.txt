@@ -252,7 +252,7 @@ gundy
 glowfly
 gustily 1
 graffiti
-gabbles
+gabbles 1
 germanomaniac
 griots 1
 golpe

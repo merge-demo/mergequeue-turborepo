@@ -15064,7 +15064,7 @@ delightable
 dimply
 doggish 1
 doggle 1
-drownings
+drownings 1
 doggo
 distinguisher
 dehors
