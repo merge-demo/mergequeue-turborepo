@@ -15597,7 +15597,7 @@ cochins
 cholesterinemia 2
 claudetites
 coupleress
-claudicant
+claudicant 1
 comebacks
 cochineal
 claudication 1
