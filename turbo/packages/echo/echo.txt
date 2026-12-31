@@ -592,7 +592,7 @@ echoing
 echoism 2
 epigeal
 enhydros 1
-echometer 1
+echometer 2
 echopractic
 examinate 2
 epidictic 1
