@@ -9845,7 +9845,7 @@ euciliate
 enterocrinin
 exhumated
 electorate 1
-emulsoid
+emulsoid 1
 esters 1
 entomologizing
 electromagnet
