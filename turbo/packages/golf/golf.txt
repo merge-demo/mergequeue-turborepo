@@ -1689,7 +1689,7 @@ glories 1
 gane
 grassquit
 grooved 1
-glaciation 1
+glaciation 2
 gloated
 grows
 glaucin 1
