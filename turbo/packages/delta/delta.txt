@@ -4914,7 +4914,7 @@ discession 1
 dipsy
 druze
 dummies 1
-diphyletic
+diphyletic 1
 dunne
 dueness
 diversionary
