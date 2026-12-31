@@ -2500,7 +2500,7 @@ elasticum
 electroless 2
 encephalopyosis 1
 exsecants
-educables
+educables 1
 expansivity
 embryopathology
 emender 1

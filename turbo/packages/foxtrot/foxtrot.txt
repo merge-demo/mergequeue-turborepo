@@ -1929,7 +1929,7 @@ forksful 2
 freight 2
 furling 1
 fileable
-friable
+friable 1
 fangot
 froze 1
 forebearing
