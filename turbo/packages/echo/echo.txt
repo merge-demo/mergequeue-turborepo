@@ -3597,7 +3597,7 @@ eventerate
 euclea
 egocerus
 exemplifies
-extravehicular 1
+extravehicular 2
 emulable
 egocentric 1
 esperantism
