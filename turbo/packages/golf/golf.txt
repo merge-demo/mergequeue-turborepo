@@ -8421,7 +8421,7 @@ gentisic
 goldbricks 1
 glaciarium
 goonch 1
-glossograph
+glossograph 1
 grenatite 1
 guaguanche
 gnathopodous 1
