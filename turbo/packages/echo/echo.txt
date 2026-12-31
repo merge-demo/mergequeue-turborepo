@@ -2049,7 +2049,7 @@ embitterments
 echoencephalography
 encouragingly
 elaic
-enteroplegia 1
+enteroplegia 2
 elaioplast 1
 elamite
 elamitish
