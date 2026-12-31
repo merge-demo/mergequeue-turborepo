@@ -7490,7 +7490,7 @@ glaucophanize 2
 gangs
 glitzy
 grayfly
-glabellous
+glabellous 1
 gryllus
 grigri 1
 germanical
