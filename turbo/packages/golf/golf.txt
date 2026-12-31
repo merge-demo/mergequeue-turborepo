@@ -4492,7 +4492,7 @@ gmelinite
 gingering
 gyrated
 gosain
-grandfatherish
+grandfatherish 1
 germinable 1
 gainpain
 glabrousness
