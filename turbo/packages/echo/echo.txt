@@ -4079,7 +4079,7 @@ ecthymata 1
 euthymy 1
 esthetophore
 equitant 1
-enjambement
+enjambement 1
 erotophobia
 exteriorize
 epiphonemae
