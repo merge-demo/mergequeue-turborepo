@@ -3993,7 +3993,7 @@ deposited
 disvantage 1
 disposingly
 delicately
-dominants
+dominants 1
 dermatomycosis
 damning
 denier

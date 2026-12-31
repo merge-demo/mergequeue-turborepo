@@ -3309,7 +3309,7 @@ gauderies
 geostrophically 2
 goldenmouth
 gobio
-gimbaled 2
+gimbaled 3
 gullion
 genethliacism 1
 gl
