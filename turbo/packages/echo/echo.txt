@@ -13773,7 +13773,7 @@ ensures
 exodontist
 ethnize
 encloak
-exosperm 2
+exosperm 3
 evermo 1
 entea
 extispicious

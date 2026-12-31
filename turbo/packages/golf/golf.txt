@@ -823,7 +823,7 @@ gourmanderie 1
 gambeered
 galline
 glauke 1
-gauk
+gauk 1
 grassing
 gonadotrophic
 greenlandite
