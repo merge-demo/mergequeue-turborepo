@@ -6530,7 +6530,7 @@ flyboats
 falconiform
 franseria 1
 flunkeyism
-feltness 1
+feltness 2
 frounce
 flammulation 1
 flexile 1
