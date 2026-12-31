@@ -1586,7 +1586,7 @@ doryanthes 1
 disinfector
 deadwork
 deaerated
-dustiness
+dustiness 1
 dorsum 1
 deaf
 dynamogenous
