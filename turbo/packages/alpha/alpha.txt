@@ -5516,7 +5516,7 @@ auspicate
 aerogramme
 acton
 argot
-aluco
+aluco 1
 acetonylidene
 afterguard
 anaerobious 1
