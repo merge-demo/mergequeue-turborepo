@@ -21434,7 +21434,7 @@ conclusive 1
 coexistency
 cnidophorous
 conclusively
-compassionated
+compassionated 1
 criterion 1
 chemicalize 1
 cementlike
