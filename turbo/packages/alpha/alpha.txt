@@ -2248,7 +2248,7 @@ ateloprosopia
 arusa
 albanians
 achtehalber 1
-amounts
+amounts 1
 anvil 1
 agraffes
 arrowing

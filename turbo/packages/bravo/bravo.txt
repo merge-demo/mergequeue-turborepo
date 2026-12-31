@@ -8400,7 +8400,7 @@ bights
 blickeys
 bown
 bumped 1
-bonamano
+bonamano 1
 bemuddled 1
 brulot
 baryphony
