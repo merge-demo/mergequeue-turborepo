@@ -12979,7 +12979,7 @@ devastator
 dysorexia
 dusack
 disaproned 1
-disorganise
+disorganise 1
 deuteranopia
 designers
 despisal
