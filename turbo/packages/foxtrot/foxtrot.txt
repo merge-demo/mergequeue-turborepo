@@ -2572,7 +2572,7 @@ ferrocyanate 1
 ferroelectric 1
 fingerbreadth
 form 2
-fattier
+fattier 1
 ferrogoslarite
 forcet 1
 foud
