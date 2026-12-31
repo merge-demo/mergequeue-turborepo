@@ -23612,7 +23612,7 @@ allogeneous
 articulable
 aurate
 aureate
-attendant
+attendant 1
 aurelia 1
 alleles 1
 arables 1
