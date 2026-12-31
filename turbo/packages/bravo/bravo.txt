@@ -1105,7 +1105,7 @@ bedizenment
 baioc 1
 begattal 1
 braciole 1
-boresomeness
+boresomeness 1
 baiocchi 1
 boxy
 baiocco 1
