@@ -20208,7 +20208,7 @@ architectonics
 autodigestive
 anomalistically
 ascanius
-amphidetic
+amphidetic 1
 atrophies
 acanth 1
 abdominoscope
