@@ -2858,7 +2858,7 @@ fantasize
 fogies 1
 fretty
 formicarium
-footwear 1
+footwear 2
 frabjously
 formats 1
 foaled
