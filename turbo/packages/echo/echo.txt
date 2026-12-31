@@ -6272,7 +6272,7 @@ electrotechnology
 euryscope
 extrapyramidal
 ecclesiastry
-enduring
+enduring 1
 estaminets
 exspoliation
 electroengrave
