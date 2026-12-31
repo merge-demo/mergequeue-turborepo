@@ -4261,7 +4261,7 @@ fictionisation
 freehandedly
 fibrosities
 fingerling
-freudism
+freudism 1
 filiate 1
 fatiguability 2
 fulsomely
