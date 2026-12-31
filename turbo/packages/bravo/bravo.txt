@@ -12552,7 +12552,7 @@ balsamroot 1
 bourgeoning
 brails
 bridehead
-boniface
+boniface 1
 bawls 1
 bonification 1
 bolshevik
