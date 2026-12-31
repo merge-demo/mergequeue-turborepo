@@ -12825,7 +12825,7 @@ emajagua 1
 exoterical 1
 exotericism
 extenuated
-entotympanic
+entotympanic 1
 excusefully 1
 emboldener
 evangelicity

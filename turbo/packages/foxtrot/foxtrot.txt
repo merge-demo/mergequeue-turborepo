@@ -10546,7 +10546,7 @@ fierily
 frowners
 fatlike
 faciend
-freq
+freq 1
 frowsily 1
 footslogging
 fiery
