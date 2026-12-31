@@ -1076,7 +1076,7 @@ alcelaphine
 ammoniojarosite
 apparelled
 abundancy
-abundant
+abundant 1
 accroached 1
 abundantly
 agnatically
