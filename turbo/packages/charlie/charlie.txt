@@ -5212,7 +5212,7 @@ clearer
 casking 1
 casks
 caspar
-castings
+castings 1
 casparian
 caspian
 coriariaceous
