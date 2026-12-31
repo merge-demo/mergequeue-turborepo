@@ -6011,7 +6011,7 @@ gunate 1
 glasshouse
 geyerite
 grounds
-gedanite
+gedanite 1
 grungy 1
 grislier
 glovemen 1
