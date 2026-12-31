@@ -7097,7 +7097,7 @@ gorals
 genealogize
 gastrocystic 1
 goran
-gynecoid 1
+gynecoid 2
 grinderman
 gremio
 gorble 2
