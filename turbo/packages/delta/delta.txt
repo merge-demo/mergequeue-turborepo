@@ -9194,7 +9194,7 @@ demarkation
 disdainly 1
 diehards 1
 dieyerie
-disguiser
+disguiser 1
 dentinoma 1
 dieing
 dagged
