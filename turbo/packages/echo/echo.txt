@@ -12725,7 +12725,7 @@ exenterating
 exophthalmus
 euonymus 1
 emboweling
-engramma
+engramma 1
 exopod 1
 ectosteal
 exopterygotism
