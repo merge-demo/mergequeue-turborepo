@@ -3617,7 +3617,7 @@ enchainement 1
 ensuable
 eyeliner 2
 embracement
-expanse
+expanse 1
 enquiry
 existability
 epicauta 1

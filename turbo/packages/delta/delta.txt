@@ -18274,7 +18274,7 @@ desmopyknosis
 determinably 1
 decasualization
 daydreamt
-decibels
+decibels 1
 duckboards
 diseuse
 demonian
