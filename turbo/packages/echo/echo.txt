@@ -9947,7 +9947,7 @@ evermore
 exoccipital 1
 electrogenetic
 episodal
-esophagoptosis
+esophagoptosis 1
 estreat
 excogitable
 estrangelo
