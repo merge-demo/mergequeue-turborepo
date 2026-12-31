@@ -13366,7 +13366,7 @@ encrustant
 envassalage 2
 encrownment
 emprent
-exsanguinity 1
+exsanguinity 2
 everydeal 2
 elytral 1
 erose
