@@ -16937,7 +16937,7 @@ displeasingness 1
 devisability
 dobber
 doless
-dzerin
+dzerin 1
 dianthaceae
 dyspeptics 1
 directive

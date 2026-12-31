@@ -7503,7 +7503,7 @@ epiblasts 2
 englishhood
 exemplifiers
 everywhence 2
-escarteled
+escarteled 1
 ephedras
 equiradial
 epiboulangerite 1
