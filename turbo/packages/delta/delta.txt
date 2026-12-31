@@ -3314,7 +3314,7 @@ doles
 dictative
 defis
 deflagrable 1
-desophistication
+desophistication 1
 dialling
 decolor 1
 disrestore 1

@@ -22380,7 +22380,7 @@ congruity 1
 congruously 1
 congruousness
 congustable
-carpophagous
+carpophagous 1
 cronian
 coerects
 contradicted
