@@ -17760,7 +17760,7 @@ dispossessed
 dicyanin
 dependency
 ducats
-dewiness
+dewiness 1
 demises
 ducdame 2
 diplocoria
