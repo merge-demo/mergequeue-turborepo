@@ -3887,7 +3887,7 @@ foretold
 fripperies 1
 followers
 fevertrap
-footslogged
+footslogged 1
 fluidextract
 findable 1
 fruz 2
