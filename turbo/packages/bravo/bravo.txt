@@ -3499,7 +3499,7 @@ baedeker 2
 basuto
 bancos
 buphaga
-bander
+bander 1
 barkpeeler 1
 boobook
 bolloxed
