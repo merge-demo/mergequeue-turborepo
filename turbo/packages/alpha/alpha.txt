@@ -9992,7 +9992,7 @@ abayah 1
 antaranga
 abele
 abluents
-ankerite
+ankerite 1
 activator 1
 authenticities
 assayer
