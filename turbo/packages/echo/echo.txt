@@ -10433,7 +10433,7 @@ ectocondyle
 equalities 1
 endothelium
 etiolated
-etiology
+etiology 1
 europeanism 1
 etiologist
 entocoelic
