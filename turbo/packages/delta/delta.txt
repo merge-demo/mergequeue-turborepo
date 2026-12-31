@@ -10318,7 +10318,7 @@ douziemes
 diophantine
 driftpiece
 dowsing
-diurons
+diurons 1
 derelictly
 dandyisms
 degeneracy
