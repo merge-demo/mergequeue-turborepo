@@ -3462,7 +3462,7 @@ capsella
 calyptras
 capshore
 capsian
-collectress
+collectress 1
 ceruses 1
 chullpa
 capsicums
