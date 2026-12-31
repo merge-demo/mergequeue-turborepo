@@ -5291,7 +5291,7 @@ cuculus
 cassiopeian
 chlorohydroquinone
 cassiopeid
-coreigner
+coreigner 1
 cassiopeium 1
 cladrastis
 cramps
