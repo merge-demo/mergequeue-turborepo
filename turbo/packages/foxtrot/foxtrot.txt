@@ -505,7 +505,7 @@ fertilizing
 frenne 1
 fretted 1
 filicite
-faking
+faking 1
 fumify
 figgle 2
 fassaite

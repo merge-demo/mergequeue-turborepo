@@ -4167,7 +4167,7 @@ eyeroot 1
 escaloped 1
 echiurida
 enacted
-etuve
+etuve 1
 epitheliolysin
 emanant 1
 encallow
