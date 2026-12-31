@@ -825,7 +825,7 @@ galline
 glauke 1
 gauk
 grassing
-gonadotrophic
+gonadotrophic 1
 greenlandite
 gastrostenosis 1
 genets
