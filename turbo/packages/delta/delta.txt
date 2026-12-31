@@ -17739,7 +17739,7 @@ delegative 2
 dubitable 1
 dichondra
 dubitably
-deflagrates
+deflagrates 1
 descried 1
 drachmal
 desicate

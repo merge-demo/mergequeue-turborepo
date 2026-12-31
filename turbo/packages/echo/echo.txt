@@ -1677,7 +1677,7 @@ eisteddfodic 1
 eyeballed
 eyeballing
 entrusting 1
-eyebalm 1
+eyebalm 2
 estraying 1
 electromotograph 1
 entarthrotic 1
