@@ -2364,7 +2364,7 @@ disownment 2
 diplontic
 dismantlement 1
 dayakker
-deciduity 1
+deciduity 2
 daver
 discommendable 1
 deciduously 1
