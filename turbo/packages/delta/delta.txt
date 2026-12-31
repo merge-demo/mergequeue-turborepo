@@ -10271,7 +10271,7 @@ dyophone
 dighting
 dribbling
 draughting
-dames
+dames 1
 dionysia
 dionysiac
 dionysiacally
