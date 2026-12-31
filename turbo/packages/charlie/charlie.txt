@@ -3650,7 +3650,7 @@ cucumiform
 caraja
 carajas 1
 carambole
-coextensively
+coextensively 1
 caramboling
 cardsharper
 condemningly 1
