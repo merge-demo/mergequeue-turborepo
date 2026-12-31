@@ -2855,7 +2855,7 @@ bulkiest 2
 baudery
 beclap
 barothermograph 1
-bowelling
+bowelling 1
 barotrauma
 bulgurs
 behowling
