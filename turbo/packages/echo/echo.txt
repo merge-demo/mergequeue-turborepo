@@ -2019,7 +2019,7 @@ elabrate 2
 endocrinotherapy
 epigaea 1
 erythrosine 2
-epitrophy
+epitrophy 1
 enthrone
 encurl 2
 exophasia 1

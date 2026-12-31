@@ -5088,7 +5088,7 @@ biogeography
 bibracteolate 2
 bewith
 befeather
-becoming
+becoming 1
 beeswax 1
 bodger
 biloculine
