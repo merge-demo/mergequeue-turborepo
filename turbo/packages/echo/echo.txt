@@ -7271,7 +7271,7 @@ epa
 equiatomic
 efferous 1
 expeditating
-explodent
+explodent 1
 elutor
 exoascaceae
 ejicient
