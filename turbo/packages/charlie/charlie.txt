@@ -19504,7 +19504,7 @@ colstaff
 cnidogenous 1
 congresswoman 1
 chasid
-coltishly
+coltishly 1
 coltlike 1
 calicos
 coltoria
