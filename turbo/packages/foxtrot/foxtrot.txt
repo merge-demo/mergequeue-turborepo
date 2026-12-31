@@ -6919,7 +6919,7 @@ fauconnier
 ferrocyanic
 flighter
 fisherpeople 1
-flaky
+flaky 1
 fostership
 flusherman
 fee
