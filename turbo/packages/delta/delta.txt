@@ -8866,7 +8866,7 @@ dysmenorrhea
 diccon 1
 depolariser
 daimio 1
-dermatitis
+dermatitis 1
 dice 1
 diceboard
 daunomycin
