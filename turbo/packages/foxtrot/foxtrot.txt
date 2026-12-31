@@ -11473,7 +11473,7 @@ furrure
 foreglimpse
 fin 2
 ferri
-foliolose
+foliolose 1
 figurational
 fevergum
 frowst 2
