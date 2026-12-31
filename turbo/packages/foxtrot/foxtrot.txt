@@ -1695,7 +1695,7 @@ fearedly
 flews
 fadeaways
 frisker 1
-fearedness
+fearedness 1
 fluidizes 2
 fathometer
 frypan 1
