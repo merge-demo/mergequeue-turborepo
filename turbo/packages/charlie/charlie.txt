@@ -28414,7 +28414,7 @@ creaght
 crystallized 1
 creak
 catalecticant 1
-caesarize
+caesarize 1
 codiscoverer
 cholestene
 creakiness

@@ -4957,7 +4957,7 @@ dejectedness
 denasalize
 disconsolateness 1
 dialypetalae 2
-disgusting
+disgusting 1
 dictamen
 denasalized
 dequeued
