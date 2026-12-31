@@ -1483,7 +1483,7 @@ feoffees
 flittern 1
 flix
 flavorings
-favourable
+favourable 1
 friedman 1
 fundholder
 flamer 1

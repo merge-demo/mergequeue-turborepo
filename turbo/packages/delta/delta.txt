@@ -1091,7 +1091,7 @@ diphtherial
 defaisance
 denudates
 dermopathic 1
-dentalium
+dentalium 1
 darwinists 1
 duarch 1
 declamations
