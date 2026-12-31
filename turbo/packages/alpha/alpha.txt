@@ -15320,7 +15320,7 @@ arietation 1
 acroterion 1
 antihypochondriac
 adiaphoretic
-annal
+annal 1
 anticoincidence
 agomphosis
 antihypophora
