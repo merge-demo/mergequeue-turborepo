@@ -3228,7 +3228,7 @@ cumly
 capital
 channeler 1
 chevronny 3
-capitaldom
+capitaldom 1
 capitalisable
 capitalised
 capitalising 2
