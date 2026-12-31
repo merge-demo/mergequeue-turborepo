@@ -9509,7 +9509,7 @@ flyted 1
 fuseless
 frecklish 1
 frecklier 1
-feudalizing
+feudalizing 1
 findfault
 fullers
 forche
