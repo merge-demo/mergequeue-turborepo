@@ -341,7 +341,7 @@ cerviconasal
 cacodemonomania
 cacodyl
 claustrophobic
-chevrette
+chevrette 1
 craney
 camblet
 convive 1
