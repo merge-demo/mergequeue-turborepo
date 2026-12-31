@@ -13951,7 +13951,7 @@ antaeus
 agriotypidae
 alvelos 1
 advantaging
-antagony
+antagony 1
 auscultator 1
 antiprestidigitation
 anamniota
