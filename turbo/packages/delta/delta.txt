@@ -16369,7 +16369,7 @@ defrost
 downstrokes
 downtake 1
 distemper
-duodecane
+duodecane 1
 dewret 1
 downthrown 1
 denaturation
