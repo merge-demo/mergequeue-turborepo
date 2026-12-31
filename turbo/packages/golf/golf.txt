@@ -10436,7 +10436,7 @@ geobiologic 1
 gumdigging
 glaives 1
 gumdrop
-gelseminine
+gelseminine 1
 gruffs
 gelees 1
 guaiacs
