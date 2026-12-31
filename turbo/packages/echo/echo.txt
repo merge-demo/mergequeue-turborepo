@@ -4993,7 +4993,7 @@ etta 1
 eco 1
 eightscore 1
 endenization
-excusator
+excusator 1
 ecarte
 escritorial
 equipollentness 1
