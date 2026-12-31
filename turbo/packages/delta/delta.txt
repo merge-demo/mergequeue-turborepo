@@ -13234,7 +13234,7 @@ ducat 1
 determinator
 draftman
 desexualization
-diapensiaceae
+diapensiaceae 1
 dorsocephalad
 disconcertment
 dyspnoeal

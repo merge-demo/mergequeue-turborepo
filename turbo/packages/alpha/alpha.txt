@@ -2883,7 +2883,7 @@ acrophonetic
 acrophonic 1
 astrol
 aubrite
-antiphonally
+antiphonally 1
 antiendowment 1
 acropolitan
 asthenope
