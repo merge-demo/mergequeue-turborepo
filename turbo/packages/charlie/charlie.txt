@@ -2953,7 +2953,7 @@ cantharidize 1
 cantharidized 1
 cantharus
 clotter
-chank
+chank 1
 carabini
 cleverest
 caustic

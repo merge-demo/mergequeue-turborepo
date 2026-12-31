@@ -422,7 +422,7 @@ gelding
 glidewort
 gimleted 1
 galaxes
-gispin
+gispin 1
 gemstones 2
 gotham 2
 gymnogynous
