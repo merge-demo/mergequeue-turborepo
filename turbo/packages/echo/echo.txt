@@ -297,7 +297,7 @@ epitheliums 2
 earle 1
 enterolobium
 ealderman
-endark
+endark 1
 espousage
 extensible 1
 exserting 2
