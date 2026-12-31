@@ -4240,7 +4240,7 @@ careme
 carene
 carer
 chichi
-chyometer
+chyometer 1
 capsulotome
 caress
 cir

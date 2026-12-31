@@ -11389,7 +11389,7 @@ ferromagneticism
 flashlamp 1
 furnariides 1
 flect 1
-facies
+facies 1
 furnish 1
 fluorindine
 furnishable
