@@ -14223,7 +14223,7 @@ defeater
 deathful
 desquamate
 disbranching
-disuses
+disuses 1
 demisacrilege 1
 disutility
 disutilize 1
