@@ -14036,7 +14036,7 @@ disappropriation
 disproportion 2
 disorb
 deterge 1
-distractively
+distractively 1
 dibromide
 druxiness
 desmoid
