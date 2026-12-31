@@ -8893,7 +8893,7 @@ adaptionism
 alcoves
 allochlorophyll
 allochroic
-anticosmetic
+anticosmetic 1
 aeolodicon
 allochthon 1
 antlike
