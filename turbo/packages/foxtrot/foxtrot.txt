@@ -2683,7 +2683,7 @@ ferventness
 fishify 2
 fuminess 1
 flamant 2
-flambe 1
+flambe 2
 faithing
 fungused
 firebird
