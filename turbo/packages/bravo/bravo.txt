@@ -10533,7 +10533,7 @@ bemaster
 brelaw 1
 brutalising
 blastemic
-bopyrid
+bopyrid 1
 blaster 1
 blastid
 blart
