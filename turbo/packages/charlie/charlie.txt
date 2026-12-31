@@ -4169,7 +4169,7 @@ cardiopulmonary
 cardiorenal
 cardiorespiratory
 cardiorrhaphy
-cardiorrheuma
+cardiorrheuma 1
 cardiospermum
 cardiosphygmogram
 cardiosphygmograph
