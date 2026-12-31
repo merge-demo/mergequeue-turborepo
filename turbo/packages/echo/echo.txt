@@ -7298,7 +7298,7 @@ equerryship 1
 epagomenous
 extraconstitutional 1
 earwig
-electro 1
+electro 2
 epochism
 escalier
 exception
