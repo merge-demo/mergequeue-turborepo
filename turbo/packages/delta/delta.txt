@@ -15788,7 +15788,7 @@ deponed
 diseasy 1
 draconically
 desiderate
-demolishment
+demolishment 1
 dehumanising
 daring
 dioscoreaceae 1
