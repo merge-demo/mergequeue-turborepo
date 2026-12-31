@@ -16188,7 +16188,7 @@ athymy
 airbound
 afara
 antistadholder
-aosmic
+aosmic 1
 antistatism
 antistatist
 achete
