@@ -9168,7 +9168,7 @@ chassignite 1
 coachful
 chastacosta
 chattel
-chaste
+chaste 1
 chastelain
 carritch
 catarrh

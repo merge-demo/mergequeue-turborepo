@@ -18538,7 +18538,7 @@ arborical
 arboricole
 artistes
 addresses
-acceptees
+acceptees 1
 austrophile
 arboricoline 1
 arboricolous
