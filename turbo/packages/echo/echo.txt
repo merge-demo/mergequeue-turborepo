@@ -12970,7 +12970,7 @@ examines 2
 enfeeble
 erythrol 1
 expectation
-exodoi
+exodoi 1
 exclusion
 equipartile
 epicyclical 2
