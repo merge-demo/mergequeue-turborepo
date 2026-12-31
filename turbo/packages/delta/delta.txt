@@ -10438,7 +10438,7 @@ duumvirs
 deglutitive
 distortion 1
 droits 1
-denaturate 1
+denaturate 2
 diphtherian
 dogberrydom 1
 dewiest
