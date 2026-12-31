@@ -15618,7 +15618,7 @@ clausthalite
 claustral 1
 claustration
 characinoid
-concludence
+concludence 1
 coenoecium 1
 claustrophilia
 cassabanana
