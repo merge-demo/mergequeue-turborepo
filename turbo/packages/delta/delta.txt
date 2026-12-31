@@ -2722,7 +2722,7 @@ darbies
 decortication
 dematerialization
 decorticator
-determinants 1
+determinants 2
 dolichocephalous
 decorticosis 1
 doddle

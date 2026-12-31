@@ -2492,7 +2492,7 @@ geb 1
 golds
 gradienter
 gotch 2
-glunches 1
+glunches 2
 gastroalbuminorrhea
 gubbin 1
 gigacycle
