@@ -15672,7 +15672,7 @@ disbarring
 dopier 2
 deniable 1
 dogstone
-desi
+desi 1
 docile
 dunce
 dartrose
