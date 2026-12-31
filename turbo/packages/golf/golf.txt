@@ -8032,7 +8032,7 @@ gestural
 gaseliers 1
 gleeking
 glassier 1
-gratae
+gratae 1
 granite
 gracy
 gypsydoms

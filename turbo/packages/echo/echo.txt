@@ -2340,7 +2340,7 @@ encomia
 evenlong 1
 evangelists
 electrocataphoresis
-ephedrine
+ephedrine 1
 electrochronometric
 enfroward 1
 estafetted
