@@ -6121,7 +6121,7 @@ extremum
 elaterometer
 elliptically
 elephantiases 1
-embelia
+embelia 1
 ereptic
 espringal
 enlodge
