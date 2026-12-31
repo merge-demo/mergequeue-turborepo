@@ -6703,7 +6703,7 @@ georgic
 gulash
 graminivorous
 galvanolysis 1
-giddyberry 1
+giddyberry 2
 glucide 3
 groomy
 girlfriends 2
