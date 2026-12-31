@@ -6037,7 +6037,7 @@ gallature
 grinding
 gnathostomata 1
 gastrocnemial
-gypsography
+gypsography 1
 gph
 gnats 1
 gorbit
