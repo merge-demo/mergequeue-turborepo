@@ -9501,7 +9501,7 @@ escout 1
 enstore
 es
 equipondious 1
-escribientes
+escribientes 1
 escrime
 ephyrula
 embryoferous
