@@ -1833,7 +1833,7 @@ debeige
 douzepers 1
 downwarp
 declinograph 1
-dewberry 1
+dewberry 2
 doorstead
 doughnut 1
 debellator 1
