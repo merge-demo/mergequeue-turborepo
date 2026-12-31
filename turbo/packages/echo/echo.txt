@@ -11635,7 +11635,7 @@ exacting
 electroirrigation
 electivity 2
 eliminations 1
-eburnian
+eburnian 1
 enfire
 electrohydraulic
 eleusinian

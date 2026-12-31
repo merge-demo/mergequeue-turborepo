@@ -5709,7 +5709,7 @@ fuzzball
 frontlessly 2
 furnage 1
 frequentation 1
-fractuosity
+fractuosity 1
 fels
 fins
 figureheadless 1
