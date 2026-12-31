@@ -10186,7 +10186,7 @@ gladiolar 1
 guids
 guidwife 1
 groundly 1
-geladas 1
+geladas 2
 grimy
 gutti
 gayeties 1
