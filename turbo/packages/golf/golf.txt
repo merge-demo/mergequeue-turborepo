@@ -1083,7 +1083,7 @@ glaucoma
 glor 1
 gonimous 1
 gilden
-genoas
+genoas 1
 ghostliness
 gitoxigenin
 gypsums
