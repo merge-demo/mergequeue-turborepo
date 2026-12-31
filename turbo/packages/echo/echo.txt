@@ -8069,7 +8069,7 @@ epiphloeum
 explicit 1
 etherize
 essoign
-emotional 1
+emotional 2
 exceptive
 empowerment
 egromancy

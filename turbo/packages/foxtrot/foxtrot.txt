@@ -718,7 +718,7 @@ farcial
 flapperhood
 flunkies 2
 fingerboard 1
-flair
+flair 1
 foggage
 foziness
 frettier
