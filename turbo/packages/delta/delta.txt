@@ -5107,7 +5107,7 @@ danceress
 doctrinalist
 dartoic 1
 debone
-daemon
+daemon 1
 decephalization 1
 deathly 1
 diaheliotropic
