@@ -9689,7 +9689,7 @@ espouses 1
 espousing
 exdelicto 1
 esprit
-enterorrhexis 1
+enterorrhexis 2
 esq
 existence
 exurbs
