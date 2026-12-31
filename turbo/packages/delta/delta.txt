@@ -7643,7 +7643,7 @@ dispermic
 devels 1
 devenustate
 disjeune
-devexity
+devexity 1
 dividedly
 dobzhansky
 deafly 2
