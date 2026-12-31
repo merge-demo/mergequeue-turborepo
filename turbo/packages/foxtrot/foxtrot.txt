@@ -10923,7 +10923,7 @@ fruitist 2
 forgeful 2
 footgrip 2
 fi
-frighten 1
+frighten 2
 foilable
 federacy
 fiscalizing
