@@ -10775,7 +10775,7 @@ frutage
 ferren
 faithlessly 1
 footraces 3
-folious
+folious 1
 firedragon
 fibrovasal
 frutex 1
