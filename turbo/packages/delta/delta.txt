@@ -14320,7 +14320,7 @@ ditrichotomous
 ditriglyphic
 delating
 dragropes
-delsarte
+delsarte 1
 duotones
 desireable
 dict
