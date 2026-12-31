@@ -9120,7 +9120,7 @@ etruscan
 erythropsin
 eltrot
 experientialist
-exploding
+exploding 1
 erythrosiderite 1
 eerinesses
 exosporous

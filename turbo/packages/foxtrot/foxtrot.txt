@@ -402,7 +402,7 @@ fifties 1
 fraudulence 1
 fronde 3
 farcy 1
-ficoes
+ficoes 1
 frislet
 faq
 firetrap 2
