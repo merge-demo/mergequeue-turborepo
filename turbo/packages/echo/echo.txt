@@ -10334,7 +10334,7 @@ electroplaque
 ethnographer
 existently
 euornithic
-egomaniacal
+egomaniacal 1
 ethnohistoric
 equinox
 elephantine
