@@ -12006,7 +12006,7 @@ espeire
 electrostrictive 2
 embolus 1
 equilibrize 1
-electioneerer
+electioneerer 1
 enthusiasts 1
 ectromelian 1
 exclusive

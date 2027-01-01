@@ -5282,7 +5282,7 @@ fails 1
 freemasonry
 flawing
 fosteringly
-footloose 1
+footloose 2
 fluorosis
 flawlessness
 fangy 1
