@@ -12862,7 +12862,7 @@ administerd
 angiotenosis
 acetopyrin
 angiotensinase
-armata
+armata 1
 ageings 1
 arrangements
 antihysteric
