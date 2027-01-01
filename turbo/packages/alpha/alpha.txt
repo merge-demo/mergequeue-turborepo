@@ -1874,7 +1874,7 @@ antipopularization
 antifaction
 acetabulous
 atheromas 1
-acetabulums
+acetabulums 1
 acetacetic
 autopsic 1
 acetalize
