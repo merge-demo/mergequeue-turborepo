@@ -2809,7 +2809,7 @@ ecthlipsis
 eath 2
 electrocutes 1
 effeminately
-etymol 1
+etymol 2
 epipubic 1
 exampleless
 ecodeme
