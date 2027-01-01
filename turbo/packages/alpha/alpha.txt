@@ -158,7 +158,7 @@ alliable
 amine
 alcades
 asperggilli
-anhinga
+anhinga 1
 afear
 alloyed 1
 apar
