@@ -9884,7 +9884,7 @@ gimlety
 grazes
 girleen
 golding 1
-glaucophyllous
+glaucophyllous 1
 galloons
 gammerel
 gaveling
