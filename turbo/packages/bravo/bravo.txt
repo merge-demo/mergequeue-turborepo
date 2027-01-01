@@ -7921,7 +7921,7 @@ banksmen
 bistipuled 1
 brambling
 bullation 1
-beauclerc
+beauclerc 1
 bibliologies
 brains
 bedboard 1

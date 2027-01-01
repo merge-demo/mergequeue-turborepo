@@ -1760,7 +1760,7 @@ feeded
 forecastlemen 1
 foresaddle
 fluphenazine
-funicule
+funicule 1
 fossildom 1
 fibropsammoma 1
 fantasmagoric 1
