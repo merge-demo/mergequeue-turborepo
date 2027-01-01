@@ -795,7 +795,7 @@ galvanothermometer 1
 greenhorns
 galliformes 1
 ginneries 1
-goose 1
+goose 2
 genuclast
 gracefullest
 geologised 1
