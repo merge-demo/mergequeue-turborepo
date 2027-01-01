@@ -9220,7 +9220,7 @@ graininess 1
 grizzly 1
 gaugeably 1
 grizzling
-glorioles
+glorioles 1
 ghosts 2
 groanful 2
 gizzened
