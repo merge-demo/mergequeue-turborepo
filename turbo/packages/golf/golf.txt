@@ -1557,7 +1557,7 @@ gassed 1
 gypsumed
 grana 1
 gentlemens
-gasser
+gasser 1
 glutelin
 gripe
 ghegish
