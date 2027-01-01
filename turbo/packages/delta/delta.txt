@@ -3182,7 +3182,7 @@ defenceable
 dekle 1
 doftberry
 defencive
-dents
+dents 1
 defend
 dikast 1
 dolmenic
