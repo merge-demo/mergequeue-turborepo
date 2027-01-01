@@ -8554,7 +8554,7 @@ beaches
 bemusk 1
 barkle
 bannerer
-bilingually
+bilingually 1
 bilinguar
 balks
 bruchidae
