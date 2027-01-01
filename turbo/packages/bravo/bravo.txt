@@ -13053,7 +13053,7 @@ biennials
 besteading
 blackberry
 bucking 1
-bordering
+bordering 1
 balangay
 bolster
 blousing
