@@ -2642,7 +2642,7 @@ graffito 1
 gastrolysis
 gudgeoned 1
 germantown
-globulicidal 2
+globulicidal 3
 genetika
 gathering
 greatest 4

@@ -10854,7 +10854,7 @@ fumose 1
 flus 1
 flavorous
 ferule
-fiberglass
+fiberglass 1
 fulfillments 1
 fennici
 fulfullment 1
