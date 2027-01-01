@@ -17649,7 +17649,7 @@ appetiser
 atlantad
 alerted
 aviate 1
-appetite 1
+appetite 2
 algaroth
 ateleological 1
 autographist 1
