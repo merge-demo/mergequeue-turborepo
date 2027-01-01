@@ -12724,7 +12724,7 @@ doubleness 1
 daut
 depreciating
 diphenol
-dishonesty
+dishonesty 1
 disease
 domicilement
 dyslysin 1
