@@ -2045,7 +2045,7 @@ fogbows 1
 fascicule
 flaunting
 forfouchten
-feisty
+feisty 1
 featured 2
 farl 1
 fops 1
