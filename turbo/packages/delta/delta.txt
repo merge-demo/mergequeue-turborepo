@@ -13847,7 +13847,7 @@ distancing
 dalmatian
 disjoining
 deceptitious
-daytide
+daytide 1
 dysphemia
 dogeared
 delectation
