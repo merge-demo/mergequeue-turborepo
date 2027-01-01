@@ -2861,7 +2861,7 @@ formicarium
 footwear 1
 frabjously
 formats 1
-foaled
+foaled 1
 flowstone
 farcin 1
 freighted
