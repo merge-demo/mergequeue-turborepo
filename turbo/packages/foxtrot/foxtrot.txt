@@ -9355,7 +9355,7 @@ faffy
 footgears
 flarfishes
 firkins
-flatways
+flatways 1
 fecal 1
 fileted
 foredispose
