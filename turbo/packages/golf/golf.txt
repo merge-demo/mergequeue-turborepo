@@ -964,7 +964,7 @@ gospodar
 garrottes 1
 gnetum 2
 gnathonically 1
-gashful
+gashful 1
 gopher 3
 gammoners
 gentlewomen 1

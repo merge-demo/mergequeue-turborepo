@@ -7381,7 +7381,7 @@ downgone 1
 declarers
 drum
 dischargee
-detoxication
+detoxication 1
 detoxicator
 draperess
 disapproved
