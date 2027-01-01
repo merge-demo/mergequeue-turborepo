@@ -4662,7 +4662,7 @@ energico 1
 euphoniad
 embezzled
 electrophonically
-encyclics
+encyclics 1
 extroversive
 eucrites 1
 elbowing 1

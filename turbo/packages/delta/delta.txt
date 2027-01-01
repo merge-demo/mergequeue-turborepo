@@ -9622,7 +9622,7 @@ defaceable 1
 dihydroxysuccinic
 dulse 1
 digitise
-dalasis
+dalasis 1
 decretals
 disasterly
 dowcet 1
