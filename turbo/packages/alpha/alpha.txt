@@ -1604,7 +1604,7 @@ aminobenzamide
 accoutrement
 angioclast
 albanian
-affair
+affair 1
 accoutres 1
 accredit 1
 argenteum
