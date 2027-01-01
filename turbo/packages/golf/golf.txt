@@ -8822,7 +8822,7 @@ gabbard 1
 gastness
 gypsiologist
 groundedly
-gneisses
+gneisses 1
 gyrosyn
 grinners
 guardfully 2
