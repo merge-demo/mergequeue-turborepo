@@ -14278,7 +14278,7 @@ diter 1
 diluter
 ditertiary
 disyokes 1
-dreadnoughts 1
+dreadnoughts 2
 dooms 1
 dithecal
 dither
