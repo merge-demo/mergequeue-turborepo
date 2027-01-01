@@ -204,7 +204,7 @@ beguiling 1
 bursts
 bloodwood
 bees
-bushrope
+bushrope 1
 bestirred
 bemoanable 1
 bloodmobile 1
