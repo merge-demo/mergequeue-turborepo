@@ -10852,7 +10852,7 @@ fulfiller
 flambeaux
 fumose 1
 flus 1
-flavorous
+flavorous 1
 ferule
 fiberglass
 fulfillments 1
