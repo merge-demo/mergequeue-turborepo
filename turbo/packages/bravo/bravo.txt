@@ -17551,7 +17551,7 @@ boletic 1
 brisket
 buret 1
 burets
-blowfishes
+blowfishes 1
 bedirtied
 bellonion 1
 buccellarius
