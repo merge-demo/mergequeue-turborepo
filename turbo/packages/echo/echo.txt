@@ -1553,7 +1553,7 @@ excresence
 explication 2
 enchants
 empaling
-effigiation
+effigiation 1
 eggnog
 exareolate
 embrasures
