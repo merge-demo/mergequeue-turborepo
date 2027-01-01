@@ -13584,7 +13584,7 @@ demibob
 dissentience 1
 duende 1
 dehydrofrozen
-deerhorn
+deerhorn 1
 decimally
 doodling
 dissentingly 1

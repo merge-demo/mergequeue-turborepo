@@ -18232,7 +18232,7 @@ botching
 blubberingly 1
 butterfishes
 brabblers
-butterflied
+butterflied 1
 bounteously
 balistarius 1
 besweatered 1
