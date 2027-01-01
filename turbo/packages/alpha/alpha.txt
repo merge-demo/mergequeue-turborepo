@@ -11394,7 +11394,7 @@ acreable
 aposthume
 abomasi 1
 amphodarch 1
-ampholytic
+ampholytic 1
 anobiidae
 acroteric
 amphora
