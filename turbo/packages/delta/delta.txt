@@ -14806,7 +14806,7 @@ dolors 1
 dennet
 docks
 demonologist 1
-depleting
+depleting 1
 disulphoxid
 detests 1
 docoglossate

@@ -5768,7 +5768,7 @@ fussiest 1
 forebear
 fossiliferous
 fructicultural 1
-fumeroot
+fumeroot 1
 fallage
 fastigium
 filmer 2
