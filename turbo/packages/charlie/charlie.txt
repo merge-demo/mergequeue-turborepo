@@ -12324,7 +12324,7 @@ cenote
 chromate
 conjunction
 chromates
-cantred 1
+cantred 2
 chrysomonadine
 chromatically
 carcinogen

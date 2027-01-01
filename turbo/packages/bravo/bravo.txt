@@ -9864,7 +9864,7 @@ bitartrate
 beneplacito
 bandonion 1
 biteable
-bonapartean
+bonapartean 1
 bongo
 bawd
 burgherhood
