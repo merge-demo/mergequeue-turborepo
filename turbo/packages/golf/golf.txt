@@ -575,7 +575,7 @@ galut
 geohydrologist
 geohydrology 1
 gynaecocoenic
-globelet
+globelet 1
 giftie
 gladding
 gallicizer 1
