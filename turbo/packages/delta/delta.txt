@@ -5594,7 +5594,7 @@ depilatories 1
 deists
 discos
 decerniture 1
-delineation
+delineation 1
 depilitant 1
 deplace 2
 dermatine 1
