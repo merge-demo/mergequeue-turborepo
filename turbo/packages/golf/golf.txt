@@ -7144,7 +7144,7 @@ grabbers 1
 gnawable 1
 gloryful 1
 granate
-gospoda
+gospoda 1
 gillotage
 granuloma 1
 gonomery
