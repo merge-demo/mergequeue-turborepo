@@ -9096,7 +9096,7 @@ feignedness 1
 fabrications
 fungosity 1
 freights
-fossorial
+fossorial 1
 fractionization
 forncast
 ferrimagnetic

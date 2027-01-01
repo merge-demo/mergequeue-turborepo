@@ -12542,7 +12542,7 @@ bedposts
 burseeds 2
 biham
 bonhomies
-boni
+boni 1
 bony
 burtonize
 boniata
