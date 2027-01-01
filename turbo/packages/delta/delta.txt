@@ -4775,7 +4775,7 @@ demonical
 decadal
 deathcups 1
 dimmedness
-diestrum
+diestrum 1
 dognapers
 durableness
 dactyliotheca
