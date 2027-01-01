@@ -3143,7 +3143,7 @@ eloigning 1
 euryte
 eloigns 2
 eloin
-escheat
+escheat 1
 eloine 2
 engrossing 2
 eloiner
