@@ -18400,7 +18400,7 @@ badian
 buttes
 bespring 1
 benzoins 1
-benthonic 1
+benthonic 2
 bvt
 berginize 2
 bowfins
