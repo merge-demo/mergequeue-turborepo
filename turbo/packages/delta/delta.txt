@@ -14124,7 +14124,7 @@ debauchery
 dingy
 displace 1
 dinotheres 1
-delinquence
+delinquence 1
 deciduitis
 dilettanteship
 distritos
