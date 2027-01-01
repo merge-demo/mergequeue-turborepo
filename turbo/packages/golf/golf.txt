@@ -301,7 +301,7 @@ gaintwist 1
 grypanian
 giglot
 geobotany 1
-gynaecian 1
+gynaecian 2
 grainy
 gargoylism 2
 gonk
