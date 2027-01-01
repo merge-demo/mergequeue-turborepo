@@ -3888,7 +3888,7 @@ fripperies 1
 followers
 fevertrap
 footslogged
-fluidextract
+fluidextract 1
 findable 1
 fruz 2
 familiarize
