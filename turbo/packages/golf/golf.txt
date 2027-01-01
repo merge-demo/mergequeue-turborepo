@@ -432,7 +432,7 @@ greatened
 greatcoated 1
 gegger 3
 galbanums
-genophobia 1
+genophobia 2
 gimcrackiness 1
 gasometer
 galcha

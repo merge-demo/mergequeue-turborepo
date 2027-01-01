@@ -11642,7 +11642,7 @@ eleusinian
 endopolyploid
 exactness
 edeology
-enterophthisis
+enterophthisis 1
 erotics
 electrophone
 equimomental 1
