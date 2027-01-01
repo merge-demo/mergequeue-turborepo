@@ -11006,7 +11006,7 @@ fausen 1
 frostiest
 flintiest
 foreproffer
-foreweep 1
+foreweep 2
 feastly 1
 furfurol
 feign
