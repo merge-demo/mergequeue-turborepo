@@ -6600,7 +6600,7 @@ cecopexy
 cecrops
 cecums
 cecutiency
-cedar 1
+cedar 2
 cedary
 conveyable
 convolvement
