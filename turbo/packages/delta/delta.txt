@@ -12466,7 +12466,7 @@ dislimb 1
 dicalcium
 disyllabized 1
 discontinuations
-discourteousness
+discourteousness 1
 disconform
 disillusionising 1
 disdeceive
