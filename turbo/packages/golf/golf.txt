@@ -3125,7 +3125,7 @@ grassplot 2
 georgemas
 germanite 3
 gurgles
-georgics
+georgics 1
 glycosyl 2
 goosetongue 1
 gnast 1
