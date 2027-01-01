@@ -10125,7 +10125,7 @@ glia
 gipsyhead 1
 guffer 1
 gamasid
-guggle
+guggle 1
 glottologic 2
 gaby
 guglet
