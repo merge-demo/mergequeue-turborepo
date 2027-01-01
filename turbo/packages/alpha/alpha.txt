@@ -10324,7 +10324,7 @@ ammonocarbonic
 amenability 1
 atoll
 allocaffeine
-amenably 1
+amenably 2
 assess
 amenance
 amydon 1
