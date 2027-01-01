@@ -12543,7 +12543,7 @@ appropriated
 aimlessness
 antipacifist
 anemography 1
-anemographically
+anemographically 1
 anemologic
 anemometrically 1
 attenuated
