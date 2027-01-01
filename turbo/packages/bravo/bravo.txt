@@ -16401,7 +16401,7 @@ boryl
 branchipus
 brushers
 burrish
-brummagen
+brummagen 1
 baculitic
 brummy
 byth 1
