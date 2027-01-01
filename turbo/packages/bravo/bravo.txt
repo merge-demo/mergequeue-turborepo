@@ -1071,7 +1071,7 @@ botargos
 bailiffs 2
 bakutu
 blennorrhea
-billons
+billons 1
 busway 1
 bustiest
 boyaus
