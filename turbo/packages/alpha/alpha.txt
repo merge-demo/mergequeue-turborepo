@@ -147,7 +147,7 @@ adenocarcinomatous
 apocrustic
 abater
 alanyl
-alcumy
+alcumy 1
 abating
 abatis
 animatistic
