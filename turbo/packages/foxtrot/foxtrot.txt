@@ -3838,7 +3838,7 @@ forgiveable 1
 fungistat 1
 flavanthrene
 forjudging 1
-favous
+favous 1
 fimbriating 1
 farcer 1
 frizette
