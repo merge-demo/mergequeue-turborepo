@@ -9531,7 +9531,7 @@ esebrias 1
 ellops
 enantiotropy
 esemplasy 1
-extremities
+extremities 1
 educationese 1
 ea 2
 earthworm
