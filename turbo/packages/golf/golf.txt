@@ -7993,7 +7993,7 @@ gouvernante
 glaucine 1
 gunstocking
 gastronomy 1
-gata 1
+gata 2
 goanna 2
 gunstock
 gossiper 1
