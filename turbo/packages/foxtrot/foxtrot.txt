@@ -2007,7 +2007,7 @@ flipper 2
 fautor
 fours 1
 feeze
-fimicolous 1
+fimicolous 2
 furmity 2
 feezes
 forejudge
