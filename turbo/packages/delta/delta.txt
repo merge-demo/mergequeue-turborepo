@@ -15647,7 +15647,7 @@ departmentalise
 detacher
 disomaty
 dictionary
-describer 1
+describer 2
 doorweed
 diem
 doozers 1
