@@ -3386,7 +3386,7 @@ gerontocrat
 gutnic
 gigglish
 grains
-greenwing
+greenwing 1
 gulpiest
 greco 2
 gittite

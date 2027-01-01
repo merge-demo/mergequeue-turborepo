@@ -12874,7 +12874,7 @@ exotoxic 1
 exacerbate 1
 enlarger
 evaporation
-etherialize
+etherialize 1
 ecomomist
 ensynopticity
 eburneoid
