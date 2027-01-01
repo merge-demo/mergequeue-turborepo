@@ -988,7 +988,7 @@ dolomitise
 disproportionate
 delphinapterus
 darics
-devwsor
+devwsor 1
 darien 1
 devotionality
 disinclinations 2
