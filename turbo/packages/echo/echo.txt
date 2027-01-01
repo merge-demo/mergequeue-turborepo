@@ -5390,7 +5390,7 @@ esquiline
 empyreum
 eophyte
 encashment
-eccentrometer 1
+eccentrometer 2
 endothermal
 endothermy
 ectopatagia
