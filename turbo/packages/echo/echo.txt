@@ -10632,7 +10632,7 @@ enchilada 1
 eudemonistic
 enfacement
 enhearten
-eudemonics
+eudemonics 1
 endoappendicitis
 epinephrine 1
 empurpling 1
