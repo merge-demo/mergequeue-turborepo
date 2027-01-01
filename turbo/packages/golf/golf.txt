@@ -10394,7 +10394,7 @@ garibaldian
 gangliocyte
 geshurites 1
 glottic 2
-gaucheness
+gaucheness 1
 gonake
 gayish
 greypate 1
