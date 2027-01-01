@@ -18093,7 +18093,7 @@ dimenhydrinate
 demonological
 discontinuer
 dumbest
-draftage
+draftage 1
 dumbfounding
 denatures
 discourageable 1
