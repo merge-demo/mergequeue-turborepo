@@ -3983,7 +3983,7 @@ egressing
 ecumene
 emparchment
 exaltative
-enruin
+enruin 1
 expiations
 embarrassingly 1
 edictum
