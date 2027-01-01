@@ -4430,7 +4430,7 @@ fraternizer
 fishmouth 2
 frank
 fleshpot
-fitnesses 1
+fitnesses 2
 footlockers
 flamers 1
 fellatio
