@@ -9734,7 +9734,7 @@ figurability
 fridges 1
 frequenters 1
 ferijee
-frequentest 2
+frequentest 3
 feldspar
 frapp 1
 fallacies 1
