@@ -13893,7 +13893,7 @@ antiemperor 1
 acronyctous
 ansar
 ansarie
-acromyotonia
+acromyotonia 1
 asiatize 1
 anorexia
 abranchialism
