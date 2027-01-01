@@ -10759,7 +10759,7 @@ deportee
 devolve
 dipterocarpous
 dipterocarpus
-delay
+delay 1
 divas
 drip
 dependent
