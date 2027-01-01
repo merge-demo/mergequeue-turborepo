@@ -16261,7 +16261,7 @@ averroist
 antitypal
 antityphoid 1
 amaroid
-ankyloproctia
+ankyloproctia 1
 antitypical
 antitypous
 amphigouris
