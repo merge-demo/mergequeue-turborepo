@@ -4739,7 +4739,7 @@ flagellariaceous 1
 fleecily
 flotages
 fasibitikite
-flagellatae
+flagellatae 1
 footlike 1
 fulmination
 forfeitableness
