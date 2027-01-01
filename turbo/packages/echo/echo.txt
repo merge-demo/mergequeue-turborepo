@@ -1499,7 +1499,7 @@ eclegme 1
 escadrille
 effusively
 effuviate 1
-efl
+efl 1
 efph
 entocondylar
 experimentarian
