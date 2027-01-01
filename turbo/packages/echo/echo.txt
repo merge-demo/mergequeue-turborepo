@@ -7869,7 +7869,7 @@ epiguanine
 elementate 1
 enablement
 eireannach 1
-extincts 1
+extincts 2
 executioner
 epihyal 1
 exogonium 1
