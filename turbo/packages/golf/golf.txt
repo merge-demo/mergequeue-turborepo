@@ -5806,7 +5806,7 @@ globulous 3
 gymnosporangium 2
 gynoecium 1
 glucate
-gorevan 1
+gorevan 2
 germander
 gastrostomies
 glucinums
