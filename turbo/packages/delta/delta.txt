@@ -7686,7 +7686,7 @@ devilet 2
 duits
 dismembrate
 defuse
-downby 1
+downby 2
 darwinism
 devilfish
 decelerators
