@@ -11510,7 +11510,7 @@ berascaled
 burgware
 bravos
 bundlers 1
-bandsmen
+bandsmen 1
 basophilia
 begemming 2
 baccalaurean 1
