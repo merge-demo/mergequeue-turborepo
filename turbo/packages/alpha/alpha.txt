@@ -16570,7 +16570,7 @@ apartness 1
 apass
 antimaterialistic
 apast 1
-absolutive
+absolutive 1
 abiogenesis
 acolytes 1
 avifaunally 1

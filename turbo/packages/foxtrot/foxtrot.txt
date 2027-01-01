@@ -4255,7 +4255,7 @@ fatless
 flail
 felicitators
 fireward 1
-forehead 1
+forehead 2
 firewater
 fictionisation
 freehandedly
