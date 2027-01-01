@@ -17801,7 +17801,7 @@ appointment
 alburnous
 adonia
 ablaze
-aristogenetic
+aristogenetic 1
 apport
 apportionable 2
 ampule 1
