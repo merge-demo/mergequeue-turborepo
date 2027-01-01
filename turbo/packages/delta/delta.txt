@@ -7328,7 +7328,7 @@ demasculinize 1
 datsun
 diplopias 2
 debatement 2
-deticker
+deticker 1
 dogtoothing 1
 drumheads 1
 dueful 1
