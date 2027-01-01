@@ -8198,7 +8198,7 @@ fairyologist
 furlanas
 flaskets
 formulize 1
-felines
+felines 1
 festering 1
 floroscope 1
 fluidally 1
