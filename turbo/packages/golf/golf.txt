@@ -334,7 +334,7 @@ galactagog 2
 galvanoglyph
 gradualist
 gamaliel 2
-greekism
+greekism 1
 galactagogue
 gesneria
 gipsydom
