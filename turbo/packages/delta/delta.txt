@@ -6071,7 +6071,7 @@ deratting
 draperies
 dissector 1
 derbend
-debauch
+debauch 1
 deploringly 2
 devonite
 deft
