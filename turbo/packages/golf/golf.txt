@@ -10009,7 +10009,7 @@ garrulousness 1
 glastonbury
 greenfinch
 guardstone
-gloatingly
+gloatingly 1
 graybeard 1
 ghostlet
 galvanofaradization
