@@ -10607,7 +10607,7 @@ antibacchic
 algaesthesia
 amyelic
 amyelous
-agt
+agt 1
 aposematically
 alphamerical
 amygdal

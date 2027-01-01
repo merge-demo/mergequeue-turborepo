@@ -4620,7 +4620,7 @@ ballplayer 1
 barks 1
 bundeli
 brittler
-borborus
+borborus 1
 bedaubing 1
 beltlines 1
 bloodstone 1
