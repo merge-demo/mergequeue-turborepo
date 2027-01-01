@@ -7142,7 +7142,7 @@ episterna
 echeneidid
 effectuation
 embarment
-epistemonic 1
+epistemonic 2
 eucaryote
 enwallow
 excandescence
