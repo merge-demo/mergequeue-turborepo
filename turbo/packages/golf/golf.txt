@@ -9371,7 +9371,7 @@ generates
 grizzled
 genocide 1
 genesis
-grothine
+grothine 1
 grothite 3
 glumiflorae 2
 guatoan 1

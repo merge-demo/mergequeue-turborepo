@@ -1855,7 +1855,7 @@ airinesses
 acerous
 acertannin
 allseed
-awn
+awn 1
 antitabetic
 acerval
 aggressions 1
