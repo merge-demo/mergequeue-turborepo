@@ -14912,7 +14912,7 @@ diverts 1
 dodecaphonism
 demibastion
 dehumidifiers
-destructive
+destructive 1
 dodecarch
 decadi
 dodecasyllable 1
