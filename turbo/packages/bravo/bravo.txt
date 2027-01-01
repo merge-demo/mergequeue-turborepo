@@ -8513,7 +8513,7 @@ berbery
 bootjack
 bouteloua
 bals 1
-bosonic
+bosonic 1
 biforked 1
 bilgeway
 bilharzial
