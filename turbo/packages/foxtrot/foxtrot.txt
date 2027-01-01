@@ -11043,7 +11043,7 @@ fuseboard
 flutidae
 floriferously
 festal
-furzery
+furzery 1
 foresights
 filiferous 1
 fraction
