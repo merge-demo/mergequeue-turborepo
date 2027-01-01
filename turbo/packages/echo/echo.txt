@@ -3980,7 +3980,7 @@ equilibrium
 empanelling
 enfamish
 egressing
-ecumene
+ecumene 1
 emparchment
 exaltative
 enruin

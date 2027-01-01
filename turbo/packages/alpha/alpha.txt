@@ -8907,7 +8907,7 @@ agelong 2
 arbusterin
 archduchesses
 algorismic
-ambo
+ambo 1
 alicula
 anteroflexion
 amniatic 1
