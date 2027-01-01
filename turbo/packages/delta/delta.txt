@@ -12187,7 +12187,7 @@ drosophilae
 depel
 deride
 discoursiveness 2
-deliquesce 1
+deliquesce 2
 dwarfish 1
 dovecots
 disfrocking
