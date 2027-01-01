@@ -11548,7 +11548,7 @@ evernia
 expressman
 equipartisan
 evoking
-embrute
+embrute 1
 enlighten
 extensiveness 1
 evolutionism
