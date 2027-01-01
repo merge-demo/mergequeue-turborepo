@@ -10352,7 +10352,7 @@ geum 1
 goadlike 2
 gallivorous
 glaur
-gullibly
+gullibly 1
 grouseberry 1
 gelate 1
 gynic

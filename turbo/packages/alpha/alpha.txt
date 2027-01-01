@@ -1074,7 +1074,7 @@ abundance
 accurtation
 alcelaphine
 ammoniojarosite
-apparelled
+apparelled 1
 abundancy
 abundant
 accroached 1
