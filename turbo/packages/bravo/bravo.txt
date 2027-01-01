@@ -14895,7 +14895,7 @@ brokers
 breakable
 breakaxe 3
 bitterless
-bilipurpurin
+bilipurpurin 1
 burning 2
 baja 1
 breakers 1
