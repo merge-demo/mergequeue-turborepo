@@ -1742,7 +1742,7 @@ ecstatic
 exaggerates 1
 engining
 effeminized
-eyeliners
+eyeliners 1
 elkhound
 endoneurial 1
 epilogue
