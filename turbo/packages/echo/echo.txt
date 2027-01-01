@@ -1353,7 +1353,7 @@ epode 2
 encloser
 endoskeletal 2
 essentialness
-exomis 1
+exomis 2
 evasional
 ebcdic 1
 excludability
