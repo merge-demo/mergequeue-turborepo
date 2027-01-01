@@ -3599,7 +3599,7 @@ bridgekeeper
 balon 1
 barricade
 byronish 1
-brushy
+brushy 1
 berkeleyite
 bien
 bathysophical 2
