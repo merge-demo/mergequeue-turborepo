@@ -4064,7 +4064,7 @@ beala
 burglarproofing
 basketwork
 buchu
-bom
+bom 1
 butled 1
 bradytrophic
 beamed
