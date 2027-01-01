@@ -14030,7 +14030,7 @@ dailies
 depressors 1
 distractions
 distractive
-defending
+defending 1
 dumpling 1
 disappropriation
 disproportion 2
