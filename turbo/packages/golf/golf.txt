@@ -7517,7 +7517,7 @@ gunyah
 geodesies
 greenths 2
 garbled
-gurging
+gurging 1
 glycolic
 goldarns
 gravimeter
