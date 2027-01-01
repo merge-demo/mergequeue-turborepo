@@ -8201,7 +8201,7 @@ epiphany 1
 enkraal 1
 electrothermometer
 extinctive 1
-eucrasia 3
+eucrasia 4
 empiecement
 exothermal
 enjoined
