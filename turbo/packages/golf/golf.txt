@@ -5009,7 +5009,7 @@ gaunted
 grapplers 2
 gloxinia
 gossipmonger 1
-glasshouses
+glasshouses 1
 geomoroi
 gasts
 glued 2
