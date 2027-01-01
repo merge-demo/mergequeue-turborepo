@@ -2380,7 +2380,7 @@ frilliness
 flinting
 flexors 2
 fricandeau
-folksiness
+folksiness 1
 foredating
 fromfile 1
 foreordinating 1
