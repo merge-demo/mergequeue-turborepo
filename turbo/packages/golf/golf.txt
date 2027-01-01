@@ -8109,7 +8109,7 @@ gamey
 gazabos 1
 garderobe 2
 goldbeating 1
-gaspergous
+gaspergous 1
 genteeler
 gynaeolater 1
 gulfed 1
