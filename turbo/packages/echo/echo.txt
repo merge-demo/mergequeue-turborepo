@@ -2055,7 +2055,7 @@ elamite
 elamitish
 episcope 1
 electrophorese
-evilly
+evilly 1
 eudialyte 1
 elanus
 enantiopathia
