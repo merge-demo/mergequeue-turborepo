@@ -2145,7 +2145,7 @@ achinesses 2
 aching
 achiotes
 altruism
-angerly
+angerly 1
 alinasal 1
 ambrosin
 achirite
