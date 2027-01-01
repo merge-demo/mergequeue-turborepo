@@ -7104,7 +7104,7 @@ footboys
 fairling 1
 failed
 fumarolic 2
-frostlike
+frostlike 1
 figwort 1
 fundamentalistic
 foleye 1
