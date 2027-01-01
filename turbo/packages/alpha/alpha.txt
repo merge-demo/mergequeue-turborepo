@@ -24417,7 +24417,7 @@ ampullated
 alimentum
 arsenicked 1
 autosporic
-autostarter
+autostarter 1
 airmanship
 autostylism
 autostradas
