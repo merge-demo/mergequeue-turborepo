@@ -4821,7 +4821,7 @@ finlet
 festinately
 freedwomen
 formidolous
-fructiparous
+fructiparous 1
 feasting 2
 furnishing 1
 forfars
