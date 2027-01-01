@@ -3721,7 +3721,7 @@ eweries 1
 embryotome
 exhalatory
 ekhimi
-eeten 1
+eeten 2
 ephemerons
 echelette 1
 egoistry 1
