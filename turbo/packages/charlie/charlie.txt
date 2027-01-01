@@ -31652,7 +31652,7 @@ conscripttion
 curvulate
 cuscohygrin
 cruciferous
-cuscus
+cuscus 1
 cuscuta
 convivio
 choiciest 1
