@@ -23666,7 +23666,7 @@ auriculotemporal 1
 auriferous
 appreciational
 auxograph
-axlike
+axlike 1
 aurify
 aurific
 auriflamme 1

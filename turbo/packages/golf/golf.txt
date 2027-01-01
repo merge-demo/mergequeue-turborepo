@@ -10082,7 +10082,7 @@ graecize
 gainings
 gramophonically
 gymnoglossate 2
-guavina
+guavina 1
 goldenpert
 guesser
 grainland
