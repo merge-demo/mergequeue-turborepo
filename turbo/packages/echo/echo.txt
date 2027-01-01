@@ -13599,7 +13599,7 @@ escheating 2
 enjoinder 1
 embroiders
 epoxides
-extraparochially
+extraparochially 1
 elementally
 enteroceptor 1
 endosteomas 1
