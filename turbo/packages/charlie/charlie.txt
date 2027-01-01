@@ -7101,7 +7101,7 @@ centones
 centonism
 capitals
 centonization 1
-centos
+centos 1
 cerebropathy
 centra
 cabalisms 1

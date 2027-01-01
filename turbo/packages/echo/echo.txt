@@ -1564,7 +1564,7 @@ enweaving
 eupeptically
 ensconces
 enervates
-erosible 1
+erosible 2
 extraversion
 encampment 1
 epinasty 1
