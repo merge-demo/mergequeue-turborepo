@@ -19710,7 +19710,7 @@ argonauts
 antistate 1
 autobiographist
 ammoniate
-armeniaceous 2
+armeniaceous 3
 anticathexis
 abricot
 aristology
