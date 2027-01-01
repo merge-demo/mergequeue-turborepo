@@ -11581,7 +11581,7 @@ bilateralness
 biosystematist
 brownshirt 1
 birdwomen
-bestows
+bestows 1
 bocedization
 blup
 barbs
