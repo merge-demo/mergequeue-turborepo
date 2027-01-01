@@ -2478,7 +2478,7 @@ adiaphoral
 acnes
 aphrasia 1
 amperemeter
-acnida
+acnida 1
 arabizes 1
 airily 1
 antiperthite
