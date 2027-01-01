@@ -792,7 +792,7 @@ gurrah 1
 grievances
 gutturize
 galvanothermometer 1
-greenhorns
+greenhorns 1
 galliformes 1
 ginneries 1
 goose 1
