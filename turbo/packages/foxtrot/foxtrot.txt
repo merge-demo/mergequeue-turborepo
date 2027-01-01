@@ -10737,7 +10737,7 @@ frutescence
 fetter
 forbare
 forecount
-forbore 1
+forbore 2
 frumpishly
 foreyear 1
 fructified 2
