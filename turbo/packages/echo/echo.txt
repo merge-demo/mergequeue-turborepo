@@ -9725,7 +9725,7 @@ evangelizing
 elementarism 1
 embryol
 escopette 1
-external 1
+external 2
 epicoelar
 extraterritorial
 essedones 1
