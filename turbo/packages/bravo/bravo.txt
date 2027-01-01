@@ -16693,7 +16693,7 @@ busby
 bucker
 belait
 buckers
-befringed
+befringed 1
 borosilicate
 bubblelike
 bucketmaking 1
