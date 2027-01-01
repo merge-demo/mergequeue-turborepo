@@ -1309,7 +1309,7 @@ garget 1
 gibbousness
 goodie
 gamekeeping
-ginglymoid 1
+ginglymoid 2
 gateward
 gibbered
 groomers
