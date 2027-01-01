@@ -16402,7 +16402,7 @@ antonym
 antonymy
 antonymies
 antoniniani
-antoninianus 1
+antoninianus 2
 acidophil 1
 appointed
 aurei 1
