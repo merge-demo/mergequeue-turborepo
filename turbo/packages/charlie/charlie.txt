@@ -9740,7 +9740,7 @@ cheke
 coffeetime
 catapults 1
 cytoparaplastin
-curvacious
+curvacious 1
 chekhov
 composal
 colourable
