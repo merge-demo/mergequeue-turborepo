@@ -8431,7 +8431,7 @@ characterstring
 crummed
 champaka 1
 cosmete
-conducts
+conducts 1
 clubridden 1
 champaks 1
 cholines
