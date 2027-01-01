@@ -8584,7 +8584,7 @@ devourer
 diapirs
 diaplases
 deprived 1
-dinosaurian
+dinosaurian 1
 detestation
 destroying 1
 doormaking
