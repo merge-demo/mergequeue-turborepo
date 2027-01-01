@@ -27053,7 +27053,7 @@ counterpropaganda 1
 checklaton
 chalcotrichite
 counterpropagandize
-counterprophet
+counterprophet 1
 collegially
 cumbrous
 conceptualization 1
