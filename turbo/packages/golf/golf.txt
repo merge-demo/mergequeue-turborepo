@@ -4375,7 +4375,7 @@ giglet
 goosishness
 gascoyne 1
 groveling 2
-gynogenesis
+gynogenesis 1
 glidingly
 gonosomal 2
 gymnasiarchy
