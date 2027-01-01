@@ -5281,7 +5281,7 @@ axis
 atelic
 apartments 1
 anthriscus
-affirmations 1
+affirmations 2
 antiegotistically 1
 adorant 1
 arenicolor
