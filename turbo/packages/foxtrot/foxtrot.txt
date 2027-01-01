@@ -11320,7 +11320,7 @@ fatwa
 firedog 2
 feverfew
 firesides
-fraternize 1
+fraternize 2
 fleabite
 faultfinding 1
 fluoroscopic 2

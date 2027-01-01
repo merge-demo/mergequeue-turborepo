@@ -2572,7 +2572,7 @@ escapeful 1
 ethchlorvynol
 escarmouche 2
 everest 3
-enhaloed
+enhaloed 1
 embryonate
 epitomising
 earthworms
