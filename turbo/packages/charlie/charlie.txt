@@ -5609,7 +5609,7 @@ catalonian
 crispened
 cataloon 1
 catalos
-catalufa
+catalufa 1
 catalufas 1
 catamarcan
 cd

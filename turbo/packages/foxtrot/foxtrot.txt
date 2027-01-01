@@ -6487,7 +6487,7 @@ frenchman
 firebed
 forecover 1
 fricasseed
-faucal
+faucal 1
 fluotantalate 1
 flutteriness
 farfal 1
