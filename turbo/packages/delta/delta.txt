@@ -5057,7 +5057,7 @@ dindled
 downgrading 1
 deletion
 drills
-dasyurid
+dasyurid 1
 decennal 1
 densation
 dadoed

@@ -9701,7 +9701,7 @@ edulcorated
 easing
 elegiast
 escry 1
-eventuated
+eventuated 1
 emblematizing
 enjoins
 entoptoscopic
