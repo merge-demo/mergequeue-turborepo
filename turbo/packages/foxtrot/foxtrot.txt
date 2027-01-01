@@ -8247,7 +8247,7 @@ flow 1
 furacity 1
 formous 1
 forgings 2
-figgy
+figgy 1
 freelances 1
 forgivable
 fluidism
