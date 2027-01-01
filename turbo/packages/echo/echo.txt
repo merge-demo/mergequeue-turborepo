@@ -13097,7 +13097,7 @@ expergefaction 1
 embedding 1
 epistolographic
 eyeshine 1
-effeminatize
+effeminatize 1
 excide
 expediency
 ecoclimate 1
