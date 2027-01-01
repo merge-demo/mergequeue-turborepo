@@ -4877,7 +4877,7 @@ encrustation
 elepaio
 excitoglandular 2
 empoisons
-egomanias
+egomanias 1
 ebulliometer 1
 exoperidium 1
 endoderm 1
