@@ -6429,7 +6429,7 @@ electromyography 1
 espave
 espousal 1
 enunciate
-expandibility
+expandibility 1
 ensnared
 ensnarer
 elementish 2
