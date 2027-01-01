@@ -5325,7 +5325,7 @@ greenest 2
 gurgled 1
 gona
 geoplana
-gowan
+gowan 1
 glossily
 giusto 2
 girdle 3
