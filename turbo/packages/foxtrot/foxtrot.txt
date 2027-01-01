@@ -4774,7 +4774,7 @@ fubsy 1
 forbiddenness 1
 figurately
 friendships 2
-fasciculus
+fasciculus 1
 fissurellidae
 feuillants 1
 fortunetelling

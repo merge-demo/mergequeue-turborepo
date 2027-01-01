@@ -445,7 +445,7 @@ goober
 glycerolize
 gair 1
 guests
-glucic
+glucic 1
 gemsbucks
 gamosepalous 1
 gardenable
