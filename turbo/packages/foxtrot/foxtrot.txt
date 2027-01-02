@@ -9528,7 +9528,7 @@ futilitarian 1
 filthier
 freightyard 1
 fletcherite 1
-forwalk
+forwalk 1
 foolmonger
 fogginess
 feroher
