@@ -6870,7 +6870,7 @@ epaulets
 entomosporium 1
 ethically
 ellipsoidal
-endangered
+endangered 1
 electrum 2
 etiquettes 2
 endamageable
