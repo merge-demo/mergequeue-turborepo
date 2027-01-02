@@ -13154,7 +13154,7 @@ dentilabial
 daces
 derelicta
 dogmatizing 1
-dispersing
+dispersing 1
 dynastid 1
 daggerlike
 dispersonate
