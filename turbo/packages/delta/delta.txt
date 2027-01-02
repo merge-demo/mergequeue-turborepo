@@ -10238,7 +10238,7 @@ doggonedest
 discocephalous
 dusts 1
 deconcentrating
-disaccustom
+disaccustom 1
 doornail
 deifiers 1
 defunctive
