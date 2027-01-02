@@ -6674,7 +6674,7 @@ decoratory 1
 diptycas
 duckmole
 designable
-doughfoot
+doughfoot 1
 deposition
 dhutis
 dissolutions
