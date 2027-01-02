@@ -5297,7 +5297,7 @@ dawned
 denting 2
 defrayal
 demagogically
-dentirostral
+dentirostral 1
 drumbeating
 deceptory
 dribbler

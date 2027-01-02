@@ -9928,7 +9928,7 @@ forsythias 1
 ferromagnetism 1
 furze 1
 friesian
-fittable
+fittable 1
 forceps 1
 foody
 friezer
