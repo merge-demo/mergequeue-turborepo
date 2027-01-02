@@ -17050,7 +17050,7 @@ dearer 1
 diabolicalness
 doberman
 dressline
-dumas
+dumas 1
 divinityship
 duellistic
 discumber
