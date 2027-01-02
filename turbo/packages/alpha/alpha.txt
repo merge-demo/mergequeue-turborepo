@@ -9406,7 +9406,7 @@ antilobium
 attack 1
 alphonist
 alphonsin
-airproof
+airproof 1
 advertisement
 alphonsine
 alphosis
