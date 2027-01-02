@@ -4109,7 +4109,7 @@ gibleh 1
 gratewise
 gilding
 gypsum
-gouda
+gouda 1
 guarapo
 globuloid 1
 gelinotte
