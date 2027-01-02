@@ -22592,7 +22592,7 @@ cinenegative 1
 connectibly
 chamferer
 chanson
-connecticut
+connecticut 1
 cairba
 cogenial
 connection
