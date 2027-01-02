@@ -6039,7 +6039,7 @@ gnathostomata 1
 gastrocnemial
 gypsography
 gph
-gnats 1
+gnats 2
 gorbit
 guttie
 gibbled
