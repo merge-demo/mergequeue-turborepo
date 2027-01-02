@@ -19468,7 +19468,7 @@ crociary
 corposant 1
 colourist
 centure 1
-chilblain
+chilblain 1
 colourless
 ceruleum
 colourman
