@@ -7619,7 +7619,7 @@ faction
 forst 1
 filler 1
 feudatory
-flippancies
+flippancies 1
 fables
 factualism
 foreworn 1
