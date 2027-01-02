@@ -4653,7 +4653,7 @@ enchorial
 echinoderm
 eremiteship
 enchoric 1
-extraterritorials
+extraterritorials 1
 ekoi
 entanglers
 exuberance
