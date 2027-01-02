@@ -3922,7 +3922,7 @@ effigy
 echocardiogram
 engreen 1
 exogamic
-electrogalvanize
+electrogalvanize 1
 emmetropy
 equationally
 endplates
