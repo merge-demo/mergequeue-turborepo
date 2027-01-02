@@ -29591,7 +29591,7 @@ croakier
 croakily 1
 croaking
 consociation
-croape
+croape 1
 croat
 chimars
 circuitmen
