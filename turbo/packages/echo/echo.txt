@@ -5782,7 +5782,7 @@ exhilarating
 exterritoriality 1
 eolipiles
 eucharistical 1
-excl
+excl 1
 englobe 1
 empressements
 epigraphy

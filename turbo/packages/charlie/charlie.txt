@@ -15782,7 +15782,7 @@ catnapper
 clearsightedness
 clearstarcher
 clearstory 1
-chocker
+chocker 1
 clearstoried
 crispest
 cascara
