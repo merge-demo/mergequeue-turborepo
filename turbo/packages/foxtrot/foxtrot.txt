@@ -7624,7 +7624,7 @@ fables
 factualism
 foreworn 1
 forestalls 1
-foreguess
+foreguess 1
 flammant
 flambant
 foretopsail
