@@ -5484,7 +5484,7 @@ afterclause
 aftercome
 australasian
 acrostichic 1
-aftercooler 1
+aftercooler 2
 autocollimate 1
 ack
 apological
