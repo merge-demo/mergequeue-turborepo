@@ -6335,7 +6335,7 @@ aktivismus
 anthropotomy
 antisplitting 1
 antinomic
-antipapal
+antipapal 1
 asmoke
 arthropathology 1
 attractable

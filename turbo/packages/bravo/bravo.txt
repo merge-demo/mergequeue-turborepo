@@ -2058,7 +2058,7 @@ bristly
 biophysicist 1
 banknotes
 brasserie
-buffoonesque
+buffoonesque 1
 bicollaterality
 bankrolled 1
 babelism
