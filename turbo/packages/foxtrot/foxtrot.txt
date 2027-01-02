@@ -5038,7 +5038,7 @@ forecourse
 fatteners
 flirtationless 1
 flaperon
-formalizes
+formalizes 1
 flippantly
 forthgoing
 fibrocrystalline
