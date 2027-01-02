@@ -4513,7 +4513,7 @@ gynandrosporous
 gressible 1
 girdles
 grids 2
-girella
+girella 1
 gracefully 1
 girellidae 1
 gurts
