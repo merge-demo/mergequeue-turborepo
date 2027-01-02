@@ -6460,7 +6460,7 @@ gonapophysial
 gabert
 goll
 gravelled
-galvanising
+galvanising 1
 guddling
 genetic 1
 glaikitness

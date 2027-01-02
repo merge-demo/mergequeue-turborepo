@@ -4800,7 +4800,7 @@ bypasses
 bedrabbling
 bauds 1
 bedrails
-binnacle
+binnacle 1
 bedral
 boltwork 1
 bedraping
