@@ -2180,7 +2180,7 @@ grainer
 gaze 1
 genteelly 2
 gunslinging 1
-glout
+glout 1
 gastrotrichan
 guacos 1
 geoponics

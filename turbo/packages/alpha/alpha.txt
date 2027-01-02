@@ -12370,7 +12370,7 @@ asterolepidae
 axes
 anders
 autoirrigation
-adipocerite
+adipocerite 1
 afterfall
 americanism 1
 alkenna
