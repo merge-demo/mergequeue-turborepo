@@ -9030,7 +9030,7 @@ glassworking 1
 glasser
 genitive
 gigahertz
-gentianwort
+gentianwort 1
 ghast
 grimme
 girasols
