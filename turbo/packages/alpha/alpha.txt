@@ -5613,7 +5613,7 @@ aint 1
 afterworld 1
 antischool
 aneurine
-aftward
+aftward 1
 afunctional
 autocystoplasty
 anticorrosion 1

@@ -2025,7 +2025,7 @@ galactia 2
 grithman
 gauzy
 galatae
-goloch
+goloch 1
 goitrogenicity 1
 gainsayers 1
 gonna
