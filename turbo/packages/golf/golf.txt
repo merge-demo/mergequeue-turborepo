@@ -3805,7 +3805,7 @@ grandchild
 granulitize
 gifola
 galleriies
-geometer
+geometer 1
 gonococcic
 gigelira 1
 gaolerness
