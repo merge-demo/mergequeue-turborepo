@@ -13170,7 +13170,7 @@ espiegleries
 embroider
 earclip 1
 epigynous
-enhancive
+enhancive 1
 edema 1
 endognathal 2
 edriophthalmic
