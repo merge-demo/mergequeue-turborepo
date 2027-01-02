@@ -2239,7 +2239,7 @@ femora 1
 fatil
 fain
 fenced 1
-fascinated 2
+fascinated 3
 fimbrilla 1
 fencelessness 1
 fengite
