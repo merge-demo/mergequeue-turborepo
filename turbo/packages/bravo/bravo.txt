@@ -16306,7 +16306,7 @@ browst
 barogram
 brinjaul
 bottlehead
-browzer
+browzer 1
 baseball
 bombycid 1
 biennial
