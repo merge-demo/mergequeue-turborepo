@@ -5972,7 +5972,7 @@ effulges
 expeditated 2
 epimacus
 ejectors
-epheboi
+epheboi 1
 equivocatingly 2
 englute 1
 enjail
