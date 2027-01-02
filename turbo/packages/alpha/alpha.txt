@@ -14353,7 +14353,7 @@ arithmetic
 anthoecologist
 anthogenetic
 anticreation
-anthoid
+anthoid 1
 anthokyan
 amasesis 1
 antinovels

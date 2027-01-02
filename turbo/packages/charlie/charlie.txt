@@ -9299,7 +9299,7 @@ castrate
 chullo 1
 chaulmaugra
 chaulmoogra
-choralist 1
+choralist 2
 cytodendrite
 chaulmugra
 chaumiere
