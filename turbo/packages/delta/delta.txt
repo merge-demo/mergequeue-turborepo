@@ -15624,7 +15624,7 @@ digitorium
 doormen
 discomfiting
 doorpiece
-denuclearizes
+denuclearizes 1
 dowl
 doghouses
 detumescent
