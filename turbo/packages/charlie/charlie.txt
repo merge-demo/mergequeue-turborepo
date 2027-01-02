@@ -25910,7 +25910,7 @@ chyak 1
 chokered
 corsite
 corsos
-cancrivorous
+cancrivorous 1
 capitalization
 congas
 coeternally 1

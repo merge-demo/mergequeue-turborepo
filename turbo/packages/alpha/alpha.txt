@@ -16679,7 +16679,7 @@ aggers
 acaridan
 abjuration
 asserters 1
-assails
+assails 1
 albines
 alcaides
 aphacic
