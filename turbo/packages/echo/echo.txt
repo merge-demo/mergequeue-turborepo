@@ -6882,7 +6882,7 @@ embelif 1
 eucalyn
 epiblema 1
 epitrchelia
-exudation
+exudation 1
 epicotyledonary
 exarchal
 elasticize 1

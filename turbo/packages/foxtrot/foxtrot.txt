@@ -2160,7 +2160,7 @@ faery 1
 fondants 1
 flooey 1
 frontpiece
-fructiferously
+fructiferously 1
 ferrous 1
 felony
 foreignership
