@@ -24512,7 +24512,7 @@ crucians 1
 coparcenary
 cyclopropane
 comic
-coparceny
+coparceny 1
 coparenary
 civilizations
 coparents
