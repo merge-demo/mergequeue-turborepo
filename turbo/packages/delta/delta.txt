@@ -2484,7 +2484,7 @@ dodders
 deactivating 1
 diminutions
 declarations
-decisions 1
+decisions 2
 declarative
 detectaphone
 duckwife 1
