@@ -750,7 +750,7 @@ gonoplasm
 gerbillinae
 gar 1
 goniometric 1
-gasted
+gasted 1
 galvanology
 geomechanics
 gombeen
