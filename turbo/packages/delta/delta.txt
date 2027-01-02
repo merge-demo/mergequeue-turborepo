@@ -9211,7 +9211,7 @@ dielectric
 doziest
 disparately
 dismerit
-depender
+depender 1
 discontinuor
 drosophilidae
 debarkation 1
