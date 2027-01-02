@@ -5702,7 +5702,7 @@ chickwit
 catchcry
 corinthian
 conceptus
-colocates
+colocates 1
 catched
 catcher
 coccidioides
