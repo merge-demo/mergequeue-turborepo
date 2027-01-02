@@ -2494,7 +2494,7 @@ demieagle
 discomorula
 deconsecration
 druith 2
-desertism 1
+desertism 2
 destinations 1
 diazohydroxide
 dorothea

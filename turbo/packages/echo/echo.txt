@@ -13575,7 +13575,7 @@ elucidate
 exsiccating
 ergusia 1
 exsolving
-epochs
+epochs 1
 expectative
 exposedness 1
 energies
