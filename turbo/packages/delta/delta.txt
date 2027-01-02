@@ -13647,7 +13647,7 @@ disshiver
 deletory
 dissiliency 1
 duodecimos
-dolichurus
+dolichurus 1
 dermatobia
 dissyllabic
 dasypaedic
