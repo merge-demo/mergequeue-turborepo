@@ -17709,7 +17709,7 @@ beanos
 braconid 2
 bankeress
 broach 1
-bidenticulate 1
+bidenticulate 2
 buyer
 burma 1
 begazed
