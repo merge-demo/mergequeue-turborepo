@@ -1566,7 +1566,7 @@ antilogism
 accost
 arbuscule
 aecidium
-aristolochine
+aristolochine 1
 antiketogenic
 abduction
 alca
