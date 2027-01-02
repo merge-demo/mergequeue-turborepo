@@ -14236,7 +14236,7 @@ circumnavigation
 clefted 1
 chickaree
 coelia
-circumnavigator
+circumnavigator 1
 cyclometrical
 coitophobia
 cannabin 1
