@@ -2108,7 +2108,7 @@ discrepate
 decane
 debauchment 1
 decanery 2
-diabolify
+diabolify 1
 decangular
 dunite
 daedalus
