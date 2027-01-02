@@ -1049,7 +1049,7 @@ eagerly 1
 exsheath 1
 edged
 eidolon
-exacted 1
+exacted 2
 edger
 edgeshot 4
 ermani 1
