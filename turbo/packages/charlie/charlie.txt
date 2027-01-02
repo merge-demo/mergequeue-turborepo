@@ -20592,7 +20592,7 @@ cacodyls 1
 cherishable
 compensator
 compensatory
-cotillions
+cotillions 1
 compensators
 compenser
 countree 1
