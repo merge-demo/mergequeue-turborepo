@@ -14541,7 +14541,7 @@ decarburised
 disjointly
 demotic
 dyadic 1
-divinister
+divinister 1
 deallocating 1
 denudant 1
 dissimuler 1

@@ -1868,7 +1868,7 @@ graphemics
 grecizing 1
 gossip
 generalissima 1
-gyrostabilized 1
+gyrostabilized 2
 gleir
 graptolithina
 gambles
