@@ -13982,7 +13982,7 @@ abrupter 1
 aptyalism
 antaios 1
 antaiva
-antalgesic
+antalgesic 1
 antalgics
 antalgol
 acraspeda
