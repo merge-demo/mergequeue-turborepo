@@ -10099,7 +10099,7 @@ apanteles
 anthropomorphitical
 ambler
 awakes 1
-appulsive
+appulsive 1
 axmen
 antiformant
 amblycephalus
