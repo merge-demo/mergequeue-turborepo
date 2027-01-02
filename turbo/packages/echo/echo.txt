@@ -13859,7 +13859,7 @@ excommunication
 ethnozoological
 equipotentiality
 endotropic
-eelpot
+eelpot 1
 equivocation
 exhibitory
 equimultiple 1
