@@ -2227,7 +2227,7 @@ dungeonlike 1
 drummed
 diapyetic
 deceiving 1
-definitized
+definitized 1
 defuzes
 domineerer
 distractibility
