@@ -6115,7 +6115,7 @@ glutelins
 gunation
 goa 1
 gadsbud 1
-gauche
+gauche 1
 goadsman
 grihastha
 genovino 2
