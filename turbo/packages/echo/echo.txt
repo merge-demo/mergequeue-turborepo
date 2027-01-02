@@ -6242,7 +6242,7 @@ excipule
 epistapedial
 eelcatcher 1
 elimination 1
-evasively
+evasively 1
 electrofishing
 extraepiphyseal 1
 emotionist
