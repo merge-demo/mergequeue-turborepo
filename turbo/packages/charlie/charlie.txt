@@ -9861,7 +9861,7 @@ curiological 1
 chemokinetic
 chemolysis 1
 cicero
-chemolyze
+chemolyze 1
 correspondentially 1
 clamp 1
 chemophysiology

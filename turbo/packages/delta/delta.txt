@@ -9296,7 +9296,7 @@ dashiest
 dyeweed
 dyeweeds
 dermonosology
-darwinist
+darwinist 1
 dorsonasal 1
 dialysate
 diewise
