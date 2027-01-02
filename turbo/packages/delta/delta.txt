@@ -5279,7 +5279,7 @@ displaced
 dentiferous
 desegmented 1
 dentifrice 1
-dentil
+dentil 1
 discussional
 dentiled
 dimin
