@@ -22402,7 +22402,7 @@ ans
 armourers
 astrogony
 aspartyl
-abohm
+abohm 1
 autoaspiration 1
 astrograph
 astrographer
