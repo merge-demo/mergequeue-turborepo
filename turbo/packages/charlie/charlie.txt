@@ -12925,7 +12925,7 @@ contrail
 cubs
 cyanformate
 chockful 1
-chloropal
+chloropal 1
 cyanhydric
 cyanhydrin
 citron 1
