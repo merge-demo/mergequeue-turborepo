@@ -5879,7 +5879,7 @@ elb
 edificing 1
 electorial
 epigeum 1
-ewest
+ewest 1
 extrazodiacal
 exacerbescence 1
 epidendral
