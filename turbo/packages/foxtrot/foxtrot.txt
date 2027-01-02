@@ -11237,7 +11237,7 @@ febres 1
 furzed
 funiculars
 funiform 1
-fount 1
+fount 2
 fustians 2
 flashcubes 1
 fabricative
