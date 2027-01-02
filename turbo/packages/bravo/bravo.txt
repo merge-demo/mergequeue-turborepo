@@ -5420,7 +5420,7 @@ begruntle
 biographical
 begrutten
 beguess 1
-beguilement
+beguilement 1
 biunial
 beguilements
 biferous
