@@ -339,7 +339,7 @@ francisc
 fearsomely
 forkful 1
 fixers
-failingness
+failingness 1
 facultative
 foresound 1
 frogleg
