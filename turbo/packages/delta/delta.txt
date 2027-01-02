@@ -14657,7 +14657,7 @@ dizoic
 dizzen
 dizzies 1
 dizzily 2
-dramaturgic
+dramaturgic 1
 doter
 diagnose
 djagoong 2
