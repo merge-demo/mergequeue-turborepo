@@ -1970,7 +1970,7 @@ dopant
 discostate 1
 debuted
 debuting
-desirable
+desirable 1
 diarrhoeic
 diced
 dermatoma 1

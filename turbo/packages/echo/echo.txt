@@ -11626,7 +11626,7 @@ exactas 1
 ergastoplasm
 elaterite 1
 epileptogenic
-elephanticide
+elephanticide 1
 exacter 1
 equianchorate
 elocutionary
