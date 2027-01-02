@@ -2273,7 +2273,7 @@ enchantments
 exormia
 eyelets
 endolymph
-excretal 1
+excretal 2
 eger 2
 encased 2
 egest
