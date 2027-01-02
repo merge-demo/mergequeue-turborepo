@@ -1592,7 +1592,7 @@ brummagem
 ballyhoo
 ballyrags 1
 bioelectrogenetic
-ballised
+ballised 1
 biradial
 britches 1
 binate

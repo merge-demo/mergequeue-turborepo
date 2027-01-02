@@ -16991,7 +16991,7 @@ drencher 1
 disappearing
 deflow 2
 dill 1
-demonocracy
+demonocracy 1
 designee 1
 dirtily
 duodecillionth 1
