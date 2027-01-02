@@ -8653,7 +8653,7 @@ gree
 glean 1
 goiabada 1
 gismondite 2
-gutterling
+gutterling 1
 gallotannin
 germanious 1
 galactophygous 1
