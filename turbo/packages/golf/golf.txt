@@ -3237,7 +3237,7 @@ goodhearted 1
 grainedness
 genuses 1
 goldminer
-graywacke
+graywacke 1
 gruellers 1
 glucemia 1
 geometrising
