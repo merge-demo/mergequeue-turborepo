@@ -1287,7 +1287,7 @@ giddying
 gunnels
 gable
 ginkgo
-gloria
+gloria 1
 gestation
 garefowl 2
 gyrene
