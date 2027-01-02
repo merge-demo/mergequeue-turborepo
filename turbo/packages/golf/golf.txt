@@ -131,7 +131,7 @@ giher 1
 ginete 1
 gastly 3
 gazogene
-gypsyhood 1
+gypsyhood 2
 girdled
 guerdoned
 gyros

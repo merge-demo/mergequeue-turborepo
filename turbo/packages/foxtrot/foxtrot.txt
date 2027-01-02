@@ -5452,7 +5452,7 @@ fleeter
 flex
 fusionless 2
 firefighter
-frondosely
+frondosely 1
 forevow 3
 firearmed
 falsifiable
