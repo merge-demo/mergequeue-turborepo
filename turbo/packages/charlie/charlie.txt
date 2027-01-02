@@ -686,7 +686,7 @@ caffeins
 coctoantigen
 carries
 caffeism
-cud
+cud 1
 colometry
 caffeol
 chrysography

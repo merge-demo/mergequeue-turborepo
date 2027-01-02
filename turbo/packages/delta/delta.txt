@@ -847,7 +847,7 @@ delignate 1
 disheartenment
 dreamtime 1
 dartmoor
-disinterested
+disinterested 1
 drizzling
 deteriorator
 duralumin
