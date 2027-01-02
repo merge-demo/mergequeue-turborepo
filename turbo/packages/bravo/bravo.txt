@@ -905,7 +905,7 @@ baggager 1
 benzidin 2
 benzalcohol 1
 beffroy
-baggala
+baggala 1
 borderlight
 bagganet 1
 baggara
