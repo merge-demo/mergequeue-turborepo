@@ -3019,7 +3019,7 @@ cellocut
 cantoning 1
 cantonize
 colectomy 1
-countergager
+countergager 1
 cantoral 1
 cantoria 1
 cardsharps

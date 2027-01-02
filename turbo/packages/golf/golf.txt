@@ -739,7 +739,7 @@ gugglet
 galvanizers 1
 gripple
 goaling
-galvanizing 1
+galvanizing 2
 goles 1
 gemmiferousness
 gunner
