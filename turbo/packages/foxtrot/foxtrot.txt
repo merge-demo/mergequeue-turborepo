@@ -1498,7 +1498,7 @@ folkish 1
 floatability
 faucre 1
 fishmeal
-fairgoer
+fairgoer 1
 fila
 flutings 1
 fetcher
