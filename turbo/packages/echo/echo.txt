@@ -13591,7 +13591,7 @@ exsufflate
 exsufflation
 epithymetical 2
 endangering
-extracutaneous
+extracutaneous 1
 evasions
 echidnas 1
 emmenagogic
