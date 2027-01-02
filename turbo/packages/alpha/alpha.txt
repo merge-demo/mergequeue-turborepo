@@ -16719,7 +16719,7 @@ anabaptized
 averse
 amylometer
 anterointerior
-accur
+accur 1
 aluniferous 1
 ametaboly 1
 anthophagy 1
