@@ -3541,7 +3541,7 @@ aragonese
 adducer
 adduces
 auricles
-adducible
+adducible 1
 ampelideous
 adducting 2
 aides
