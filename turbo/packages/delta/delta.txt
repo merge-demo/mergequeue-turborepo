@@ -15231,7 +15231,7 @@ duplexer
 doliidae 1
 dolioform 1
 demitasses
-dabblings
+dabblings 1
 dioritic
 depreciated
 downing
