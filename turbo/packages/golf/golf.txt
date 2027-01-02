@@ -6596,7 +6596,7 @@ glycosuria
 gastornis
 gossans
 gp
-gemutlichkeit
+gemutlichkeit 1
 grittiest 2
 gyrodyne 2
 gateman 2
